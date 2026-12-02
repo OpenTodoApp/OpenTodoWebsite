@@ -1,0 +1,86 @@
+{
+  "release": "1.13.3",
+  "recordedOn": "2026-12-02",
+  "files": [
+    {
+      "name": "commands-light.webp",
+      "kind": "screenshot",
+      "bytes": 60466,
+      "sha256": "888b2b53865da5af5b1a719b219321b861bd8347d66b0dca486acb027780b125",
+      "alt": "The command box in Commands mode, with the selected task Send the invoice to Client A named at the top: Open it (Enter), Complete it (C), Set priority 1, 2 or 3 and Remove the priority (1 to 4), Edit the estimate (E), Set the deadline (D), Choose what it waits for (B), Set the location and Defer it (Shift+N), each with its key."
+    },
+    {
+      "name": "commands-dark.webp",
+      "kind": "screenshot",
+      "bytes": 57940,
+      "sha256": "f835d3892a96cd386f5a647523833eb0a6ede26190ed36a0f5ec9ad9c75814d0",
+      "alt": "The command box in Commands mode, with the selected task Send the invoice to Client A named at the top: Open it (Enter), Complete it (C), Set priority 1, 2 or 3 and Remove the priority (1 to 4), Edit the estimate (E), Set the deadline (D), Choose what it waits for (B), Set the location and Defer it (Shift+N), each with its key."
+    },
+    {
+      "name": "shortcuts-light.webp",
+      "kind": "screenshot",
+      "bytes": 90890,
+      "sha256": "f3412044dc59ec04a5011e76b783147273698cca526279fd063590d9d5e7b647",
+      "alt": "The Keyboard shortcuts sheet with a search box at the top. Tasks in a list, marked here, comes first: j or down moves the selection down, k or up moves it up, Enter opens the task, c completes or reopens it, a adds a subtask; then Go to a view, g then i for the Inbox, g then t for Today, g then u for Upcoming, and Process the Inbox."
+    },
+    {
+      "name": "shortcuts-dark.webp",
+      "kind": "screenshot",
+      "bytes": 86764,
+      "sha256": "ed2df03c641c7dd46fa51d0ad08e3d970ae5437832b2a0ca703b2a3ffc027d02",
+      "alt": "The Keyboard shortcuts sheet with a search box at the top. Tasks in a list, marked here, comes first: j or down moves the selection down, k or up moves it up, Enter opens the task, c completes or reopens it, a adds a subtask; then Go to a view, g then i for the Inbox, g then t for Today, g then u for Upcoming, and Process the Inbox."
+    },
+    {
+      "name": "keyboard.mp4",
+      "kind": "clip",
+      "bytes": 641366,
+      "sha256": "e7e218494b0b2a80f0b379c419ea8f0057eccd808c9617c316111a75a302cf67",
+      "duration": 17.9,
+      "cues": [
+        {
+          "start": 0.4,
+          "end": 2.93,
+          "text": "J and K move the selection down and up"
+        },
+        {
+          "start": 2.93,
+          "end": 5.27,
+          "text": "Enter opens the task; Esc closes it"
+        },
+        {
+          "start": 5.27,
+          "end": 7.2,
+          "text": "C completes the selected task"
+        },
+        {
+          "start": 7.2,
+          "end": 9.67,
+          "text": "Ctrl+K, then > runs a command by name"
+        },
+        {
+          "start": 9.67,
+          "end": 12.47,
+          "text": "Each command shows its keys; Enter runs it"
+        },
+        {
+          "start": 12.47,
+          "end": 17.92,
+          "text": "? lists every shortcut, with a search box"
+        }
+      ],
+      "transcript": "J and K move the selection down and up. Enter opens the task; Esc closes it. C completes the selected task. Ctrl+K, then > runs a command by name. Each command shows its keys; Enter runs it. ? lists every shortcut, with a search box."
+    },
+    {
+      "name": "keyboard-poster.jpg",
+      "kind": "poster",
+      "bytes": 32901,
+      "sha256": "84fb8fd933d3aae1f0bf778fa6060c950706c566f0f3cff804f0ab166f074d6a"
+    },
+    {
+      "name": "keyboard.en.vtt",
+      "kind": "captions",
+      "bytes": 433,
+      "sha256": "01300b4473d98372c072acdfc4dbf7b8f2cac916c84764dc6c730d87b3b79666"
+    }
+  ]
+}

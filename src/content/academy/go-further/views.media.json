@@ -1,0 +1,86 @@
+{
+  "release": "1.13.3",
+  "recordedOn": "2026-12-02",
+  "files": [
+    {
+      "name": "launch-view.mp4",
+      "kind": "clip",
+      "bytes": 205918,
+      "sha256": "9b7a098f9b8800f87ed66bdcda9e0080d9214d5b5038c0103d0a2191542a35ba",
+      "duration": 18.2,
+      "cues": [
+        {
+          "start": 0.4,
+          "end": 3.4,
+          "text": "By section: right for planning, not for today"
+        },
+        {
+          "start": 3.4,
+          "end": 5.6,
+          "text": "Open Display options, the sliders"
+        },
+        {
+          "start": 5.6,
+          "end": 8.34,
+          "text": "Group by Due date: Today, Tomorrow, later"
+        },
+        {
+          "start": 8.34,
+          "end": 10.94,
+          "text": "Order by Priority, Descending: P1 first"
+        },
+        {
+          "start": 10.94,
+          "end": 14.2,
+          "text": "Detailed rows: the details on a line of their own"
+        },
+        {
+          "start": 14.2,
+          "end": 18.24,
+          "text": "Close it: Channel stays on its rows"
+        }
+      ],
+      "transcript": "By section: right for planning, not for today. Open Display options, the sliders. Group by Due date: Today, Tomorrow, later. Order by Priority, Descending: P1 first. Detailed rows: the details on a line of their own. Close it: Channel stays on its rows."
+    },
+    {
+      "name": "launch-view-poster.jpg",
+      "kind": "poster",
+      "bytes": 37879,
+      "sha256": "b52663cfa2c1667dbfb07bd67ee76632a000a5981d4b17b42a0115953d5913cb"
+    },
+    {
+      "name": "launch-view.en.vtt",
+      "kind": "captions",
+      "bytes": 453,
+      "sha256": "497c39f63c1f057a369f8e897b33be43847c84f7e9610bd87843328742394fb6"
+    },
+    {
+      "name": "fields-light.webp",
+      "kind": "screenshot",
+      "bytes": 31668,
+      "sha256": "cfd17aa7b2b8c60da85f18000b27a3e5d9c82ed8b9c05ef2649b319e037629db",
+      "alt": "The dialog Fields of Spring launch: one field, Channel, of type Choice, with buttons to edit, reorder and delete it; below it a Name box, a Type list set to Text and the button Add field."
+    },
+    {
+      "name": "fields-dark.webp",
+      "kind": "screenshot",
+      "bytes": 29592,
+      "sha256": "bacd915d34d15864bb00e275f47574bcc695e266bdeb967bf18abad809182486",
+      "alt": "The dialog Fields of Spring launch: one field, Channel, of type Choice, with buttons to edit, reorder and delete it; below it a Name box, a Type list set to Text and the button Add field."
+    },
+    {
+      "name": "columns-light.webp",
+      "kind": "screenshot",
+      "bytes": 53296,
+      "sha256": "b2c5ec950fa29f5768b66b0b7fea6192dddd061fc192386f7f0131b86b6a6f24",
+      "alt": "Spring launch in the Columns layout, grouped by due date with detailed rows: a Task column and a Channel column, which reads Newsletter for Draft the newsletter, Social for Share the demo video and Blog for Post on the blog."
+    },
+    {
+      "name": "columns-dark.webp",
+      "kind": "screenshot",
+      "bytes": 51320,
+      "sha256": "fa8242d4fac44e64c3b69becb78bda3706fe2f1d0db73e4ab9f9583d8c2551ce",
+      "alt": "Spring launch in the Columns layout, grouped by due date with detailed rows: a Task column and a Channel column, which reads Newsletter for Draft the newsletter, Social for Share the demo video and Blog for Post on the blog."
+    }
+  ]
+}

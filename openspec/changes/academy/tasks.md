@@ -48,7 +48,7 @@
 
 ## 6. Go further (pull request 7)
 
-- [ ] 6.1 Six lessons with scenes and the path file. The "Try it here" links to the filter and quick-add playgrounds go where D3 says. Check: as 3.4 and 3.5, and the browser test follows "Try it here" on the filters lesson to `/playground/`.
+- [x] 6.1 Six lessons with scenes and the path file. The "Try it here" links to the filter and quick-add playgrounds go where D3 says. Check: as 3.4 and 3.5, and the browser test follows "Try it here" on the filters lesson to `/playground/`.
 
 ## 7. Work with an assistant (pull request 8)
 

@@ -1,0 +1,81 @@
+{
+  "release": "1.13.3",
+  "recordedOn": "2026-12-02",
+  "files": [
+    {
+      "name": "webhook.mp4",
+      "kind": "clip",
+      "bytes": 627254,
+      "sha256": "41c237df2607cb9a851ea7d3f0c90cae5d2ccd0d6e1f79c2e8e8b99d1228477a",
+      "duration": 18.5,
+      "cues": [
+        {
+          "start": 0.4,
+          "end": 3.13,
+          "text": "In Settings → Integrations, open Webhooks"
+        },
+        {
+          "start": 3.13,
+          "end": 7,
+          "text": "The receiver is on your own network: allow private targets"
+        },
+        {
+          "start": 7,
+          "end": 10.67,
+          "text": "Add webhook: the receiver's address, and Task completed"
+        },
+        {
+          "start": 10.67,
+          "end": 14.2,
+          "text": "Create it, and copy the signing secret: it shows once"
+        },
+        {
+          "start": 14.2,
+          "end": 18.48,
+          "text": "Send test: the receiver answers HTTP 200"
+        }
+      ],
+      "transcript": "In Settings → Integrations, open Webhooks. The receiver is on your own network: allow private targets. Add webhook: the receiver's address, and Task completed. Create it, and copy the signing secret: it shows once. Send test: the receiver answers HTTP 200."
+    },
+    {
+      "name": "webhook-poster.jpg",
+      "kind": "poster",
+      "bytes": 45110,
+      "sha256": "da6c48e18602b78588acdcdb535e3c36e2c9bc8941ddc45c094d6a92df534417"
+    },
+    {
+      "name": "webhook.en.vtt",
+      "kind": "captions",
+      "bytes": 426,
+      "sha256": "120038cee094638b712859143612880b955d5a7805ffce5a674f3b260dc86f14"
+    },
+    {
+      "name": "delivery-log-light.webp",
+      "kind": "screenshot",
+      "bytes": 31084,
+      "sha256": "61efc94560a7cc0e08d2a2d14f69c554bf7ff8eb8ca34cb3d239af96601a67fe",
+      "alt": "The webhook to the receiver, for task.completed in all projects, Active. Its delivery log lists two deliveries, both delivered at the first attempt with HTTP 200: task.completed, whose response reads \"Received task.completed: Hang the laundry\", and the test ping below it."
+    },
+    {
+      "name": "delivery-log-dark.webp",
+      "kind": "screenshot",
+      "bytes": 29060,
+      "sha256": "271a464e748083fc310ddfcf38e14510f2820caf2f7c40f24f2a565c5cee7bad",
+      "alt": "The webhook to the receiver, for task.completed in all projects, Active. Its delivery log lists two deliveries, both delivered at the first attempt with HTTP 200: task.completed, whose response reads \"Received task.completed: Hang the laundry\", and the test ping below it."
+    },
+    {
+      "name": "new-token-light.webp",
+      "kind": "screenshot",
+      "bytes": 52582,
+      "sha256": "e3a4ab28ffbcdea87cc8af0b269dd3024305fd9fbb0984649fac6c355c343f38",
+      "alt": "The New API token dialog with the name Home Assistant and four kinds of access: Full access, selected, then Read only, Assistant and Admin, each with one line saying what it allows; Cancel and Create token at the bottom."
+    },
+    {
+      "name": "new-token-dark.webp",
+      "kind": "screenshot",
+      "bytes": 50246,
+      "sha256": "af99dcf1c13905d1b6106dcdfa86a9275648fb3bfe1473647f6d4cd10127c947",
+      "alt": "The New API token dialog with the name Home Assistant and four kinds of access: Full access, selected, then Read only, Assistant and Admin, each with one line saying what it allows; Cancel and Create token at the bottom."
+    }
+  ]
+}
