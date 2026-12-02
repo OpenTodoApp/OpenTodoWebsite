@@ -1,0 +1,86 @@
+{
+  "release": "1.13.3",
+  "recordedOn": "2026-12-02",
+  "files": [
+    {
+      "name": "builder-light.webp",
+      "kind": "screenshot",
+      "bytes": 55430,
+      "sha256": "1852af38e3ff16e1d08ea3083719e0d060ef4205d977a59c9c6dcf66dfe1a300",
+      "alt": "The New view page with the query @home & (due = this week | no date) & !@waiting. The builder above it reads All of these: Label is home; a group Any of these: Due this week, No due date; and Not Label is waiting. 4 tasks match: Fix the bathroom light, Renew the car insurance online and Sort the photos from the summer in Home, and Write up the meeting notes in Work."
+    },
+    {
+      "name": "builder-dark.webp",
+      "kind": "screenshot",
+      "bytes": 52766,
+      "sha256": "341ba6bea8b788756f37062b5a66223b52b5496d7639a208bdedec161ab7f5cf",
+      "alt": "The New view page with the query @home & (due = this week | no date) & !@waiting. The builder above it reads All of these: Label is home; a group Any of these: Due this week, No due date; and Not Label is waiting. 4 tasks match: Fix the bathroom light, Renew the car insurance online and Sort the photos from the summer in Home, and Write up the meeting notes in Work."
+    },
+    {
+      "name": "dashboard-light.webp",
+      "kind": "screenshot",
+      "bytes": 71426,
+      "sha256": "f2c748df9e882a699f3656691f8afc4ed4ef612b504ec048ab4ea18293374501",
+      "alt": "The dashboard Morning, 3 of 6 panels, with three saved views side by side: Due this week with six tasks from Home and Work, Errands with Buy light bulbs and Pick up the dry cleaning, and Waiting for with Council: date for the new bins and Priya: signed contract."
+    },
+    {
+      "name": "dashboard-dark.webp",
+      "kind": "screenshot",
+      "bytes": 69198,
+      "sha256": "f4ada8df5bf09683da3b8739168f02df3d0e7c1fbd76b75ba3021ee91aa85310",
+      "alt": "The dashboard Morning, 3 of 6 panels, with three saved views side by side: Due this week with six tasks from Home and Work, Errands with Buy light bulbs and Pick up the dry cleaning, and Waiting for with Council: date for the new bins and Priya: signed contract."
+    },
+    {
+      "name": "build-a-filter.mp4",
+      "kind": "clip",
+      "bytes": 283866,
+      "sha256": "13d0bdeced50de842b4d7d7a904405d93014b5bbcba582377bca5b5c27fe0386",
+      "duration": 16.9,
+      "cues": [
+        {
+          "start": 0.4,
+          "end": 2.07,
+          "text": "G then F opens a new view"
+        },
+        {
+          "start": 2.07,
+          "end": 4.47,
+          "text": "Start with one term: the label @home"
+        },
+        {
+          "start": 4.47,
+          "end": 7.2,
+          "text": "& adds a condition; ( | ) offers a choice"
+        },
+        {
+          "start": 7.2,
+          "end": 9.6,
+          "text": "! leaves out what you are waiting on"
+        },
+        {
+          "start": 9.6,
+          "end": 12.2,
+          "text": "Enter goes to the results; S saves them"
+        },
+        {
+          "start": 12.2,
+          "end": 16.88,
+          "text": "Name it: the view is pinned in the sidebar"
+        }
+      ],
+      "transcript": "G then F opens a new view. Start with one term: the label @home. & adds a condition; ( | ) offers a choice. ! leaves out what you are waiting on. Enter goes to the results; S saves them. Name it: the view is pinned in the sidebar."
+    },
+    {
+      "name": "build-a-filter-poster.jpg",
+      "kind": "poster",
+      "bytes": 45346,
+      "sha256": "2ebf548f030d241fe07d55477ffa7dde772ee26908b0572a2ba8a2c678941443"
+    },
+    {
+      "name": "build-a-filter.en.vtt",
+      "kind": "captions",
+      "bytes": 430,
+      "sha256": "f228c7ef1656d6825fec11d3c8f565c4c4d2f1ff03a3dc037c64dcfcb5bde0fc"
+    }
+  ]
+}

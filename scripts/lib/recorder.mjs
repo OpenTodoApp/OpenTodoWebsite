@@ -5,8 +5,9 @@
 // A scene module exports `seed(api, ctx)` (example data through the REST API) and
 // `scenes(tools)` (the pictures). The tools:
 //   shot(name, { alt })             a light and a dark screenshot of the page as it is now
-//   clip(name, run, { maxSeconds }) a clip of `run({ page, step })`; every `step(text, fn)` is
-//                                   one caption cue, timed from the recording itself
+//   clip(name, run, { maxSeconds }) a clip of `run({ page, step, cut })`; every `step(text, fn)` is
+//                                   one caption cue, timed from the recording itself, and
+//                                   `cut(fn)` leaves a wait (a model answering) out of the clip
 //   video(file, run, { trim })      the older, uncaptioned post video (record-post only)
 //   page, base, api, day(offset)    the page, the server, the REST client, and a date
 //                                   counted from the recorder's fixed clock
@@ -100,10 +101,12 @@ const OVERLAY = `(() => {
     const named = { Enter: 'Enter', Escape: 'Esc', Tab: 'Tab', ArrowUp: 'Up', ArrowDown: 'Down', ArrowLeft: 'Left', ArrowRight: 'Right' };
     addEventListener('keydown', (e) => {
       if (['Shift', 'Control', 'Alt', 'Meta'].includes(e.key)) return;
-      // Typed text is not shown; a shortcut (a modifier held) or a named key is.
-      const mods = [e.ctrlKey && 'Ctrl', e.altKey && 'Alt', e.metaKey && 'Cmd', e.shiftKey && 'Shift'].filter(Boolean);
-      const key = named[e.key] || (e.key === ' ' ? 'Space' : e.key.length === 1 ? e.key.toUpperCase() : e.key);
-      if (!mods.length && !named[e.key]) return;
+      // Typed text is not shown; a shortcut (a modifier held) or a named key is. A clip about the
+      // keyboard sets window.__otAllKeys, and then single keys show too (j, k, c, ?).
+      const mods = [e.ctrlKey && 'Ctrl', e.altKey && 'Alt', e.metaKey && 'Cmd', e.shiftKey && !(e.key.length === 1 && !/[a-z]/i.test(e.key)) && 'Shift'].filter(Boolean);
+      const key = named[e.key] || (e.key === ' ' ? 'Space' : e.key.length === 1 ? (window.__otAllKeys && !mods.length ? e.key : e.key.toUpperCase()) : e.key);
+      const typing = /^(INPUT|TEXTAREA)$/.test(document.activeElement?.tagName || '') || document.activeElement?.isContentEditable;
+      if (!mods.length && !named[e.key] && !(window.__otAllKeys && !typing && e.key.length === 1)) return;
       k.textContent = [...mods, key].join(' + ');
       k.style.opacity = '1'; clearTimeout(hide); hide = setTimeout(() => { k.style.opacity = '0'; }, 1100);
     }, true);
@@ -179,9 +182,11 @@ export async function createRecorder({ base, images, media, manifest = null, req
         for (const file of out) note({ name: path.basename(file), kind: 'screenshot', bytes: fs.statSync(file).size, sha256: sha256(file), alt });
       };
 
-      const encode = (dir, out, trim) => {
+      // `cuts` are [start, end] seconds of the trimmed recording to leave out (a wait for a model).
+      const encode = (dir, out, trim, cuts = []) => {
         const [webm] = fs.readdirSync(dir).filter((f) => f.endsWith('.webm'));
-        execFileSync('ffmpeg', ['-v', 'error', '-y', '-ss', String(trim), '-i', path.join(dir, webm), '-an', '-c:v', 'libx264', '-preset', 'slow', '-crf', '26', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', out]);
+        const keep = cuts.length ? ['-vf', `select='not(${cuts.map(([a, b]) => `between(t,${a.toFixed(2)},${b.toFixed(2)})`).join('+')})',setpts=N/FRAME_RATE/TB`] : [];
+        execFileSync('ffmpeg', ['-v', 'error', '-y', '-ss', String(trim), '-i', path.join(dir, webm), ...keep, '-an', '-c:v', 'libx264', '-preset', 'slow', '-crf', '26', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', out]);
         return Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', out]).toString().trim());
       };
       // The poster is the frame at `at` seconds, or the last one.
@@ -193,14 +198,16 @@ export async function createRecorder({ base, images, media, manifest = null, req
       /** A captioned clip (academy D6). */
       // The poster shows the clip's turning point: by default the end of the step before the last
       // (the chips, the reminder in the corner), or the end of the step whose number `poster` names.
-      const clip = async (name, run, { maxSeconds = 20, phone: clipPhone = phone, poster: posterStep } = {}) => {
+      const clip = async (name, run, { maxSeconds = 20, phone: clipPhone = phone, poster: posterStep, allKeys = false } = {}) => {
         const dir = fs.mkdtempSync(path.join(media, '.clip-'));
         try {
           const vctx = await context({ phone: clipPhone, deviceScaleFactor: 1, recordVideo: { dir, size: clipPhone ? PHONE : LAPTOP } });
+          if (allKeys) await vctx.addInitScript(() => { window.__otAllKeys = true; });
           await vctx.addInitScript(OVERLAY);
           const started = Date.now();
           const vpage = await vctx.newPage();
           const steps = [];
+          const waits = [];
           // A step stays on screen long enough to read its caption: at least CUE.minSeconds, and
           // about 15 characters a second for longer ones, whatever the action took.
           const step = async (text, fn) => {
@@ -210,15 +217,25 @@ export async function createRecorder({ base, images, media, manifest = null, req
             const read = Math.max(CUE.minSeconds + 0.3, text.length / 15) * 1000;
             await vpage.waitForTimeout(Math.max(600, read - (Date.now() - at)));
           };
-          await run({ page: vpage, step, base });
+          // A wait the viewer does not need to watch (a model answering): it is cut from the clip,
+          // and the caption of the step it belongs to should say so, e.g. "(waiting cut)".
+          const cut = async (fn) => {
+            const a = (Date.now() - started) / 1000;
+            await fn();
+            waits.push([a + 0.3, (Date.now() - started) / 1000 - 0.3]);
+          };
+          await run({ page: vpage, step, cut, base });
           await vpage.waitForTimeout(900);
           await vctx.close();
           if (!steps.length) throw new Error(`clip "${name}" names no steps, so it would have no captions`);
           const trim = Math.max(0, steps[0].start - 0.4);
           const video = path.join(media, `${name}.mp4`);
-          const duration = encode(dir, video, trim);
+          const cuts = waits.map(([a, b]) => [a - trim, b - trim]).filter(([a, b]) => b > a);
+          const duration = encode(dir, video, trim, cuts);
           if (duration > maxSeconds + 0.05) throw new Error(`clip "${name}" lasts ${duration.toFixed(1)} s, more than ${maxSeconds} s`);
-          const cues = cuesFrom(steps.map((s) => ({ ...s, start: s.start - trim })), duration);
+          // Step times move earlier by the waits cut before them.
+          const shift = (t) => t - cuts.reduce((n, [a, b]) => n + (t > a ? Math.min(t, b) - a : 0), 0);
+          const cues = cuesFrom(steps.map((s) => ({ ...s, start: shift(s.start - trim) })), duration);
           const vtt = path.join(media, `${name}.en.vtt`);
           fs.writeFileSync(vtt, webvtt(cues));
           const posterFile = path.join(media, `${name}-poster.jpg`);
