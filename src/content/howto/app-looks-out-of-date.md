@@ -1,5 +1,6 @@
 ---
 title: The app looks out of date
+query: app not updating
 summary: The app updates itself when your server does. If something still looks old, close it completely and open it again.
 lastReviewed: 2026-10-15
 sources: [/docs/install-app/, /docs/troubleshooting/]

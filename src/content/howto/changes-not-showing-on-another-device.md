@@ -1,5 +1,6 @@
 ---
 title: Changes do not show up on my other device
+query: tasks not syncing between devices
 summary: Read the sync status at the top right of both devices. It names the reason, and clicking it syncs right away.
 lastReviewed: 2026-10-15
 sources: [/docs/offline-and-sync/, /docs/troubleshooting/]

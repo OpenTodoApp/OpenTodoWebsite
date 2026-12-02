@@ -22,10 +22,10 @@ const english = splitLang(path)[1];
 const blog = (await publishedPosts()).length > 0;
 
 interface Link { href: string; label: string; match: string[] }
-// Learn is current on the guidance pages it gathers (website-shell-v2 D1).
+// Academy is current on the guidance pages it gathers (website-shell-v2 D1, academy D1).
 const links: Link[] = [
   { href: to(NAV.features), label: t('Features'), match: ['/features/'] },
-  { href: NAV.learn, label: t('Learn'), match: ['/learn/', '/help/', '/guides/', '/how-to/', '/toolkit/', '/topics/', '/templates/', '/switch/'] },
+  { href: NAV.academy, label: t('Academy'), match: ['/academy/', '/help/', '/guides/', '/how-to/', '/toolkit/', '/topics/', '/templates/', '/switch/'] },
   { href: '/docs/', label: t('Docs'), match: [] },
   ...(blog ? [{ href: '/blog/', label: t('Blog'), match: ['/blog/'] }] : []),
   // Managed hosting (hosting-page): the site's own page, never PikaPods itself.

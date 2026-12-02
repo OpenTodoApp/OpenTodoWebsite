@@ -2,12 +2,16 @@
 // Link check over dist/ (website-platform D6.2): every internal link, image,
 // stylesheet and script of every page, the site's and the docs', must resolve to
 // a built file, and a #fragment must name an id on the target page. Offline:
-// links to other sites are not fetched.
+// links to other sites are not fetched. The bundle's docs are served as shipped, so a docs page may
+// link an address the site has since moved: that link counts when nginx.conf redirects it to a built
+// page (academy D1, the docs header's /learn/). The site's own pages must link the final address.
 import fs from 'node:fs';
 import path from 'node:path';
-import { htmlFiles, load, report, urlOf } from './lib.mjs';
+import { htmlFiles, isDocs, load, report, urlOf } from './lib.mjs';
+import { parseRedirects } from './redirects.mjs';
 
-export function checkLinks(dir) {
+export function checkLinks(dir, conf = '') {
+  const moved = new Map(parseRedirects(conf).filter((r) => r.to && r.to.startsWith('/')).map((r) => [r.from, r.to.split('#')[0]]));
   const problems = [];
   const files = htmlFiles(dir);
   const ids = new Map();
@@ -35,7 +39,7 @@ export function checkLinks(dir) {
       let url;
       try { url = new URL(ref, base); } catch { problems.push(`${page}: malformed link ${ref}`); continue; }
       if (url.origin !== base.origin) continue;
-      const target = resolve(url.pathname);
+      const target = resolve(url.pathname) ?? (isDocs(page) && moved.has(url.pathname) ? resolve(moved.get(url.pathname)) : null);
       if (!target) { problems.push(`${page}: broken link ${ref}`); continue; }
       const frag = decodeURIComponent(url.hash.slice(1));
       if (frag && target.endsWith('.html') && !idsOf(target).has(frag)) problems.push(`${page}: ${ref} names #${frag}, which is not on ${urlOf(dir, target)}`);
@@ -46,6 +50,7 @@ export function checkLinks(dir) {
 
 if (import.meta.url === `file://${process.argv[1]}`) {
   const dir = path.resolve(process.argv[2] ?? 'dist');
-  const { problems, pages } = checkLinks(dir);
+  const conf = path.resolve(process.argv[3] ?? 'nginx.conf');
+  const { problems, pages } = checkLinks(dir, fs.existsSync(conf) ? fs.readFileSync(conf, 'utf8') : '');
   report('links', problems, `${pages} pages, no broken internal or docs links`);
 }

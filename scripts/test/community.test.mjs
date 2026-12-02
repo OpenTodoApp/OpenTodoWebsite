@@ -36,8 +36,8 @@ test('the footer offers every way to support the project', { skip: !built && 'no
 
 // The Discord button (website-discord-invite): blurple, the logo hidden from assistive
 // technology, a label that names Discord, on the home pages, at the end of content
-// pages, on About and Learn (which took over Help, website-learn).
-test('the Discord button invites people on the home pages, on Support and Learn', { skip: !built && 'no dist/ (run npm run build first)' }, () => {
+// pages, on About and the Academy home (which took over Learn and Help, academy D1).
+test('the Discord button invites people on the home pages, on Support and the Academy', { skip: !built && 'no dist/ (run npm run build first)' }, () => {
   const home = load(path.join(dist, 'index.html'));
   const section = home.querySelector('#community');
   assert.ok(section, 'home: a community section');
@@ -45,7 +45,7 @@ test('the Discord button invites people on the home pages, on Support and Learn'
   assert.ok(section.querySelector(`a.btn-discord[href="${SITE.discord}"]`), 'home: the button in the community section');
   const de = load(path.join(dist, 'de/index.html')).querySelector('#community a.btn-discord');
   assert.ok(de && /Discord/.test(de.text) && !/Join us/.test(de.text), 'German home: a German button label');
-  for (const page of ['support/index.html', 'learn/index.html']) {
+  for (const page of ['support/index.html', 'academy/index.html']) {
     const root = load(path.join(dist, page));
     const inMain = root.querySelectorAll('a.btn-discord').filter((a) => !a.closest('footer'));
     assert.ok(inMain.length >= 1, `${page}: a Discord button outside the footer`);
@@ -57,15 +57,15 @@ test('the Discord button invites people on the home pages, on Support and Learn'
   }
 });
 
-test('About and Learn link to Discord beside the issue tracker', { skip: !built && 'no dist/ (run npm run build first)' }, () => {
+test('About and the Academy link to Discord beside the issue tracker', { skip: !built && 'no dist/ (run npm run build first)' }, () => {
   const about = load(path.join(dist, 'about/index.html'));
   const item = about.querySelectorAll('#who li').find((li) => li.querySelector(`a[href="${SITE.discord}"]`));
   assert.ok(item, 'about: a "Who makes it" item links to Discord');
   assert.ok(item.querySelector(`a[href="${SITE.appRepo}/issues"]`), 'about: the same item links to the issue tracker');
-  const help = load(path.join(dist, 'learn/index.html'));
+  const help = load(path.join(dist, 'academy/index.html'));
   const lede = help.querySelector('#fix .catalog-help');
   const hrefs = lede.querySelectorAll('a').map((a) => a.getAttribute('href'));
-  assert.deepEqual(hrefs, [SITE.discord, `${SITE.appRepo}/issues`], 'learn: Discord then the issue tracker');
+  assert.deepEqual(hrefs, [SITE.discord, `${SITE.appRepo}/issues`], 'academy: Discord then the issue tracker');
 });
 
 test('nothing on any page is loaded from Discord', { skip: !built && 'no dist/ (run npm run build first)' }, () => {

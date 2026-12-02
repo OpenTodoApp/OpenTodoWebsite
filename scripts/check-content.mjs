@@ -32,14 +32,14 @@ const posts = (fs.existsSync(blogDir) ? fs.readdirSync(blogDir, { withFileTypes:
     return { slug: e.name, file, text, inDevelopment: fm.inDevelopment === true, live, series: fm.series };
   });
 
-const pages = new Set(['/', '/about/', '/install/', '/self-host/', '/under-the-hood/', '/security/', '/changelog/', '/templates/', '/switch/', '/features/', '/learn/', '/start/', '/feed.xml', '/blog/', '/blog/feed.xml']);
+const pages = new Set(['/', '/about/', '/install/', '/self-host/', '/under-the-hood/', '/security/', '/changelog/', '/templates/', '/switch/', '/features/', '/academy/', '/academy/library/', '/start/', '/feed.xml', '/blog/', '/blog/feed.xml']);
 for (const p of ['iphone-ipad', 'android', 'windows', 'mac', 'linux', 'chromeos']) pages.add(`/install/${p}/`);
 // Methods catalogue, quiz and topics (website-templates-and-methods): filter pages and topics are static routes.
 for (const a of TEMPLATE_AUDIENCES) pages.add(`/templates/for/${slugify(a)}/`);
 for (const l of TEMPLATE_LAYOUTS) pages.add(`/templates/layout/${l}/`);
-// The Learn library (website-learn): one page per type and per topic.
-for (const t of ['setup', 'switch', 'methods', 'how-tos', 'templates']) pages.add(`/learn/${t}/`);
-for (const t of TOPICS) pages.add(`/learn/topic/${t.slug}/`);
+// The Academy's library (academy D1, formerly Learn): one page per type and per topic.
+for (const t of ['setup', 'switch', 'methods', 'how-tos', 'templates']) pages.add(`/academy/library/${t}/`);
+for (const t of TOPICS) pages.add(`/academy/library/topic/${t.slug}/`);
 pages.add('/guides/quiz/');
 // The German path (german-pages): its pages, so German content may link them.
 for (const p of (await import('../src/i18n/index.mjs')).GERMAN_PAGES) pages.add(`/de${p}`);

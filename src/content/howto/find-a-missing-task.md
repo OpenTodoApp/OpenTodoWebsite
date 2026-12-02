@@ -1,5 +1,6 @@
 ---
 title: A task seems to be missing
+query: missing task
 summary: "Six places to look, in order: a duration filter, Completed, the Trash, an archived project, a folded parent, a shared project you left."
 lastReviewed: 2026-10-15
 sources: [/docs/troubleshooting/, /docs/trash-and-history/, /docs/filters/]

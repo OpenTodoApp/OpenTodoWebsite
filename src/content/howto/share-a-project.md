@@ -1,5 +1,6 @@
 ---
 title: Share a project with your partner or your team
+query: share a project
 summary: Everyone sees the same tasks, edits reach everyone within seconds, and each task has a comment thread. Pick a role per person.
 lastReviewed: 2026-10-15
 sources: [/docs/sharing/]

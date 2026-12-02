@@ -1,5 +1,6 @@
 ---
 title: Update the server to a new release
+query: update the server
 summary: Pull the new image and restart. The database updates itself on start, and every device switches to the new app by itself.
 lastReviewed: 2026-10-17
 sources: [/docs/self-hosting/docker/, /docs/self-hosting/coolify/, /docs/self-hosting/unraid/, /docs/install-app/]

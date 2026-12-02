@@ -1,24 +1,21 @@
 ---
-// /learn (website-catalog D1): the overview of the guidance library on the Features template:
-// each type's first entries with a link to the type's page, then the fixes for common problems.
+// /academy (academy D1): the Academy home. The map of paths and the ideas join it as their content
+// is published; until then it shows the search, the library and the fixes for common problems,
+// which /learn/ showed before.
 import Catalog from '../../components/catalog/Catalog.astro';
 import CatalogRows from '../../components/catalog/CatalogRows.astro';
 import EndCta from '../../components/EndCta.astro';
 import DiscordButton from '../../components/DiscordButton.astro';
 import { SITE } from '../../lib/site';
-import { LEARN_TYPES, learnEntries, type LearnEntry } from '../../lib/learn';
+import { LEARN_TYPES, LIBRARY, learnEntries, libraryType } from '../../lib/learn';
 import { learnRail } from '../../lib/catalog';
 
 const all = await learnEntries();
-const SHOWN = 5;
-const row = (e: LearnEntry) => ({ title: e.title, href: e.href, line: e.summary, meta: e.length });
 const fixes = all.filter((e) => e.group === 'Fix it');
+const types = LEARN_TYPES.map((t) => ({ title: t.title, href: libraryType(t.key), line: t.lede, meta: `${all.filter((e) => e.type === t.key).length}` }));
 ---
-<Catalog title="Learn" heading="Learn" description="Setup guides, switch guides, methods, how-tos and templates for OpenTodo, searchable together with the features and the docs." rail={learnRail(all)}>
-  {LEARN_TYPES.map((t) => {
-    const items = all.filter((e) => e.type === t.key && e.group !== 'Fix it');
-    return <CatalogRows id={t.key} title={t.title} icon={t.icon} total={all.filter((e) => e.type === t.key).length} more={`/learn/${t.key}/`} items={items.slice(0, SHOWN).map(row)} />;
-  })}
+<Catalog title="OpenTodo Academy" heading="OpenTodo Academy" description="Learn OpenTodo one need at a time, in the real app: the library of setup guides, methods, how-tos and templates, and fixes for common problems." rail={learnRail(all)}>
+  <CatalogRows id="library" title="Library" icon="book-open" total={all.length} more={LIBRARY} items={[...types, { title: 'Which method fits you?', href: '/guides/quiz/', line: 'Two questions lead to a method, its guide and a template.', meta: 'Quiz' }]} />
   <section class="catalog-rows" id="fix" aria-labelledby="fix-title">
     <h2 id="fix-title" class="catalog-rows-title"><span>Something is wrong</span><span class="count">{fixes.length}</span></h2>
     <ul>

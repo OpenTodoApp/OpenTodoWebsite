@@ -1,5 +1,6 @@
 ---
 title: Get reminders on your phone when the app is closed
+query: phone reminders app closed
 summary: Turn on push notifications for the device, send a test, and read the delivery check if nothing arrives. iPhone has one extra rule.
 lastReviewed: 2026-10-15
 sources: [/docs/notifications/, /docs/install-app/]

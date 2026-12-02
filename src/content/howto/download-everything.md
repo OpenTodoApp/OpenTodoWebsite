@@ -1,5 +1,6 @@
 ---
 title: Download everything you have
+query: export all tasks
 summary: One JSON file with all your projects, tasks, labels, reminders and saved views, including completed tasks. Keep it, or load it into another server.
 lastReviewed: 2026-10-15
 sources: [/docs/import-export/, /docs/import/]

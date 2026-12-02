@@ -1,5 +1,6 @@
 ---
 title: The Pomodoro technique
+query: pomodoro technique
 summary: Twenty-five minutes on one task, five off, four times, then a longer break. Focus runs the timer from any task; estimates, Quick wins and the Day calendar make the bursts visible.
 lastReviewed: 2026-10-30
 sources: [/docs/time-blocking/, /docs/views/, /docs/quick-add/, /docs/focus/, /docs/focus-options/]

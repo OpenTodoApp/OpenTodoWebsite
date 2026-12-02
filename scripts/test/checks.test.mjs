@@ -73,6 +73,50 @@ test('redirects: a target that is not built, a hidden page and a bad sample are 
   assert.ok(!problems.some((p) => p.includes('/help/') || p.includes('/cost/') || p.includes('/notes/')));
 });
 
+test('links: a docs page may link an address nginx.conf redirects to a built page; a site page may not (academy D1)', () => {
+  const dir = site({ 'docs/a/index.html': page('<a href="/learn/">L</a>'), 'index.html': page('<a href="/learn/">L</a>'), 'academy/index.html': page('A') });
+  const { problems } = checkLinks(dir, '    location = /learn/ { return 301 /academy/; }');
+  assert.deepEqual(problems, ['/: broken link /learn/']);
+});
+
+test('search intent: two pages for one phrase, and a phrase inside another of the same type, are named (academy D8)', async () => {
+  const { checkIntents, readIntents } = await import('../checks/search-intent.mjs');
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'content-'));
+  const write = (p, fm) => { const f = path.join(root, 'content', p); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, `---\n${fm}\n---\nBody\n`); };
+  write('howto/make-a-task-repeat.md', 'title: Make a task repeat\nquery: make a task repeat');
+  write('guides/weekly-review.md', 'title: Weekly review\nquery: weekly review');
+  write('guides/weekly-review-template.md', 'title: Template\nquery: weekly review template');
+  write('academy/home-and-family/recurring-chores.md', 'title: Chores\nquery: make a task repeat');
+  write('academy/paths/home-and-family.md', 'title: Home and family');
+  write('howto/draft.md', 'title: Draft\ndraft: true');
+  write('howto/no-query.md', 'title: No query');
+  const { problems } = checkIntents(readIntents(path.join(root, 'content')));
+  assert.ok(problems.some((p) => p.includes('howto/make-a-task-repeat.md') && p.includes('academy/home-and-family/recurring-chores.md') && p.includes('both written for "make a task repeat"')), problems.join('\n'));
+  assert.ok(problems.some((p) => p.includes('one phrase contains the other') && p.includes('weekly-review-template.md')));
+  assert.ok(problems.some((p) => p.includes('howto/no-query.md: no "query"')));
+  assert.equal(problems.length, 3, problems.join('\n'));
+});
+
+test('search intent: the published content has one page per phrase', async () => {
+  const { checkIntents, readIntents } = await import('../checks/search-intent.mjs');
+  assert.deepEqual(checkIntents(readIntents(path.resolve('src/content'))).problems, []);
+});
+
+test('redirects: a redirect that leads to another redirect is named with both lines (academy D1)', async () => {
+  const { checkRedirects } = await import('../checks/redirects.mjs');
+  const dir = site({ 'academy/index.html': page('x'), 'academy/library/how-tos/index.html': page('x') });
+  const conf = [
+    '    location = /help/ { return 301 /learn/; }',
+    '    location = /learn/ { return 301 /academy/; }',
+    '    location = /how-to/ { return 301 /learn/how-tos/; }',
+    '    location ~ ^/learn/(how-tos|setup)/?$ { return 301 /academy/library/$1/; } # e.g. /learn/how-tos/',
+  ].join('\n');
+  const { problems } = checkRedirects(dir, conf);
+  assert.ok(problems.some((p) => p.startsWith('nginx.conf:1:') && p.includes('/help/ redirects to /learn/, which nginx.conf:2 redirects again')));
+  assert.ok(problems.some((p) => p.startsWith('nginx.conf:3:') && p.includes('nginx.conf:4 redirects again')));
+  assert.ok(!problems.some((p) => p.startsWith('nginx.conf:2:') || p.startsWith('nginx.conf:4:')));
+});
+
 test('the SEO check names a missing description, a one-way hreflang and a page missing from the sitemap', async () => {
   const { checkSeo } = await import('../checks/seo.mjs');
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'seo-'));

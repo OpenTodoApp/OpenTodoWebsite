@@ -1,5 +1,6 @@
 ---
 title: Restore something you deleted
+query: restore deleted task
 summary: Deleted tasks and projects wait in the Trash for 30 days, and every change to a task is kept in its history. Nothing is gone by a slip of the finger.
 lastReviewed: 2026-10-15
 sources: [/docs/trash-and-history/]

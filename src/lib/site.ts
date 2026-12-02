@@ -25,10 +25,10 @@ export const SITE = {
 };
 
 // Where the header and footer send people (website-shell-v2 D2). Each later change of the
-// redesign repoints one target here: /features/, /learn/ and /start/.
+// redesign repoints one target here: /features/, /academy/ and /start/.
 export const NAV = {
   features: '/features/',
-  learn: '/learn/',
+  academy: '/academy/',
   start: '/start/',
 };
 

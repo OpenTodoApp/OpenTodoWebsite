@@ -1,5 +1,6 @@
 ---
 title: Recover the owner password
+query: recover owner password
 summary: "There is no reset email. Shell access to the host is the proof of ownership: one command prints a single-use reset link."
 lastReviewed: 2026-10-15
 sources: [/docs/self-hosting/docker/, /docs/account-security/]

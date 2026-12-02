@@ -1,5 +1,6 @@
 ---
 title: SMART goals as projects
+query: smart goals
 summary: Specific, measurable, achievable, relevant, time-bound. A goal becomes a project with a date, its measures become subtasks, and the parent shows the progress.
 lastReviewed: 2026-10-15
 sources: [/docs/tasks-and-projects/, /docs/views/, /docs/recurring-and-reminders/, /docs/sharing/]

@@ -74,9 +74,9 @@ test('islands load only where they are used', async ({ page }) => {
   expect(await page.locator('script[type="module"]').count()).toBe(0);
 });
 
-// One search over Features, Learn and the docs (website-catalog D2).
+// One search over Features, the Academy and the docs (website-catalog D2).
 test('the catalog search finds features, how-tos and docs, and clears with Escape', async ({ page }) => {
-  await page.goto('/learn/');
+  await page.goto('/academy/');
   await page.keyboard.press('/');
   await expect(page.locator('#catalog-q')).toBeFocused();
   await page.keyboard.type('repeat');

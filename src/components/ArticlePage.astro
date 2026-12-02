@@ -30,12 +30,12 @@ const reviewed = d.lastReviewed.toLocaleDateString('en-GB', { day: 'numeric', mo
 <Base title={d.title} description={d.summary} ogType="article" crumbs={[{ name: section.label, href: section.href }, { name: d.title, href: Astro.url.pathname }]}>
   <JsonLd slot="head" data={[
     { '@type': 'Article', headline: d.title, description: d.summary, dateModified: d.lastReviewed.toISOString().slice(0, 10), inLanguage: 'en', author: { '@type': 'Person', name: authors.raffaele.name, url: authors.raffaele.url }, publisher: { '@type': 'Organization', name: 'OpenTodo', url: SITE.url }, mainEntityOfPage: `${SITE.url}${href}` },
-    { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Learn', item: `${SITE.url}/learn/` }, { '@type': 'ListItem', position: 2, name: section.label, item: `${SITE.url}${section.href}` }, { '@type': 'ListItem', position: 3, name: d.title, item: `${SITE.url}${href}` }] },
+    { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Academy', item: `${SITE.url}/academy/` }, { '@type': 'ListItem', position: 2, name: 'Library', item: `${SITE.url}/academy/library/` }, { '@type': 'ListItem', position: 3, name: section.label, item: `${SITE.url}${section.href}` }, { '@type': 'ListItem', position: 4, name: d.title, item: `${SITE.url}${href}` }] },
   ]} />
   <ArticleLayout
     title={d.title}
     summary={d.summary}
-    crumbs={[{ href: '/learn/', label: 'Learn' }, section]}
+    crumbs={[{ href: '/academy/', label: 'Academy' }, { href: '/academy/library/', label: 'Library' }, section]}
     position={position}
     headings={headings}
     facts={[

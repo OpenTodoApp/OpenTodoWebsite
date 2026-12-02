@@ -1,5 +1,6 @@
 ---
 title: The PARA method
+query: para method
 summary: "Four places for everything: Projects, Areas, Resources, Archives. Parent projects, archiving and the Inbox give you the structure without a second app."
 lastReviewed: 2026-10-30
 sources: [/docs/tasks-and-projects/, /docs/project-flows/, /docs/review-intervals/, /docs/trash-and-history/, /docs/views/, /docs/labels-and-filters/]
