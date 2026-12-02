@@ -1,0 +1,29 @@
+---
+// An idea as a card (academy D4): the recorded result as a thumbnail in light and dark, the title,
+// the trigger line and the topic. Small images only: the card shows at most about 400 px wide.
+import { getImage } from 'astro:assets';
+import { shotOf } from '../../lib/academy';
+import { ideaHref, newIn, type Idea } from '../../lib/ideas';
+interface Props { idea: Idea; showTopic?: boolean }
+const { idea, showTopic = true } = Astro.props;
+const s = shotOf(`ideas/${idea.id}`, idea.data.shot.name);
+const widths = [320, 480, 640, 800].filter((w) => w <= s.light.width);
+const sizes = '(min-width: 1100px) 360px, (min-width: 720px) 45vw, 100vw';
+const src = async (img: typeof s.light, format: 'avif' | 'webp') => (await getImage({ src: img, widths, format, quality: format === 'avif' ? 55 : 70 })).srcSet.attribute;
+const fallback = await getImage({ src: s.light, width: 480, format: 'webp' });
+const label = newIn(idea);
+---
+<a class="idea-card" href={ideaHref(idea.id)}>
+  <picture class="idea-card-pic">
+    <source type="image/avif" media="(prefers-color-scheme: dark)" srcset={await src(s.dark, 'avif')} sizes={sizes} />
+    <source type="image/webp" media="(prefers-color-scheme: dark)" srcset={await src(s.dark, 'webp')} sizes={sizes} />
+    <source type="image/avif" srcset={await src(s.light, 'avif')} sizes={sizes} />
+    <source type="image/webp" srcset={await src(s.light, 'webp')} sizes={sizes} />
+    <img src={fallback.src} width={s.light.width} height={s.light.height} alt="" loading="lazy" decoding="async" />
+  </picture>
+  <span class="idea-card-body">
+    <span class="idea-card-meta">{showTopic && <span>{idea.data.topic}</span>}{label && <span class="idea-new">{label}</span>}</span>
+    <span class="idea-card-title">{idea.data.title}</span>
+    <span class="idea-card-line">{idea.data.trigger}</span>
+  </span>
+</a>

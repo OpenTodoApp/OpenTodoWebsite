@@ -12,12 +12,17 @@ import JsonLd from '../../components/JsonLd.astro';
 import { SITE } from '../../lib/site';
 import { LEARN_TYPES, LIBRARY, learnEntries, libraryType } from '../../lib/learn';
 import { STAGE_TITLES, lessonsOf, livePaths, minutesOf, pathHref } from '../../lib/academy';
+import IdeaCard from '../../components/academy/IdeaCard.astro';
+import { ideas } from '../../lib/ideas';
 
 const all = await learnEntries();
 const fixes = all.filter((e) => e.group === 'Fix it');
 const types = LEARN_TYPES.map((t) => ({ title: t.title, href: libraryType(t.key), line: t.lede, meta: `${all.filter((e) => e.type === t.key).length}` }));
 const live = await livePaths();
 const stages = [...new Set(live.map((p) => p.data.stage))].sort();
+// Six ideas, one per life area first, so the home shows their range (academy D1).
+const allIdeas = await ideas();
+const featured = [...new Map(allIdeas.map((i) => [i.data.topic, i])).values(), ...allIdeas].filter((i, n, a) => a.indexOf(i) === n).slice(0, 6);
 const cards = await Promise.all(live.map(async (p) => { const ls = await lessonsOf(p); return { p, lessons: ls.length, minutes: minutesOf(ls) }; }));
 ---
 <Base title="OpenTodo Academy" description="Learn OpenTodo one need at a time, in the real app: short lessons with captioned video, ideas, setup guides, methods, how-tos and fixes for common problems." schemaType="CollectionPage">
@@ -57,6 +62,15 @@ const cards = await Promise.all(live.map(async (p) => { const ls = await lessons
             );
           })}
         </ol>
+      </section>
+    )}
+    {featured.length > 0 && (
+      <section class="academy-ideas" aria-labelledby="ideas-title">
+        <div class="academy-ideas-head">
+          <h2 id="ideas-title">Ideas you may not have thought of</h2>
+          <a href="/academy/ideas/">All {allIdeas.length} ideas <Icon name="arrow-right" size={14} /></a>
+        </div>
+        <div class="idea-grid">{featured.map((i) => <IdeaCard idea={i} />)}</div>
       </section>
     )}
     <div class="academy-lower">

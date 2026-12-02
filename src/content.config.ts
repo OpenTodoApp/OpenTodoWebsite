@@ -4,7 +4,7 @@ import { z } from 'astro/zod';
 import { docExists, releases } from './lib/bundle';
 import authors from './content/authors.json';
 import series from './content/series.json';
-import { academyPathSchema, articleSchema, blogSchema, blogSlugProblem, howtoSchema, lessonSchema, switchSchema, templateSchema } from './content/schemas.mjs';
+import { academyPathSchema, articleSchema, blogSchema, blogSlugProblem, howtoSchema, ideaSchema, lessonSchema, switchSchema, templateSchema } from './content/schemas.mjs';
 
 const md = (base: string) => glob({ pattern: '**/[^_]*.md', base: `./src/content/${base}` });
 
@@ -36,6 +36,7 @@ export const collections = {
     loader: glob({ pattern: ['*/[^_]*.md', '!paths/**'], base: './src/content/academy', generateId: ({ entry }) => entry.replace(/\.md$/, '') }),
     schema: lessonSchema({ docExists }),
   }),
+  ideas: defineCollection({ loader: md('ideas'), schema: ideaSchema({ docExists }) }),
   authors: defineCollection({
     loader: file('src/content/authors.json'),
     schema: z.object({ name: z.string().min(1), bio: z.string().min(1), url: z.url() }),

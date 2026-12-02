@@ -1,0 +1,20 @@
+{
+  "release": "1.13.3",
+  "recordedOn": "2026-12-02",
+  "files": [
+    {
+      "name": "low-energy-light.webp",
+      "kind": "screenshot",
+      "bytes": 39058,
+      "sha256": "2f3dddbd93992adc81ca05c8fa471b535e29b967f913b623baf7fd9a7856c87e",
+      "alt": "The saved view Low energy, with the conditions Energy is Low and Available now: five tasks under Work and Home, such as Reply to the room booking email, each marked Low with a short estimate from 5 to 20 minutes."
+    },
+    {
+      "name": "low-energy-dark.webp",
+      "kind": "screenshot",
+      "bytes": 36830,
+      "sha256": "f5a1c16e02942726408172b45b582f66dcf5c42c0b46f482d98a42e42d5d7dc7",
+      "alt": "The saved view Low energy, with the conditions Energy is Low and Available now: five tasks under Work and Home, such as Reply to the room booking email, each marked Low with a short estimate from 5 to 20 minutes."
+    }
+  ]
+}
