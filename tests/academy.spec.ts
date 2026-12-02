@@ -23,7 +23,9 @@ for (const url of lessons) {
     page.on('response', async (r) => { try { bytes += (await r.body()).length; } catch { /* aborted */ } });
     await page.goto(url, { waitUntil: 'networkidle' });
     const video = page.locator('.lesson-clip video').first();
-    await expect(video).toHaveAttribute('preload', 'none');
+    await expect(video).toHaveAttribute('preload', 'metadata');
+    // The player knows the clip's length before it plays (no "0:00").
+    await expect.poll(() => video.evaluate((v: HTMLVideoElement) => v.duration), { timeout: 10000 }).toBeGreaterThan(5);
     expect(await video.getAttribute('autoplay')).toBeNull();
     await expect(page.locator('.lesson-clip track[kind="captions"][srclang="en"][default]').first()).toHaveCount(1);
     await page.locator('.lesson-transcript summary').first().click();

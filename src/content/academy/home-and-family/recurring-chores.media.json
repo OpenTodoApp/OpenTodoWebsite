@@ -76,6 +76,12 @@
       "bytes": 70882,
       "sha256": "c9d4b00bcaf3c6520bf825ae1651c43981115ba7779cc2463a3da51bcae1d7e7",
       "alt": "Water the plants open, with the Repeat tab: Every 3 days after completion, the common rules from Every day to Custom…, the rule field, the next dates Thu 6 Mar, Sun 9 Mar and Wed 12 Mar, and the buttons Skip and This occurrence only."
+    },
+    {
+      "name": "bins-every-tuesday.webm",
+      "kind": "webm",
+      "bytes": 146726,
+      "sha256": "69dd7a0b7e31a9cc1a485faeae4f6d1dfca1105fea5575782902ee6b54650a25"
     }
   ]
 }

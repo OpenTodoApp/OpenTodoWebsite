@@ -25,7 +25,8 @@
     "og": "node scripts/og.mjs dist",
     "check:seo": "node scripts/checks/seo.mjs dist",
     "check:intent": "node scripts/checks/search-intent.mjs",
-    "academy:record": "node scripts/record-academy.mjs"
+    "academy:record": "node scripts/record-academy.mjs",
+    "academy:webm": "node scripts/academy-webm.mjs"
   },
   "dependencies": {
     "@astrojs/rss": "4.0.19",

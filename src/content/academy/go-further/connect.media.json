@@ -76,6 +76,12 @@
       "bytes": 50246,
       "sha256": "af99dcf1c13905d1b6106dcdfa86a9275648fb3bfe1473647f6d4cd10127c947",
       "alt": "The New API token dialog with the name Home Assistant and four kinds of access: Full access, selected, then Read only, Assistant and Admin, each with one line saying what it allows; Cancel and Create token at the bottom."
+    },
+    {
+      "name": "webhook.webm",
+      "kind": "webm",
+      "bytes": 528942,
+      "sha256": "eb39fe7ecd1ea677a75ae611acf3b286c600f1dccce50163aaabcee0ee798996"
     }
   ]
 }

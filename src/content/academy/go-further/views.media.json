@@ -81,6 +81,12 @@
       "bytes": 51320,
       "sha256": "fa8242d4fac44e64c3b69becb78bda3706fe2f1d0db73e4ab9f9583d8c2551ce",
       "alt": "Spring launch in the Columns layout, grouped by due date with detailed rows: a Task column and a Channel column, which reads Newsletter for Draft the newsletter, Social for Share the demo video and Blog for Post on the blog."
+    },
+    {
+      "name": "launch-view.webm",
+      "kind": "webm",
+      "bytes": 216786,
+      "sha256": "b699952f0e3c662db66b88081b82ee4d1cdd08db81b53813d3baf2353f94b6f9"
     }
   ]
 }

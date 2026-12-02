@@ -51,7 +51,7 @@ export function checkManifest({ id, manifest }, { pin, root = process.cwd() }) {
     const file = path.join(dir, f.name);
     if (!fs.existsSync(file)) { problems.push(`${id}: ${f.name} is in the manifest but not on disk`); continue; }
     const bytes = fs.statSync(file).size;
-    const limit = { screenshot: BUDGETS.screenshot, clip: BUDGETS.clip, poster: BUDGETS.poster, captions: BUDGETS.captions }[f.kind];
+    const limit = { screenshot: BUDGETS.screenshot, clip: BUDGETS.clip, webm: BUDGETS.clip, poster: BUDGETS.poster, captions: BUDGETS.captions }[f.kind];
     if (limit && bytes > limit) problems.push(`${id}: ${f.name} is ${Math.round(bytes / 1024)} KB, over the ${Math.round(limit / 1024)} KB budget`);
     if (f.kind === 'screenshot' && !f.alt) problems.push(`${id}: ${f.name} has no alt text`);
     if (f.kind === 'clip') {
@@ -59,6 +59,7 @@ export function checkManifest({ id, manifest }, { pin, root = process.cwd() }) {
       if (!(f.duration > 0) || f.duration > BUDGETS.clipSeconds) problems.push(`${id}: ${f.name} lasts ${f.duration ?? '?'} s; a clip lasts at most ${BUDGETS.clipSeconds} s`);
       if (!names.has(`${base}-poster.jpg`)) problems.push(`${id}: ${f.name} has no poster`);
       if (!names.has(`${base}.en.vtt`)) problems.push(`${id}: ${f.name} has no English captions`);
+      if (!names.has(`${base}.webm`)) problems.push(`${id}: ${f.name} has no WebM twin; run npm run academy:webm`);
       if (!f.cues?.length || !f.transcript) problems.push(`${id}: ${f.name} has no caption cues or transcript`);
     }
   }

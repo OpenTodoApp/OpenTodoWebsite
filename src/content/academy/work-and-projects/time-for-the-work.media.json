@@ -62,6 +62,12 @@
       "bytes": 58596,
       "sha256": "cb1ee543345d4a378a7822cbb0fb6ae7510d06082fc796ef3819c0337f5f41bb",
       "alt": "The Day calendar for Monday 3 March: Answer the office survey waits in the Unscheduled lane; Call Priya about the contract at 10:00, Review the slides for Thursday at 11:00 and Finish the quarterly report as a block from 14:00 to 16:30; the header reads 4h / 8h, the planned time against an 8-hour day."
+    },
+    {
+      "name": "time-block.webm",
+      "kind": "webm",
+      "bytes": 326210,
+      "sha256": "5bdd37dcf4596399fcd973cb88ae1c76e3421a875a3d16f31cf485048ddc32d0"
     }
   ]
 }

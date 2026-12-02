@@ -62,6 +62,12 @@
       "bytes": 42916,
       "sha256": "e5ad729cd105ac77194aa6fecac2550e472738926a5ca72c4a372e03b5edd9d1",
       "alt": "The Home maintenance project in two sections, each task with the repeat mark and its next date. Every season: Replace the cooker hood filter on 29 March and Clean the gutters on 15 June. Every year: Test the smoke alarms on Friday, Check the roof and chimney on 2 May, Bleed the radiators on 1 October and Service the boiler on 15 September."
+    },
+    {
+      "name": "boiler-every-year.webm",
+      "kind": "webm",
+      "bytes": 310921,
+      "sha256": "2ec1d6e9ee4302298ee7215f96e8800b1713e087219cb3c3a6f61d9b39090d87"
     }
   ]
 }

@@ -76,6 +76,12 @@
       "bytes": 37484,
       "sha256": "61eafc829c199e8b08d7cb5e00274d276b9c9b754e2e86b6c1bb10bac0cc363e",
       "alt": "The Groceries list in aisle order: Produce with Spinach, Bakery empty, Dairy and eggs with Milk, Eggs and Greek yoghurt, Pantry with Porridge oats, and the Completed group at the end with Sourdough bread, Butter and Bananas crossed out, ready for next week."
+    },
+    {
+      "name": "bring-it-back.webm",
+      "kind": "webm",
+      "bytes": 175583,
+      "sha256": "6f34f8183533f5768cc481ce0524cc5bac9c734ff458bc693186de83f4a7bea2"
     }
   ]
 }

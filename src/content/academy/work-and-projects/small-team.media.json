@@ -81,6 +81,12 @@
       "kind": "captions",
       "bytes": 440,
       "sha256": "451e19092b0c2376f40a8420a055afabd360663f041f13c76a618d63b4db1562"
+    },
+    {
+      "name": "assign-and-comment.webm",
+      "kind": "webm",
+      "bytes": 335965,
+      "sha256": "1623700c7b45ce151d85a957430414a24e3344e387dbca4711b906fcbf06bddf"
     }
   ]
 }

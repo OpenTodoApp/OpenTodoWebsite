@@ -17,7 +17,7 @@
         {
           "start": 1.9,
           "end": 3.84,
-          "text": "Skills \u2192 Turn this into tasks"
+          "text": "Skills → Turn this into tasks"
         },
         {
           "start": 3.84,
@@ -40,7 +40,7 @@
           "text": "Apply, and the tasks are added"
         }
       ],
-      "transcript": "On Today, select Ask. Skills \u2192 Turn this into tasks. Write it the way it comes to you. It proposes the tasks (waiting cut). Nothing exists until you apply. Apply, and the tasks are added."
+      "transcript": "On Today, select Ask. Skills → Turn this into tasks. Write it the way it comes to you. It proposes the tasks (waiting cut). Nothing exists until you apply. Apply, and the tasks are added."
     },
     {
       "name": "paragraph-to-tasks-poster.jpg",
@@ -67,6 +67,12 @@
       "bytes": 31346,
       "sha256": "2fd61d8b5e74c76705e94718f112c20b6bd70023e9db6c2b30fc241a4bcc68f2",
       "alt": "The Inbox with the tasks the assistant proposed and Sam applied: call the vet about Biscuit, renew the car insurance, buy a birthday card for Alex, each marked Added by an AI assistant."
+    },
+    {
+      "name": "paragraph-to-tasks.webm",
+      "kind": "webm",
+      "bytes": 370188,
+      "sha256": "a1d5efd9224d8445c7d0ef7ea4d4c247580830801e430d796cb627a34e015fcf"
     }
   ]
 }

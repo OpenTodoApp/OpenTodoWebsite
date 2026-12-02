@@ -71,6 +71,12 @@
       "bytes": 29012,
       "sha256": "744ec35c413645d27cce6e657dcc33076ffb026d77935db2eb117b7f9271bd9e",
       "alt": "The Completed view: under the heading Today, \"1 done\", Buy light bulbs with a ticked circle; the Inbox in the sidebar counts three open tasks."
+    },
+    {
+      "name": "empty-your-head.webm",
+      "kind": "webm",
+      "bytes": 108323,
+      "sha256": "7db022be59571950dddc01182ffc660057bad1f907160a18a03cf9c292d4dc39"
     }
   ]
 }

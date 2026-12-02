@@ -81,6 +81,12 @@
       "kind": "captions",
       "bytes": 433,
       "sha256": "01300b4473d98372c072acdfc4dbf7b8f2cac916c84764dc6c730d87b3b79666"
+    },
+    {
+      "name": "keyboard.webm",
+      "kind": "webm",
+      "bytes": 597009,
+      "sha256": "61c6f6b6580897156ee20571a6630f7807a5ccfcf9d42aaae43fc408baf5832c"
     }
   ]
 }

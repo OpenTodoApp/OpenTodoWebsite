@@ -76,6 +76,12 @@
       "bytes": 72644,
       "sha256": "41cdbb6ed978b1d751f314c79c4e0d4d3e8b776a44bd396c5a621eb4ad0dc44f",
       "alt": "The Moving house project as a board with four columns: Six weeks before (Give notice to the landlord, Book the removal company, Declutter one room per weekend, Order boxes and tape), Two weeks before (Redirect post; Tell the bank, doctor and employer), Moving day (Read the meters and take photos, Pack an open-first box) and After the move (Register at the new address, Update the address everywhere online). Cards show their dates and the labels admin or packing."
+    },
+    {
+      "name": "moving-board.webm",
+      "kind": "webm",
+      "bytes": 448700,
+      "sha256": "414efa51fe1edf3548e73aada9263ee94f3d1f49b9a9ef7cebbf84dbee733f9b"
     }
   ]
 }
