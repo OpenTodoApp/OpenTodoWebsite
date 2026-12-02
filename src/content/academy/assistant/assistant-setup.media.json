@@ -81,6 +81,12 @@
       "bytes": 72090,
       "sha256": "aa44406fcc27e7a889af4566db0f21c6f6166cbd6e2067a409bc5d1dd1bc36d3",
       "alt": "Settings, Integrations, Assistant as Alex, a member: On for everyone; under For you, the provider is the model server your server owner set up, marked Not accepted yet, the assistant asks before your first message. Below, this month's usage at 0 tokens of a 500,000-token limit, the switches Small changes without review and Suggest after adding, both off, and Clear conversations on this device, stored only on this device."
+    },
+    {
+      "name": "turn-on.webm",
+      "kind": "webm",
+      "bytes": 487048,
+      "sha256": "11f41e05b410ecc4bbeb089bb5de74426c3373ecbc8b780d13c5425bf672d2d9"
     }
   ]
 }

@@ -81,6 +81,12 @@
       "bytes": 32006,
       "sha256": "21fb115e129c0fda29cc5ee9c87628f679007f1a72a169b4bcb345bb5b603d16",
       "alt": "Spring launch as a list with the headings Plan and Build: Write the one-page brief is the current step; Book the room for the launch call reads After Write the one-page brief, and the Build tasks read After Plan."
+    },
+    {
+      "name": "launch-board.webm",
+      "kind": "webm",
+      "bytes": 329578,
+      "sha256": "8cd481a556cddd37214094687a04010d2ed166685d5d45ddc015b7150a9a3f12"
     }
   ]
 }

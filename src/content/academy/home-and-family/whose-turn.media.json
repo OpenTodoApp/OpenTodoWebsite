@@ -76,6 +76,12 @@
       "bytes": 29974,
       "sha256": "b7ac030d8ea57db8d68884ac76d1c36380b139824386cde90159f335467220ab",
       "alt": "The Home project, shared by Sam and Alex, with four repeating chores: Empty the dishwasher, tomorrow, Alex; Put the bins out, tomorrow, Alex; Clean the bathroom, Saturday, You; Water the plants, Wednesday, Alex. The first three have a small rotate sign next to the avatar."
+    },
+    {
+      "name": "take-turns.webm",
+      "kind": "webm",
+      "bytes": 226633,
+      "sha256": "298f563da9238e108174deceb7ec6192e1e08e8a00618075860b7f109811b500"
     }
   ]
 }

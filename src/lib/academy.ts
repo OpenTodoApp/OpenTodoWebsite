@@ -10,7 +10,7 @@ import { ACADEMY_SUFFIX } from '../content/schemas.mjs';
 export type AcademyPath = CollectionEntry<'academyPaths'>;
 export type Lesson = CollectionEntry<'lessons'>;
 
-export interface ManifestFile { name: string; kind: 'screenshot' | 'clip' | 'poster' | 'captions'; bytes: number; alt?: string; duration?: number; phone?: boolean; cues?: { start: number; end: number; text: string }[]; transcript?: string }
+export interface ManifestFile { name: string; sha256?: string; kind: 'screenshot' | 'clip' | 'webm' | 'poster' | 'captions'; bytes: number; alt?: string; duration?: number; phone?: boolean; cues?: { start: number; end: number; text: string }[]; transcript?: string }
 export interface Manifest { release: string; recordedOn: string; files: ManifestFile[] }
 
 export const STAGE_TITLES: Record<number, string> = { 1: 'Start here', 2: 'Pick the one that fits, or do both', 3: 'Go further', 4: 'Work with an assistant' };
@@ -107,7 +107,9 @@ export function clipOf(id: string, name: string) {
   const f = m.files.find((x) => x.name === `${name}.mp4` && x.kind === 'clip');
   if (!f || !f.transcript || !f.duration) throw new Error(`${id}: clip "${name}" is not recorded with captions`);
   const base = `/media/academy/${id}/${name}`;
-  return { src: `${base}.mp4`, poster: `${base}-poster.jpg`, captions: `${base}.en.vtt`, duration: f.duration, transcript: f.transcript, phone: !!f.phone, release: m.release, recordedOn: m.recordedOn };
+  // Versioned by content (the manifest's SHA-256), so the files can be cached for good.
+  const v = (file: string) => { const h = m.files.find((x) => x.name === file)?.sha256; return h ? `?v=${h.slice(0, 10)}` : ''; };
+  return { src: `${base}.mp4${v(`${name}.mp4`)}`, webm: m.files.some((x) => x.name === `${name}.webm`) ? `${base}.webm${v(`${name}.webm`)}` : undefined, poster: `${base}-poster.jpg${v(`${name}-poster.jpg`)}`, captions: `${base}.en.vtt${v(`${name}.en.vtt`)}`, duration: f.duration, transcript: f.transcript, phone: !!f.phone, release: m.release, recordedOn: m.recordedOn };
 }
 
 /** ISO 8601 duration of a number of seconds, as VideoObject wants it. */

@@ -81,6 +81,12 @@
       "bytes": 45082,
       "sha256": "174b7269eb8083ed9bbe482ce74439bf5d5a1a5083335f866d7beb326f73477d",
       "alt": "The Home project with five household jobs, from Book the boiler service on Thursday to Take the old sofa to the tip; in the sidebar Home has the people icon of a shared project."
+    },
+    {
+      "name": "share-home.webm",
+      "kind": "webm",
+      "bytes": 329006,
+      "sha256": "5887608bcbf3bcb3c2459be6f22eeab085311e48c9c6bef1460bc7530fe22f76"
     }
   ]
 }

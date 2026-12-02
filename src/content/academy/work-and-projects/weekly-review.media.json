@@ -67,6 +67,12 @@
       "kind": "captions",
       "bytes": 444,
       "sha256": "7136c39c528118e171ec4fe2e417d2a9c2cabdb26e6431a36b0e7deb68bb33ea"
+    },
+    {
+      "name": "friday-review.webm",
+      "kind": "webm",
+      "bytes": 223973,
+      "sha256": "f2c5e8f3819b5ecfd9395957ee21d5ccb2a1dcb63a9b8e68bc3bad137679bd22"
     }
   ]
 }

@@ -76,6 +76,12 @@
       "bytes": 73130,
       "sha256": "f3f82ec96e23c8e94aba2a331a109cc1f97172a68757915b92ceb562c4e0efc1",
       "alt": "The task Water the tomatoes, now due Friday, with its History tab open: the newest version, Rescheduled, made by You through AI assistant (Test script), opened to show Due date 3 Mar struck through, then 7 Mar, with Restore this value and Restore this version; below it the version Created, through the API."
+    },
+    {
+      "name": "connect-token.webm",
+      "kind": "webm",
+      "bytes": 377210,
+      "sha256": "93ae6f3f142b3ee87af4b88696b032c9b8f37a9f91d3d7c4873a310562409ef2"
     }
   ]
 }

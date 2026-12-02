@@ -251,7 +251,9 @@ Each line gives: slug, title, query, docs. A writer drops an idea whose docs pag
 - At least one per lesson, at most two. Ideas may have one.
 - Light theme, 1280 × 800, H.264, no audio track, at most 20 seconds.
 - Saved in `public/media/academy/…` with a JPEG poster.
-- Embedded as `<video controls muted playsinline preload="none" poster>` in a `<figure>` with a `<figcaption>`. There is no autoplay.
+- Encoded twice: MP4 (H.264), which Safari and most browsers play, and a WebM (VP9) twin for browsers without H.264, such as many Chromium builds on Linux. `npm run academy:webm` adds the twin to older recordings.
+- Embedded as `<video controls muted playsinline preload="metadata" poster>` with both sources, in a `<figure>` with a `<figcaption>`. There is no autoplay. `preload="metadata"` reads only the file's header, so the player shows the clip's length instead of 0:00.
+- Served with a content hash in the address (`?v=` from the manifest) and cached for a year, so the CDN keeps the files and answers the byte ranges a player asks for.
 
 ### Captions and transcript
 

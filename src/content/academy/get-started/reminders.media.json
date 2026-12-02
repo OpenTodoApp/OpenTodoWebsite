@@ -76,6 +76,12 @@
       "bytes": 51488,
       "sha256": "ea597fed3a028c5325aca8f2244e43878c98cba8a43aa88b352d33c0d039f483",
       "alt": "The Today list with Dentist check-up at 10:00; in the bottom right corner the reminder for Dentist check-up, back at 9:40 after a snooze, with the buttons Snooze 10 min, 1 hour, Tomorrow 09:00 and Dismiss."
+    },
+    {
+      "name": "reminder-fires.webm",
+      "kind": "webm",
+      "bytes": 223821,
+      "sha256": "20066804ed8009d12084327471129460d22a46e4611be6b80c9d159fe2da3db3"
     }
   ]
 }

@@ -57,6 +57,12 @@
       "bytes": 73234,
       "sha256": "61313c14b6523a708cb139dc993f25f714867f005e5631cf81697618ee9ca4b1",
       "alt": "Today with the assistant open on the right. Under the question \"Find my tasks about Alex\", the answer: Looked at 3 tasks, opened to list Return Alex's cake tin, Book a table for Alex's birthday and Help Alex move the sofa; then the answer lists the same three tasks with their due dates; at the bottom the tokens used and the share of the monthly limit, and under the message box Model server with the model's name."
+    },
+    {
+      "name": "ask-alex.webm",
+      "kind": "webm",
+      "bytes": 194881,
+      "sha256": "6a72a8101e3e3c1fe99d88f7ec47f909e090533e154f515d6655a95f5ebc629e"
     }
   ]
 }

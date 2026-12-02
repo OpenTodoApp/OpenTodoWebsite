@@ -1,5 +1,6 @@
 ---
-// A recorded clip (academy D6): no sound, never autoplay, English captions on by default, the
+// A recorded clip (academy D6): no sound, never autoplay, its length known before it plays
+// (preload="metadata" reads only the header, at the start of the file), English captions on by default, the
 // poster first, and the transcript under it in a disclosure that opens without JavaScript.
 import { clipOf } from '../../lib/academy';
 interface Props { id: string; name: string; caption: string }
@@ -9,8 +10,9 @@ const size = c.phone ? { width: 390, height: 844 } : { width: 1280, height: 800 
 ---
 <figure class:list={['lesson-clip', { 'lesson-clip-phone': c.phone }]}>
   <div class="lesson-clip-frame">
-    <video controls muted playsinline preload="none" poster={c.poster} width={size.width} height={size.height}>
+    <video controls muted playsinline preload="metadata" poster={c.poster} width={size.width} height={size.height}>
       <source src={c.src} type="video/mp4" />
+      {c.webm && <source src={c.webm} type="video/webm" />}
       <track kind="captions" srclang="en" label="English" src={c.captions} default />
     </video>
   </div>

@@ -26,7 +26,7 @@ export const CLOCK = new Date('2031-03-03T09:30:00Z');
 /** Caption cues (academy D6): at most two lines of 42 characters, each shown at least 1.2 s. */
 export const CUE = { lineLength: 42, lines: 2, minSeconds: 1.2 };
 
-const sha256 = (file) => crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex');
+export const sha256 = (file) => crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex');
 const pad = (n, w = 2) => String(n).padStart(w, '0');
 
 /** The pinned release from bundle.json, without its "v". */
@@ -38,6 +38,14 @@ export function pinnedRelease(root = process.cwd()) {
 export function day(offset = 0, from = CLOCK) {
   const d = new Date(from.getTime() + offset * 86400000);
   return `${d.getUTCFullYear()}-${pad(d.getUTCMonth() + 1)}-${pad(d.getUTCDate())}`;
+}
+
+/**
+ * The WebM (VP9) twin of a clip (academy D6): browsers without H.264, such as many Chromium
+ * builds on Linux, play this one; the page offers both and the browser picks.
+ */
+export function encodeWebm(mp4, out) {
+  execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', mp4, '-an', '-c:v', 'libvpx-vp9', '-b:v', '0', '-crf', '40', '-row-mt', '1', '-deadline', 'good', '-cpu-used', '4', out]);
 }
 
 /** Wraps a caption into lines of at most CUE.lineLength characters; null when it needs more than CUE.lines. */
@@ -238,12 +246,15 @@ export async function createRecorder({ base, images, media, manifest = null, req
           const cues = cuesFrom(steps.map((s) => ({ ...s, start: shift(s.start - trim) })), duration);
           const vtt = path.join(media, `${name}.en.vtt`);
           fs.writeFileSync(vtt, webvtt(cues));
+          const webm = path.join(media, `${name}.webm`);
+          encodeWebm(video, webm);
           const posterFile = path.join(media, `${name}-poster.jpg`);
           const turn = cues[(posterStep ?? Math.max(1, cues.length - 1)) - 1] ?? cues.at(-1);
           await poster(dir, video, posterFile, Math.max(0, turn.end - 0.3));
           note({ name: path.basename(video), kind: 'clip', bytes: fs.statSync(video).size, sha256: sha256(video), duration: Math.round(duration * 10) / 10, phone: clipPhone || undefined, cues: cues.map((c) => ({ start: Math.round(c.start * 100) / 100, end: Math.round(c.end * 100) / 100, text: c.lines.join(' ') })), transcript: transcriptOf(cues) });
           note({ name: path.basename(posterFile), kind: 'poster', bytes: fs.statSync(posterFile).size, sha256: sha256(posterFile) });
           note({ name: path.basename(vtt), kind: 'captions', bytes: fs.statSync(vtt).size, sha256: sha256(vtt) });
+          note({ name: path.basename(webm), kind: 'webm', bytes: fs.statSync(webm).size, sha256: sha256(webm) });
         } finally {
           fs.rmSync(dir, { recursive: true, force: true });
         }
