@@ -1,0 +1,72 @@
+{
+  "release": "1.13.3",
+  "recordedOn": "2026-12-02",
+  "files": [
+    {
+      "name": "this-week-light.webp",
+      "kind": "screenshot",
+      "bytes": 61254,
+      "sha256": "40b6dd5336ec1459d8d644926bc58e51c1dbce14d6be8284bf4298d2939dd81b",
+      "alt": "Statistics for This week on Friday: Done 6, up 6 on last week; On time 100 % of 6 tasks with a due date; a streak of 4 days; nothing tracked. Below, a chart of tasks completed per day this week, and completed tasks per project: Quarterly report 3, Client website 2, Team day out 1."
+    },
+    {
+      "name": "this-week-dark.webp",
+      "kind": "screenshot",
+      "bytes": 55674,
+      "sha256": "a43e407ff9e779dadca0339a2a8ede4b952fce11f1137ab92a56a3fd13f6f60f",
+      "alt": "Statistics for This week on Friday: Done 6, up 6 on last week; On time 100 % of 6 tasks with a due date; a streak of 4 days; nothing tracked. Below, a chart of tasks completed per day this week, and completed tasks per project: Quarterly report 3, Client website 2, Team day out 1."
+    },
+    {
+      "name": "friday-review.mp4",
+      "kind": "clip",
+      "bytes": 212940,
+      "sha256": "6325922a64397ff2201b8ee805d24bee915a7202705dd24991fe4be750b6aecf",
+      "duration": 17.5,
+      "cues": [
+        {
+          "start": 0.4,
+          "end": 3.4,
+          "text": "Friday afternoon: press g, then r, for Review"
+        },
+        {
+          "start": 3.4,
+          "end": 6.34,
+          "text": "Look back: six done this week, one left over"
+        },
+        {
+          "start": 6.34,
+          "end": 8.47,
+          "text": "Press ] to move on, step by step"
+        },
+        {
+          "start": 8.47,
+          "end": 11.27,
+          "text": "One project at a time: r marks it reviewed"
+        },
+        {
+          "start": 11.27,
+          "end": 13.94,
+          "text": "Look ahead: what is due in the next days"
+        },
+        {
+          "start": 13.94,
+          "end": 17.52,
+          "text": "Finish review records the time"
+        }
+      ],
+      "transcript": "Friday afternoon: press g, then r, for Review. Look back: six done this week, one left over. Press ] to move on, step by step. One project at a time: r marks it reviewed. Look ahead: what is due in the next days. Finish review records the time."
+    },
+    {
+      "name": "friday-review-poster.jpg",
+      "kind": "poster",
+      "bytes": 32811,
+      "sha256": "66c4cf0f8339f4ace38a0ad79cb0821647ab711e3c312ae6c81d8db23f1c4e99"
+    },
+    {
+      "name": "friday-review.en.vtt",
+      "kind": "captions",
+      "bytes": 444,
+      "sha256": "7136c39c528118e171ec4fe2e417d2a9c2cabdb26e6431a36b0e7deb68bb33ea"
+    }
+  ]
+}

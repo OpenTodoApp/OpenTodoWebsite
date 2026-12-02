@@ -1,0 +1,81 @@
+{
+  "release": "1.13.3",
+  "recordedOn": "2026-12-02",
+  "files": [
+    {
+      "name": "urgency-order.mp4",
+      "kind": "clip",
+      "bytes": 194957,
+      "sha256": "aa6c3c9dc8ef80bce0597cadee924731603248316e9277a7e6afac75e9975bc7",
+      "duration": 15.6,
+      "cues": [
+        {
+          "start": 0.4,
+          "end": 3.73,
+          "text": "Everything looks urgent. Pick the one that matters"
+        },
+        {
+          "start": 3.73,
+          "end": 5.23,
+          "text": "Give it priority 1"
+        },
+        {
+          "start": 5.23,
+          "end": 8.23,
+          "text": "In Display options, order the list by Urgency"
+        },
+        {
+          "start": 8.23,
+          "end": 11.3,
+          "text": "What needs you first is on top, with its score"
+        },
+        {
+          "start": 11.3,
+          "end": 15.64,
+          "text": "Why here? shows how the score adds up"
+        }
+      ],
+      "transcript": "Everything looks urgent. Pick the one that matters. Give it priority 1. In Display options, order the list by Urgency. What needs you first is on top, with its score. Why here? shows how the score adds up."
+    },
+    {
+      "name": "urgency-order-poster.jpg",
+      "kind": "poster",
+      "bytes": 36024,
+      "sha256": "dc2a333d9c37939cbfd9dbe29b0d569a16a28ccc6a2cecc2c5096d43bbd12a73"
+    },
+    {
+      "name": "urgency-order.en.vtt",
+      "kind": "captions",
+      "bytes": 373,
+      "sha256": "c61c4c1233f2895891bb88bf4560319fd8f97826f9f0f94b1d644c2e6e82d9ef"
+    },
+    {
+      "name": "scores-light.webp",
+      "kind": "screenshot",
+      "bytes": 52438,
+      "sha256": "11442ef1b7e1fd2b7befcd811cec902d0b79d09be577a23bbb611c9e4b5a32b4",
+      "alt": "The Work project ordered by urgency: Finish the quarterly report on top with the score 13.9, then Reply to Priya about the contract, Prepare the slides for Thursday, Update the expenses sheet and the rest, each with its score at the end of the row; the Why here? popover lists Due in 2 d +7.89, Priority 1 +6.00 and Age 7 d +0.04, an urgency of 13.93."
+    },
+    {
+      "name": "scores-dark.webp",
+      "kind": "screenshot",
+      "bytes": 49052,
+      "sha256": "dd07a225ab6083bd297396da0fc102baafbbefdac7d29f3b64eb6b3fe4ea9cc9",
+      "alt": "The Work project ordered by urgency: Finish the quarterly report on top with the score 13.9, then Reply to Priya about the contract, Prepare the slides for Thursday, Update the expenses sheet and the rest, each with its score at the end of the row; the Why here? popover lists Due in 2 d +7.89, Priority 1 +6.00 and Age 7 d +0.04, an urgency of 13.93."
+    },
+    {
+      "name": "do-now-light.webp",
+      "kind": "screenshot",
+      "bytes": 33580,
+      "sha256": "494908fbe0d61d2c8edcb0baebc34589377d01485d9f73e626bb49eaaa617359",
+      "alt": "The saved view Do now, 3 tasks, with the conditions Any of 2 conditions, Due on or before 3 days from now and Open: Finish the quarterly report, Reply to Priya about the contract and Prepare the slides for Thursday, each with its urgency score, most urgent first."
+    },
+    {
+      "name": "do-now-dark.webp",
+      "kind": "screenshot",
+      "bytes": 31904,
+      "sha256": "5a33b51f879490c57f29c69cf779e6149c3da8bef7d00a07e7cb192bd5874684",
+      "alt": "The saved view Do now, 3 tasks, with the conditions Any of 2 conditions, Due on or before 3 days from now and Open: Finish the quarterly report, Reply to Priya about the contract and Prepare the slides for Thursday, each with its urgency score, most urgent first."
+    }
+  ]
+}

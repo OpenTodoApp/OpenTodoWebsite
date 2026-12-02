@@ -1,0 +1,86 @@
+{
+  "release": "1.13.3",
+  "recordedOn": "2026-12-02",
+  "files": [
+    {
+      "name": "share-home.mp4",
+      "kind": "clip",
+      "bytes": 310039,
+      "sha256": "9d48340ebdfe436370701182a0d36b41b14677ae46406004ba05180931366e41",
+      "duration": 17.9,
+      "cues": [
+        {
+          "start": 0.4,
+          "end": 2.6,
+          "text": "In the Home project, select Share"
+        },
+        {
+          "start": 2.6,
+          "end": 5.4,
+          "text": "Type Alex's email and keep the role editor"
+        },
+        {
+          "start": 5.4,
+          "end": 8.07,
+          "text": "Share: Alex gets an invitation to accept"
+        },
+        {
+          "start": 8.07,
+          "end": 10.2,
+          "text": "Alex signs in: a dot on the bell"
+        },
+        {
+          "start": 10.2,
+          "end": 12.74,
+          "text": "Alex opens the bell and selects Accept"
+        },
+        {
+          "start": 12.74,
+          "end": 17.92,
+          "text": "Home is now on both lists, with the same tasks"
+        }
+      ],
+      "transcript": "In the Home project, select Share. Type Alex's email and keep the role editor. Share: Alex gets an invitation to accept. Alex signs in: a dot on the bell. Alex opens the bell and selects Accept. Home is now on both lists, with the same tasks."
+    },
+    {
+      "name": "share-home-poster.jpg",
+      "kind": "poster",
+      "bytes": 27011,
+      "sha256": "8bbbb9cb64d0177d3f8e865f172c135b224dfa6e3c47dde2142eb562174179e4"
+    },
+    {
+      "name": "share-home.en.vtt",
+      "kind": "captions",
+      "bytes": 442,
+      "sha256": "04b382e41648d372076e9c4c5b754e9f11991678b1f2f7ce2030127c2401bfd2"
+    },
+    {
+      "name": "members-light.webp",
+      "kind": "screenshot",
+      "bytes": 9874,
+      "sha256": "729ed3ba8aa6c726c3e3ba7415b2f35ca5d00a7236aca7b9d2dabdc061e10304",
+      "alt": "The members of the shared Home project in the Share dialog: Sam (you), the owner, and Alex, an editor, with Remove and Make owner next to Alex's role."
+    },
+    {
+      "name": "members-dark.webp",
+      "kind": "screenshot",
+      "bytes": 9278,
+      "sha256": "57babd01337847dff69e9976a4bd2e23f66a92305af0c8a8374772712371cec6",
+      "alt": "The members of the shared Home project in the Share dialog: Sam (you), the owner, and Alex, an editor, with Remove and Make owner next to Alex's role."
+    },
+    {
+      "name": "shared-list-light.webp",
+      "kind": "screenshot",
+      "bytes": 47310,
+      "sha256": "67abf0c0d418c619961b63d1f8db253265b393c1c60bf9ad92189722c8465498",
+      "alt": "The Home project with five household jobs, from Book the boiler service on Thursday to Take the old sofa to the tip; in the sidebar Home has the people icon of a shared project."
+    },
+    {
+      "name": "shared-list-dark.webp",
+      "kind": "screenshot",
+      "bytes": 45082,
+      "sha256": "174b7269eb8083ed9bbe482ce74439bf5d5a1a5083335f866d7beb326f73477d",
+      "alt": "The Home project with five household jobs, from Book the boiler service on Thursday to Take the old sofa to the tip; in the sidebar Home has the people icon of a shared project."
+    }
+  ]
+}

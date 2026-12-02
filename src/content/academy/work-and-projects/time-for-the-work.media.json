@@ -1,0 +1,67 @@
+{
+  "release": "1.13.3",
+  "recordedOn": "2026-12-02",
+  "files": [
+    {
+      "name": "time-block.mp4",
+      "kind": "clip",
+      "bytes": 289839,
+      "sha256": "80d7f41ff602b5503e878b0a8d5c61e12c05626e8824c4f2681eafce1cc2a563",
+      "duration": 16.3,
+      "cues": [
+        {
+          "start": 0.4,
+          "end": 3.4,
+          "text": "The report has a 2h estimate, but no time yet"
+        },
+        {
+          "start": 3.4,
+          "end": 5.74,
+          "text": "Drag it from Unscheduled onto 14:00"
+        },
+        {
+          "start": 5.74,
+          "end": 9.07,
+          "text": "It is a block as long as its estimate: 14:00–16:00"
+        },
+        {
+          "start": 9.07,
+          "end": 11.87,
+          "text": "Need longer? Drag its bottom edge to 16:30"
+        },
+        {
+          "start": 11.87,
+          "end": 16.32,
+          "text": "Open it: Do now reads Today 14:00–16:30"
+        }
+      ],
+      "transcript": "The report has a 2h estimate, but no time yet. Drag it from Unscheduled onto 14:00. It is a block as long as its estimate: 14:00–16:00. Need longer? Drag its bottom edge to 16:30. Open it: Do now reads Today 14:00–16:30."
+    },
+    {
+      "name": "time-block-poster.jpg",
+      "kind": "poster",
+      "bytes": 50139,
+      "sha256": "f9938469974d0962c4718ac4b1c4ae907108b400de36e2dcf461c930566ae5c6"
+    },
+    {
+      "name": "time-block.en.vtt",
+      "kind": "captions",
+      "bytes": 392,
+      "sha256": "3c1c1df4a9626b5b8bb5083daa55e8ad7b358eefb42396800d4e6ad8cee1d660"
+    },
+    {
+      "name": "day-plan-light.webp",
+      "kind": "screenshot",
+      "bytes": 62514,
+      "sha256": "b9f2d88589bcdaacff5a23747a67f2c4412006a6bdb14e6212a7a1532a1c501a",
+      "alt": "The Day calendar for Monday 3 March: Answer the office survey waits in the Unscheduled lane; Call Priya about the contract at 10:00, Review the slides for Thursday at 11:00 and Finish the quarterly report as a block from 14:00 to 16:30; the header reads 4h / 8h, the planned time against an 8-hour day."
+    },
+    {
+      "name": "day-plan-dark.webp",
+      "kind": "screenshot",
+      "bytes": 58596,
+      "sha256": "cb1ee543345d4a378a7822cbb0fb6ae7510d06082fc796ef3819c0337f5f41bb",
+      "alt": "The Day calendar for Monday 3 March: Answer the office survey waits in the Unscheduled lane; Call Priya about the contract at 10:00, Review the slides for Thursday at 11:00 and Finish the quarterly report as a block from 14:00 to 16:30; the header reads 4h / 8h, the planned time against an 8-hour day."
+    }
+  ]
+}

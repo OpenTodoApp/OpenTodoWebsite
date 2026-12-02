@@ -1,0 +1,81 @@
+{
+  "release": "1.13.3",
+  "recordedOn": "2026-12-02",
+  "files": [
+    {
+      "name": "take-turns.mp4",
+      "kind": "clip",
+      "bytes": 204115,
+      "sha256": "8e1623993fe73a68ce0b9d3540bee3b879194cd8c687088329d94c64b9edd180",
+      "duration": 16.7,
+      "cues": [
+        {
+          "start": 0.4,
+          "end": 4.13,
+          "text": "The dishwasher repeats every day, and it is always yours"
+        },
+        {
+          "start": 4.13,
+          "end": 6.54,
+          "text": "Next to Assignee, choose Take turns…"
+        },
+        {
+          "start": 6.54,
+          "end": 9.4,
+          "text": "Pick yourself, then Alex: that is the order"
+        },
+        {
+          "start": 9.4,
+          "end": 12.34,
+          "text": "Close it, and tick the chore when it is done"
+        },
+        {
+          "start": 12.34,
+          "end": 16.72,
+          "text": "Tomorrow’s dishwasher is Alex’s turn"
+        }
+      ],
+      "transcript": "The dishwasher repeats every day, and it is always yours. Next to Assignee, choose Take turns…. Pick yourself, then Alex: that is the order. Close it, and tick the chore when it is done. Tomorrow’s dishwasher is Alex’s turn."
+    },
+    {
+      "name": "take-turns-poster.jpg",
+      "kind": "poster",
+      "bytes": 41539,
+      "sha256": "20f1b6f19041d6478ab98c3e6ce047e9a949d1a5354bf4e14142d5de67a19ce5"
+    },
+    {
+      "name": "take-turns.en.vtt",
+      "kind": "captions",
+      "bytes": 398,
+      "sha256": "c8e4f862c3643d159a79949f00af0144838453b6accc59c26376012eb3b441f1"
+    },
+    {
+      "name": "turn-order-light.webp",
+      "kind": "screenshot",
+      "bytes": 21638,
+      "sha256": "9965aec339dfe0266fdee04ee488ddca5a706e4cbca45d542c29fd09978ab365",
+      "alt": "The Clean the bathroom task with Assignee You and, under it, the Take turns dialog: Completing the task assigns it to the next person in this order; 1 You (now), 2 Alex, each with a drag handle and a remove button; Everyone in the project takes turns; Assignee, Stop taking turns and Close."
+    },
+    {
+      "name": "turn-order-dark.webp",
+      "kind": "screenshot",
+      "bytes": 19710,
+      "sha256": "61ac4f687c284bf948bf20324fc385963bb81e40a0e8061e153dd1e2c6806e3a",
+      "alt": "The Clean the bathroom task with Assignee You and, under it, the Take turns dialog: Completing the task assigns it to the next person in this order; 1 You (now), 2 Alex, each with a drag handle and a remove button; Everyone in the project takes turns; Assignee, Stop taking turns and Close."
+    },
+    {
+      "name": "chores-light.webp",
+      "kind": "screenshot",
+      "bytes": 31946,
+      "sha256": "383dad088f69ff245eb9a172c6f48d288b209c70d2aa93a8fa4239174af25a7f",
+      "alt": "The Home project, shared by Sam and Alex, with four repeating chores: Empty the dishwasher, tomorrow, Alex; Put the bins out, tomorrow, Alex; Clean the bathroom, Saturday, You; Water the plants, Wednesday, Alex. The first three have a small rotate sign next to the avatar."
+    },
+    {
+      "name": "chores-dark.webp",
+      "kind": "screenshot",
+      "bytes": 29974,
+      "sha256": "b7ac030d8ea57db8d68884ac76d1c36380b139824386cde90159f335467220ab",
+      "alt": "The Home project, shared by Sam and Alex, with four repeating chores: Empty the dishwasher, tomorrow, Alex; Put the bins out, tomorrow, Alex; Clean the bathroom, Saturday, You; Water the plants, Wednesday, Alex. The first three have a small rotate sign next to the avatar."
+    }
+  ]
+}

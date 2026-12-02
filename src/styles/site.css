@@ -1242,3 +1242,4 @@ h2.as-h3 { font-size: 1.0625rem; letter-spacing: -0.01em; font-weight: 600; }
 .academy-ideas { margin-bottom: 3rem; }
 .academy-ideas-head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
 .academy-ideas-head h2 { font-size: 1.25rem; margin: 0 0 1rem; }
+.academy-ideas .idea-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 21rem), 1fr)); }

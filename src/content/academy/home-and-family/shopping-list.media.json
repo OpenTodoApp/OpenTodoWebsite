@@ -1,0 +1,81 @@
+{
+  "release": "1.13.3",
+  "recordedOn": "2026-12-02",
+  "files": [
+    {
+      "name": "list-settings-light.webp",
+      "kind": "screenshot",
+      "bytes": 37780,
+      "sha256": "0640d0e36fd40370a7321bd2cf3bfce90255237a83ba24485d04ab06c8d8789b",
+      "alt": "The List step of the Groceries project menu: Reusable list is on, Sort into aisles is on, and below it the question Add aisle sections? lists Produce, Bakery, Dairy and eggs, Meat and fish, Frozen, Pantry, Drinks, Household and Personal care, with Add sections and Not now."
+    },
+    {
+      "name": "list-settings-dark.webp",
+      "kind": "screenshot",
+      "bytes": 35408,
+      "sha256": "eb8a939f0372436ed2001e5f81334a798787050368e2f61bf3856745bbc16a07",
+      "alt": "The List step of the Groceries project menu: Reusable list is on, Sort into aisles is on, and below it the question Add aisle sections? lists Produce, Bakery, Dairy and eggs, Meat and fish, Frozen, Pantry, Drinks, Household and Personal care, with Add sections and Not now."
+    },
+    {
+      "name": "bring-it-back.mp4",
+      "kind": "clip",
+      "bytes": 149548,
+      "sha256": "ac232b44cff7d76a382b45c42b24f97d7763d950f54f9674357753b2c4800c50",
+      "duration": 17.2,
+      "cues": [
+        {
+          "start": 0.4,
+          "end": 2.93,
+          "text": "Last week’s shop waits under Completed"
+        },
+        {
+          "start": 2.93,
+          "end": 5.47,
+          "text": "Type mi: last week’s Milk is suggested"
+        },
+        {
+          "start": 5.47,
+          "end": 8.73,
+          "text": "Down, then Enter: Milk is back, in Dairy and eggs"
+        },
+        {
+          "start": 8.73,
+          "end": 11.8,
+          "text": "Type Eggs in full: back too, not a second Eggs"
+        },
+        {
+          "start": 11.8,
+          "end": 17.16,
+          "text": "Something new, Greek yoghurt, finds its own aisle"
+        }
+      ],
+      "transcript": "Last week’s shop waits under Completed. Type mi: last week’s Milk is suggested. Down, then Enter: Milk is back, in Dairy and eggs. Type Eggs in full: back too, not a second Eggs. Something new, Greek yoghurt, finds its own aisle."
+    },
+    {
+      "name": "bring-it-back-poster.jpg",
+      "kind": "poster",
+      "bytes": 33007,
+      "sha256": "e2fbc67de140d1ff3d47c48de9ec6a5af3c43912bc25f88869fe5bf4f4c91627"
+    },
+    {
+      "name": "bring-it-back.en.vtt",
+      "kind": "captions",
+      "bytes": 401,
+      "sha256": "91cb36577e552188fc93de80242e2ff51cfe98997ace0ca124b27434d1fb17d2"
+    },
+    {
+      "name": "groceries-light.webp",
+      "kind": "screenshot",
+      "bytes": 39098,
+      "sha256": "85b50c6a3bbefc57414fc54e0518f618d28e78d697154a7a843fbdfaa80ea4ba",
+      "alt": "The Groceries list in aisle order: Produce with Spinach, Bakery empty, Dairy and eggs with Milk, Eggs and Greek yoghurt, Pantry with Porridge oats, and the Completed group at the end with Sourdough bread, Butter and Bananas crossed out, ready for next week."
+    },
+    {
+      "name": "groceries-dark.webp",
+      "kind": "screenshot",
+      "bytes": 37484,
+      "sha256": "61eafc829c199e8b08d7cb5e00274d276b9c9b754e2e86b6c1bb10bac0cc363e",
+      "alt": "The Groceries list in aisle order: Produce with Spinach, Bakery empty, Dairy and eggs with Milk, Eggs and Greek yoghurt, Pantry with Porridge oats, and the Completed group at the end with Sourdough bread, Butter and Bananas crossed out, ready for next week."
+    }
+  ]
+}

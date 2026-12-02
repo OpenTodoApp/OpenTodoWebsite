@@ -1,0 +1,86 @@
+{
+  "release": "1.13.3",
+  "recordedOn": "2026-12-02",
+  "files": [
+    {
+      "name": "launch-board.mp4",
+      "kind": "clip",
+      "bytes": 341533,
+      "sha256": "a9990ce0b6ea2b5bad2a40e185bb766c39b2eb5d0ff3c9415df8c6934bffb262",
+      "duration": 19.1,
+      "cues": [
+        {
+          "start": 0.4,
+          "end": 3.2,
+          "text": "The launch in sections, one for each phase"
+        },
+        {
+          "start": 3.2,
+          "end": 5.73,
+          "text": "Press V: each section becomes a column"
+        },
+        {
+          "start": 5.73,
+          "end": 8.47,
+          "text": "Select the new card, Shift + →: into Plan"
+        },
+        {
+          "start": 8.47,
+          "end": 11.05,
+          "text": "Ctrl + K, Set project flow: Sequential"
+        },
+        {
+          "start": 11.05,
+          "end": 13.98,
+          "text": "One step at a time: the rest wait their turn"
+        },
+        {
+          "start": 13.98,
+          "end": 19.08,
+          "text": "Tick the first step: the next one is ready"
+        }
+      ],
+      "transcript": "The launch in sections, one for each phase. Press V: each section becomes a column. Select the new card, Shift + →: into Plan. Ctrl + K, Set project flow: Sequential. One step at a time: the rest wait their turn. Tick the first step: the next one is ready."
+    },
+    {
+      "name": "launch-board-poster.jpg",
+      "kind": "poster",
+      "bytes": 38345,
+      "sha256": "69337a1a5031bcefab8751fd674c3498d37d99d5c0df97471cc705e4f38ec098"
+    },
+    {
+      "name": "launch-board.en.vtt",
+      "kind": "captions",
+      "bytes": 458,
+      "sha256": "2c23330b2d49663603ceefec58dba6107a7e029373a8e9a288f43585e863d6ee"
+    },
+    {
+      "name": "board-light.webp",
+      "kind": "screenshot",
+      "bytes": 45200,
+      "sha256": "cf6ea303c645fd957f57f2e6598ba579bdb10d7004865cf688858a7b07a1bfba",
+      "alt": "Spring launch as a board, sequential, with a column per phase: Plan holds Write the one-page brief and Book the room for the launch call; Build, Announce and After launch hold their tasks, each marked After Plan."
+    },
+    {
+      "name": "board-dark.webp",
+      "kind": "screenshot",
+      "bytes": 44478,
+      "sha256": "75329d854ce9776687d1f71bc3ba08585953277682f857abdf7b2e5c00030bf7",
+      "alt": "Spring launch as a board, sequential, with a column per phase: Plan holds Write the one-page brief and Book the room for the launch call; Build, Announce and After launch hold their tasks, each marked After Plan."
+    },
+    {
+      "name": "steps-light.webp",
+      "kind": "screenshot",
+      "bytes": 33728,
+      "sha256": "d1b3d67dff589622b5e8c99f2aededbde13efe3725c665c57b04c6bcb2cb7af5",
+      "alt": "Spring launch as a list with the headings Plan and Build: Write the one-page brief is the current step; Book the room for the launch call reads After Write the one-page brief, and the Build tasks read After Plan."
+    },
+    {
+      "name": "steps-dark.webp",
+      "kind": "screenshot",
+      "bytes": 32006,
+      "sha256": "21fb115e129c0fda29cc5ee9c87628f679007f1a72a169b4bcb345bb5b603d16",
+      "alt": "Spring launch as a list with the headings Plan and Build: Write the one-page brief is the current step; Book the room for the launch call reads After Write the one-page brief, and the Build tasks read After Plan."
+    }
+  ]
+}

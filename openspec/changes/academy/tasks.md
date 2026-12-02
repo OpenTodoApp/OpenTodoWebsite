@@ -43,8 +43,8 @@
 
 ## 5. Home and family, then Work and projects (pull requests 5 and 6)
 
-- [ ] 5.1 Home and family: six lessons with scenes, merging In practice part 6 (its scene moves to `scripts/academy/home-and-family/recurring-chores.mjs`), the path file and the post's 301 (the series page stays until 7.1 merges its last part). Check: as 3.4 and 3.5 for this path, and `curl -I /blog/chores-that-come-back/` answers 301 to the lesson.
-- [ ] 5.2 Work and projects: six lessons with scenes and the path file. Check: as 3.4 and 3.5, and the search-intent check passes with the weekly review guide and lesson both present.
+- [x] 5.1 Home and family: six lessons with scenes, merging In practice part 6 (its scene moves to `scripts/academy/home-and-family/recurring-chores.mjs`), the path file and the post's 301 (the series page stays until 7.1 merges its last part). Check: as 3.4 and 3.5 for this path, and `curl -I /blog/chores-that-come-back/` answers 301 to the lesson.
+- [x] 5.2 Work and projects: six lessons with scenes and the path file. Check: as 3.4 and 3.5, and the search-intent check passes with the weekly review guide and lesson both present.
 
 ## 6. Go further (pull request 7)
 

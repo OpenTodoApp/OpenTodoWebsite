@@ -2,7 +2,7 @@
 title: Make a task repeat
 query: make a task repeat
 summary: "Every week, every 2nd Tuesday, every 3 days after you finish it: one rule, and the task moves forward each time you complete it."
-lastReviewed: 2026-10-15
+lastReviewed: 2026-12-02
 sources: [/docs/recurring-and-reminders/, /docs/recurrence/]
 group: Every day
 minutes: 1
@@ -13,7 +13,7 @@ related: [set-a-reminder, add-a-task-with-everything-in-one-line]
 ## What you need
 
 <!-- no-claim -->
-- The task already added. Quick add does not read repeat rules.
+- A task, or a new one: quick add reads a rule too, so `Water plants every Monday` creates the task with its rule and first date. [Make a task repeat](/docs/recurring-and-reminders/#make-a-task-repeat)
 
 ## Steps
 
@@ -30,4 +30,4 @@ related: [set-a-reminder, add-a-task-with-everything-in-one-line]
 ## If it does not work
 
 - The rule is not accepted: rules are written in English whatever language you use for dates. Every form is listed in the [recurring task rules reference](/docs/recurrence/).
-- You typed `every monday` in quick add and nothing repeats: that is expected; set **Repeat** in the task panel. [Make a task repeat](/docs/recurring-and-reminders/#make-a-task-repeat)
+- You typed `every monday` in quick add and nothing repeats: check that a chip showed the rule before you pressed Enter, and that the task has a date; otherwise set **Repeat** in the task panel. [Make a task repeat](/docs/recurring-and-reminders/#make-a-task-repeat)
