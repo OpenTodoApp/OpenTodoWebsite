@@ -78,7 +78,7 @@ const soon = [
         </>
       ))}
       <p class="meta" set:html={s.computerOwner} />
-      <p class="meta" set:html={s.computerLocal} />
+      <div class="meta computer-local" set:html={s.computerLocal} />
       <p class="meta"><a href={`${SITE.appRepo}/releases/tag/${versionTag}`}>{s.computerAll}</a></p>
       {translated && <p class="lang-note" role="note"><Icon name="globe" size={16} /> <span>{DICT[lang as keyof typeof DICT].common.langNote}</span></p>}
     </div>
