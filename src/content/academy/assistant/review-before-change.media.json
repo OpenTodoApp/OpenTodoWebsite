@@ -1,0 +1,72 @@
+{
+  "release": "1.13.3",
+  "recordedOn": "2026-12-02",
+  "files": [
+    {
+      "name": "approve-and-undo.mp4",
+      "kind": "clip",
+      "bytes": 234347,
+      "sha256": "a2053aaeb6c61e97e3e410a1771c11bf35c8c18617c69ae5be693f43174d6736",
+      "duration": 13.4,
+      "cues": [
+        {
+          "start": 0.4,
+          "end": 1.65,
+          "text": "Ask for three tasks (waiting cut)"
+        },
+        {
+          "start": 1.65,
+          "end": 3.72,
+          "text": "Nothing changes until you apply"
+        },
+        {
+          "start": 3.72,
+          "end": 5.52,
+          "text": "Uncheck what you don't want"
+        },
+        {
+          "start": 5.52,
+          "end": 8.18,
+          "text": "The pencil changes an item: its priority"
+        },
+        {
+          "start": 8.18,
+          "end": 9.72,
+          "text": "Apply the ones you kept"
+        },
+        {
+          "start": 9.72,
+          "end": 13.36,
+          "text": "Undo takes it all back"
+        }
+      ],
+      "transcript": "Ask for three tasks (waiting cut). Nothing changes until you apply. Uncheck what you don't want. The pencil changes an item: its priority. Apply the ones you kept. Undo takes it all back."
+    },
+    {
+      "name": "approve-and-undo-poster.jpg",
+      "kind": "poster",
+      "bytes": 46016,
+      "sha256": "529fffb2a99015d07d60d9f10f5099991e1b0c0adbd1a3af9768d8d4ecff01b6"
+    },
+    {
+      "name": "approve-and-undo.en.vtt",
+      "kind": "captions",
+      "bytes": 387,
+      "sha256": "e63290d2d6e38e9479b593d2b9fba5bdadb19759d4595d7e842ae20f8eb930fd"
+    },
+    {
+      "name": "small-changes-light.webp",
+      "kind": "screenshot",
+      "bytes": 37350,
+      "sha256": "227592abc04b3989036ddd79b18375a789414a94cf1c38f50cedc15af48bd061",
+      "alt": "Part of Sam's assistant settings: this month's usage, and the switch Small changes without review, off, described as this device: up to 3 existing tasks, done, dates, priority or labels, Undo appears. Below it Suggest after adding, also off, and Clear conversations on this device."
+    },
+    {
+      "name": "small-changes-dark.webp",
+      "kind": "screenshot",
+      "bytes": 35500,
+      "sha256": "e28ca6f511faa6fc3f7bd1e5ef403075836318fa752aa0a0e342d41881cd9ab7",
+      "alt": "Part of Sam's assistant settings: this month's usage, and the switch Small changes without review, off, described as this device: up to 3 existing tasks, done, dates, priority or labels, Undo appears. Below it Suggest after adding, also off, and Clear conversations on this device."
+    }
+  ]
+}

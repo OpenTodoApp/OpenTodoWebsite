@@ -1,0 +1,72 @@
+{
+  "release": "1.13.3",
+  "recordedOn": "2026-12-02",
+  "files": [
+    {
+      "name": "paragraph-to-tasks.mp4",
+      "kind": "clip",
+      "bytes": 385024,
+      "sha256": "9711d99dd5e691fc915c43cee1d0cd82467292a93f7bb0186359dc8c933132ab",
+      "duration": 15.6,
+      "cues": [
+        {
+          "start": 0.4,
+          "end": 1.9,
+          "text": "On Today, select Ask"
+        },
+        {
+          "start": 1.9,
+          "end": 3.84,
+          "text": "Skills \u2192 Turn this into tasks"
+        },
+        {
+          "start": 3.84,
+          "end": 6.71,
+          "text": "Write it the way it comes to you"
+        },
+        {
+          "start": 6.71,
+          "end": 9.46,
+          "text": "It proposes the tasks (waiting cut)"
+        },
+        {
+          "start": 9.46,
+          "end": 11.46,
+          "text": "Nothing exists until you apply"
+        },
+        {
+          "start": 11.46,
+          "end": 15.64,
+          "text": "Apply, and the tasks are added"
+        }
+      ],
+      "transcript": "On Today, select Ask. Skills \u2192 Turn this into tasks. Write it the way it comes to you. It proposes the tasks (waiting cut). Nothing exists until you apply. Apply, and the tasks are added."
+    },
+    {
+      "name": "paragraph-to-tasks-poster.jpg",
+      "kind": "poster",
+      "bytes": 49391,
+      "sha256": "82d1a5884fb3096e17647c6add9663fc020f109af1d222cd6109043b2143c7f3"
+    },
+    {
+      "name": "paragraph-to-tasks.en.vtt",
+      "kind": "captions",
+      "bytes": 389,
+      "sha256": "0d2f2ec9d56a276901bc33264c0da4ed215f7bdf474681e46eb38e429dae4df1"
+    },
+    {
+      "name": "applied-tasks-light.webp",
+      "kind": "screenshot",
+      "bytes": 32950,
+      "sha256": "ddc548b1acfc6919182676a05cc44dc19e8ae8022cc50ba7bb6eede30992cae9",
+      "alt": "The Inbox with the tasks the assistant proposed and Sam applied: call the vet about Biscuit, renew the car insurance, buy a birthday card for Alex, each marked Added by an AI assistant."
+    },
+    {
+      "name": "applied-tasks-dark.webp",
+      "kind": "screenshot",
+      "bytes": 31346,
+      "sha256": "2fd61d8b5e74c76705e94718f112c20b6bd70023e9db6c2b30fc241a4bcc68f2",
+      "alt": "The Inbox with the tasks the assistant proposed and Sam applied: call the vet about Biscuit, renew the car insurance, buy a birthday card for Alex, each marked Added by an AI assistant."
+    }
+  ]
+}

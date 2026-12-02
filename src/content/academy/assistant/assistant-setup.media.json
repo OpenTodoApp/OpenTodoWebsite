@@ -1,0 +1,86 @@
+{
+  "release": "1.13.3",
+  "recordedOn": "2026-12-02",
+  "files": [
+    {
+      "name": "turn-on.mp4",
+      "kind": "clip",
+      "bytes": 566222,
+      "sha256": "c07fa821dbde493ca93af5f5309ad652519167e221a5f00e1c6ef86bee05615f",
+      "duration": 14.6,
+      "cues": [
+        {
+          "start": 0.4,
+          "end": 2.4,
+          "text": "As the owner, select Configure"
+        },
+        {
+          "start": 2.4,
+          "end": 4.87,
+          "text": "Turn on the assistant for this server"
+        },
+        {
+          "start": 4.87,
+          "end": 6.94,
+          "text": "Provider: a compatible endpoint"
+        },
+        {
+          "start": 6.94,
+          "end": 9.67,
+          "text": "Allow it; enter the model and its address"
+        },
+        {
+          "start": 9.67,
+          "end": 11.53,
+          "text": "Tick Allow private endpoints"
+        },
+        {
+          "start": 11.53,
+          "end": 14.64,
+          "text": "Save: on for everyone"
+        }
+      ],
+      "transcript": "As the owner, select Configure. Turn on the assistant for this server. Provider: a compatible endpoint. Allow it; enter the model and its address. Tick Allow private endpoints. Save: on for everyone."
+    },
+    {
+      "name": "turn-on-poster.jpg",
+      "kind": "poster",
+      "bytes": 60322,
+      "sha256": "954e7f3a644ea543fdee6bb755c43c8da26109b24bd6e25546fe3053642f873f"
+    },
+    {
+      "name": "turn-on.en.vtt",
+      "kind": "captions",
+      "bytes": 399,
+      "sha256": "4bdafb2d9b4ef4ba5e655482d0a03866d8a2692444722daf4d2a2e76f277c5c8"
+    },
+    {
+      "name": "before-you-start-light.webp",
+      "kind": "screenshot",
+      "bytes": 113674,
+      "sha256": "162bf0cc24f30cc618733d178fede4a59a67d5c54523d9ca0ad042548d1cba2a",
+      "alt": "Today with the assistant panel open on the right under the heading Before you start: the assistant sends what you type and the task data it needs to the model server your server owner set up (model qwen2.5:3b-16k), and nothing is sent before you accept. Below, What may be sent lists task titles and descriptions, dates, comments, attachment names (never the files), notes, project and label names, names of members of shared projects, your memory items, the messages you type and photos you add."
+    },
+    {
+      "name": "before-you-start-dark.webp",
+      "kind": "screenshot",
+      "bytes": 105822,
+      "sha256": "0155ad2cd1013add6ddd2d42d0db66bb41780bf8720e3812a32110dc0a590d74",
+      "alt": "Today with the assistant panel open on the right under the heading Before you start: the assistant sends what you type and the task data it needs to the model server your server owner set up (model qwen2.5:3b-16k), and nothing is sent before you accept. Below, What may be sent lists task titles and descriptions, dates, comments, attachment names (never the files), notes, project and label names, names of members of shared projects, your memory items, the messages you type and photos you add."
+    },
+    {
+      "name": "member-settings-light.webp",
+      "kind": "screenshot",
+      "bytes": 75982,
+      "sha256": "80360b680e209523471d6ad556a2bec4864a8be0bea63b042ee4edca959084ae",
+      "alt": "Settings, Integrations, Assistant as Alex, a member: On for everyone; under For you, the provider is the model server your server owner set up, marked Not accepted yet, the assistant asks before your first message. Below, this month's usage at 0 tokens of a 500,000-token limit, the switches Small changes without review and Suggest after adding, both off, and Clear conversations on this device, stored only on this device."
+    },
+    {
+      "name": "member-settings-dark.webp",
+      "kind": "screenshot",
+      "bytes": 72090,
+      "sha256": "aa44406fcc27e7a889af4566db0f21c6f6166cbd6e2067a409bc5d1dd1bc36d3",
+      "alt": "Settings, Integrations, Assistant as Alex, a member: On for everyone; under For you, the provider is the model server your server owner set up, marked Not accepted yet, the assistant asks before your first message. Below, this month's usage at 0 tokens of a 500,000-token limit, the switches Small changes without review and Suggest after adding, both off, and Clear conversations on this device, stored only on this device."
+    }
+  ]
+}

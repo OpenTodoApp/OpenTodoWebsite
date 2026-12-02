@@ -33,6 +33,12 @@ People who use a commercial task app today and wonder whether there is something
 | share a project | collaborate, synergy |
 | import, export | migrate (except in upgrade notes) |
 
+## Academy lessons and ideas
+- **Start from the need, in the reader's words.** The `need` is a sentence someone would say ("The bins go out every Tuesday, and every Tuesday someone asks."), not a feature.
+- **Title the outcome.** "Chores that come back on their own", not "Recurring tasks". The search phrase goes in `query` and `seoTitle`, not in the heading.
+- **Link, don't copy.** A step that is a how-to's task is one sentence linking the how-to.
+- **Show the real app.** Pictures and clips come from the recorder against the pinned release; a caption says what is on screen, and a cut wait says "(waiting cut)".
+
 ## Blog posts
 - **First person, from the maintainer.** "I" for the person who builds it, "we" only when others took part. Say what you did and why, like a note to a friend who uses the app.
 - **Concrete and dated.** Name the version, the date, the number. "Reminders arrive on iPhone since 0.3.0" beats "improved notifications".
