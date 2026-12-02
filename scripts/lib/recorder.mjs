@@ -1,0 +1,266 @@
+// The recorder (blog-video, academy D6): screenshots, clips, posters and captions of a real
+// OpenTodo server of the pinned release, with an example account, never from a mock-up.
+// scripts/record-post.mjs and scripts/record-academy.mjs are its two entry points.
+//
+// A scene module exports `seed(api, ctx)` (example data through the REST API) and
+// `scenes(tools)` (the pictures). The tools:
+//   shot(name, { alt })             a light and a dark screenshot of the page as it is now
+//   clip(name, run, { maxSeconds }) a clip of `run({ page, step })`; every `step(text, fn)` is
+//                                   one caption cue, timed from the recording itself
+//   video(file, run, { trim })      the older, uncaptioned post video (record-post only)
+//   page, base, api, day(offset)    the page, the server, the REST client, and a date
+//                                   counted from the recorder's fixed clock
+// Needs ffmpeg for clips. Set CHROMIUM_PATH to use a browser other than Playwright's.
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+import { execFileSync } from 'node:child_process';
+
+export const OWNER = { name: 'Sam', email: 'sam@example.com', password: 'a long example passphrase' };
+export const LAPTOP = { width: 1280, height: 800 };
+export const PHONE = { width: 390, height: 844 };
+/** The fixed clock (academy D6): every recording of a release shows the same day and time. It
+ *  lies after any real recording date, so the browser's changes always win over the seeded ones. */
+export const CLOCK = new Date('2031-03-03T09:30:00Z');
+/** Caption cues (academy D6): at most two lines of 42 characters, each shown at least 1.2 s. */
+export const CUE = { lineLength: 42, lines: 2, minSeconds: 1.2 };
+
+const sha256 = (file) => crypto.createHash('sha256').update(fs.readFileSync(file)).digest('hex');
+const pad = (n, w = 2) => String(n).padStart(w, '0');
+
+/** The pinned release from bundle.json, without its "v". */
+export function pinnedRelease(root = process.cwd()) {
+  return JSON.parse(fs.readFileSync(path.join(root, 'bundle.json'), 'utf8')).version.replace(/^v/, '');
+}
+
+/** A date as YYYY-MM-DD, `offset` days after the fixed clock. */
+export function day(offset = 0, from = CLOCK) {
+  const d = new Date(from.getTime() + offset * 86400000);
+  return `${d.getUTCFullYear()}-${pad(d.getUTCMonth() + 1)}-${pad(d.getUTCDate())}`;
+}
+
+/** Wraps a caption into lines of at most CUE.lineLength characters; null when it needs more than CUE.lines. */
+export function wrapCue(text) {
+  const lines = [''];
+  for (const word of text.trim().split(/\s+/)) {
+    const cur = lines[lines.length - 1];
+    if (!cur) lines[lines.length - 1] = word;
+    else if (`${cur} ${word}`.length <= CUE.lineLength) lines[lines.length - 1] = `${cur} ${word}`;
+    else lines.push(word);
+  }
+  return lines.length <= CUE.lines && lines.every((l) => l.length <= CUE.lineLength) ? lines : null;
+}
+
+const stamp = (s) => {
+  const ms = Math.round(s * 1000);
+  return `${pad(Math.floor(ms / 3600000))}:${pad(Math.floor(ms / 60000) % 60)}:${pad(Math.floor(ms / 1000) % 60)}.${pad(ms % 1000, 3)}`;
+};
+
+/**
+ * Turns timed steps into caption cues. Each step's cue lasts until the next step starts (the last
+ * one until the clip ends), and never less than CUE.minSeconds. Throws, naming the step, when a
+ * text does not fit two lines or a step is too short to read.
+ */
+export function cuesFrom(steps, duration) {
+  return steps.map((s, i) => {
+    const lines = wrapCue(s.text);
+    if (!lines) throw new Error(`caption step "${s.text}" (${s.text.length} characters) does not fit ${CUE.lines} lines of ${CUE.lineLength}`);
+    const end = i + 1 < steps.length ? steps[i + 1].start : Math.max(duration, s.start + CUE.minSeconds);
+    if (end - s.start < CUE.minSeconds - 0.001) throw new Error(`caption step "${s.text}" is shown for ${(end - s.start).toFixed(2)} s; pause so it lasts at least ${CUE.minSeconds} s`);
+    return { start: Math.max(0, s.start), end, lines };
+  });
+}
+
+/** A WebVTT file of the cues. */
+export function webvtt(cues) {
+  return `WEBVTT\n\n${cues.map((c, i) => `${i + 1}\n${stamp(c.start)} --> ${stamp(c.end)}\n${c.lines.join('\n')}`).join('\n\n')}\n`;
+}
+
+/** The transcript of a clip: its cues as sentences. */
+export const transcriptOf = (cues) => cues.map((c) => c.lines.join(' ').replace(/([^.!?])$/, '$1.')).join(' ');
+
+// Shown in recordings only (academy D6): the pointer, a ripple on click, and the keys pressed
+// with a modifier or a named key. Injected into the recording context; never shipped.
+const OVERLAY = `(() => {
+  if (window.top !== window) return;
+  const css = '.ot-rec-pointer{position:fixed;z-index:2147483647;width:22px;height:22px;margin:-3px 0 0 -3px;pointer-events:none;transition:transform .05s}'
+    + '.ot-rec-ripple{position:fixed;z-index:2147483646;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;border:3px solid rgba(37,99,235,.7);pointer-events:none;animation:ot-rec-r .5s ease-out forwards}'
+    + '@keyframes ot-rec-r{from{transform:scale(.4);opacity:1}to{transform:scale(1.3);opacity:0}}'
+    + '.ot-rec-keys{position:fixed;z-index:2147483647;right:20px;bottom:20px;padding:8px 14px;border-radius:10px;background:rgba(17,24,39,.88);color:#fff;font:600 18px/1.2 system-ui,sans-serif;pointer-events:none;opacity:0;transition:opacity .2s}';
+  const add = () => {
+    const style = document.createElement('style'); style.textContent = css; document.head.appendChild(style);
+    const p = document.createElement('div'); p.className = 'ot-rec-pointer';
+    p.innerHTML = '<svg width="22" height="22" viewBox="0 0 22 22"><path d="M3 2l15 9-6.5 1.6L8.6 19z" fill="#111827" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg>';
+    const k = document.createElement('div'); k.className = 'ot-rec-keys';
+    document.body.append(p, k);
+    let hide;
+    addEventListener('mousemove', (e) => { p.style.left = e.clientX + 'px'; p.style.top = e.clientY + 'px'; }, true);
+    addEventListener('mousedown', (e) => { const r = document.createElement('div'); r.className = 'ot-rec-ripple'; r.style.left = e.clientX + 'px'; r.style.top = e.clientY + 'px'; document.body.appendChild(r); setTimeout(() => r.remove(), 600); }, true);
+    const named = { Enter: 'Enter', Escape: 'Esc', Tab: 'Tab', Backspace: 'Backspace', ArrowUp: 'Up', ArrowDown: 'Down', ArrowLeft: 'Left', ArrowRight: 'Right', ' ': 'Space' };
+    addEventListener('keydown', (e) => {
+      if (['Shift', 'Control', 'Alt', 'Meta'].includes(e.key)) return;
+      // Typed text is not shown; a shortcut (a modifier held) or a named key is.
+      const mods = [e.ctrlKey && 'Ctrl', e.altKey && 'Alt', e.metaKey && 'Cmd', e.shiftKey && 'Shift'].filter(Boolean);
+      const key = named[e.key] || (e.key.length === 1 ? e.key.toUpperCase() : e.key);
+      if (!mods.length && !named[e.key]) return;
+      k.textContent = [...mods, key].join(' + ');
+      k.style.opacity = '1'; clearTimeout(hide); hide = setTimeout(() => { k.style.opacity = '0'; }, 1100);
+    }, true);
+  };
+  if (document.body) add(); else addEventListener('DOMContentLoaded', add);
+})();`;
+
+/**
+ * Creates a recorder for one entry against the server at `base`.
+ * - `images`: where screenshots go (WebP), `media`: where clips, posters and captions go.
+ * - `manifest`: the media manifest to write, or null (posts keep none).
+ * - `requireRelease`: refuse a server whose version is not the pin (academy entries).
+ * - `clock`: install the fixed clock (academy entries).
+ */
+export async function createRecorder({ base, images, media, manifest = null, requireRelease = false, clock = false, root = process.cwd() }) {
+  base = base.replace(/\/$/, '');
+  const origin = new URL(base).origin;
+  let cookie = '';
+  async function api(method, url, body) {
+    const res = await fetch(base + url, {
+      method,
+      headers: { Origin: origin, ...(cookie && { Cookie: cookie }), ...(body !== undefined && { 'Content-Type': 'application/json' }) },
+      body: body === undefined ? undefined : JSON.stringify(body),
+    });
+    const session = (res.headers.getSetCookie?.() ?? []).find((c) => c.startsWith('opentodo_session='));
+    if (session) cookie = session.split(';')[0];
+    const text = await res.text();
+    if (!res.ok) throw new Error(`${method} ${url} -> ${res.status} ${text.slice(0, 300)}`);
+    return text ? JSON.parse(text) : null;
+  }
+
+  const status = await api('GET', '/api/v1/auth/status');
+  const version = String(status.version ?? '').replace(/^v/, '');
+  const pin = pinnedRelease(root);
+  if (requireRelease && version !== pin) throw new Error(`the server at ${base} runs OpenTodo ${version || 'of unknown version'}, but bundle.json pins ${pin}: start the pinned release on a fresh data folder`);
+  if (status.setupRequired) await api('POST', '/api/v1/auth/register', OWNER);
+  else await api('POST', '/api/v1/auth/login', { email: OWNER.email, password: OWNER.password });
+
+  const { chromium } = await import('@playwright/test');
+  const sharp = (await import('sharp')).default;
+  const browser = await chromium.launch(process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH } : {});
+  const [cookieName, cookieValue] = cookie.split('=');
+  const context = async ({ phone = false, ...opts } = {}) => {
+    const ctx = await browser.newContext({ viewport: phone ? PHONE : LAPTOP, deviceScaleFactor: phone ? 3 : 2, isMobile: phone, hasTouch: phone, colorScheme: 'light', timezoneId: 'Europe/London', locale: 'en-GB', ...opts });
+    if (clock) await ctx.clock.install({ time: CLOCK });
+    await ctx.addCookies([{ name: cookieName, value: cookieValue, domain: new URL(base).hostname, path: '/' }]);
+    return ctx;
+  };
+  fs.mkdirSync(images, { recursive: true });
+  fs.mkdirSync(media, { recursive: true });
+  const files = [];
+  const note = (entry) => { files.push(entry); console.log(`  ${entry.name} (${Math.round(entry.bytes / 1024)} KB)`); };
+
+  /** Runs the scene module with the tools, then writes the manifest. */
+  async function record(scene, { phone = false } = {}) {
+    const ctx = await context({ phone });
+    const page = await ctx.newPage();
+    try {
+      if (scene.seed) await scene.seed(api, { day });
+
+      const shot = async (name, { alt, light = true, ...opts } = {}) => {
+        if (requireRelease && !alt) throw new Error(`shot "${name}" has no alt text`);
+        const out = [];
+        for (const scheme of light ? ['light', 'dark'] : ['dark']) {
+          await page.emulateMedia({ colorScheme: scheme });
+          await page.waitForTimeout(250);
+          const file = path.join(images, requireRelease ? `${name}-${scheme}.webp` : `${name}.webp`);
+          await sharp(await page.screenshot(opts)).webp({ quality: 82 }).toFile(file);
+          out.push(file);
+          if (!requireRelease) break;
+        }
+        await page.emulateMedia({ colorScheme: 'light' });
+        for (const file of out) note({ name: path.basename(file), kind: 'screenshot', bytes: fs.statSync(file).size, sha256: sha256(file), alt });
+      };
+
+      const encode = (dir, out, trim) => {
+        const [webm] = fs.readdirSync(dir).filter((f) => f.endsWith('.webm'));
+        execFileSync('ffmpeg', ['-v', 'error', '-y', '-ss', String(trim), '-i', path.join(dir, webm), '-an', '-c:v', 'libx264', '-preset', 'slow', '-crf', '26', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', out]);
+        return Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', out]).toString().trim());
+      };
+      const poster = async (dir, video, out) => {
+        execFileSync('ffmpeg', ['-v', 'error', '-y', '-sseof', '-0.5', '-i', video, '-frames:v', '1', path.join(dir, 'poster.png')]);
+        await sharp(path.join(dir, 'poster.png')).resize({ width: 1280, withoutEnlargement: true }).jpeg({ quality: 70, mozjpeg: true }).toFile(out);
+      };
+
+      /** A captioned clip (academy D6). */
+      const clip = async (name, run, { maxSeconds = 20, phone: clipPhone = phone } = {}) => {
+        const dir = fs.mkdtempSync(path.join(media, '.clip-'));
+        try {
+          const vctx = await context({ phone: clipPhone, deviceScaleFactor: 1, recordVideo: { dir, size: clipPhone ? PHONE : LAPTOP } });
+          await vctx.addInitScript(OVERLAY);
+          const started = Date.now();
+          const vpage = await vctx.newPage();
+          const steps = [];
+          // A step stays on screen long enough to read its caption: at least CUE.minSeconds, and
+          // about 15 characters a second for longer ones, whatever the action took.
+          const step = async (text, fn) => {
+            const at = Date.now();
+            steps.push({ text, start: (at - started) / 1000 });
+            if (fn) await fn();
+            const read = Math.max(CUE.minSeconds + 0.3, text.length / 15) * 1000;
+            await vpage.waitForTimeout(Math.max(600, read - (Date.now() - at)));
+          };
+          await run({ page: vpage, step, base });
+          await vpage.waitForTimeout(900);
+          await vctx.close();
+          if (!steps.length) throw new Error(`clip "${name}" names no steps, so it would have no captions`);
+          const trim = Math.max(0, steps[0].start - 0.4);
+          const video = path.join(media, `${name}.mp4`);
+          const duration = encode(dir, video, trim);
+          if (duration > maxSeconds + 0.05) throw new Error(`clip "${name}" lasts ${duration.toFixed(1)} s, more than ${maxSeconds} s`);
+          const cues = cuesFrom(steps.map((s) => ({ ...s, start: s.start - trim })), duration);
+          const vtt = path.join(media, `${name}.en.vtt`);
+          fs.writeFileSync(vtt, webvtt(cues));
+          const posterFile = path.join(media, `${name}-poster.jpg`);
+          await poster(dir, video, posterFile);
+          note({ name: path.basename(video), kind: 'clip', bytes: fs.statSync(video).size, sha256: sha256(video), duration: Math.round(duration * 10) / 10, phone: clipPhone || undefined, cues: cues.map((c) => ({ start: Math.round(c.start * 100) / 100, end: Math.round(c.end * 100) / 100, text: c.lines.join(' ') })), transcript: transcriptOf(cues) });
+          note({ name: path.basename(posterFile), kind: 'poster', bytes: fs.statSync(posterFile).size, sha256: sha256(posterFile) });
+          note({ name: path.basename(vtt), kind: 'captions', bytes: fs.statSync(vtt).size, sha256: sha256(vtt) });
+        } finally {
+          fs.rmSync(dir, { recursive: true, force: true });
+        }
+      };
+
+      /** The older post video: no captions, `trim` seconds cut from the start. */
+      const video = async (file, run, opts = {}) => {
+        const dir = fs.mkdtempSync(path.join(media, '.video-'));
+        try {
+          const vctx = await context({ deviceScaleFactor: 1, recordVideo: { dir, size: LAPTOP } });
+          const vpage = await vctx.newPage();
+          const started = Date.now();
+          await run(vpage, base);
+          await vctx.close();
+          if (Date.now() - started > 30000) throw new Error(`${file}: the video is longer than 30 s`);
+          const out = path.join(media, `${file}.mp4`);
+          encode(dir, out, opts.trim ?? 0);
+          await poster(dir, out, path.join(media, `${file}-poster.jpg`));
+          note({ name: `${file}.mp4`, kind: 'clip', bytes: fs.statSync(out).size, sha256: sha256(out) });
+        } finally {
+          fs.rmSync(dir, { recursive: true, force: true });
+        }
+      };
+
+      await scene.scenes({ page, shot, clip, video, base, api, day });
+    } finally {
+      await ctx.close();
+    }
+    if (manifest) {
+      const previous = fs.existsSync(manifest) ? JSON.parse(fs.readFileSync(manifest, 'utf8')) : { files: [] };
+      const before = new Map(previous.files.map((f) => [f.name, f.sha256]));
+      const changed = files.filter((f) => before.get(f.name) !== f.sha256).map((f) => f.name);
+      const recordedOn = previous.release === pin && !changed.length ? previous.recordedOn : new Date().toISOString().slice(0, 10);
+      fs.mkdirSync(path.dirname(manifest), { recursive: true });
+      fs.writeFileSync(manifest, `${JSON.stringify({ release: pin, recordedOn, files }, null, 2)}\n`);
+      console.log(changed.length ? `  changed: ${changed.join(', ')}` : '  no file changed');
+    }
+    return files;
+  }
+
+  return { api, record, version, close: () => browser.close() };
+}

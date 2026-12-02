@@ -226,16 +226,18 @@ Each line gives: slug, title, query, docs. A writer drops an idea whose docs pag
 - **Scene files:**
   - `scripts/academy/<path>/<lesson>.mjs` and `scripts/academy/ideas/<idea>.mjs` export `seed(api)` and `scenes({ shot, clip, page })`.
   - The agent writing a lesson writes its scene file in the same pull request. That is how the media is "made by the agent": the scene is code, and the pictures are its output.
-- **Against the pinned release only.** The recorder reads `bundle.json` and refuses to record when the server at `OPENTODO_URL` reports another version, naming both. It starts nothing itself. The pinned image on a fresh volume is run as for `templates:check`.
+- **Against the pinned release only.** The recorder reads `bundle.json`.
+  - Without `OPENTODO_URL`, it starts the pinned image with Docker on a fresh volume for each entry and removes it afterwards, so no entry sees another's data.
+  - With `OPENTODO_URL`, it records against that server, and refuses when the server reports another version than the pin, naming both.
 - **Deterministic:**
-  - A fixed clock: Playwright's clock is set to Monday 2 March 2026, 09:30 Europe/London, unless the scene sets another time.
+  - A fixed clock: Playwright's clock is installed at Monday 3 March 2031, 09:30 UTC (`CLOCK` in `scripts/lib/recorder.mjs`), and runs from there. Scenes seed dates with `day(offset)`, counted from it. The date lies after any real recording date, so the browser's changes always win over the data seeded through the API.
   - A fixed locale (`en-GB`) and viewport.
   - Example people only: "Sam" and "Alex" on a fresh data folder.
 
   Recording the same release twice gives the same pictures, so a re-record after a bump shows only what really changed.
 - **Readable on screen:**
   - In the recording context only, the recorder injects a small overlay with a visible pointer, a click ripple, and the keys pressed shown in the corner (<kbd>Shift</kbd> + <kbd>S</kbd>).
-  - It types at a reading pace (about 12 characters a second) and pauses 600 ms after each step.
+  - Each captioned step stays on screen long enough to read: at least 1.5 seconds, and about 15 characters a second for longer captions.
   - Nothing of the overlay ships to the site or the app.
 
 ### Screenshots
