@@ -1,0 +1,24 @@
+WEBVTT
+
+1
+00:00:00.400 --> 00:00:03.868
+In Settings → Integrations, open AI
+assistants (MCP)
+
+2
+00:00:03.868 --> 00:00:06.868
+The server owner turns on Allow AI
+assistants
+
+3
+00:00:06.868 --> 00:00:09.402
+Keep Read only and select Create token
+
+4
+00:00:09.402 --> 00:00:12.135
+Copy the token now: it is shown only once
+
+5
+00:00:12.135 --> 00:00:17.840
+Step 3 has the entry to paste into your
+assistant, token included

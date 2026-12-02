@@ -52,11 +52,12 @@
 
 ## 7. Work with an assistant (pull request 8)
 
-- [ ] 7.1 Five lessons with scenes, merging In practice part 14, the path file, and the "needs a model" line on the path page. Recording follows the decision of 0.2. Check: as 3.4 and 3.5, and `/blog/series/in-practice/` now redirects to `/academy/` with no series page built.
+- [x] 7.1 Five lessons with scenes, merging In practice part 14, the path file, and the "needs a model" line on the path page. Recording follows the decision of 0.2. Check: as 3.4 and 3.5, and `/blog/series/in-practice/` now redirects to `/academy/` with no series page built.
 
 ## 8. Last
 
-- [ ] 8.1 Replace the "In practice" items in `content/BACKLOG.md` with lessons or ideas, and add one line to `content/VOICE.md` on lessons and ideas (the need in the reader's words, outcome titles, no copied how-to steps). Check: the diff in the last pull request.
-- [ ] 8.2 Open the follow-up in the app repository to rename the docs header's "Learn" link to "Academy". Check: the issue link on the board task.
-- [ ] 8.3 Every website check: `npm run check`, `npm test`, `npm run build`, `npm run check:dist`, `npm run test:browser:full`, and `openspec validate --all --strict`. Check: all green on the last pull request.
+- [x] 8.1 Replace the "In practice" items in `content/BACKLOG.md` with lessons or ideas, and add one line to `content/VOICE.md` on lessons and ideas (the need in the reader's words, outcome titles, no copied how-to steps). Check: the diff in the last pull request.
+- [x] 8.2 Open the follow-up in the app repository to rename the docs header's "Learn" link to "Academy". Check: the issue link on the board task.
+  - https://github.com/OpenTodoApp/OpenTodo/issues/2457
+- [x] 8.3 Every website check: `npm run check`, `npm test`, `npm run build`, `npm run check:dist`, `npm run test:browser:full`, and `openspec validate --all --strict`. Check: all green on the last pull request.
 - [ ] 8.4 The owner reviews each path's preview before it merges. Check: the approval on each pull request.
