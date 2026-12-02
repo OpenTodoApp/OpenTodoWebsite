@@ -15,13 +15,13 @@
 
 ## 2. Recorder and media (pull request 2)
 
-- [ ] 2.1 Split `scripts/record-post.mjs` into `scripts/lib/recorder.mjs` and the two entry points `record-post.mjs` and `record-academy.mjs`, with `npm run academy:record`. Check: `node scripts/record-post.mjs chores-that-come-back` against 1.13.3 writes the same files as before, within their budgets.
-- [ ] 2.2 Fixed clock, locale and example people, plus the release check against `bundle.json`. Check: recording the same scene twice gives identical screenshots, and a server of another version makes the recorder exit with both versions named.
-- [ ] 2.3 The recording-only overlay (pointer, click ripple, keys pressed) and the typing pace. Check: a frame from the chores clip shows the pointer and "Shift + S"; `grep` finds no overlay code under `src/` or `dist/`.
-- [ ] 2.4 Caption cues from `clip.step()`, the `.en.vtt` writer with the 2 × 42 characters and 1.2 s rules, and the transcript text in the media manifest. Check: a unit test turns a three-step fixture into the expected WebVTT, and a 110-character step fails naming it.
-- [ ] 2.5 Components `Clip`, `Shot` and `Diagram` for MDX lessons: the video with track, poster, figure caption and transcript `<details>`, and the light/dark picture with alt from the manifest. Check: the browser test plays a clip without JavaScript and finds a `track[kind=captions][default]`, and opens the transcript.
-- [ ] 2.6 `scripts/test/academy-media.test.mjs`: the budgets of D7, the release against `bundle.json`, alt text on every screenshot, no autoplay, poster and captions on every clip. Check: it passes on recorded media, and fails naming the file on a fixture clip of 2 MB and on a manifest with another release.
-- [ ] 2.7 VideoObject JSON-LD and `/sitemap-video.xml` in the sitemap index, leaving out `noindex` pages. Check: a build with one published fixture lesson lists its clip with its duration in seconds; `npm run check:dist` validates the XML.
+- [x] 2.1 Split `scripts/record-post.mjs` into `scripts/lib/recorder.mjs` and the two entry points `record-post.mjs` and `record-academy.mjs`, with `npm run academy:record`. Check: `node scripts/record-post.mjs chores-that-come-back` against 1.13.3 writes the same files as before, within their budgets.
+- [x] 2.2 Fixed clock, locale and example people, plus the release check against `bundle.json`, and a fresh Docker server per entry when `OPENTODO_URL` is not set. Check: recording the same scene twice gives identical screenshots, and a server of another version makes the recorder exit with both versions named.
+- [x] 2.3 The recording-only overlay (pointer, click ripple, keys pressed) and the typing pace. Check: a frame from the chores clip shows the pointer and "Shift + S"; `grep` finds no overlay code under `src/` or `dist/`.
+- [x] 2.4 Caption cues from `clip.step()`, the `.en.vtt` writer with the 2 × 42 characters and 1.2 s rules, and the transcript text in the media manifest. Check: a unit test turns a three-step fixture into the expected WebVTT, and a 110-character step fails naming it.
+- [ ] 2.5 (moved to pull request 3, where the first lesson uses them) Components `Clip`, `Shot` and `Diagram` for MDX lessons: the video with track, poster, figure caption and transcript `<details>`, and the light/dark picture with alt from the manifest. Check: the browser test plays a clip without JavaScript and finds a `track[kind=captions][default]`, and opens the transcript.
+- [x] 2.6 `scripts/test/academy-media.test.mjs`: the budgets of D7, the release against `bundle.json`, alt text on every screenshot, no autoplay, poster and captions on every clip. Check: it passes on recorded media, and fails naming the file on a fixture clip of 2 MB and on a manifest with another release.
+- [ ] 2.7 (moved to pull request 3, where the first clip is published) VideoObject JSON-LD and `/sitemap-video.xml` in the sitemap index, leaving out `noindex` pages. Check: a build with one published fixture lesson lists its clip with its duration in seconds; `npm run check:dist` validates the XML.
 
 ## 3. Get started (pull request 3)
 
