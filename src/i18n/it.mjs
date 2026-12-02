@@ -21,6 +21,7 @@ export default {
       getStarted: 'Inizia',
       note: 'Nessun account, niente da installare.',
       iosApp: 'Novità: OpenTodo nell’App Store e su Google Play.',
+      desktop: 'Windows e Mac',
       alt: 'La vista Oggi di OpenTodo: la frase sulla giornata sotto il titolo, poi le attività, una per riga, con date, progetti ed etichette in colonne allineate.',
     },
     day: {
@@ -98,6 +99,11 @@ export default {
     webPush: 'I promemoria arrivano come notifiche push dove il browser lo permette. Su iPhone e iPad servono iOS 16.4 o successivo e l’app installata. <a href="/docs/push-notifications/">Notifiche push</a>',
     webInstall: 'Installa l’app web',
     storesTitle: 'App negli store',
+    computerTitle: 'Sul tuo computer',
+    computerIntro: 'Esegue OpenTodo sul tuo computer, e lo usi nel browser all’indirizzo <code>localhost:8080</code>. Le tue attività restano in una sola cartella, <code>data</code>, nella cartella da cui lo avvii.',
+    computerFirstRun: 'I file non sono firmati, quindi il primo avvio richiede un passaggio in più. <strong>Mac</strong>: nel Terminale esegui <code>chmod +x</code> sul file, poi fai Ctrl-clic sul file nel Finder e scegli Apri; da macOS 15 consentilo in Impostazioni di Sistema → Privacy e sicurezza. <strong>Windows</strong>: scegli Ulteriori informazioni, poi Esegui comunque.',
+    computerOwner: 'Anche gli altri dispositivi della tua rete possono aprirlo, e il primo account ne diventa il proprietario: crea subito il tuo. <a href="/docs/self-hosting/docker/#the-setup-code">Il codice di configurazione</a>',
+    computerAll: 'Tutti i download e i checksum',
     more: 'Plugin, integrazioni e modi per ospitarlo: <a href="/ecosystem/">Ecosistema</a>',
   },
 };

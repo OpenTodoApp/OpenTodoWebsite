@@ -127,3 +127,24 @@ export function normalizeChangelog(raw) {
       sections: Object.entries(r.sections ?? {}).map(([title, items]) => ({ title, items })),
     }));
 }
+
+/**
+ * The OpenTodo program for computers (desktop-downloads D1): the macOS and Windows
+ * builds the pinned release publishes, in a fixed order, each with its download URL.
+ * Only files the release's SHA256SUMS lists (`source.assets`, kept by fetch-bundle)
+ * are returned, so a preview or local bundle, or a release without them, gives none.
+ */
+export const DESKTOP_BUILDS = [
+  { os: 'macOS', arch: 'Apple Silicon', file: 'opentodo-darwin-arm64' },
+  { os: 'macOS', arch: 'Intel', file: 'opentodo-darwin-amd64' },
+  { os: 'Windows', arch: 'x64', file: 'opentodo-windows-amd64.exe' },
+  { os: 'Windows', arch: 'Arm', file: 'opentodo-windows-arm64.exe' },
+];
+export function desktopDownloads(source, repo = 'OpenTodoApp/OpenTodo') {
+  if (source?.kind !== 'release' || !source.version || !Array.isArray(source.assets)) return [];
+  const listed = new Set(source.assets);
+  return DESKTOP_BUILDS.filter((b) => listed.has(b.file)).map((b) => ({
+    ...b,
+    href: `https://github.com/${repo}/releases/download/${source.version}/${b.file}`,
+  }));
+}

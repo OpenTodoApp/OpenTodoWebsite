@@ -22,6 +22,7 @@ export default {
       getStarted: '开始使用',
       note: '无需账号，无需安装。',
       iosApp: '新：OpenTodo 已上架 App Store 和 Google Play。',
+      desktop: 'Windows 和 Mac',
       alt: 'OpenTodo 的“今天”视图：标题下方是对今天的一句话总结，接着是每行一个的任务，它们的日期、项目和标签在列中整齐排列。',
     },
     day: {
@@ -99,6 +100,11 @@ export default {
     webPush: '在浏览器允许的地方，提醒会以推送通知送达。在 iPhone 和 iPad 上需要 iOS 16.4 或更高版本，并使用已安装的应用。<a href="/docs/push-notifications/">推送通知</a>',
     webInstall: '安装网页应用',
     storesTitle: '应用商店中的应用',
+    computerTitle: '在你的电脑上',
+    computerIntro: '在你的电脑上运行 OpenTodo，你在浏览器中打开 <code>localhost:8080</code> 使用它。你的任务保存在一个文件夹 <code>data</code> 中，位于你启动它的文件夹里。',
+    computerFirstRun: '这些文件没有签名，所以第一次启动需要多一步。<strong>Mac</strong>：在“终端”中对文件运行 <code>chmod +x</code>，然后在“访达”中按住 Control 键点按它并选择“打开”；在 macOS 15 及更高版本上，请在“系统设置 → 隐私与安全性”中允许它。<strong>Windows</strong>：选择“更多信息”，然后选择“仍要运行”。',
+    computerOwner: '你网络中的其他设备也能打开它，第一个账户会成为所有者，所以请立即创建你的账户。<a href="/docs/self-hosting/docker/#the-setup-code">设置代码</a>',
+    computerAll: '所有下载和校验和',
     more: '插件、集成和托管方式：<a href="/ecosystem/">生态</a>',
   },
 };

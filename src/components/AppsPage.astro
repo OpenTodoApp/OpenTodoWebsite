@@ -4,9 +4,12 @@
 // badges, F-Droid as an unavailable button (D2), and one paragraph about this first version. Every
 // other store badge on the site leads here. A translated page ends with the language note,
 // in the page's column. Strings come from src/i18n/<lang>.mjs; the
-// store names and the badge's text stay English, as on the artwork.
+// store names and the badge's text stay English, as on the artwork. Beside the stores, the
+// OpenTodo program for macOS and Windows (desktop-downloads D2): the files the pinned
+// release publishes, with what the program is and its first start.
 import Icon from './Icon.astro';
 import { SITE } from '../lib/site';
+import { desktopDownloads, versionTag } from '../lib/bundle';
 import { DEFAULT_LANG, localHref } from '../i18n/index.mjs';
 import { DICT } from '../i18n/dict.mjs';
 import type en from '../i18n/en.mjs';
@@ -51,6 +54,24 @@ const soon = [
     <p set:html={s.version} />
     <p class="meta" set:html={s.android} />
     <p class="meta" set:html={s.more} />
-    {translated && <p class="lang-note" role="note"><Icon name="globe" size={16} /> <span>{DICT[lang as keyof typeof DICT].common.langNote}</span></p>}
+    {!desktopDownloads.length && translated && <p class="lang-note" role="note"><Icon name="globe" size={16} /> <span>{DICT[lang as keyof typeof DICT].common.langNote}</span></p>}
   </div>
 </section>
+
+{desktopDownloads.length > 0 && (
+  <section class="section apps-computer" id="computer" aria-labelledby="apps-computer-title">
+    <div class="wrap narrow">
+      <h2 id="apps-computer-title">{s.computerTitle}</h2>
+      <p set:html={s.computerIntro} />
+      <ul class="downloads plain">
+        {desktopDownloads.map((d) => (
+          <li><a class="download" href={d.href} lang={translated ? 'en' : undefined}><Icon name="laptop" size={20} /><span><strong>{d.os}</strong> <span class="download-arch">{d.arch}</span></span></a></li>
+        ))}
+      </ul>
+      <p class="meta" set:html={s.computerFirstRun} />
+      <p class="meta" set:html={s.computerOwner} />
+      <p class="meta"><a href={`${SITE.appRepo}/releases/tag/${versionTag}`}>{s.computerAll}</a></p>
+      {translated && <p class="lang-note" role="note"><Icon name="globe" size={16} /> <span>{DICT[lang as keyof typeof DICT].common.langNote}</span></p>}
+    </div>
+  </section>
+)}

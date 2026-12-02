@@ -21,6 +21,7 @@ export default {
       getStarted: 'Começar',
       note: 'Sem conta, sem nada para instalar.',
       iosApp: 'Novo: o OpenTodo na App Store e no Google Play.',
+      desktop: 'Windows e Mac',
       alt: 'A vista Hoje do OpenTodo: a frase sobre o dia por baixo do título e, a seguir, as tarefas numa linha cada, com as datas, os projetos e as etiquetas em colunas alinhadas.',
     },
     day: {
@@ -98,6 +99,11 @@ export default {
     webPush: 'Os lembretes chegam como notificações push onde o navegador o permite. No iPhone e no iPad é preciso o iOS 16.4 ou posterior e a aplicação instalada. <a href="/docs/push-notifications/">Notificações push</a>',
     webInstall: 'Instalar a aplicação web',
     storesTitle: 'Aplicações das lojas',
+    computerTitle: 'No seu computador',
+    computerIntro: 'Executa o OpenTodo no seu computador, e usa-o no navegador em <code>localhost:8080</code>. As suas tarefas ficam numa só pasta, <code>data</code>, na pasta a partir da qual o inicia.',
+    computerFirstRun: 'Os ficheiros não estão assinados, por isso o primeiro arranque pede mais um passo. <strong>Mac</strong>: no Terminal, execute <code>chmod +x</code> sobre o ficheiro, depois faça Control-clique nele no Finder e escolha Abrir; a partir do macOS 15, permita-o em Definições do Sistema → Privacidade e segurança. <strong>Windows</strong>: escolha Mais informações e depois Executar mesmo assim.',
+    computerOwner: 'Outros dispositivos da sua rede também o podem abrir, e a primeira conta torna-se a proprietária, por isso crie a sua logo. <a href="/docs/self-hosting/docker/#the-setup-code">O código de configuração</a>',
+    computerAll: 'Todas as transferências e somas de verificação',
     more: 'Plugins, integrações e formas de o alojar: <a href="/ecosystem/">Ecossistema</a>',
   },
 };

@@ -2,6 +2,7 @@
 // Fetches the site bundle pinned in bundle.json into .bundle/ (website-platform design D2).
 //
 //   { "version": "v0.4.0" }   release asset opentodo-site-bundle-v0.4.0.tar.gz, checked against SHA256SUMS
+//                             (whose file names are kept in .bundle/.source.json as `assets`)
 //   { "preview": "<run id>" } bundle artefact of an app CI run on main (needs GITHUB_TOKEN); pages say "preview"
 //
 // BUNDLE_DIR=/path skips the download and uses that folder as a preview.
@@ -73,7 +74,10 @@ export async function fetchRelease(version, out, env = process.env) {
   unpack(archive, out);
   checkLayout(out, `site bundle ${version}`);
   const manifest = JSON.parse(fs.readFileSync(path.join(out, 'manifest.json'), 'utf8'));
-  return { kind: 'release', version, url, label: `release ${version}`, manifestVersion: manifest.version };
+  // The files the release publishes, as its SHA256SUMS names them: the pages link a
+  // download only when the pinned release lists it (desktop-downloads D1).
+  const assets = sums.split('\n').map((l) => l.trim().split(/\s+\*?/).pop()).filter(Boolean);
+  return { kind: 'release', version, url, label: `release ${version}`, manifestVersion: manifest.version, assets };
 }
 
 export async function fetchPreview(runId, out, env = process.env) {
@@ -109,7 +113,7 @@ export async function main({ env = process.env, pinFile = path.join(ROOT, 'bundl
   if (pin.version) {
     const have = path.join(out, SOURCE_FILE);
     const cached = fs.existsSync(have) && JSON.parse(fs.readFileSync(have, 'utf8'));
-    if (cached && cached.kind === 'release' && cached.version === pin.version && !layoutProblems(out).length) return cached;
+    if (cached && cached.kind === 'release' && cached.version === pin.version && Array.isArray(cached.assets) && !layoutProblems(out).length) return cached;
     source = await fetchRelease(pin.version, out, env);
   } else {
     source = await fetchPreview(pin.preview, out, env);
