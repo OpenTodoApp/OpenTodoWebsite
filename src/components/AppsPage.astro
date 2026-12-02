@@ -6,7 +6,8 @@
 // in the page's column. Strings come from src/i18n/<lang>.mjs; the
 // store names and the badge's text stay English, as on the artwork. Beside the stores, the
 // OpenTodo program for macOS and Windows (desktop-downloads D2): the files the pinned
-// release publishes, with what the program is and its first start.
+// release publishes, where its data goes, its first start per system, and how to keep
+// it to this computer.
 import Icon from './Icon.astro';
 import { SITE } from '../lib/site';
 import { desktopDownloads, versionTag } from '../lib/bundle';
@@ -68,8 +69,16 @@ const soon = [
           <li><a class="download" href={d.href} lang={translated ? 'en' : undefined}><Icon name="laptop" size={20} /><span><strong>{d.os}</strong> <span class="download-arch">{d.arch}</span></span></a></li>
         ))}
       </ul>
-      <p class="meta" set:html={s.computerFirstRun} />
+      {[['Mac', s.computerMac], ['Windows', s.computerWindows]].map(([os, steps]) => (
+        <>
+          <h3 lang={translated ? 'en' : undefined}>{os}</h3>
+          <ol class="computer-steps">
+            {(steps as string[]).map((step) => <li set:html={step} />)}
+          </ol>
+        </>
+      ))}
       <p class="meta" set:html={s.computerOwner} />
+      <p class="meta" set:html={s.computerLocal} />
       <p class="meta"><a href={`${SITE.appRepo}/releases/tag/${versionTag}`}>{s.computerAll}</a></p>
       {translated && <p class="lang-note" role="note"><Icon name="globe" size={16} /> <span>{DICT[lang as keyof typeof DICT].common.langNote}</span></p>}
     </div>
