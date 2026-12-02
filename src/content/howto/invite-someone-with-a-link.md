@@ -1,5 +1,6 @@
 ---
 title: Invite someone who has no account yet
+query: invite link without account
 summary: One link adds a person to a project, creating their account on the way when the server allows it. It works once and expires.
 lastReviewed: 2026-10-15
 sources: [/docs/sharing/]

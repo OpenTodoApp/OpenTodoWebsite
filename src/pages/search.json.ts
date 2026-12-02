@@ -1,5 +1,5 @@
-// The search index Features and Learn share (website-catalog D2), built with the site: every
-// feature of the pinned release (linking its docs page), every Learn entry, and every docs page
+// The search index Features and the Academy share (website-catalog D2), built with the site: every
+// feature of the pinned release (linking its docs page), every library entry, and every docs page
 // of the pinned bundle with its summary, and the hosting page. t: title, s: summary, u: address, k: kind.
 import fs from 'node:fs';
 import path from 'node:path';

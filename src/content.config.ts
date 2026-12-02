@@ -25,7 +25,7 @@ const authorKey = z.string().refine((k) => k in authors, { error: (iss) => `"aut
 
 export const collections = {
   templates: defineCollection({ loader: md('templates'), schema: templateSchema({ docExists }) }),
-  guides: defineCollection({ loader: md('guides'), schema: articleSchema({ docExists }) }),
+  guides: defineCollection({ loader: md('guides'), schema: articleSchema({ docExists, needsQuery: true }) }),
   toolkit: defineCollection({ loader: md('toolkit'), schema: articleSchema({ docExists }) }),
   howto: defineCollection({ loader: md('howto'), schema: howtoSchema({ docExists }) }),
   switch: defineCollection({ loader: md('switch'), schema: switchSchema({ docExists }) }),

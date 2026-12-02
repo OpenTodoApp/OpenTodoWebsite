@@ -1,5 +1,6 @@
 ---
 title: Plan your day with Today and the calendar
+query: plan your day calendar
 summary: Deal with what is overdue, give the big things a time slot, and see whether the day actually fits before it starts.
 lastReviewed: 2026-10-31
 sources: [/docs/views/, /docs/time-blocking/, /docs/today-limit/, /docs/day-parts/, /docs/replan-the-day/, /docs/place-tasks-on-the-calendar/, /docs/frames/]

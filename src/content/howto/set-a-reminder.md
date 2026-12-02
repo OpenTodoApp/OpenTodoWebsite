@@ -1,5 +1,6 @@
 ---
 title: Set a reminder
+query: set a reminder
 summary: Get a nudge at the due time, an hour before, a day before, or at a moment of your choosing, on every device.
 lastReviewed: 2026-10-30
 sources: [/docs/recurring-and-reminders/, /docs/notifications/, /docs/default-reminders/]

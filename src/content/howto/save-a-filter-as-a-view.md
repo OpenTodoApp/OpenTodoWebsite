@@ -1,5 +1,6 @@
 ---
 title: Save a filter as a view in the sidebar
+query: save filter as view
 summary: Ask "every call I need to make this week", then pin the answer to the sidebar with a live count, on all your devices.
 lastReviewed: 2026-10-15
 sources: [/docs/labels-and-filters/, /docs/views/, /docs/filters/]

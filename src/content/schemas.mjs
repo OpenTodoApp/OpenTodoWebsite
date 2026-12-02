@@ -39,9 +39,17 @@ export const CONTENT_TAGS = ['focus', 'procrastination', 'prioritisation', 'time
 export const TAG_LABELS = { focus: 'Focus', procrastination: 'Procrastination', prioritisation: 'Prioritisation', 'time-management': 'Time management', 'task-management': 'Task management', teamwork: 'Teamwork', habits: 'Habits', goals: 'Goals', ownership: 'Ownership' };
 const tags = () => z.array(z.enum(CONTENT_TAGS, { error: () => `"tags" must be among ${CONTENT_TAGS.join(', ')}` })).default([]);
 
-/** Shared by guides and toolkit pieces. */
-export function articleSchema({ docExists, today = () => new Date(), needsSources = true }) {
+/**
+ * The search phrase a page is written for (academy D8): lowercase, 2 to 6 words. No two lessons,
+ * ideas, how-tos or guides share one; scripts/checks/search-intent.mjs checks that across collections.
+ */
+export const searchQuery = () => z.string().regex(/^[a-z0-9][a-z0-9' -]*[a-z0-9]$/, { message: '"query" is lowercase words' })
+  .refine((q) => { const n = q.split(/\s+/).length; return n >= 2 && n <= 6; }, { message: '"query" is 2 to 6 words' });
+
+/** Shared by guides and toolkit pieces; guides and how-tos also name their search phrase. */
+export function articleSchema({ docExists, today = () => new Date(), needsSources = true, needsQuery = false }) {
   return z.object({
+    ...(needsQuery ? { query: searchQuery() } : {}),
     title: z.string().min(1),
     summary: z.string().min(1),
     lastReviewed: freshDate('lastReviewed', CONTENT_MAX_AGE_DAYS, today),
@@ -67,7 +75,7 @@ export const HOWTO_GROUPS = ['Get started', 'Every day', 'Phone and notification
  * available here); `minutes` is how long the task takes.
  */
 export function howtoSchema({ docExists, today = () => new Date() }) {
-  return articleSchema({ docExists, today }).extend({
+  return articleSchema({ docExists, today, needsQuery: true }).extend({
     group: z.enum(HOWTO_GROUPS, { error: () => `"group" must be one of ${HOWTO_GROUPS.join(', ')}` }),
     audience: z.enum(['user', 'operator']).default('user'),
     shot: z.string().min(1).optional(),

@@ -1,5 +1,6 @@
 ---
 title: Invite people to your server
+query: invite people to server
 summary: Sign-up is closed after the owner account. You bring people in with single-use invitation links, one each, sent however you like.
 lastReviewed: 2026-10-15
 sources: [/docs/sharing/, /docs/self-hosting/docker/]

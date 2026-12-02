@@ -1,5 +1,6 @@
 ---
 title: Time blocking with estimates
+query: time blocking method
 summary: Give tasks an estimate and a time, and the Day and Week calendars show whether your plan actually fits.
 lastReviewed: 2026-10-31
 sources: [/docs/time-blocking/, /docs/quick-add/, /docs/views/, /docs/frames/, /docs/slots/, /docs/replan-the-day/, /docs/place-tasks-on-the-calendar/]

@@ -1,5 +1,6 @@
 ---
 title: Eat the frog
+query: eat the frog method
 summary: Pick the one task you are most likely to avoid, and do it first thing. A priority, a saved view and a reminder make the frog hard to miss.
 lastReviewed: 2026-10-31
 sources: [/docs/tasks-and-projects/, /docs/filters/, /docs/views/, /docs/recurring-and-reminders/, /docs/day-parts/, /docs/method/rhythms/]

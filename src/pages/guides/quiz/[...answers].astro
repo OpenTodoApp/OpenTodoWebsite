@@ -21,7 +21,7 @@ const howtos = isLeaf(node) ? (await getCollection('howto')).filter((h) => guide
 <Base title={isLeaf(node) ? `Try ${node.method}: ${labels[labels.length - 1]}` : `${(node as { question: string }).question} · Which method fits you?`} description={isLeaf(node) ? `${node.method}, for “${labels.join(' / ')}”: ${node.why}` : `${labels[0]}? One more question, then one way of working to try this week, with its guide and template.`}>
   <section class="page-head">
     <div class="wrap narrow">
-      <p class="breadcrumb"><a href="/learn/methods/">Methods</a> / <a href="/guides/quiz/">Which method fits you?</a></p>
+      <p class="breadcrumb"><a href="/academy/library/methods/">Methods</a> / <a href="/guides/quiz/">Which method fits you?</a></p>
       <p class="quiz-trail">{labels.map((l, i) => <span>{i > 0 && ' · '}{l}</span>)}</p>
       {isLeaf(node) ? (
         <>

@@ -1,5 +1,6 @@
 ---
 title: Reminders do not arrive on my iPhone
+query: reminders not arriving iphone
 summary: "Two rules catch most people: iOS 16.4 or later, and the installed app rather than a Safari tab. Then the delivery check tells you the rest."
 lastReviewed: 2026-10-15
 sources: [/docs/notifications/, /docs/install-app/, /docs/troubleshooting/]

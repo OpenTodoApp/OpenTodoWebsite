@@ -1,5 +1,6 @@
 ---
 title: Add a task with its date, project and label in one line
+query: quick add date project label
 summary: "Type \"Call Sam tomorrow 3pm #Work @call p2 +30m\" and OpenTodo fills in everything. In six languages."
 lastReviewed: 2026-11-09
 sources: [/docs/quick-add/, /docs/tasks-and-projects/]

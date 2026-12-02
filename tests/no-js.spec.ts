@@ -6,7 +6,7 @@ import de from '../src/i18n/path/de.mjs';
 
 // Four destinations, Get started and the star (website-restyle-chrome D1); Blog joins once a post is published (website-blog spec).
 // Try the demo stays in the header bar, outside the menu.
-const MENU = ['Features', 'Learn', 'Docs', ...(fs.existsSync('dist/blog/index.html') ? ['Blog'] : []), 'Get started', 'Star on GitHub'];
+const MENU = ['Features', 'Academy', 'Docs', ...(fs.existsSync('dist/blog/index.html') ? ['Blog'] : []), 'Get started', 'Star on GitHub'];
 
 test.use({ javaScriptEnabled: false, viewport: { width: 360, height: 800 } });
 
@@ -34,13 +34,13 @@ for (const url of sitePages()) {
   });
 }
 
-test('Learn opens the Learn page from the phone menu without JavaScript', async ({ page }) => {
+test('Academy opens the Academy page from the phone menu without JavaScript', async ({ page }) => {
   await page.goto('/');
   await page.locator('details.nav-menu > summary').click();
-  await page.locator('details.nav-menu nav').getByRole('link', { name: 'Learn', exact: true }).click();
+  await page.locator('details.nav-menu nav').getByRole('link', { name: 'Academy', exact: true }).click();
   await expect(page.locator('main h1')).toBeVisible();
-  // The menu is closed on the new page; the Learn link in it is marked current.
-  await expect(page.locator('details.nav-menu a.nav-link', { hasText: /^Learn$/ })).toHaveAttribute('aria-current', 'page');
+  // The menu is closed on the new page; the Academy link in it is marked current.
+  await expect(page.locator('details.nav-menu a.nav-link', { hasText: /^Academy$/ })).toHaveAttribute('aria-current', 'page');
 });
 
 // The footer on phones (website-restyle-chrome D3): the three groups are disclosures that open

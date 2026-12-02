@@ -1,5 +1,6 @@
 ---
 title: Getting Things Done with OpenTodo
+query: getting things done
 summary: Contexts as labels, lists as saved views and a weekly review, so the GTD method runs on your own server.
 lastReviewed: 2026-10-30
 sources: [/docs/labels-and-filters/, /docs/filters/, /docs/views/, /docs/quick-add/, /docs/project-flows/]

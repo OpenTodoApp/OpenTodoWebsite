@@ -1,5 +1,6 @@
 ---
 title: An invite link does not work
+query: invite link not working
 summary: A link works once and for a limited time, and it may not be allowed to create an account. Here is how to tell which it is.
 lastReviewed: 2026-10-15
 sources: [/docs/sharing/]

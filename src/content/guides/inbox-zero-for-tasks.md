@@ -1,5 +1,6 @@
 ---
 title: Inbox zero for tasks
+query: inbox zero for tasks
 summary: Capture anywhere, then empty the Inbox daily with four decisions, so nothing important hides in a pile.
 lastReviewed: 2026-10-14
 sources: [/docs/capture/, /docs/quick-add/, /docs/email/, /docs/keyboard/]

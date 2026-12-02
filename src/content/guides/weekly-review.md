@@ -1,5 +1,6 @@
 ---
 title: How to do a weekly review
+query: weekly review method
 summary: Thirty minutes every Friday that keep your task list trustworthy, with a template and a saved view to make it a habit.
 lastReviewed: 2026-10-30
 sources: [/docs/recurrence/, /docs/filters/, /docs/views/, /docs/time-blocking/, /docs/review-and-statistics/, /docs/review-intervals/]

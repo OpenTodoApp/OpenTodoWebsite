@@ -1,5 +1,6 @@
 ---
 title: Sign in and add your first task
+query: add your first task
 summary: From the link you were sent to a task with a date, in about five minutes. Works in the demo too.
 lastReviewed: 2026-10-15
 sources: [/docs/getting-started/, /docs/quick-add/]

@@ -1,5 +1,6 @@
 ---
 title: I cannot sign in
+query: cannot sign in
 summary: Email and Caps Lock first, then the wait after failed attempts, then the reset link from your server's owner. OpenTodo sends no emails.
 lastReviewed: 2026-10-15
 sources: [/docs/troubleshooting/, /docs/account-security/]

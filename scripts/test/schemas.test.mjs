@@ -70,14 +70,18 @@ test('blog: unknown category and reserved slugs are refused', () => {
   assert.equal(blogSlugProblem('hello-world'), null);
 });
 
-test('a how-to needs a known group; shot and minutes are optional', () => {
+test('a how-to needs a known group and a search phrase; shot and minutes are optional', () => {
   const hs = howtoSchema({ docExists, today });
-  const ok = { title: 't', summary: 's', lastReviewed: daysAgo(3), sources: ['/docs/real/x/'], group: HOWTO_GROUPS[0] };
+  const ok = { title: 't', summary: 's', query: 'make a task repeat', lastReviewed: daysAgo(3), sources: ['/docs/real/x/'], group: HOWTO_GROUPS[0] };
   assert.equal(hs.safeParse(ok).success, true);
   assert.equal(hs.safeParse(ok).data.audience, 'user');
   assert.ok(messages(hs.safeParse({ ...ok, group: 'Misc' })).some((m) => m.includes('"group" must be one of')));
   assert.equal(hs.safeParse({ ...ok, shot: 'today', minutes: 5 }).success, true);
   assert.ok(messages(hs.safeParse({ ...ok, minutes: 0 })).length > 0);
+  // academy D8: the search phrase is lowercase words, 2 to 6 of them.
+  const { query, ...noQuery } = ok;
+  assert.ok(messages(hs.safeParse(noQuery)).some((m) => m.startsWith('query:')));
+  for (const q of ['Repeat', 'repeat', 'one two three four five six seven']) assert.ok(messages(hs.safeParse({ ...ok, query: q })).some((m) => m.startsWith('query:')), q);
 });
 
 test('a switch page needs a fresh checkedOn, three terms and honest drops', () => {

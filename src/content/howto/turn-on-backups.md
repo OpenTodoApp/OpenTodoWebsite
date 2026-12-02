@@ -1,5 +1,6 @@
 ---
 title: Turn on scheduled backups
+query: scheduled server backups
 summary: A daily snapshot to a folder, S3-compatible storage or WebDAV, with retention and optional encryption. Set it once; it then runs on its own.
 lastReviewed: 2026-10-15
 sources: [/docs/backups/]

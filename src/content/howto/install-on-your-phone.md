@@ -1,5 +1,6 @@
 ---
 title: Put OpenTodo on your phone
+query: install to-do app on phone
 summary: Install it from the browser in under a minute, so it has its own icon, works offline and can show reminders while it is closed.
 lastReviewed: 2026-10-15
 sources: [/docs/install-app/, /docs/notifications/]

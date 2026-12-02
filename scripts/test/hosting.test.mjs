@@ -88,13 +88,13 @@ test('/hosting/ states the arrangement exactly once, and no logo', { skip }, () 
   assert.doesNotMatch(text(main), /\bbest\b|cheapest|recommended|easiest/i);
 });
 
-test('the header lists Features, Learn, Docs, Blog, Hosting, Ecosystem, with Hosting current only on /hosting/', { skip }, () => {
+test('the header lists Features, Academy, Docs, Blog, Hosting, Ecosystem, with Hosting current only on /hosting/', { skip }, () => {
   for (const page of ['index.html', 'de/index.html', 'blog/index.html', 'start/index.html', 'hosting/index.html']) {
     const header = load(path.join(dist, page)).querySelector('header.site-header');
     for (const nav of [header.querySelector('.nav-desktop'), header.querySelector('.nav-menu nav')]) {
       const links = nav.querySelectorAll('a.nav-link').map((a) => text(a));
       // German pages have a German header (german-pages D7).
-      const names = ['Features', 'Learn', 'Docs', 'Blog', 'Hosting', 'Ecosystem'];
+      const names = ['Features', 'Academy', 'Docs', 'Blog', 'Hosting', 'Ecosystem'];
       assert.deepEqual(links.slice(0, 6), page.startsWith('de/') ? names.map((n) => deChrome[n]) : names, page);
       const hosting = nav.querySelectorAll('a.nav-link')[4];
       assert.equal(hosting.getAttribute('href'), '/hosting/');

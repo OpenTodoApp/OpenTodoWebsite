@@ -7,6 +7,12 @@ import { TOPICS } from './topics.mjs';
 
 export type LearnType = 'setup' | 'switch' | 'methods' | 'how-tos' | 'templates';
 
+// The library lives inside the Academy (academy D1); /learn/… redirects here.
+export const ACADEMY = '/academy/';
+export const LIBRARY = '/academy/library/';
+export const libraryType = (type: LearnType) => `${LIBRARY}${type}/`;
+export const libraryTopic = (slug: string) => `${LIBRARY}topic/${slug}/`;
+
 /** The types in the order the library lists them, with their page, label and row icon. */
 export const LEARN_TYPES: { key: LearnType; title: string; label: string; icon: string; lede: string }[] = [
   { key: 'setup', title: 'Start here', label: 'Setup', icon: 'rocket', lede: 'Setting OpenTodo up for yourself, a household or a small team, and keeping the server healthy.' },

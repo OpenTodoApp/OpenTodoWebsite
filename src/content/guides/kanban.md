@@ -1,5 +1,6 @@
 ---
 title: Kanban for a small team
+query: kanban for small teams
 summary: Columns for stages, cards you move, a limit on work in progress, and everyone looking at the same board. Sections and the board view do it out of the box.
 lastReviewed: 2026-10-15
 sources: [/docs/sections-and-boards/, /docs/sharing/, /docs/filters/, /docs/views/]

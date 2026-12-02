@@ -1,5 +1,6 @@
 ---
 title: The Eisenhower matrix with filters
+query: eisenhower matrix
 summary: Sort tasks by urgent and important using priorities, due dates and four saved views side by side.
 lastReviewed: 2026-10-14
 sources: [/docs/filters/, /docs/views/]

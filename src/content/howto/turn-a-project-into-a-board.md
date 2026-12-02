@@ -1,5 +1,6 @@
 ---
 title: Turn a project into a board
+query: project as kanban board
 summary: Split a project into sections, then show it as columns you can drag cards between. Each device remembers its own choice.
 lastReviewed: 2026-10-15
 sources: [/docs/sections-and-boards/]

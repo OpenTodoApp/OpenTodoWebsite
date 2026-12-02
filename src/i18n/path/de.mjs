@@ -6,7 +6,7 @@ export default {
   // The header and footer (german-pages): German on German pages, keyed by the English label.
   chrome: {
     'Features': 'Funktionen',
-    'Learn': 'Lernen',
+    'Academy': 'Academy',
     'Docs': 'Doku',
     'Blog': 'Blog',
     'Hosting': 'Hosting',
@@ -122,7 +122,7 @@ export default {
     description: 'Alles, was OpenTodo {version} kann: {count} Funktionen in {groups} Gruppen, alle frei und quelloffen, jede mit ihrer Dokumentation verlinkt.',
     overview: 'Überblick',
     also: 'Außerdem',
-    learn: 'Lernen (auf Englisch)',
+    learn: 'Academy (auf Englisch)',
     underTheHood: 'Unter der Haube (auf Englisch)',
     connectsTo: 'Verbindet sich mit',
     importsFrom: 'Importiert aus',

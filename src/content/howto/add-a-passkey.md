@@ -1,5 +1,6 @@
 ---
 title: Secure your account with a passkey or two-factor authentication
+query: passkey two-factor login
 summary: Sign in with your fingerprint or face, add a second lock with a code from your phone, and keep the recovery codes somewhere safe.
 lastReviewed: 2026-10-15
 sources: [/docs/account-security/]

@@ -1,5 +1,6 @@
 ---
 title: Make a task repeat
+query: make a task repeat
 summary: "Every week, every 2nd Tuesday, every 3 days after you finish it: one rule, and the task moves forward each time you complete it."
 lastReviewed: 2026-10-15
 sources: [/docs/recurring-and-reminders/, /docs/recurrence/]
