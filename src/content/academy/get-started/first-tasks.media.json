@@ -1,0 +1,76 @@
+{
+  "release": "1.13.3",
+  "recordedOn": "2026-12-02",
+  "files": [
+    {
+      "name": "start-guide-light.webp",
+      "kind": "screenshot",
+      "bytes": 46880,
+      "sha256": "6fc9a6846229b1a33cd3f5b57e7c4b93b50e15af5cd9a3ad06334001ec6cfa37",
+      "alt": "A new account's Inbox with the start guide open over it: \"Add your first task\", step 1 of 3, with its own Add a task box and the buttons Skip this step, Start with three sample tasks and Skip all."
+    },
+    {
+      "name": "start-guide-dark.webp",
+      "kind": "screenshot",
+      "bytes": 42830,
+      "sha256": "d5b2f7e52e9d1079a99f33981754bad15dcb804655ae152fc53c824447120421",
+      "alt": "A new account's Inbox with the start guide open over it: \"Add your first task\", step 1 of 3, with its own Add a task box and the buttons Skip this step, Start with three sample tasks and Skip all."
+    },
+    {
+      "name": "empty-your-head.mp4",
+      "kind": "clip",
+      "bytes": 100578,
+      "sha256": "cbbf0f6104cb2011a4cc68c8ccdb1709c04f7289fe2de97184d5026d3bfed2be",
+      "duration": 12.3,
+      "cues": [
+        {
+          "start": 0.4,
+          "end": 2.4,
+          "text": "Type one thing and press Enter"
+        },
+        {
+          "start": 2.4,
+          "end": 6.34,
+          "text": "The box stays open: type the next"
+        },
+        {
+          "start": 6.34,
+          "end": 8.34,
+          "text": "Done already? Click its circle"
+        },
+        {
+          "start": 8.34,
+          "end": 12.32,
+          "text": "It moves to Completed, under More"
+        }
+      ],
+      "transcript": "Type one thing and press Enter. The box stays open: type the next. Done already? Click its circle. It moves to Completed, under More."
+    },
+    {
+      "name": "empty-your-head-poster.jpg",
+      "kind": "poster",
+      "bytes": 24751,
+      "sha256": "159334a9bb0fb88b70aaa4624898b9ccb2f53ed1b6bb33ff63890f9632900a5d"
+    },
+    {
+      "name": "empty-your-head.en.vtt",
+      "kind": "captions",
+      "bytes": 269,
+      "sha256": "b544aefa5e6f058436a8aaafbe5b19fc8b4c4a76c78dc7ecbf7acea94d9dddbb"
+    },
+    {
+      "name": "completed-light.webp",
+      "kind": "screenshot",
+      "bytes": 29998,
+      "sha256": "8986c07d8ab5a3ad41c615ae383f2239224a94b497881db2b167a01504b61e1f",
+      "alt": "The Completed view: under the heading Today, \"1 done\", Buy light bulbs with a ticked circle; the Inbox in the sidebar counts three open tasks."
+    },
+    {
+      "name": "completed-dark.webp",
+      "kind": "screenshot",
+      "bytes": 29012,
+      "sha256": "744ec35c413645d27cce6e657dcc33076ffb026d77935db2eb117b7f9271bd9e",
+      "alt": "The Completed view: under the heading Today, \"1 done\", Buy light bulbs with a ticked circle; the Inbox in the sidebar counts three open tasks."
+    }
+  ]
+}

@@ -314,7 +314,7 @@ The 60 MB total allows 29 lessons with two clips and two screenshot pairs each, 
 
 - Every lesson and idea has, in its front matter:
   - `query`: the one phrase it is written for (lowercase, 2 to 6 words);
-  - `seoTitle`: the `<title>`, at most 60 characters with the suffix " · OpenTodo Academy". It contains the query's words in natural order, as a person would read it ("Recurring chores list for the whole household").
+  - `seoTitle`: at most 50 characters, so the words that carry the search stay visible in a result. The `<title>` adds " · OpenTodo Academy", which a result may cut. It contains the query's words in natural order, as a person would read it ("Recurring chores list for the whole household").
   - `description`: at most 155 characters, with what the page shows and the outcome, without repeated keywords.
 - The visible H1 stays the outcome title. The `<title>` serves the search, and the H1 serves the reader.
 - The slug is the short form of the query (D1).

@@ -209,3 +209,53 @@ export function blogSchema({ releaseExists, seriesIds = [], image = () => z.stri
 /** The folder name of a post must not collide with a blog route. */
 export const blogSlugProblem = (slug) =>
   RESERVED_BLOG_SLUGS.includes(slug) ? `blog post folder "${slug}" collides with the route /blog/${slug}/; rename it` : null;
+
+/**
+ * The Academy (academy D3, D4, D8). A path lives in src/content/academy/paths/<path>.md and
+ * lists its lessons in order; a lesson lives in src/content/academy/<path>/<lesson>.md. Lessons
+ * name their search phrase and their own search title and description, the media the recorder
+ * made for them (by name, from the entry's manifest), and what they reuse; whether a reused slug
+ * exists is checked where the collections are loaded.
+ */
+export const ACADEMY_MAX_AGE_DAYS = 180;
+export const ACADEMY_SUFFIX = ' · OpenTodo Academy';
+export const ACADEMY_STAGES = [1, 2, 3, 4];
+
+export function academyPathSchema({ today = () => new Date() } = {}) {
+  return z.object({
+    title: z.string().min(1),
+    summary: z.string().min(1).max(120),
+    stage: z.number().int().refine((n) => ACADEMY_STAGES.includes(n), { message: `"stage" is one of ${ACADEMY_STAGES.join(', ')}` }),
+    order: z.number().default(0),
+    audience: z.string().min(1),
+    learn: z.array(z.string().min(1)).min(4, { message: 'a path names 4 or 5 things you will learn' }).max(5, { message: 'a path names 4 or 5 things you will learn' }),
+    lessons: z.array(z.string().regex(/^[a-z0-9-]+$/)).min(5, { message: 'a path has 5 or 6 lessons' }).max(6, { message: 'a path has 5 or 6 lessons' }),
+    note: z.string().optional(),
+    lastReviewed: freshDate('lastReviewed', ACADEMY_MAX_AGE_DAYS, today),
+  });
+}
+
+const slugList = z.array(z.string().regex(/^[a-z0-9-]+$/)).default([]);
+const mediaName = z.string().regex(/^[a-z0-9-]+$/);
+
+export function lessonSchema({ docExists, today = () => new Date() }) {
+  return z.object({
+    title: z.string().min(1),
+    need: z.string().min(1).max(200),
+    query: searchQuery(),
+    // The words that carry the search come first and stay visible in results; the page title
+    // adds ACADEMY_SUFFIX, which a result may cut (academy D8).
+    seoTitle: z.string().min(1).max(50, { message: '"seoTitle" is at most 50 characters; the page title adds " · OpenTodo Academy"' }),
+    description: z.string().min(50).max(155),
+    minutes: z.number().int().min(3).max(15),
+    sources: z.array(docPath(docExists)).min(1),
+    reuses: z.object({ howto: slugList, guide: slugList, template: slugList, toolkit: slugList, idea: slugList }).partial().default({}),
+    merges: slugList,
+    clips: z.array(z.object({ name: mediaName, caption: z.string().min(1) })).min(1, { message: 'a lesson has at least one clip' }).max(2),
+    shots: z.array(z.object({ name: mediaName, caption: z.string().min(1) })).default([]),
+    playground: z.enum(['quick-add', 'filter']).optional(),
+    datePublished: z.preprocess((v) => (v instanceof Date || v === undefined ? v : new Date(String(v))), z.date()).optional(),
+    lastReviewed: freshDate('lastReviewed', ACADEMY_MAX_AGE_DAYS, today),
+    draft: z.boolean().default(false),
+  });
+}

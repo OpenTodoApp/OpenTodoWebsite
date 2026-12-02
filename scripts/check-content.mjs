@@ -7,6 +7,7 @@ import path from 'node:path';
 import { parse as parseYaml } from 'yaml';
 import { ROOT, docExistsIn, resolveBundle } from './lib/bundle.mjs';
 import { lint } from './lib/claim-lint.mjs';
+import { lintLesson } from './lib/lesson-lint.mjs';
 import { isPublished } from '../src/lib/blog-core.mjs';
 import { BLOG_CATEGORIES, TEMPLATE_AUDIENCES, TEMPLATE_LAYOUTS, slugify } from '../src/content/schemas.mjs';
 import { TOPICS } from '../src/lib/topics.mjs';
@@ -51,6 +52,18 @@ for (const c of BLOG_CATEGORIES) pages.add(`/blog/category/${c}/`);
 for (const p of posts) if (p.live) pages.add(`/blog/${p.slug}/`);
 // A series page exists once one of its parts is published (website-blog-series D3).
 for (const p of posts) if (p.live && p.series) pages.add(`/blog/series/${p.series}/`);
+// The Academy (academy D1, D3): its paths and lessons, from the content folders.
+const academyDir = path.join(contentDir, 'academy');
+const lessons = [];
+for (const p of slugs('academy/paths')) {
+  pages.add(`/academy/${p}/`);
+  pages.add(`/academy/${p}.json`);
+  for (const l of slugs(`academy/${p}`)) {
+    const file = path.join('src/content/academy', p, `${l}.md`);
+    pages.add(`/academy/${p}/${l}/`);
+    lessons.push({ id: `${p}/${l}`, file, text: fs.readFileSync(path.join(ROOT, file), 'utf8') });
+  }
+}
 const pageExists = (href) => pages.has(href.split('#')[0]);
 const docExists = (h) => docExistsIn(bundle.dir, h);
 
@@ -62,6 +75,12 @@ for (const c of [...COLLECTIONS, 'switch/de']) {
     problems.push(...lint(fs.readFileSync(path.join(ROOT, file), 'utf8'), { docExists, pageExists, file }));
   }
 }
+// Lessons: the claim lint, their length, and no run of steps copied from a how-to (academy D3).
+const howtos = slugs('howto').map((slug) => ({ slug, source: fs.readFileSync(path.join(contentDir, 'howto', `${slug}.md`), 'utf8') }));
+for (const l of lessons) {
+  problems.push(...lint(l.text, { docExists, pageExists, file: l.file }));
+  problems.push(...lintLesson(l.text, { file: l.file, howtos }));
+}
 // Posts about unreleased work describe things not in the docs yet: their links are
 // still checked, the feature-keyword rule is not (website-blog spec "Sourced claims").
 for (const p of posts) problems.push(...lint(p.text, { docExists, pageExists, file: p.file, claims: !p.inDevelopment }));
@@ -70,4 +89,4 @@ if (problems.length) {
   console.error(`Content check failed:\n${problems.map((p) => `  ${p}`).join('\n')}`);
   process.exit(1);
 }
-console.log(`content check: ${[...COLLECTIONS, 'switch/de'].map((c) => `${slugs(c).length} ${c}`).join(', ')}, ${posts.length} blog posts ok`);
+console.log(`content check: ${[...COLLECTIONS, 'switch/de'].map((c) => `${slugs(c).length} ${c}`).join(', ')}, ${lessons.length} lessons, ${posts.length} blog posts ok`);

@@ -1,0 +1,62 @@
+{
+  "release": "1.13.3",
+  "recordedOn": "2026-12-02",
+  "files": [
+    {
+      "name": "chips-light.webp",
+      "kind": "screenshot",
+      "bytes": 32580,
+      "sha256": "2f6f1367117ae66deb5c22f14e51b2c6571e773a76a3e6f781c89279788c4828",
+      "alt": "Quick add in Today with the line \"Call Sarah next Wednesday at 3pm #work @call +30m\"; chips under it show the date and time, the project Work, the label call and 30 minutes, and the preview says the title will be Call Sarah."
+    },
+    {
+      "name": "chips-dark.webp",
+      "kind": "screenshot",
+      "bytes": 31044,
+      "sha256": "c549c81e177ccf45a4dddd2308b1f2c1fedb947f4e54b34cb6375a148e5eeeac",
+      "alt": "Quick add in Today with the line \"Call Sarah next Wednesday at 3pm #work @call +30m\"; chips under it show the date and time, the project Work, the label call and 30 minutes, and the preview says the title will be Call Sarah."
+    },
+    {
+      "name": "one-line.mp4",
+      "kind": "clip",
+      "bytes": 139224,
+      "sha256": "449dbfaea9b9acfdeeaf5d287fd152773db2668114becb8db5e9974640eef87f",
+      "duration": 14.1,
+      "cues": [
+        {
+          "start": 0.4,
+          "end": 2.33,
+          "text": "Click the add box, or press Q"
+        },
+        {
+          "start": 2.33,
+          "end": 7.31,
+          "text": "Say it in one line: date, time, project, label, estimate"
+        },
+        {
+          "start": 7.31,
+          "end": 9.85,
+          "text": "Each part it understood becomes a chip"
+        },
+        {
+          "start": 9.85,
+          "end": 14.12,
+          "text": "Enter: the task goes to Work, on Wednesday at 15:00"
+        }
+      ],
+      "transcript": "Click the add box, or press Q. Say it in one line: date, time, project, label, estimate. Each part it understood becomes a chip. Enter: the task goes to Work, on Wednesday at 15:00."
+    },
+    {
+      "name": "one-line-poster.jpg",
+      "kind": "poster",
+      "bytes": 29090,
+      "sha256": "138f895a1c89f69e8651655bbd149a27ac1539b0223e2e8eee18ccd24f662c83"
+    },
+    {
+      "name": "one-line.en.vtt",
+      "kind": "captions",
+      "bytes": 317,
+      "sha256": "288240834bf6779edd64721ffe06e55baf1f0b6bf55cecc2242396f51746fdf4"
+    }
+  ]
+}

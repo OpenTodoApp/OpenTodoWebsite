@@ -28,8 +28,10 @@ interface Props {
   crumbs?: { name: string; href: string }[];
   /** The page's schema.org type (site-polish D2): a list of pieces is a CollectionPage. */
   schemaType?: 'WebPage' | 'CollectionPage' | 'AboutPage';
+  /** Keep the page out of search (academy D8: a lesson whose path is not complete yet). */
+  noindex?: boolean;
 }
-const { title, bareTitle = false, ogType = 'website', image, lang = DEFAULT_LANG, crumbs, schemaType = 'WebPage' } = Astro.props;
+const { title, bareTitle = false, ogType = 'website', image, lang = DEFAULT_LANG, crumbs, schemaType = 'WebPage', noindex = false } = Astro.props;
 // Search results show about 160 characters (website-seo-depth D1): a longer description is cut at
 // the last sentence, or the last word, that fits.
 const clamp = (s: string, max = 160) => {
@@ -104,7 +106,7 @@ const survey = surveyActive();
     <link rel="apple-touch-icon" href={BRAND.touchIcon} />
     <link rel="preload" href="/fonts/InterVariable-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="alternate" type="application/rss+xml" title="OpenTodo" href="/feed.xml" />
-    <meta name="robots" content={bundle.preview ? 'noindex' : 'max-image-preview:large'} />
+    <meta name="robots" content={bundle.preview || noindex ? 'noindex' : 'max-image-preview:large'} />
     {SITE.verification.google && <meta name="google-site-verification" content={SITE.verification.google} />}
     {SITE.verification.bing && <meta name="msvalidate.01" content={SITE.verification.bing} />}
     <script type="application/ld+json" set:html={JSON.stringify(graph).replace(/</g, '\\u003c')} />

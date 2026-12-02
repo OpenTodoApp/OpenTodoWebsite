@@ -4,7 +4,7 @@ import { z } from 'astro/zod';
 import { docExists, releases } from './lib/bundle';
 import authors from './content/authors.json';
 import series from './content/series.json';
-import { articleSchema, blogSchema, blogSlugProblem, howtoSchema, switchSchema, templateSchema } from './content/schemas.mjs';
+import { academyPathSchema, articleSchema, blogSchema, blogSlugProblem, howtoSchema, lessonSchema, switchSchema, templateSchema } from './content/schemas.mjs';
 
 const md = (base: string) => glob({ pattern: '**/[^_]*.md', base: `./src/content/${base}` });
 
@@ -29,6 +29,13 @@ export const collections = {
   toolkit: defineCollection({ loader: md('toolkit'), schema: articleSchema({ docExists }) }),
   howto: defineCollection({ loader: md('howto'), schema: howtoSchema({ docExists }) }),
   switch: defineCollection({ loader: md('switch'), schema: switchSchema({ docExists }) }),
+  // The Academy (academy D3): paths in academy/paths/, lessons in academy/<path>/<lesson>.md with the
+  // id "<path>/<lesson>". The recorder's *.media.json manifests beside them are not entries.
+  academyPaths: defineCollection({ loader: glob({ pattern: '*.md', base: './src/content/academy/paths' }), schema: academyPathSchema() }),
+  lessons: defineCollection({
+    loader: glob({ pattern: ['*/[^_]*.md', '!paths/**'], base: './src/content/academy', generateId: ({ entry }) => entry.replace(/\.md$/, '') }),
+    schema: lessonSchema({ docExists }),
+  }),
   authors: defineCollection({
     loader: file('src/content/authors.json'),
     schema: z.object({ name: z.string().min(1), bio: z.string().min(1), url: z.url() }),

@@ -145,7 +145,7 @@ Every clip SHALL have an English WebVTT captions track marked as default, writte
 - **THEN** the browser shows the English captions, and the transcript below opens and reads the same steps
 
 ### Requirement: One page per search phrase
-Every lesson and idea SHALL declare the search phrase it is written for (`query`), a search title of at most 60 characters with " · OpenTodo Academy", and a description of at most 155 characters. How-tos and guides SHALL declare a `query` too. The search-intent check SHALL fail when two lessons, ideas, how-tos or guides share a phrase, or when one phrase contains another of the same type, naming both pages. The page's heading SHALL remain its outcome title.
+Every lesson and idea SHALL declare the search phrase it is written for (`query`), a search title of at most 50 characters, to which the page title adds " · OpenTodo Academy", and a description of at most 155 characters. How-tos and guides SHALL declare a `query` too. The search-intent check SHALL fail when two lessons, ideas, how-tos or guides share a phrase, or when one phrase contains another of the same type, naming both pages. The page's heading SHALL remain its outcome title.
 
 #### Scenario: Two pages for one need
 - **WHEN** a new idea declares `query: recurring chores list`, already declared by a lesson

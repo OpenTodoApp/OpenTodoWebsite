@@ -1,0 +1,76 @@
+{
+  "release": "1.13.3",
+  "recordedOn": "2026-12-02",
+  "files": [
+    {
+      "name": "settings-light.webp",
+      "kind": "screenshot",
+      "bytes": 22582,
+      "sha256": "c8068349cbb49d405a5dd9c3a4509a1b236121493a358b11a874f5d86b927e38",
+      "alt": "The Today limit section of the Start view and briefing settings: Today holds is set to 5 tasks, with the note \"The rest wait for a slot and come in, first come, first served, when you finish one\", and Show done today is switched on."
+    },
+    {
+      "name": "settings-dark.webp",
+      "kind": "screenshot",
+      "bytes": 22054,
+      "sha256": "9369a4318b608b6b451914ecccf8d1c235d7e9ca2263dd5820915e5ff922a39a",
+      "alt": "The Today limit section of the Start view and briefing settings: Today holds is set to 5 tasks, with the note \"The rest wait for a slot and come in, first come, first served, when you finish one\", and Show done today is switched on."
+    },
+    {
+      "name": "today-light.webp",
+      "kind": "screenshot",
+      "bytes": 63976,
+      "sha256": "b102e63483fe3f81bafbc9303ed68ed2f42870310bc475d61d9aa76479367f6f",
+      "alt": "Today, Monday 3 March, reading \"5 of 5 · 0 done\" under the title. Five tasks have a slot: Send the invoice to Jordan at 14:00, Reply to the landlord, Pay the electricity bill, Buy a birthday card and Book the dentist. Below them the folded group reads \"Waiting for a slot 4 — next: Send the school form, 16:00\", with that task and Take a slot under it, and then a folded Done today group with 0."
+    },
+    {
+      "name": "today-dark.webp",
+      "kind": "screenshot",
+      "bytes": 61698,
+      "sha256": "2bf3b1f5fc11633f900d3efb70a808d4823e431848c94014b129c44d6e620ee8",
+      "alt": "Today, Monday 3 March, reading \"5 of 5 · 0 done\" under the title. Five tasks have a slot: Send the invoice to Jordan at 14:00, Reply to the landlord, Pay the electricity bill, Buy a birthday card and Book the dentist. Below them the folded group reads \"Waiting for a slot 4 — next: Send the school form, 16:00\", with that task and Take a slot under it, and then a folded Done today group with 0."
+    },
+    {
+      "name": "finish-one.mp4",
+      "kind": "clip",
+      "bytes": 174233,
+      "sha256": "d50b3116f5cbd72c9c04207ff9841c30f8130400a4b2e983709efdda065d065b",
+      "duration": 18.5,
+      "cues": [
+        {
+          "start": 0.4,
+          "end": 3.87,
+          "text": "Today holds 5: the line under the title reads 5 of 5"
+        },
+        {
+          "start": 3.87,
+          "end": 8.2,
+          "text": "The other four wait in Waiting for a slot, in the order they came"
+        },
+        {
+          "start": 8.2,
+          "end": 12.4,
+          "text": "Finish one, and the first waiting task, Call the bank, comes in"
+        },
+        {
+          "start": 12.4,
+          "end": 18.52,
+          "text": "Take a slot: the school form comes in, and Call the bank waits again"
+        }
+      ],
+      "transcript": "Today holds 5: the line under the title reads 5 of 5. The other four wait in Waiting for a slot, in the order they came. Finish one, and the first waiting task, Call the bank, comes in. Take a slot: the school form comes in, and Call the bank waits again."
+    },
+    {
+      "name": "finish-one-poster.jpg",
+      "kind": "poster",
+      "bytes": 38794,
+      "sha256": "b090ab810b543c9aa2521db060a441a05f434e5dd643034ddea0ce09f307ea74"
+    },
+    {
+      "name": "finish-one.en.vtt",
+      "kind": "captions",
+      "bytes": 391,
+      "sha256": "74e54d8be40d140b9e7be8ac660fe168b0bb4f3cec3a5a8cdad5f973511371e3"
+    }
+  ]
+}

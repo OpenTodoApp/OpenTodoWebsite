@@ -1,0 +1,25 @@
+---
+// A recorded clip (academy D6): no sound, never autoplay, English captions on by default, the
+// poster first, and the transcript under it in a disclosure that opens without JavaScript.
+import { clipOf } from '../../lib/academy';
+interface Props { id: string; name: string; caption: string }
+const { id, name, caption } = Astro.props;
+const c = clipOf(id, name);
+const size = c.phone ? { width: 390, height: 844 } : { width: 1280, height: 800 };
+---
+<figure class:list={['lesson-clip', { 'lesson-clip-phone': c.phone }]}>
+  <div class="lesson-clip-frame">
+    <video controls muted playsinline preload="none" poster={c.poster} width={size.width} height={size.height}>
+      <source src={c.src} type="video/mp4" />
+      <track kind="captions" srclang="en" label="English" src={c.captions} default />
+    </video>
+  </div>
+  <figcaption>
+    <span>{caption}</span>
+    <span class="lesson-clip-meta">{Math.round(c.duration)} s, no sound, captions on · recorded on OpenTodo {c.release}</span>
+  </figcaption>
+  <details class="lesson-transcript">
+    <summary>Transcript</summary>
+    <p>{c.transcript}</p>
+  </details>
+</figure>

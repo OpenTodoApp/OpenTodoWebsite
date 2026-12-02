@@ -799,7 +799,7 @@ a.article-step:hover { background: var(--sel); color: var(--strong); }
 .article-grid { display: grid; gap: 2.5rem; padding-block: 2.25rem 3.5rem; }
 @media (min-width: 1024px) { .article-grid { grid-template-columns: minmax(0, 1fr) 17rem; gap: 3.5rem; } .article-facts { position: sticky; top: calc(var(--header-h) + 1.5rem); align-self: start; } }
 .article-main { min-width: 0; max-width: 44rem; }
-.article-main h1 { display: flex; gap: 0.85rem; align-items: flex-start; font-size: clamp(1.9rem, 1.4rem + 2vw, 2.5rem); margin-bottom: 0.5rem; }
+.article-main h1, .article-wide h1 { display: flex; gap: 0.85rem; align-items: flex-start; font-size: clamp(1.9rem, 1.4rem + 2vw, 2.5rem); margin-bottom: 0.5rem; }
 .article-ring { flex: none; width: 1.35rem; height: 1.35rem; margin-top: 0.4rem; border-radius: 50%; border: 2px solid var(--faint); }
 .article-main header .lede, .article-body, .article-shot, .article-main > .meta { padding-left: 2.2rem; }
 .article-main header .lede { font-size: 1.0625rem; margin-bottom: 1.5rem; }
@@ -1119,3 +1119,82 @@ h2.as-h3 { font-size: 1.0625rem; letter-spacing: -0.01em; font-weight: 600; }
 .api-table th[scope="row"] { font-weight: 400; white-space: nowrap; }
 .api-req { color: var(--muted); font-size: 0.8125rem; }
 .build-note { color: var(--muted); font-size: 0.9375rem; margin: 0.75rem 0 0; }
+
+/* ------------------------------------------------------------------ Academy (academy D1, D3) */
+/* The home: the stages as one numbered line from 1 to 4; stage 2 holds two paths side by side. */
+.academy-head .lede { margin-bottom: 1.5rem; }
+.academy-main { padding-block: 2rem 1rem; }
+.map-stages { list-style: none; margin: 0 0 3rem; padding: 0; }
+.map-stage { position: relative; display: grid; grid-template-columns: 3rem minmax(0, 1fr); gap: 0 1rem; padding-bottom: 2rem; }
+.map-stage:not(:last-child)::before { content: ""; position: absolute; left: calc(1.5rem - 1px); top: 3rem; bottom: 0; width: 2px; background: linear-gradient(color-mix(in srgb, var(--accent) 45%, var(--surface)), var(--line)); }
+.map-num { display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: 50%; background: color-mix(in srgb, var(--accent) 14%, var(--surface)); color: var(--accent-text); border: 2px solid color-mix(in srgb, var(--accent) 45%, var(--surface)); font-weight: 700; font-size: 1.25rem; font-variant-numeric: tabular-nums; }
+.map-stage-title { margin: 0.65rem 0 0.75rem; font-size: 0.8125rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
+.map-paths { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.75rem; }
+@media (min-width: 720px) { .map-paths-two { grid-template-columns: 1fr 1fr; } }
+.map-path { display: flex; flex-direction: column; gap: 0.35rem; height: 100%; padding: 1.1rem 1.25rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--raised); color: var(--text); text-decoration: none; transition: border-color 120ms, box-shadow 120ms, transform 120ms; }
+.map-path:hover { border-color: var(--accent); box-shadow: var(--pop-shadow); }
+@media (prefers-reduced-motion: no-preference) { .map-path:hover { transform: translateY(-1px); } }
+.map-path-title { font-size: 1.25rem; font-weight: 650; color: var(--strong); }
+.map-path-line { color: var(--muted); }
+.map-path-meta { display: inline-flex; align-items: center; gap: 0.35rem; margin-top: auto; padding-top: 0.4rem; font-size: 0.875rem; color: var(--faint); }
+.academy-lower { display: grid; gap: 2rem; }
+@media (min-width: 1024px) { .academy-lower { grid-template-columns: 1fr 1fr; align-items: start; } }
+
+/* A path: the lessons as rows of tasks, a ring with their number, the need under the title. */
+.path-meta { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; margin: 0.75rem 0 0; color: var(--muted); font-size: 0.9375rem; }
+.path-meta span { display: inline-flex; align-items: center; gap: 0.35rem; }
+.path-body { display: grid; gap: 2.5rem; padding-block: 2rem 3rem; }
+@media (min-width: 1024px) { .path-body { grid-template-columns: minmax(0, 1fr) 18rem; gap: 3.5rem; } .path-side { position: sticky; top: calc(var(--header-h) + 1.5rem); align-self: start; } }
+.path-main h2, .path-side h2 { font-size: 1.125rem; margin: 0 0 0.75rem; }
+.path-main h2 + p { color: var(--muted); }
+.path-main h2:not(:first-child) { margin-top: 2.5rem; }
+.path-lessons { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.path-lessons li { border-bottom: 1px solid var(--line); }
+.path-lessons a { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 0.9rem; align-items: start; padding: 0.95rem 0.5rem; color: var(--text); text-decoration: none; border-radius: var(--radius-sm); }
+.path-lessons a:hover { background: var(--sel); }
+.path-ring { display: grid; place-items: center; width: 1.6rem; height: 1.6rem; margin-top: 0.1rem; border-radius: 50%; border: 2px solid var(--faint); color: var(--muted); font-size: 0.75rem; font-weight: 700; }
+.path-lessons a:hover .path-ring { border-color: var(--accent); color: var(--accent-text); }
+.path-lesson { display: flex; flex-direction: column; gap: 0.15rem; min-width: 0; }
+.path-lesson-title { font-weight: 600; color: var(--strong); }
+.path-lesson-need { color: var(--muted); font-size: 0.9375rem; }
+.path-lesson-min { color: var(--faint); font-size: 0.875rem; white-space: nowrap; padding-top: 0.15rem; }
+.path-steps { padding-left: 1.3rem; }
+.path-steps li { margin: 0.4em 0; }
+.path-learn { list-style: none; margin: 0 0 1.75rem; padding: 0; }
+.path-learn li { display: flex; gap: 0.5rem; align-items: flex-start; margin: 0.45rem 0; }
+.path-learn svg { flex: none; margin-top: 0.3rem; color: var(--accent-text); }
+.path-note { color: var(--muted); font-size: 0.9375rem; }
+.path-next { padding-bottom: 3rem; }
+.path-next h2 { font-size: 1.125rem; }
+.path-next ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.75rem; }
+@media (min-width: 720px) { .path-next ul { grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); } }
+.path-next a { display: flex; flex-direction: column; gap: 0.25rem; padding: 1rem 1.25rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--raised); color: var(--text); text-decoration: none; }
+.path-next a:hover { border-color: var(--accent); }
+.path-next strong { color: var(--strong); }
+.path-next span { color: var(--muted); font-size: 0.9375rem; }
+
+/* A lesson: the clip first, in the app's frame, with its captions and the transcript under it. */
+.article-wide { padding-top: 2.25rem; }
+.article-wide header { max-width: 46rem; }
+.article-wide .lede { padding-left: 2.2rem; font-size: 1.0625rem; margin-bottom: 1.75rem; }
+.article-grid-wide { padding-top: 1.5rem; }
+.lesson-watch { max-width: 68rem; margin-bottom: 0.5rem; }
+.lesson-clip { margin: 0 0 1rem; }
+.lesson-clip-frame { border-radius: var(--radius); border: 1px solid var(--line); overflow: hidden; background: var(--sunken); box-shadow: var(--pop-shadow); }
+.lesson-clip video { display: block; width: 100%; height: auto; }
+.lesson-clip-phone .lesson-clip-frame { max-width: 300px; border-radius: 28px; border: 8px solid var(--strong); }
+.lesson-clip figcaption { display: flex; flex-direction: column; gap: 0.15rem; margin-top: 0.6rem; font-size: 0.9375rem; }
+.lesson-clip-meta { color: var(--faint); font-size: 0.8125rem; }
+.lesson-transcript { margin-top: 0.4rem; font-size: 0.9375rem; }
+.lesson-transcript summary { cursor: pointer; color: var(--accent-text); width: fit-content; }
+.lesson-transcript p { margin: 0.5rem 0 0; color: var(--muted); }
+.lesson-shot { margin: 1.5rem 0; }
+.lesson-shot figcaption { margin-top: 0.5rem; font-size: 0.875rem; color: var(--muted); }
+.lesson-try { display: flex; align-items: center; gap: 0.4rem; padding: 0.6rem 0.9rem; border-radius: var(--radius-sm); background: var(--accent-soft); color: var(--accent-soft-text); width: fit-content; }
+.lesson-try a { color: inherit; font-weight: 600; }
+.lesson-further { list-style: none; padding: 0 !important; }
+.lesson-further li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.6rem; padding: 0.55rem 0; border-bottom: 1px solid var(--line); margin: 0 !important; }
+.lesson-kind { font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); min-width: 5.5rem; }
+.lesson-next { margin-top: 2.5rem; }
+@media (max-width: 639px) { .article-wide .lede { padding-left: 0; } }
+.academy-lower .catalog-rows + .catalog-rows { margin-top: 0; }
