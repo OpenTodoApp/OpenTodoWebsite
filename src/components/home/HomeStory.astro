@@ -11,7 +11,7 @@ import ScreenshotFrame from '../ScreenshotFrame.astro';
 import LangNote from '../LangNote.astro';
 import PostRow from '../blog/PostRow.astro';
 import { NAV, SITE } from '../../lib/site';
-import { manifest } from '../../lib/bundle';
+import { desktopDownloads, manifest } from '../../lib/bundle';
 // How many languages quick add reads, from the pinned release (dutch-site): the count changes with a release.
 const quickAdd = manifest.facts.quickAddLanguages?.length;
 if (!quickAdd) throw new Error('home: the pinned bundle does not list quickAddLanguages');
@@ -65,7 +65,7 @@ const ways = [
       <a class="btn btn-secondary btn-large" href={localHref(NAV.start, lang)}>{s.hero.getStarted}</a>
     </div>
     <p class="lp-note">{s.hero.note}</p>
-    <p class="lp-app"><a href={localePath('/apps/', lang)}><img src="/badges/app-store.svg" width="120" height="40" alt="Download on the App Store" /></a><a href={localePath('/apps/', lang)}><img src="/badges/google-play.svg" width="135" height="40" alt="Get it on Google Play" /></a><span>{s.hero.iosApp}</span></p>
+    <p class="lp-app"><a href={localePath('/apps/', lang)}><img src="/badges/app-store.svg" width="120" height="40" alt="Download on the App Store" /></a><a href={localePath('/apps/', lang)}><img src="/badges/google-play.svg" width="135" height="40" alt="Get it on Google Play" /></a>{desktopDownloads.length > 0 && <a class="lp-desktop" href={`${localePath('/apps/', lang)}#computer`}><Icon name="laptop" size={18} />{s.hero.desktop}</a>}<span>{s.hero.iosApp}</span></p>
   </div>
   <div class="wrap">
     <div class="lp-stage" id="tour">

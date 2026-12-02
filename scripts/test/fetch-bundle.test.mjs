@@ -131,3 +131,20 @@ test('a manifest without screenshots fails the layout check naming the field', a
   fs.writeFileSync(path.join(dir, 'manifest.json'), JSON.stringify({ layout: 1, version: 'v0.4.0', importFormats: [], facts: {} }));
   assert.deepEqual(layoutProblems(dir), ['manifest.json "screenshots"']);
 });
+
+// desktop-downloads 1.1: the release's file names come from its SHA256SUMS.
+test('keeps the names of the files the release publishes', async () => {
+  const out = outDir();
+  const src = await main({ env: { BUNDLE_BASE_URL: base }, pinFile: pin({ version: 'v9.0.0' }), out });
+  assert.deepEqual(src.assets, ['opentodo-site-bundle-v9.0.0.tar.gz']);
+});
+
+test('desktop downloads are the macOS and Windows files the pinned release lists', async () => {
+  const { desktopDownloads } = await import('../lib/bundle.mjs');
+  const assets = ['opentodo-linux-amd64', 'opentodo-darwin-arm64', 'opentodo-windows-amd64.exe', 'opentodo-darwin-amd64', 'ot-darwin-arm64'];
+  const d = desktopDownloads({ kind: 'release', version: 'v1.13.3', assets });
+  assert.deepEqual(d.map((x) => `${x.os} ${x.arch}`), ['macOS Apple Silicon', 'macOS Intel', 'Windows x64']);
+  assert.equal(d[0].href, 'https://github.com/OpenTodoApp/OpenTodo/releases/download/v1.13.3/opentodo-darwin-arm64');
+  assert.deepEqual(desktopDownloads({ kind: 'preview', run: '1' }), [], 'a preview bundle offers no downloads');
+  assert.deepEqual(desktopDownloads({ kind: 'release', version: 'v1.0.0' }), [], 'a source recorded before assets were kept offers none');
+});

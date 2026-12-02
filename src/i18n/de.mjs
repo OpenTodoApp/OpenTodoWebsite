@@ -21,6 +21,7 @@ export default {
       getStarted: 'Loslegen',
       note: 'Kein Konto, nichts zu installieren.',
       iosApp: 'Neu: OpenTodo im App Store und bei Google Play.',
+      desktop: 'Windows und Mac',
       alt: 'Die Ansicht Heute in OpenTodo: der Satz über den Tag unter dem Titel, darunter die Aufgaben in je einer Zeile, mit Datum, Projekt und Labels in bündigen Spalten.',
     },
     day: {
@@ -98,6 +99,11 @@ export default {
     webPush: 'Erinnerungen kommen als Push-Benachrichtigungen, wo der Browser es erlaubt. Auf iPhone und iPad braucht das iOS 16.4 oder neuer und die installierte App. <a href="/docs/push-notifications/">Push-Benachrichtigungen</a>',
     webInstall: 'Web-App installieren',
     storesTitle: 'Apps aus den Stores',
+    computerTitle: 'Auf deinem Computer',
+    computerIntro: 'Startet OpenTodo auf deinem Computer, und du nutzt es im Browser unter <code>localhost:8080</code>. Deine Aufgaben liegen in einem Ordner, <code>data</code>, in dem Ordner, aus dem du es startest.',
+    computerFirstRun: 'Die Dateien sind nicht signiert, deshalb braucht der erste Start einen Schritt mehr. <strong>Mac</strong>: Im Terminal <code>chmod +x</code> auf die Datei ausführen, sie dann im Finder mit gedrückter Ctrl-Taste anklicken und Öffnen wählen; ab macOS 15 unter Systemeinstellungen → Datenschutz &amp; Sicherheit erlauben. <strong>Windows</strong>: Weitere Informationen wählen, dann Trotzdem ausführen.',
+    computerOwner: 'Andere Geräte in deinem Netzwerk können es auch öffnen, und das erste Konto wird zum Eigentümer. Lege deines also gleich an. <a href="/docs/self-hosting/docker/#the-setup-code">Der Einrichtungscode</a>',
+    computerAll: 'Alle Downloads und Prüfsummen',
     more: 'Plugins, Integrationen und Wege zum Hosten: <a href="/ecosystem/">Ökosystem</a>',
   },
 };

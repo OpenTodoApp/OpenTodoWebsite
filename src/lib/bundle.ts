@@ -3,7 +3,7 @@
 // from a released site bundle").
 import fs from 'node:fs';
 import path from 'node:path';
-import { docExistsIn, normalizeChangelog, normalizeManifest, resolveBundle } from '../../scripts/lib/bundle.mjs';
+import { desktopDownloads as desktopDownloadsOf, docExistsIn, normalizeChangelog, normalizeManifest, resolveBundle } from '../../scripts/lib/bundle.mjs';
 
 export interface Shot { file: string; width?: number; height?: number }
 export interface Manifest {
@@ -23,7 +23,7 @@ export interface Manifest {
 }
 export interface Release { version: string; date: string; summary: string; sections: { title: string; items: string[] }[] }
 
-export const bundle: { dir: string; kind: string; preview: boolean; label: string } = process.env.OPENTODO_BUNDLE
+export const bundle: { dir: string; kind: string; preview: boolean; label: string; version?: string; assets?: string[] } = process.env.OPENTODO_BUNDLE
   ? JSON.parse(process.env.OPENTODO_BUNDLE)
   : resolveBundle();
 
@@ -54,3 +54,6 @@ export const canImport = (format: string | undefined) => !!format && manifest.im
 
 /** The tag shown to visitors, e.g. "v0.3.0". */
 export const versionTag = manifest.tag ?? `v${manifest.version}`;
+
+/** The OpenTodo program for macOS and Windows from the pinned release's files (desktop-downloads D1); none for a preview bundle. */
+export const desktopDownloads: { os: string; arch: string; file: string; href: string }[] = desktopDownloadsOf(bundle);

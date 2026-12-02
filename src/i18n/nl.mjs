@@ -22,6 +22,7 @@ export default {
       getStarted: 'Aan de slag',
       note: 'Geen account, niets te installeren.',
       iosApp: 'Nieuw: OpenTodo in de App Store en op Google Play.',
+      desktop: 'Windows en Mac',
       alt: 'Vandaag in OpenTodo: de zin over de dag onder de titel, daaronder de taken op één regel elk, met hun datum, project en labels in uitgelijnde kolommen.',
     },
     day: {
@@ -99,6 +100,11 @@ export default {
     webPush: 'Herinneringen komen binnen als pushmeldingen, overal waar de browser dat toestaat. Op iPhone en iPad is daarvoor iOS 16.4 of later en de geïnstalleerde app nodig. <a href="/docs/push-notifications/">Pushmeldingen</a>',
     webInstall: 'De web-app installeren',
     storesTitle: 'Apps in de stores',
+    computerTitle: 'Op je computer',
+    computerIntro: 'Draait OpenTodo op je computer, en je gebruikt het in je browser op <code>localhost:8080</code>. Je taken blijven in één map, <code>data</code>, in de map van waaruit je het start.',
+    computerFirstRun: 'De bestanden zijn niet ondertekend, dus de eerste start vraagt één stap meer. <strong>Mac</strong>: voer in Terminal <code>chmod +x</code> uit op het bestand, Control-klik er dan in de Finder op en kies Open; vanaf macOS 15 sta je het toe onder Systeeminstellingen → Privacy en beveiliging. <strong>Windows</strong>: kies Meer informatie en dan Toch uitvoeren.',
+    computerOwner: 'Andere apparaten in je netwerk kunnen het ook openen, en het eerste account wordt de eigenaar, dus maak het jouwe meteen aan. <a href="/docs/self-hosting/docker/#the-setup-code">De installatiecode</a>',
+    computerAll: 'Alle downloads en controlesommen',
     more: 'Plugins, koppelingen en manieren om het te hosten: <a href="/ecosystem/">Ecosysteem</a>',
   },
 };

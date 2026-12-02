@@ -854,6 +854,8 @@ a.article-step:hover { background: var(--sel); color: var(--strong); }
 .lp-app { display: flex; align-items: center; justify-content: center; gap: 0.75rem; flex-wrap: wrap; margin: 1rem 0 0; font-size: 0.875rem; color: var(--muted); }
 .lp-app a { display: inline-flex; line-height: 0; }
 .lp-app img { height: 40px; width: auto; }
+.lp-app .lp-desktop { gap: 0.5rem; align-items: center; min-height: 40px; padding: 0 0.875rem; border: 1px solid var(--ot-border-input); border-radius: 8px; color: var(--strong); font-weight: 600; line-height: 1.2; text-decoration: none; }
+.lp-app .lp-desktop:hover { border-color: var(--strong); }
 /* The stage: the real app, three screens crossfading with their captions (one authored motion). */
 .lp-stage { position: relative; margin: clamp(2.5rem, 1.5rem + 3vw, 4rem) auto 0; max-width: 72rem; }
 .lp-slides { display: grid; }
@@ -1087,7 +1089,15 @@ h2.as-h3 { font-size: 1.0625rem; letter-spacing: -0.01em; font-weight: 600; }
 .apps-steps > li > p { margin: 0; }
 .apps-steps strong { color: var(--strong); font-weight: 600; }
 .apps-stores .stores { margin: 0 0 1.25rem; }
-.apps-stores .lang-note { margin-top: 2rem; }
+.apps-stores .lang-note, .apps-computer .lang-note { margin-top: 2rem; }
+.apps-computer { padding-top: 1rem; }
+.apps-computer p { max-width: 40rem; }
+.apps-computer h2 { margin: 0 0 0.75rem; }
+.downloads { display: grid; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); gap: 0.75rem; margin: 1.25rem 0; }
+.download { display: flex; align-items: center; gap: 0.625rem; min-height: 44px; padding: 0.5rem 1rem; border: 1px solid var(--ot-border-input); border-radius: 9px; color: var(--strong); text-decoration: none; line-height: 1.25; }
+.download:hover { border-color: var(--strong); }
+.download strong { font-weight: 600; }
+.download-arch { color: var(--muted); }
 
 /* API reference (api-reference): plain tables, scrollable on small screens. */
 .api-groups { list-style: none; padding: 0; columns: 2 16rem; }
