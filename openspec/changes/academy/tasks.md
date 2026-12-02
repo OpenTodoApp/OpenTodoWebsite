@@ -37,9 +37,9 @@
 
 ## 4. Ideas (pull request 4)
 
-- [ ] 4.1 The `ideas` collection and schema (`trigger`, `query`, `seoTitle`, `description`, `topic`, `sources`, `startFrom`, `lastReviewed`), the topic list, and the 250-word limit. Check: schema tests for an unknown topic and a long body fail naming the idea.
-- [ ] 4.2 `/academy/ideas/`, the topic pages, the idea page with the "New in <version>" label from the features data, and six ideas on the Academy home. Check: the browser test chooses Work at 360 px without JavaScript and sees only Work ideas; a fixture feature first released in the pinned version shows the label.
-- [ ] 4.3 Write the 15 ideas of D4 and record their screenshots, dropping any whose docs page does not support it. Check: `npm run academy:record ideas --all` and `npm run check` pass, and the pull request lists any idea dropped and why.
+- [x] 4.1 The `ideas` collection and schema (`trigger`, `query`, `seoTitle`, `description`, `topic`, `sources`, `startFrom`, `lastReviewed`), the topic list, and the 250-word limit. Check: schema tests for an unknown topic and a long body fail naming the idea.
+- [x] 4.2 `/academy/ideas/`, the topic pages, the idea page with the "New in <version>" label from the features data, and six ideas on the Academy home. Check: the browser test chooses Work at 360 px without JavaScript and sees only Work ideas; a fixture feature first released in the pinned version shows the label.
+- [x] 4.3 Write the 15 ideas of D4 and record their screenshots, dropping any whose docs page does not support it. Check: `npm run academy:record ideas --all` and `npm run check` pass, and the pull request lists any idea dropped and why.
 
 ## 5. Home and family, then Work and projects (pull requests 5 and 6)
 

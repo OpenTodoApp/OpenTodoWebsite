@@ -8,6 +8,7 @@ import { featureGroups } from '../lib/features';
 import { LEARN_TYPES, learnEntries } from '../lib/learn';
 import { MANAGED_HOSTS } from '../lib/hosting';
 import { academy, indexableLessons, lessonHref } from '../lib/academy';
+import { ideaHref, ideas } from '../lib/ideas';
 
 const decode = (s: string) => s.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 
@@ -28,7 +29,8 @@ export async function GET() {
   // Lessons of live paths (academy D8), with their path as the kind.
   const { paths } = await academy();
   const lessons = (await indexableLessons()).map((l) => ({ t: l.data.title, s: l.data.need, u: lessonHref(l.id), k: `Lesson · ${paths.find((p) => p.id === l.id.split('/')[0])?.data.title ?? ''}` }));
+  const ideaEntries = (await ideas()).map((i) => ({ t: i.data.title, s: i.data.trigger, u: ideaHref(i.id), k: `Idea · ${i.data.topic}` }));
   // Site pages people search for by name (hosting-page).
   const pages = [{ t: 'Where to run OpenTodo', s: `${[...MANAGED_HOSTS.map((h) => h.name), 'your own server'].join(', ')}: cost, setup, updates, backups and leaving with your data.`, u: '/hosting/', k: 'Page' }];
-  return new Response(JSON.stringify([...features, ...lessons, ...learn, ...pages, ...docsPages()]), { headers: { 'Content-Type': 'application/json' } });
+  return new Response(JSON.stringify([...features, ...lessons, ...ideaEntries, ...learn, ...pages, ...docsPages()]), { headers: { 'Content-Type': 'application/json' } });
 }

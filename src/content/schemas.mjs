@@ -259,3 +259,27 @@ export function lessonSchema({ docExists, today = () => new Date() }) {
     draft: z.boolean().default(false),
   });
 }
+
+/** Ideas (academy D4): one-screen uses of OpenTodo, grouped by life area, not by feature. */
+export const IDEA_TOPICS = ['Home', 'Family', 'Work', 'Goals', 'Health', 'Notes', 'Connected'];
+
+export function ideaSchema({ docExists, today = () => new Date() }) {
+  return z.object({
+    title: z.string().min(1).max(70),
+    trigger: z.string().min(1).max(160),
+    query: searchQuery(),
+    seoTitle: z.string().min(1).max(50, { message: '"seoTitle" is at most 50 characters; the page title adds " · OpenTodo Academy"' }),
+    description: z.string().min(50).max(155),
+    topic: z.enum(IDEA_TOPICS, { error: () => `"topic" must be one of ${IDEA_TOPICS.join(', ')}` }),
+    sources: z.array(docPath(docExists)).min(1),
+    // The recipe (academy D4): a quick-add line or a filter query, and what it does in plain words.
+    recipe: z.object({ kind: z.enum(['quick-add', 'filter']), line: z.string().min(1), shows: z.string().min(1) }).optional(),
+    startFrom: z.object({ kind: z.enum(['template', 'lesson', 'howto']), slug: z.string().regex(/^[a-z0-9/-]+$/) }).optional(),
+    // The docs page of the feature the idea relies on; with the features data's `since` it gives "New in <version>".
+    feature: z.string().startsWith('/docs/').optional(),
+    shot: z.object({ name: z.string().regex(/^[a-z0-9-]+$/), caption: z.string().min(1) }),
+    order: z.number().default(0),
+    lastReviewed: freshDate('lastReviewed', ACADEMY_MAX_AGE_DAYS, today),
+    draft: z.boolean().default(false),
+  });
+}

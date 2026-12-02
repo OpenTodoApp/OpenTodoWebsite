@@ -117,3 +117,30 @@ test('guides accept known tags only', () => {
   assert.equal(as.safeParse({ ...g, tags: ['focus', 'habits'] }).success, true);
   assert.ok(messages(as.safeParse({ ...g, tags: ['Focus'] })).some((m) => m.includes('"tags" must be among')));
 });
+
+import { academyPathSchema, ideaSchema, lessonSchema } from '../../src/content/schemas.mjs';
+
+test('an Academy path has a stage, 4 or 5 things to learn and 5 or 6 lessons (academy D3)', () => {
+  const ps = academyPathSchema({ today });
+  const ok = { title: 'Get started', summary: 's', stage: 1, audience: 'a', learn: ['a', 'b', 'c', 'd'], lessons: ['a', 'b', 'c', 'd', 'e'], lastReviewed: daysAgo(3) };
+  assert.equal(ps.safeParse(ok).success, true);
+  assert.ok(messages(ps.safeParse({ ...ok, lessons: ['a', 'b'] })).some((m) => m.includes('5 or 6 lessons')));
+  assert.ok(messages(ps.safeParse({ ...ok, stage: 7 })).some((m) => m.startsWith('stage:')));
+  assert.ok(messages(ps.safeParse({ ...ok, lastReviewed: daysAgo(200) })).some((m) => m.includes('stale')));
+});
+
+test('a lesson names its search phrase, a short search title and at least one clip (academy D3, D8)', () => {
+  const ls = lessonSchema({ docExists, today });
+  const ok = { title: 't', need: 'n', query: 'recurring chores list', seoTitle: 'Recurring chores list for the whole household', description: 'd'.repeat(80), minutes: 6, sources: ['/docs/real/x/'], clips: [{ name: 'c', caption: 'c' }], lastReviewed: daysAgo(3) };
+  assert.equal(ls.safeParse(ok).success, true);
+  assert.ok(messages(ls.safeParse({ ...ok, seoTitle: 'x'.repeat(51) })).some((m) => m.includes('at most 50')));
+  assert.ok(messages(ls.safeParse({ ...ok, clips: [] })).some((m) => m.includes('at least one clip')));
+});
+
+test('an idea has a known topic, one shot and its search phrase (academy D4)', () => {
+  const is = ideaSchema({ docExists, today });
+  const ok = { title: 't', trigger: 'x', query: 'plant watering reminders', seoTitle: 's', description: 'd'.repeat(80), topic: 'Home', sources: ['/docs/real/x/'], shot: { name: 'plants', caption: 'c' }, lastReviewed: daysAgo(3) };
+  assert.equal(is.safeParse(ok).success, true);
+  assert.ok(messages(is.safeParse({ ...ok, topic: 'Garden' })).some((m) => m.includes('"topic" must be one of')));
+  assert.ok(messages(is.safeParse({ ...ok, recipe: { kind: 'regex', line: 'x', shows: 'y' } })).some((m) => m.startsWith('recipe.kind')));
+});

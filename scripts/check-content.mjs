@@ -64,6 +64,14 @@ for (const p of slugs('academy/paths')) {
     lessons.push({ id: `${p}/${l}`, file, text: fs.readFileSync(path.join(ROOT, file), 'utf8') });
   }
 }
+// Ideas (academy D4): their pages and topic pages.
+const ideaFiles = slugs('ideas').map((slug) => ({ slug, file: path.join('src/content/ideas', `${slug}.md`) }));
+if (ideaFiles.length) pages.add('/academy/ideas/');
+for (const i of ideaFiles) {
+  pages.add(`/academy/ideas/${i.slug}/`);
+  const topic = frontMatter(fs.readFileSync(path.join(ROOT, i.file), 'utf8')).topic;
+  if (topic) pages.add(`/academy/ideas/topic/${String(topic).toLowerCase()}/`);
+}
 const pageExists = (href) => pages.has(href.split('#')[0]);
 const docExists = (h) => docExistsIn(bundle.dir, h);
 
@@ -81,6 +89,12 @@ for (const l of lessons) {
   problems.push(...lint(l.text, { docExists, pageExists, file: l.file }));
   problems.push(...lintLesson(l.text, { file: l.file, howtos }));
 }
+// Ideas: the claim lint and at most 250 words (an idea that needs more is a lesson).
+for (const i of ideaFiles) {
+  const text = fs.readFileSync(path.join(ROOT, i.file), 'utf8');
+  problems.push(...lint(text, { docExists, pageExists, file: i.file }));
+  problems.push(...lintLesson(text, { file: i.file, howtos, min: 0, max: 250 }));
+}
 // Posts about unreleased work describe things not in the docs yet: their links are
 // still checked, the feature-keyword rule is not (website-blog spec "Sourced claims").
 for (const p of posts) problems.push(...lint(p.text, { docExists, pageExists, file: p.file, claims: !p.inDevelopment }));
@@ -89,4 +103,4 @@ if (problems.length) {
   console.error(`Content check failed:\n${problems.map((p) => `  ${p}`).join('\n')}`);
   process.exit(1);
 }
-console.log(`content check: ${[...COLLECTIONS, 'switch/de'].map((c) => `${slugs(c).length} ${c}`).join(', ')}, ${lessons.length} lessons, ${posts.length} blog posts ok`);
+console.log(`content check: ${[...COLLECTIONS, 'switch/de'].map((c) => `${slugs(c).length} ${c}`).join(', ')}, ${lessons.length} lessons, ${ideaFiles.length} ideas, ${posts.length} blog posts ok`);

@@ -43,3 +43,18 @@ test.describe('without JavaScript', () => {
     });
   }
 });
+
+// Ideas (academy D4): the topic filters are static pages, so they work without JavaScript.
+test.describe('ideas without JavaScript', () => {
+  test.use({ javaScriptEnabled: false });
+  test('a topic filter opens its page with the topic marked current', async ({ page }) => {
+    test.skip(!fs.existsSync('dist/academy/ideas/index.html'), 'no ideas built');
+    await page.goto('/academy/ideas/');
+    const link = page.locator('.idea-topics a').nth(1);
+    const name = (await link.innerText()).replace(/\s*\d+$/, '').trim();
+    await link.click();
+    await expect(page.locator('h1')).toHaveText(`${name} ideas`);
+    await expect(page.locator('.idea-topics a[aria-current="page"]')).toContainText(name);
+    await expect(page.locator('.idea-card').first()).toBeVisible();
+  });
+});

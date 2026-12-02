@@ -1,0 +1,20 @@
+{
+  "release": "1.13.3",
+  "recordedOn": "2026-12-02",
+  "files": [
+    {
+      "name": "board-light.webp",
+      "kind": "screenshot",
+      "bytes": 62198,
+      "sha256": "8a7fe0c544256b8659e41d5692c3f82f5cfcd8f9d13f50bbf8ec7e827fdd1ba4",
+      "alt": "The School week project as a board with a column per day, Monday to Thursday in view. Each card names the child and the thing, such as Mia: swimming bag, with its date and who handles it, You or Alex."
+    },
+    {
+      "name": "board-dark.webp",
+      "kind": "screenshot",
+      "bytes": 60314,
+      "sha256": "597a96def46dcc4078a476da84db22789493f430a941476467eb8a5d97a4c305",
+      "alt": "The School week project as a board with a column per day, Monday to Thursday in view. Each card names the child and the thing, such as Mia: swimming bag, with its date and who handles it, You or Alex."
+    }
+  ]
+}
