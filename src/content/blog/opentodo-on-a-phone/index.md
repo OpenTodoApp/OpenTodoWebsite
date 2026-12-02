@@ -1,7 +1,8 @@
 ---
 title: "OpenTodo on a phone: screens made for one"
-summary: "On a phone, OpenTodo now shows screens designed for a phone: lists you tap, tick and swipe, a task as a page of rows, and a calendar, a board and a timeline that work under a thumb. It comes with the server, and a switch brings the earlier screens back."
+summary: "On a phone, OpenTodo now shows screens designed for a phone: lists you tap, tick and swipe, a task as a page of rows, and a calendar, a board and a timeline that work under a thumb. It comes with the server."
 publishedAt: 2026-11-26
+updatedAt: 2026-12-02
 author: raffaele
 category: releases
 release: 1.10.1
@@ -12,7 +13,7 @@ On a phone, OpenTodo now shows screens that were designed for a phone. The task 
 
 ## Why
 
-Until now a phone showed the same screens as a computer, rearranged to fit. Everything was there and it worked, but it read like a website on a small screen: controls sized for a pointer, and explanations only a mouse could reach. So I wrote the screens again, starting from what a thumb does. See [The earlier screens](/docs/phone-screens/#the-earlier-screens).
+Until now a phone showed the same screens as a computer, rearranged to fit. Everything was there and it worked, but it read like a website on a small screen: controls sized for a pointer, and explanations only a mouse could reach. So I wrote the screens again, starting from what a thumb does. See [Phone screens](/docs/phone-screens/).
 
 ## Lists you tap, tick and swipe
 
@@ -128,7 +129,7 @@ Updates, Habits, Notes, Routines and Statistics were gone through the same way. 
 
 ## Going back
 
-If you prefer the earlier screens, open **Settings → Appearance → Theme and density** on the phone and turn off **New phone screens** at the end of the page. It takes effect at once. The choice is kept on that phone and is not synced, so your other devices are not affected. The earlier screens are kept for now, and the switch with them. See [The earlier screens](/docs/phone-screens/#the-earlier-screens).
+**Update, 2 December:** when this post was written, a switch at the end of **Settings → Appearance → Theme and density** brought the earlier screens back on one phone. Since 1.11.0 the switch and the earlier screens are gone: a screen narrower than 768 px always shows the phone screens. See [Phone screens](/docs/phone-screens/) and the [1.11.0 release notes](/changelog/#v1-11-0).
 
 ## What is not done
 
