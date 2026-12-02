@@ -41,7 +41,7 @@ Tap a task to open it and its circle to complete it, with **Undo** as before. Sw
 </figure>
 </div>
 
-Every screen has the same bar: the menu button or **Back**, the page's own controls and its menu, then the title, large. The add button adds to the list on screen. See [New phone screens](/docs/phone-screens/).
+Every screen has the same bar: the menu button or **Back**, the page's own controls and its menu, then the title, large. The add button adds to the list on screen. See [Phone screens](/docs/phone-screens/).
 
 ## A task as a page
 
