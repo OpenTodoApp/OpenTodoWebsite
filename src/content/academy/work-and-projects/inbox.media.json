@@ -1,0 +1,86 @@
+{
+  "release": "1.13.3",
+  "recordedOn": "2026-12-02",
+  "files": [
+    {
+      "name": "inbox-light.webp",
+      "kind": "screenshot",
+      "bytes": 38640,
+      "sha256": "f93c664fcf5696941a863cd3e6d5f9cd5e1795b3a039370a6b0e7171b7f4a6f3",
+      "alt": "The Inbox, \"4 to sort\", with a green Process button and its key P in the header. The first task, Venue for the team day: two dates to choose from, reads From email · 3 d ago under its title; the other three read Added and their age: Send Priya the slides from the planning meeting (3 d ago), Idea: a FAQ page for the new prices (2 d ago), Renew the conference ticket (1 h ago)."
+    },
+    {
+      "name": "inbox-dark.webp",
+      "kind": "screenshot",
+      "bytes": 36416,
+      "sha256": "b5f0edb962896b84f7d0a5e1e507617d5e3691c0fbaf6af870b33f5d03f7fec0",
+      "alt": "The Inbox, \"4 to sort\", with a green Process button and its key P in the header. The first task, Venue for the team day: two dates to choose from, reads From email · 3 d ago under its title; the other three read Added and their age: Send Priya the slides from the planning meeting (3 d ago), Idea: a FAQ page for the new prices (2 d ago), Renew the conference ticket (1 h ago)."
+    },
+    {
+      "name": "process-light.webp",
+      "kind": "screenshot",
+      "bytes": 52292,
+      "sha256": "d279043e60c61efde9d1d045705b72df36c32a6bec13e534a55331cc148c0372",
+      "alt": "Process the Inbox, 1 of 4: the email Venue for the team day with its message underneath. Below it the decisions, each with its key: Today T, Schedule S, Move M, Delegate A, Labels L, Someday Y, Complete C, Trash Del, then Skip J, Back K and Open Enter."
+    },
+    {
+      "name": "process-dark.webp",
+      "kind": "screenshot",
+      "bytes": 49434,
+      "sha256": "58f8c918bda57fe36fe4b4fbb26ddbc7beffa3b9bf765216d8e45be1f6c79374",
+      "alt": "Process the Inbox, 1 of 4: the email Venue for the team day with its message underneath. Below it the decisions, each with its key: Today T, Schedule S, Move M, Delegate A, Labels L, Someday Y, Complete C, Trash Del, then Skip J, Back K and Open Enter."
+    },
+    {
+      "name": "process-the-inbox.mp4",
+      "kind": "clip",
+      "bytes": 262166,
+      "sha256": "86600139a40be773c7c80cb39e1d11c0176fbe0c97dabe8fd4381c2c2e54d420",
+      "duration": 16.2,
+      "cues": [
+        {
+          "start": 0.4,
+          "end": 3.33,
+          "text": "Four things to sort. Press P to process them"
+        },
+        {
+          "start": 3.33,
+          "end": 5.87,
+          "text": "T: the reply to the venue is due today"
+        },
+        {
+          "start": 5.87,
+          "end": 8.27,
+          "text": "M: the slides go to the Work project"
+        },
+        {
+          "start": 8.27,
+          "end": 10.14,
+          "text": "Y: the idea waits in Someday"
+        },
+        {
+          "start": 10.14,
+          "end": 11.94,
+          "text": "S: the ticket is for Friday"
+        },
+        {
+          "start": 11.94,
+          "end": 16.16,
+          "text": "Inbox zero: every task has a place"
+        }
+      ],
+      "transcript": "Four things to sort. Press P to process them. T: the reply to the venue is due today. M: the slides go to the Work project. Y: the idea waits in Someday. S: the ticket is for Friday. Inbox zero: every task has a place."
+    },
+    {
+      "name": "process-the-inbox-poster.jpg",
+      "kind": "poster",
+      "bytes": 34780,
+      "sha256": "60c9e9bc75d138681051e1e6fd72b528cd6db36663fd15cad9964f8476e3aaa7"
+    },
+    {
+      "name": "process-the-inbox.en.vtt",
+      "kind": "captions",
+      "bytes": 418,
+      "sha256": "6570444dbc127718cb8981847113b53c8c3a2b2829239c7cac777116bedbe8f9"
+    }
+  ]
+}

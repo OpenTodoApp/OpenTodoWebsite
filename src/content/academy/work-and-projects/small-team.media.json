@@ -1,0 +1,86 @@
+{
+  "release": "1.13.3",
+  "recordedOn": "2026-12-02",
+  "files": [
+    {
+      "name": "who-does-what-light.webp",
+      "kind": "screenshot",
+      "bytes": 48026,
+      "sha256": "f14843d048cbc4022443c6d7298dcefe8dcca826a214a2a4badbb37fe4b9e118",
+      "alt": "The shared Client website project with Sam and Alex in its header and six tasks; each row shows its date and who it is assigned to, You or Alex, and Fix the contact form on mobile has one comment. Write the copy for the pricing page has no one yet."
+    },
+    {
+      "name": "who-does-what-dark.webp",
+      "kind": "screenshot",
+      "bytes": 45296,
+      "sha256": "d7388cfb7c17b928ffa2287e20fe44d01773b627f2e1fa4435fed97859ed4439",
+      "alt": "The shared Client website project with Sam and Alex in its header and six tasks; each row shows its date and who it is assigned to, You or Alex, and Fix the contact form on mobile has one comment. Write the copy for the pricing page has no one yet."
+    },
+    {
+      "name": "roles-light.webp",
+      "kind": "screenshot",
+      "bytes": 79234,
+      "sha256": "5e7656ca87cdfc03e3451bd0dd74713d17ba7016e40f3a22c2b4ba5e9dc96575",
+      "alt": "The Share dialog of Client website: an email box with the role editor and a Share button, Invite with a link, Share with a public link, and at the bottom the members, Sam (you) as owner and Alex as editor, with Remove and Make owner."
+    },
+    {
+      "name": "roles-dark.webp",
+      "kind": "screenshot",
+      "bytes": 75092,
+      "sha256": "02acf8b58e029675351957c6c146fd581fa2c07c6493e3ed93fe906ae2aebd41",
+      "alt": "The Share dialog of Client website: an email box with the role editor and a Share button, Invite with a link, Share with a public link, and at the bottom the members, Sam (you) as owner and Alex as editor, with Remove and Make owner."
+    },
+    {
+      "name": "assign-and-comment.mp4",
+      "kind": "clip",
+      "bytes": 244977,
+      "sha256": "1f725344506964d55ff9a39a75d38d080582585ce112de439c78ae6e406174de",
+      "duration": 17.8,
+      "cues": [
+        {
+          "start": 0.4,
+          "end": 3.2,
+          "text": "The pricing copy has no one yet. Select it"
+        },
+        {
+          "start": 3.2,
+          "end": 5.13,
+          "text": "Press Shift+A and type a name"
+        },
+        {
+          "start": 5.13,
+          "end": 8.2,
+          "text": "Enter assigns it, and Alex gets a notification"
+        },
+        {
+          "start": 8.2,
+          "end": 10.34,
+          "text": "Open the task to leave a comment"
+        },
+        {
+          "start": 10.34,
+          "end": 13.13,
+          "text": "Type @ to mention Alex, then the message"
+        },
+        {
+          "start": 13.13,
+          "end": 17.84,
+          "text": "Ctrl+Enter posts it in the task's thread"
+        }
+      ],
+      "transcript": "The pricing copy has no one yet. Select it. Press Shift+A and type a name. Enter assigns it, and Alex gets a notification. Open the task to leave a comment. Type @ to mention Alex, then the message. Ctrl+Enter posts it in the task's thread."
+    },
+    {
+      "name": "assign-and-comment-poster.jpg",
+      "kind": "poster",
+      "bytes": 43995,
+      "sha256": "85cf30cf423b2f758cda61a87034788f975a7eb831f513e1d6052daa0feb5a7a"
+    },
+    {
+      "name": "assign-and-comment.en.vtt",
+      "kind": "captions",
+      "bytes": 440,
+      "sha256": "451e19092b0c2376f40a8420a055afabd360663f041f13c76a618d63b4db1562"
+    }
+  ]
+}
