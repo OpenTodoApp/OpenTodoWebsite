@@ -1,0 +1,81 @@
+{
+  "release": "1.13.3",
+  "recordedOn": "2026-12-02",
+  "files": [
+    {
+      "name": "reminder-fires.mp4",
+      "kind": "clip",
+      "bytes": 247510,
+      "sha256": "5ca59db3a3f799d7b1b14c8ba99da22564964b1b2b20dcb3c613443436933481",
+      "duration": 15,
+      "cues": [
+        {
+          "start": 0.4,
+          "end": 2.93,
+          "text": "The dentist is at 10:00. Open the task"
+        },
+        {
+          "start": 2.93,
+          "end": 5.53,
+          "text": "Next to Reminder, select Add a reminder"
+        },
+        {
+          "start": 5.53,
+          "end": 7.03,
+          "text": "Pick 30 minutes before"
+        },
+        {
+          "start": 7.03,
+          "end": 10.77,
+          "text": "It is 09:30, so the reminder shows in the corner at once"
+        },
+        {
+          "start": 10.77,
+          "end": 15,
+          "text": "Snooze it for 10 minutes, or Dismiss it"
+        }
+      ],
+      "transcript": "The dentist is at 10:00. Open the task. Next to Reminder, select Add a reminder. Pick 30 minutes before. It is 09:30, so the reminder shows in the corner at once. Snooze it for 10 minutes, or Dismiss it."
+    },
+    {
+      "name": "reminder-fires-poster.jpg",
+      "kind": "poster",
+      "bytes": 42090,
+      "sha256": "32051ab26c346aa2799f5f69bf80edb1673ea1cd249aec8db487eee09c696baa"
+    },
+    {
+      "name": "reminder-fires.en.vtt",
+      "kind": "captions",
+      "bytes": 371,
+      "sha256": "99c8961b836ca9828b808a277a0eaea835b0b850b6adb7fa0c8171a3a7626351"
+    },
+    {
+      "name": "remind-me-light.webp",
+      "kind": "screenshot",
+      "bytes": 33562,
+      "sha256": "1ff5706befc0d968c9323e28b067e82d76bdd8ebd3ee7e9f9fc2d41bd93008ae",
+      "alt": "Quick add in Today with the line \"Pay the gas bill friday remind me 1 day before\"; under it a chip reading Friday, a chip reading 1 day before, and the preview says the title will be Pay the gas bill."
+    },
+    {
+      "name": "remind-me-dark.webp",
+      "kind": "screenshot",
+      "bytes": 31940,
+      "sha256": "066e477a4a0e54efe5fad9baf4f78cd4342a1ced6f119d2d8ab2f0b425921ece",
+      "alt": "Quick add in Today with the line \"Pay the gas bill friday remind me 1 day before\"; under it a chip reading Friday, a chip reading 1 day before, and the preview says the title will be Pay the gas bill."
+    },
+    {
+      "name": "in-app-light.webp",
+      "kind": "screenshot",
+      "bytes": 53692,
+      "sha256": "a0ae16b5266bfe218fd3db4d7e8029bb0e11af1abebf0aaa8daf184adfc214ae",
+      "alt": "The Today list with Dentist check-up at 10:00; in the bottom right corner the reminder for Dentist check-up, back at 9:40 after a snooze, with the buttons Snooze 10 min, 1 hour, Tomorrow 09:00 and Dismiss."
+    },
+    {
+      "name": "in-app-dark.webp",
+      "kind": "screenshot",
+      "bytes": 51488,
+      "sha256": "ea597fed3a028c5325aca8f2244e43878c98cba8a43aa88b352d33c0d039f483",
+      "alt": "The Today list with Dentist check-up at 10:00; in the bottom right corner the reminder for Dentist check-up, back at 9:40 after a snooze, with the buttons Snooze 10 min, 1 hour, Tomorrow 09:00 and Dismiss."
+    }
+  ]
+}

@@ -7,6 +7,7 @@ import { bundle } from '../lib/bundle';
 import { featureGroups } from '../lib/features';
 import { LEARN_TYPES, learnEntries } from '../lib/learn';
 import { MANAGED_HOSTS } from '../lib/hosting';
+import { academy, indexableLessons, lessonHref } from '../lib/academy';
 
 const decode = (s: string) => s.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 
@@ -24,7 +25,10 @@ export async function GET() {
   const features = featureGroups().flatMap((g) => g.items.map((f) => ({ t: f.name, s: f.line, u: f.doc, k: `Feature · ${g.title}` })));
   const label = Object.fromEntries(LEARN_TYPES.map((t) => [t.key, t.label]));
   const learn = (await learnEntries()).map((e) => ({ t: e.title, s: e.summary, u: e.href, k: label[e.type] }));
+  // Lessons of live paths (academy D8), with their path as the kind.
+  const { paths } = await academy();
+  const lessons = (await indexableLessons()).map((l) => ({ t: l.data.title, s: l.data.need, u: lessonHref(l.id), k: `Lesson · ${paths.find((p) => p.id === l.id.split('/')[0])?.data.title ?? ''}` }));
   // Site pages people search for by name (hosting-page).
   const pages = [{ t: 'Where to run OpenTodo', s: `${[...MANAGED_HOSTS.map((h) => h.name), 'your own server'].join(', ')}: cost, setup, updates, backups and leaving with your data.`, u: '/hosting/', k: 'Page' }];
-  return new Response(JSON.stringify([...features, ...learn, ...pages, ...docsPages()]), { headers: { 'Content-Type': 'application/json' } });
+  return new Response(JSON.stringify([...features, ...lessons, ...learn, ...pages, ...docsPages()]), { headers: { 'Content-Type': 'application/json' } });
 }

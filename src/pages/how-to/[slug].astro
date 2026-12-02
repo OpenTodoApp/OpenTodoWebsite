@@ -11,6 +11,7 @@ import { SITE } from '../../lib/site';
 import authors from '../../content/authors.json';
 import { manifest } from '../../lib/bundle';
 import { learnEntries } from '../../lib/learn';
+import { reusedBy } from '../../lib/academy';
 
 export async function getStaticPaths() {
   return (await getCollection('howto', (e) => !e.data.draft)).map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
@@ -27,7 +28,8 @@ const href = `/how-to/${entry.id}/`;
 const list = (await learnEntries()).filter((e) => e.type === 'how-tos');
 const at = list.findIndex((e) => e.href === href);
 const position = { label: 'How-to', index: at + 1, total: list.length, prev: list[at - 1], next: list[at + 1] };
-const next = [...related, ...siblings].slice(0, 2).map((e) => ({ href: `/how-to/${e.id}/`, title: e.data.title }));
+// The Academy lessons that build on this how-to follow its neighbours (academy D8).
+const next = [...[...related, ...siblings].slice(0, 2).map((e) => ({ href: `/how-to/${e.id}/`, title: e.data.title })), ...(await reusedBy('howto', entry.id)).map((l) => ({ href: l.href, title: `Lesson: ${l.title}` }))];
 const reviewed = d.lastReviewed.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 ---
 <Base title={d.title} description={d.summary} ogType="article" crumbs={[{ name: 'How-tos', href: '/academy/library/how-tos/' }, { name: d.title, href: Astro.url.pathname }]}>

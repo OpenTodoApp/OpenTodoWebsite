@@ -1,0 +1,82 @@
+{
+  "release": "1.13.3",
+  "recordedOn": "2026-12-02",
+  "files": [
+    {
+      "name": "bottom-bar-light.webp",
+      "kind": "screenshot",
+      "bytes": 55956,
+      "sha256": "1c137bf1be215c4afb148c0793c1f21bad514d73d66e0aa4d2393d21df76157e",
+      "alt": "OpenTodo on a phone: Today for Monday 3 March with an Up next card for Pick up the parcel at 17:00, a Done today count of 0 of 4, and the tasks Pick up the parcel, Milk, Bread and Washing-up liquid. At the bottom, a bar with Inbox, Today, Upcoming and Search, and a round green + button beside it."
+    },
+    {
+      "name": "bottom-bar-dark.webp",
+      "kind": "screenshot",
+      "bytes": 53274,
+      "sha256": "47f49754ff5c4d39ca62ff5291e90c33739c8c90111ad78de756d2af0782bbea",
+      "alt": "OpenTodo on a phone: Today for Monday 3 March with an Up next card for Pick up the parcel at 17:00, a Done today count of 0 of 4, and the tasks Pick up the parcel, Milk, Bread and Washing-up liquid. At the bottom, a bar with Inbox, Today, Upcoming and Search, and a round green + button beside it."
+    },
+    {
+      "name": "add-sheet-light.webp",
+      "kind": "screenshot",
+      "bytes": 25404,
+      "sha256": "971da0904255a3dd16c52881ff69a02fa585d827fb399216a4557106c07b9e8c",
+      "alt": "The Add a task sheet over the lower part of the phone screen, with the line \"Batteries for the smoke alarm tomorrow\" typed in it, a chip reading Tomorrow, Tue 4 Mar, and buttons for project, label and the other details, with a round arrow button to add the task."
+    },
+    {
+      "name": "add-sheet-dark.webp",
+      "kind": "screenshot",
+      "bytes": 22582,
+      "sha256": "01e86b5d35a9a0d1044a594928097f412c37ae3e7ab4738be4d2e86ce6b53a96",
+      "alt": "The Add a task sheet over the lower part of the phone screen, with the line \"Batteries for the smoke alarm tomorrow\" typed in it, a chip reading Tomorrow, Tue 4 Mar, and buttons for project, label and the other details, with a round arrow button to add the task."
+    },
+    {
+      "name": "phone-add.mp4",
+      "kind": "clip",
+      "bytes": 113482,
+      "sha256": "89aee5cee435ac9f8206a36f532f2069f96f40e99019b844d5e2a95948094ef2",
+      "duration": 13.8,
+      "phone": true,
+      "cues": [
+        {
+          "start": 0.4,
+          "end": 3,
+          "text": "The bar: Inbox, Today, Upcoming, Search"
+        },
+        {
+          "start": 3,
+          "end": 4.8,
+          "text": "Tap the round + on any page"
+        },
+        {
+          "start": 4.8,
+          "end": 7.65,
+          "text": "Type the task; \"tomorrow\" becomes a chip"
+        },
+        {
+          "start": 7.65,
+          "end": 9.98,
+          "text": "Tap the arrow; the sheet stays open"
+        },
+        {
+          "start": 9.98,
+          "end": 13.84,
+          "text": "Close it, open Upcoming: there for tomorrow"
+        }
+      ],
+      "transcript": "The bar: Inbox, Today, Upcoming, Search. Tap the round + on any page. Type the task; \"tomorrow\" becomes a chip. Tap the arrow; the sheet stays open. Close it, open Upcoming: there for tomorrow."
+    },
+    {
+      "name": "phone-add-poster.jpg",
+      "kind": "poster",
+      "bytes": 16771,
+      "sha256": "edbef0020c973c692000843727ea826486a5077aa1e2fb4de2f4d1841cdaa71d"
+    },
+    {
+      "name": "phone-add.en.vtt",
+      "kind": "captions",
+      "bytes": 361,
+      "sha256": "9a1c867ec85942371856a648b518dc6d42e5efe917b9f168d37a787f32ced9f2"
+    }
+  ]
+}

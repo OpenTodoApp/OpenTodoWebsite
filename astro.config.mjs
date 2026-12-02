@@ -6,6 +6,7 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import { assertDeployable, resolveBundle } from './scripts/lib/bundle.mjs';
 import { brandIcons, touchIconPng } from './scripts/lib/brand.mjs';
+import { academyHidden } from './scripts/lib/academy-paths.mjs';
 
 const bundle = resolveBundle();
 assertDeployable(bundle);
@@ -141,7 +142,10 @@ export default defineConfig({
     // Preview builds are noindex, so they get no sitemap entries beyond the structure.
     sitemap({
       customPages: docsUrls(),
-      filter: (page) => !page.endsWith('/404/') && !page.endsWith('/404.html'),
+      // Lessons of a path that is not complete yet carry noindex and stay out (academy D8);
+      // the clips are listed in their own video sitemap.
+      filter: (page) => !page.endsWith('/404/') && !page.endsWith('/404.html') && !academyHidden().has(new URL(page).pathname),
+      customSitemaps: ['https://open-todo.app/sitemap-video.xml'],
       i18n: { defaultLocale: 'en', locales: { en: 'en', de: 'de', fr: 'fr', it: 'it', es: 'es', pt: 'pt', zh: 'zh-Hans', nl: 'nl' } },
     }),
     socialCards(),

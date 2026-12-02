@@ -1,0 +1,13 @@
+---
+// A recorded light/dark screenshot pair of a lesson or idea (academy D6), with its alt text from
+// the recorder's manifest and a caption that says what is on screen.
+import ShotPicture from '../ShotPicture.astro';
+import { shotOf } from '../../lib/academy';
+interface Props { id: string; name: string; caption: string; eager?: boolean }
+const { id, name, caption, eager = false } = Astro.props;
+const s = shotOf(id, name);
+---
+<figure class="lesson-shot">
+  <ShotPicture light={s.light} dark={s.dark} alt={s.alt} eager={eager} />
+  <figcaption>{caption}</figcaption>
+</figure>

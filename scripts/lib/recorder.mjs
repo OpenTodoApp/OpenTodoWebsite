@@ -96,12 +96,13 @@ const OVERLAY = `(() => {
     let hide;
     addEventListener('mousemove', (e) => { p.style.left = e.clientX + 'px'; p.style.top = e.clientY + 'px'; }, true);
     addEventListener('mousedown', (e) => { const r = document.createElement('div'); r.className = 'ot-rec-ripple'; r.style.left = e.clientX + 'px'; r.style.top = e.clientY + 'px'; document.body.appendChild(r); setTimeout(() => r.remove(), 600); }, true);
-    const named = { Enter: 'Enter', Escape: 'Esc', Tab: 'Tab', Backspace: 'Backspace', ArrowUp: 'Up', ArrowDown: 'Down', ArrowLeft: 'Left', ArrowRight: 'Right', ' ': 'Space' };
+    // Keys that mean an action on their own; Space and Backspace are typing, shown only with a modifier.
+    const named = { Enter: 'Enter', Escape: 'Esc', Tab: 'Tab', ArrowUp: 'Up', ArrowDown: 'Down', ArrowLeft: 'Left', ArrowRight: 'Right' };
     addEventListener('keydown', (e) => {
       if (['Shift', 'Control', 'Alt', 'Meta'].includes(e.key)) return;
       // Typed text is not shown; a shortcut (a modifier held) or a named key is.
       const mods = [e.ctrlKey && 'Ctrl', e.altKey && 'Alt', e.metaKey && 'Cmd', e.shiftKey && 'Shift'].filter(Boolean);
-      const key = named[e.key] || (e.key.length === 1 ? e.key.toUpperCase() : e.key);
+      const key = named[e.key] || (e.key === ' ' ? 'Space' : e.key.length === 1 ? e.key.toUpperCase() : e.key);
       if (!mods.length && !named[e.key]) return;
       k.textContent = [...mods, key].join(' + ');
       k.style.opacity = '1'; clearTimeout(hide); hide = setTimeout(() => { k.style.opacity = '0'; }, 1100);
@@ -183,13 +184,16 @@ export async function createRecorder({ base, images, media, manifest = null, req
         execFileSync('ffmpeg', ['-v', 'error', '-y', '-ss', String(trim), '-i', path.join(dir, webm), '-an', '-c:v', 'libx264', '-preset', 'slow', '-crf', '26', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', out]);
         return Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', out]).toString().trim());
       };
-      const poster = async (dir, video, out) => {
-        execFileSync('ffmpeg', ['-v', 'error', '-y', '-sseof', '-0.5', '-i', video, '-frames:v', '1', path.join(dir, 'poster.png')]);
+      // The poster is the frame at `at` seconds, or the last one.
+      const poster = async (dir, video, out, at) => {
+        execFileSync('ffmpeg', ['-v', 'error', '-y', ...(at === undefined ? ['-sseof', '-0.5'] : ['-ss', String(at)]), '-i', video, '-frames:v', '1', path.join(dir, 'poster.png')]);
         await sharp(path.join(dir, 'poster.png')).resize({ width: 1280, withoutEnlargement: true }).jpeg({ quality: 70, mozjpeg: true }).toFile(out);
       };
 
       /** A captioned clip (academy D6). */
-      const clip = async (name, run, { maxSeconds = 20, phone: clipPhone = phone } = {}) => {
+      // The poster shows the clip's turning point: by default the end of the step before the last
+      // (the chips, the reminder in the corner), or the end of the step whose number `poster` names.
+      const clip = async (name, run, { maxSeconds = 20, phone: clipPhone = phone, poster: posterStep } = {}) => {
         const dir = fs.mkdtempSync(path.join(media, '.clip-'));
         try {
           const vctx = await context({ phone: clipPhone, deviceScaleFactor: 1, recordVideo: { dir, size: clipPhone ? PHONE : LAPTOP } });
@@ -218,7 +222,8 @@ export async function createRecorder({ base, images, media, manifest = null, req
           const vtt = path.join(media, `${name}.en.vtt`);
           fs.writeFileSync(vtt, webvtt(cues));
           const posterFile = path.join(media, `${name}-poster.jpg`);
-          await poster(dir, video, posterFile);
+          const turn = cues[(posterStep ?? Math.max(1, cues.length - 1)) - 1] ?? cues.at(-1);
+          await poster(dir, video, posterFile, Math.max(0, turn.end - 0.3));
           note({ name: path.basename(video), kind: 'clip', bytes: fs.statSync(video).size, sha256: sha256(video), duration: Math.round(duration * 10) / 10, phone: clipPhone || undefined, cues: cues.map((c) => ({ start: Math.round(c.start * 100) / 100, end: Math.round(c.end * 100) / 100, text: c.lines.join(' ') })), transcript: transcriptOf(cues) });
           note({ name: path.basename(posterFile), kind: 'poster', bytes: fs.statSync(posterFile).size, sha256: sha256(posterFile) });
           note({ name: path.basename(vtt), kind: 'captions', bytes: fs.statSync(vtt).size, sha256: sha256(vtt) });

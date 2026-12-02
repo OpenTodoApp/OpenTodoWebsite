@@ -10,6 +10,7 @@ import JsonLd from './JsonLd.astro';
 import { SITE } from '../lib/site';
 import authors from '../content/authors.json';
 import { LEARN_TYPES, learnEntries } from '../lib/learn';
+import { reusedBy } from '../lib/academy';
 
 type Entry = CollectionEntry<'guides'> | CollectionEntry<'toolkit'>;
 interface Props { entry: Entry; section: { href: string; label: string } }
@@ -25,6 +26,8 @@ const me = list[at];
 const position = { label: LEARN_TYPES.find((t) => t.key === type)!.label, index: at + 1, total: list.length, prev: list[at - 1], next: list[at + 1] };
 const templates = await getEntries(d.templates.map((id) => ({ collection: 'templates' as const, id })));
 templates.forEach((t, i) => { if (!t) throw new Error(`${entry.collection}/${entry.id} lists template "${d.templates[i]}", which does not exist`); });
+// The Academy lessons that build on this piece (academy D8: links both ways).
+const lessons = (await reusedBy(entry.collection === 'guides' ? 'guide' : 'toolkit', entry.id)).map((l) => ({ href: l.href, title: `Lesson: ${l.title}` }));
 const reviewed = d.lastReviewed.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 ---
 <Base title={d.title} description={d.summary} ogType="article" crumbs={[{ name: section.label, href: section.href }, { name: d.title, href: Astro.url.pathname }]}>
@@ -44,7 +47,7 @@ const reviewed = d.lastReviewed.toLocaleDateString('en-GB', { day: 'numeric', mo
       { label: 'Reviewed', value: reviewed },
     ]}
     sources={d.sources}
-    next={[position.next, ...list.filter((e) => e !== position.next && e.href !== href && e.topic === me?.topic)].filter(Boolean).slice(0, 2) as { href: string; title: string }[]}
+    next={[...([position.next, ...list.filter((e) => e !== position.next && e.href !== href && e.topic === me?.topic)].filter(Boolean).slice(0, 2) as { href: string; title: string }[]), ...lessons]}
   >
     <Content />
   </ArticleLayout>

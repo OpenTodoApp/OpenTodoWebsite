@@ -25,7 +25,10 @@ async function freshServer(pin) {
     const port = execFileSync('docker', ['port', id, '8080/tcp']).toString().trim().split('\n')[0].split(':').pop();
     const url = `http://127.0.0.1:${port}`;
     for (let i = 0; i < 60; i++) {
-      try { if ((await fetch(`${url}/api/v1/auth/status`)).ok) return { url, stop }; } catch { /* starting */ }
+      try {
+        // The API answers before the app shell is served; wait for both, then let it settle.
+        if ((await fetch(`${url}/api/v1/auth/status`)).ok && (await fetch(`${url}/`)).ok) { await new Promise((r) => setTimeout(r, 3000)); return { url, stop }; }
+      } catch { /* starting */ }
       await new Promise((r) => setTimeout(r, 500));
     }
     throw new Error(`OpenTodo ${pin} did not start within 30 s`);

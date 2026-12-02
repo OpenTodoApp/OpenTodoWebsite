@@ -1,0 +1,86 @@
+{
+  "release": "1.13.3",
+  "recordedOn": "2026-12-02",
+  "files": [
+    {
+      "name": "search-light.webp",
+      "kind": "screenshot",
+      "bytes": 39730,
+      "sha256": "8fd3f48c4cfdcbdb15f83342eb9d302d09491c4e23a10673363078251f0060f3",
+      "alt": "The search box over Today with \"engineer\" typed; the one task found is Book the boiler service, with the matching word highlighted in its notes, followed by Search Help and Add \"engineer\" as a task."
+    },
+    {
+      "name": "search-dark.webp",
+      "kind": "screenshot",
+      "bytes": 36926,
+      "sha256": "c63e3c3ae0a278b1847f329c9af86574dc0ff919a6c7c06fee455d3a68a6438a",
+      "alt": "The search box over Today with \"engineer\" typed; the one task found is Book the boiler service, with the matching word highlighted in its notes, followed by Search Help and Add \"engineer\" as a task."
+    },
+    {
+      "name": "trash-light.webp",
+      "kind": "screenshot",
+      "bytes": 17564,
+      "sha256": "fe941e6e34e0f4c4e3322bad15bf8f1d59ccf70a5e03eb819d2a083efe6e236c",
+      "alt": "The Trash, deleted permanently after 30 days: Order new bike lights from Travel, deleted on 2 March at 18:40 with 30 days left, with Restore and Delete permanently beside it."
+    },
+    {
+      "name": "trash-dark.webp",
+      "kind": "screenshot",
+      "bytes": 16424,
+      "sha256": "1a02b0c59fb0f06bb46db1a9dcf07a36ad91431fb4ee96ec5b801cc3002f1f83",
+      "alt": "The Trash, deleted permanently after 30 days: Order new bike lights from Travel, deleted on 2 March at 18:40 with 30 days left, with Restore and Delete permanently beside it."
+    },
+    {
+      "name": "search-and-save.mp4",
+      "kind": "clip",
+      "bytes": 384443,
+      "sha256": "cd666870c7688bb2973740e568d2e104cfa57caf1bbbf3a0bdbd949b3caf1641",
+      "duration": 16.4,
+      "cues": [
+        {
+          "start": 0.4,
+          "end": 2.47,
+          "text": "Press Ctrl+K anywhere to search"
+        },
+        {
+          "start": 2.47,
+          "end": 5.73,
+          "text": "Type a word you remember, even one from the notes"
+        },
+        {
+          "start": 5.73,
+          "end": 7.23,
+          "text": "Enter opens the task"
+        },
+        {
+          "start": 7.23,
+          "end": 9.63,
+          "text": "A filter query works in the same box"
+        },
+        {
+          "start": 9.63,
+          "end": 11.13,
+          "text": "Open it as a new view"
+        },
+        {
+          "start": 11.13,
+          "end": 16.4,
+          "text": "Save it with a name: it is pinned in the sidebar"
+        }
+      ],
+      "transcript": "Press Ctrl+K anywhere to search. Type a word you remember, even one from the notes. Enter opens the task. A filter query works in the same box. Open it as a new view. Save it with a name: it is pinned in the sidebar."
+    },
+    {
+      "name": "search-and-save-poster.jpg",
+      "kind": "poster",
+      "bytes": 33217,
+      "sha256": "c62fa3f7e5e1922e57834ecaff2a1d0e00968f3b04356960c1e79e8a380eaa7a"
+    },
+    {
+      "name": "search-and-save.en.vtt",
+      "kind": "captions",
+      "bytes": 416,
+      "sha256": "513b3bf934556d46c33f4e357f367033bd1c544fc4a04c32fa82bfb2de9dbe98"
+    }
+  ]
+}

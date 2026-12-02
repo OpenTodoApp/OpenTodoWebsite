@@ -17,8 +17,10 @@ interface Props {
   facts: { label: string; value: string }[];
   sources: string[];
   next: Link[];
+  /** The title and the "hero" slot span the full width above the columns (academy D3: a lesson's clip). */
+  wide?: boolean;
 }
-const { title, summary, crumbs, position, headings, facts, sources, next } = Astro.props;
+const { title, summary, crumbs, position, headings, facts, sources, next, wide = false } = Astro.props;
 const toc = headings.filter((h) => h.depth === 2);
 ---
 <article class="article">
@@ -36,12 +38,23 @@ const toc = headings.filter((h) => h.depth === 2);
         </p>
       )}
     </nav>
-    <div class="article-grid">
-      <div class="article-main">
+    {wide && (
+      <div class="article-wide">
         <header>
           <h1><span class="article-ring" aria-hidden="true"></span>{title}</h1>
           <p class="lede">{summary}</p>
         </header>
+        <slot name="hero" />
+      </div>
+    )}
+    <div class:list={['article-grid', { 'article-grid-wide': wide }]}>
+      <div class="article-main">
+        {!wide && (
+          <header>
+            <h1><span class="article-ring" aria-hidden="true"></span>{title}</h1>
+            <p class="lede">{summary}</p>
+          </header>
+        )}
         <slot name="before" />
         <div class="prose article-body"><slot /></div>
       </div>

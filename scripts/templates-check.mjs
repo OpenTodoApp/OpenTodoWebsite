@@ -136,6 +136,21 @@ async function main() {
     await api('POST', `/api/v1/import/jobs/${result.job}/undo`);
     await api('POST', '/api/v1/trash/purge');
   }
+  // The Academy's paths as template files (academy D5), as the build wrote them.
+  const academyDir = path.join(ROOT, 'dist/academy');
+  const pathFiles = fs.existsSync(academyDir) ? fs.readdirSync(academyDir).filter((f) => f.endsWith('.json')).sort() : [];
+  if (!pathFiles.length) console.log('no dist/academy/*.json (run npm run build first to check the Academy paths)');
+  for (const file of pathFiles) {
+    const slug = `academy-${file.replace(/\.json$/, '')}`;
+    if (only.size && !only.has(slug)) continue;
+    const doc = JSON.parse(fs.readFileSync(path.join(academyDir, file), 'utf8'));
+    let result;
+    try { result = await importTemplate(slug, doc); } catch (err) { result = { ok: false, problems: [err.message] }; }
+    if (!result.ok) { failures.push(slug); console.error(`FAIL ${slug}\n${result.problems.map((p) => `  - ${p}`).join('\n')}`); continue; }
+    console.log(`ok   ${slug} (${doc.tasks.length} tasks)`);
+    await api('POST', `/api/v1/import/jobs/${result.job}/undo`);
+    await api('POST', '/api/v1/trash/purge');
+  }
   if (failures.length) {
     console.error(`\n${failures.length} template(s) failed to import: ${failures.join(', ')}`);
     process.exit(1);

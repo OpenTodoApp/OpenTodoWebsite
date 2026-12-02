@@ -1,0 +1,87 @@
+---
+// A lesson (academy D3): the need, the clip with captions and transcript, then the body (what you
+// need, steps, good to know, next level) with the recorded screenshots placed before "Good to
+// know", and "Take it further" from the lesson's `reuses`. A lesson of a path that is not complete
+// yet is built with noindex and stays out of the map, the sitemap and the search index (D8).
+import { render } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import ArticleLayout from '../../../components/ArticleLayout.astro';
+import JsonLd from '../../../components/JsonLd.astro';
+import EndCta from '../../../components/EndCta.astro';
+import Icon from '../../../components/Icon.astro';
+import LessonClip from '../../../components/academy/LessonClip.astro';
+import LessonShot from '../../../components/academy/LessonShot.astro';
+import { SITE } from '../../../lib/site';
+import authors from '../../../content/authors.json';
+import { academy, isComplete, lessonHref, lessonTitle, lessonsOf, manifestOf, pathHref, reuseHref, videoObject, type AcademyPath, type Lesson } from '../../../lib/academy';
+import { getEntry } from 'astro:content';
+
+export async function getStaticPaths() {
+  const { paths } = await academy();
+  const out = [];
+  for (const p of paths) for (const l of await lessonsOf(p)) out.push({ params: { path: p.id, lesson: l.id.split('/')[1] }, props: { p, lesson: l } });
+  return out;
+}
+const { p, lesson } = Astro.props as { p: AcademyPath; lesson: Lesson };
+const d = lesson.data;
+const { headings } = await render(lesson);
+const html = lesson.rendered?.html ?? '';
+// The screenshots go before "Good to know" (D3, the order of a lesson page).
+const cut = html.search(/<h2 id="good-to-know"/);
+const [before, after] = cut < 0 ? [html, ''] : [html.slice(0, cut), html.slice(cut)];
+const lessons = await lessonsOf(p);
+const at = lessons.findIndex((l) => l.id === lesson.id);
+const prev = lessons[at - 1], next = lessons[at + 1];
+const live = await isComplete(p);
+const m = manifestOf(lesson.id);
+const href = lessonHref(lesson.id);
+const reviewed = d.lastReviewed.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const LABELS: Record<string, string> = { howto: 'How-to', guide: 'Method', template: 'Template', toolkit: 'Setup', idea: 'Idea' };
+const COLLECTION: Record<string, 'howto' | 'guides' | 'templates' | 'toolkit'> = { howto: 'howto', guide: 'guides', template: 'templates', toolkit: 'toolkit' };
+const further: { label: string; href: string; title: string }[] = [];
+for (const [kind, slugs] of Object.entries(d.reuses)) for (const s of slugs ?? []) {
+  const e = COLLECTION[kind] ? await getEntry(COLLECTION[kind], s) : undefined;
+  further.push({ label: LABELS[kind], href: reuseHref(kind, s), title: (e?.data as { title?: string } | undefined)?.title ?? s });
+}
+const playground = d.playground ? { href: '/playground/', label: d.playground === 'quick-add' ? 'Try quick add here, without an account' : 'Try a filter here, without an account' } : undefined;
+---
+<Base title={lessonTitle(d.seoTitle)} description={d.description} ogType="article" noindex={!live} crumbs={[{ name: 'Academy', href: '/academy/' }, { name: p.data.title, href: pathHref(p.id) }, { name: d.title, href }]}>
+  <JsonLd slot="head" data={[
+    { '@type': 'Article', headline: d.title, description: d.description, ...(d.datePublished && { datePublished: d.datePublished.toISOString().slice(0, 10) }), dateModified: d.lastReviewed.toISOString().slice(0, 10), inLanguage: 'en', author: { '@type': 'Person', name: authors.raffaele.name, url: authors.raffaele.url }, publisher: { '@type': 'Organization', name: 'OpenTodo', url: SITE.url }, mainEntityOfPage: `${SITE.url}${href}`, isPartOf: { '@type': 'ItemList', name: p.data.title, url: `${SITE.url}${pathHref(p.id)}` } },
+    ...d.clips.map((c) => videoObject(lesson.id, c.name, c.caption, d.title)),
+  ]} />
+  <ArticleLayout
+    title={d.title}
+    summary={`Try this if… ${d.need}`}
+    crumbs={[{ href: '/academy/', label: 'Academy' }, { href: pathHref(p.id), label: p.data.title }]}
+    position={{ label: 'Lesson', index: at + 1, total: p.data.lessons.length, prev: prev && { href: lessonHref(prev.id), title: prev.data.title }, next: next && { href: lessonHref(next.id), title: next.data.title } }}
+    headings={headings}
+    facts={[
+      { label: 'Time', value: `${d.minutes} minutes` },
+      { label: 'Path', value: `${p.data.title}, lesson ${at + 1} of ${p.data.lessons.length}` },
+      { label: 'Recorded on', value: `OpenTodo ${m.release}` },
+      { label: 'Last reviewed', value: reviewed },
+    ]}
+    sources={d.sources}
+    next={[...(next ? [{ href: lessonHref(next.id), title: `Next: ${next.data.title}` }] : []), { href: pathHref(p.id), title: `Back to ${p.data.title}` }]}
+    wide
+  >
+    <div slot="hero" class="lesson-watch">
+      {d.clips.map((c) => <LessonClip id={lesson.id} name={c.name} caption={c.caption} />)}
+    </div>
+    <Fragment set:html={before} />
+    {playground && <p class="lesson-try"><Icon name="sparkles" size={16} /> <a href={playground.href}>{playground.label}</a></p>}
+    {d.shots.map((s) => <LessonShot id={lesson.id} name={s.name} caption={s.caption} />)}
+    <Fragment set:html={after} />
+    {further.length > 0 && (
+      <>
+        <h2 id="take-it-further">Take it further</h2>
+        <ul class="lesson-further">{further.map((f) => <li><span class="lesson-kind">{f.label}</span><a href={f.href}>{f.title}</a></li>)}</ul>
+      </>
+    )}
+    <nav class="lesson-next" aria-label="Next in this path">
+      {next ? <a class="btn btn-primary" href={lessonHref(next.id)}>Next: {next.data.title} <Icon name="arrow-right" size={16} /></a> : <a class="btn btn-primary" href={pathHref(p.id)}>Back to {p.data.title} <Icon name="arrow-right" size={16} /></a>}
+    </nav>
+  </ArticleLayout>
+  <EndCta title="Try it in the real app." />
+</Base>

@@ -1,29 +1,76 @@
 ---
-// /academy (academy D1): the Academy home. The map of paths and the ideas join it as their content
-// is published; until then it shows the search, the library and the fixes for common problems,
-// which /learn/ showed before.
-import Catalog from '../../components/catalog/Catalog.astro';
+// /academy (academy D1): the Academy home. The search, the map of the stages (only paths whose
+// lessons are all published), then the library and "Something is wrong", which /learn/ showed
+// before. Ideas join between the map and the library when the first ones are published.
+import Base from '../../layouts/Base.astro';
+import CatalogSearch from '../../components/catalog/CatalogSearch.astro';
 import CatalogRows from '../../components/catalog/CatalogRows.astro';
 import EndCta from '../../components/EndCta.astro';
 import DiscordButton from '../../components/DiscordButton.astro';
+import Icon from '../../components/Icon.astro';
+import JsonLd from '../../components/JsonLd.astro';
 import { SITE } from '../../lib/site';
 import { LEARN_TYPES, LIBRARY, learnEntries, libraryType } from '../../lib/learn';
-import { learnRail } from '../../lib/catalog';
+import { STAGE_TITLES, lessonsOf, livePaths, minutesOf, pathHref } from '../../lib/academy';
 
 const all = await learnEntries();
 const fixes = all.filter((e) => e.group === 'Fix it');
 const types = LEARN_TYPES.map((t) => ({ title: t.title, href: libraryType(t.key), line: t.lede, meta: `${all.filter((e) => e.type === t.key).length}` }));
+const live = await livePaths();
+const stages = [...new Set(live.map((p) => p.data.stage))].sort();
+const cards = await Promise.all(live.map(async (p) => { const ls = await lessonsOf(p); return { p, lessons: ls.length, minutes: minutesOf(ls) }; }));
 ---
-<Catalog title="OpenTodo Academy" heading="OpenTodo Academy" description="Learn OpenTodo one need at a time, in the real app: the library of setup guides, methods, how-tos and templates, and fixes for common problems." rail={learnRail(all)}>
-  <CatalogRows id="library" title="Library" icon="book-open" total={all.length} more={LIBRARY} items={[...types, { title: 'Which method fits you?', href: '/guides/quiz/', line: 'Two questions lead to a method, its guide and a template.', meta: 'Quiz' }]} />
-  <section class="catalog-rows" id="fix" aria-labelledby="fix-title">
-    <h2 id="fix-title" class="catalog-rows-title"><span>Something is wrong</span><span class="count">{fixes.length}</span></h2>
-    <ul>
-      {fixes.map((e) => <li><a href={e.href}>{e.title}</a><p>{e.summary}</p></li>)}
-      <li><a href="/docs/troubleshooting/">Everything else, in the docs</a></li>
-    </ul>
-    <p class="meta catalog-help">Still stuck? <a href={SITE.discord}>Ask on Discord</a> or <a href={`${SITE.appRepo}/issues`}>open an issue</a>.</p>
-    <div class="cta-row"><DiscordButton small /></div>
+<Base title="OpenTodo Academy" description="Learn OpenTodo one need at a time, in the real app: short lessons with captioned video, ideas, setup guides, methods, how-tos and fixes for common problems." schemaType="CollectionPage">
+  {live.length > 0 && <JsonLd slot="head" data={{ '@type': 'ItemList', name: 'OpenTodo Academy paths', itemListElement: live.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.data.title, url: `${SITE.url}${pathHref(p.id)}` })) }} />}
+  <section class="page-head academy-head">
+    <div class="wrap">
+      <h1>OpenTodo Academy</h1>
+      <p class="lede">Learn OpenTodo one need at a time, in the real app.</p>
+      <CatalogSearch />
+    </div>
   </section>
-  <EndCta slot="after" title="Put it into practice." />
-</Catalog>
+  <div class="wrap academy-main" data-catalog-main>
+    {stages.length > 0 && (
+      <section class="academy-map" aria-labelledby="map-title">
+        <h2 id="map-title" class="visually-hidden">Paths</h2>
+        <ol class="map-stages">
+          {stages.map((s) => {
+            const here = cards.filter((c) => c.p.data.stage === s);
+            return (
+              <li class="map-stage">
+                <span class="map-num" aria-hidden="true">{s}</span>
+                <div class="map-stage-body">
+                  <p class="map-stage-title">{STAGE_TITLES[s]}</p>
+                  <ul class:list={['map-paths', { 'map-paths-two': here.length > 1 }]}>
+                    {here.map((c) => (
+                      <li>
+                        <a class="map-path" href={pathHref(c.p.id)}>
+                          <span class="map-path-title">{c.p.data.title}</span>
+                          <span class="map-path-line">{c.p.data.summary}</span>
+                          <span class="map-path-meta"><Icon name="clock" size={14} /> {c.lessons} lessons · {c.minutes} min</span>
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              </li>
+            );
+          })}
+        </ol>
+      </section>
+    )}
+    <div class="academy-lower">
+      <CatalogRows id="library" title="Library" icon="book-open" total={all.length} more={LIBRARY} items={[...types, { title: 'Which method fits you?', href: '/guides/quiz/', line: 'Two questions lead to a method, its guide and a template.', meta: 'Quiz' }]} />
+      <section class="catalog-rows" id="fix" aria-labelledby="fix-title">
+        <h2 id="fix-title" class="catalog-rows-title"><span>Something is wrong</span><span class="count">{fixes.length}</span></h2>
+        <ul>
+          {fixes.map((e) => <li><a href={e.href}>{e.title}</a><p>{e.summary}</p></li>)}
+          <li><a href="/docs/troubleshooting/">Everything else, in the docs</a></li>
+        </ul>
+        <p class="meta catalog-help">Still stuck? <a href={SITE.discord}>Ask on Discord</a> or <a href={`${SITE.appRepo}/issues`}>open an issue</a>.</p>
+        <div class="cta-row"><DiscordButton small /></div>
+      </section>
+    </div>
+  </div>
+  <EndCta title="Put it into practice." />
+</Base>
