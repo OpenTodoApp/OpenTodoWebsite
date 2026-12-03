@@ -1,31 +1,38 @@
 ---
-// /themes (themes-gallery, task group 1): the page the app's Browse themes link opens
-// (https://open-todo.app/themes/#from=<instance origin>). While the pinned bundle carries no
-// theme kit it says how to get themes in the pinned release, every way linked to its section of
-// the bundle's themes docs; the gallery comes with a bundle that has theme-kit/ (themes-gallery
-// group 3). The #from fragment is not read here: it never leaves the browser, and analytics
-// excludes fragments (Base.astro, data-exclude-hash). Plain HTML, so it reads without JavaScript.
+// /themes/ (theme-library spec "Theme gallery"): the library, featured first, then newest, and
+// the other ways to get a theme. The app's Browse themes link opens this page with
+// #from=<instance origin>; src/scripts/themes.ts keeps it on the device and drops the fragment,
+// and analytics excludes fragments (Base.astro, data-exclude-hash).
 import Base from '../../layouts/Base.astro';
 import LinkRows, { type LinkRow } from '../../components/LinkRows.astro';
-import EndCta from '../../components/EndCta.astro';
+import ThemeFilters from '../../components/themes/ThemeFilters.astro';
+import ThemeGrid from '../../components/themes/ThemeGrid.astro';
+import ThemeScript from '../../components/themes/ThemeScript.astro';
+import { themes } from '../../lib/themes';
 
 const ways: LinkRow[] = [
   { icon: 'palette', title: 'Choose a built-in theme', href: '/docs/themes/#catalogue', line: 'OpenTodo Light and OpenTodo Dark, plus fourteen themes from well-known editor palettes such as Solarized, Gruvbox, Catppuccin, Nord and Dracula. In Settings → Appearance, one for light and one for dark.' },
   { icon: 'pencil', title: 'Make your own', href: '/docs/themes/#the-editor', line: 'The theme editor in Settings → Appearance: pick a few colours and OpenTodo derives the rest, with a contrast check as you go.' },
   { icon: 'upload', title: 'Import a theme file', href: '/docs/themes/#theme-files', line: 'Import a theme someone shared as a file, or <a href="/docs/themes/#importing-a-vs-code-colour-theme">a VS Code colour theme</a>.' },
   { icon: 'server', title: 'Themes from your server', href: '/docs/themes/#themes-from-your-server', line: 'Whoever runs your server can offer themes to everyone on it.' },
+  { icon: 'git-pull-request', title: 'Add your theme', href: 'https://github.com/OpenTodoApp/themes/blob/main/CONTRIBUTING.md', line: 'Themes in this gallery come from the OpenTodoApp/themes repository, by pull request.' },
 ];
 ---
-<Base title="Themes" description="Themes for OpenTodo: the built-in themes, the theme editor, importing a theme file or a VS Code colour theme, and themes from your server.">
-  <section class="page-head tech-head">
-    <div class="wrap narrow">
+<Base schemaType="CollectionPage" title="Themes" description="Colour themes for OpenTodo, made by its community. Preview each one in light and dark, then open it in your own OpenTodo in one click.">
+  <section class="page-head">
+    <div class="wrap">
       <h1>Themes</h1>
-      <p class="lede">Change the colours of the whole app, one theme for light and one for dark.</p>
+      <p class="lede">Open one in your OpenTodo in one click, or copy it and paste it in Settings.</p>
+      <ThemeFilters />
+    </div>
+  </section>
+  <section class="section" style="padding-top: 1rem">
+    <div class="wrap">
+      <ThemeGrid themes={themes} />
     </div>
   </section>
   <div class="wrap narrow tech-body">
-    <LinkRows id="ways" title="Ways to get a theme" items={ways} />
-    <p class="build-note">A gallery of themes made by the community is coming to this page.</p>
+    <LinkRows id="ways" title="Other ways to get a theme" items={ways} />
   </div>
-  <EndCta title="See the themes in the app." />
+  <ThemeScript />
 </Base>

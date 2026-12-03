@@ -1,19 +1,19 @@
 {
-  "release": "1.13.3",
-  "recordedOn": "2026-12-02",
+  "release": "1.14.0",
+  "recordedOn": "2026-12-03",
   "files": [
     {
       "name": "birthday-light.webp",
       "kind": "screenshot",
-      "bytes": 42336,
-      "sha256": "a862f0d3d20e27d074fbd43f158bf6f4b6c7aa30e7ef3de8a69952c8d707a475",
+      "bytes": 38214,
+      "sha256": "f2f449867bbd86d00cff471f7f7af6796c8c62a71e21b573c5e5218da1406665",
       "alt": "The Birthdays project with four birthdays that repeat every year, Mia's on 14 March. In the bottom right corner, the reminder for Mia's birthday that went off a week earlier, on 7 March at 9:00, with Snooze 10 min, 1 hour, Tomorrow 09:00 and Dismiss."
     },
     {
       "name": "birthday-dark.webp",
       "kind": "screenshot",
-      "bytes": 39796,
-      "sha256": "3b1650a7fa31ac0ccca1d710d6a4a2968e5fe7e49ed0ab40eba4fe250bc861db",
+      "bytes": 36050,
+      "sha256": "8b85727f2aff7bb2e704f232e1fcfb15995688c4498b70d61922aede312b968b",
       "alt": "The Birthdays project with four birthdays that repeat every year, Mia's on 14 March. In the bottom right corner, the reminder for Mia's birthday that went off a week earlier, on 7 March at 9:00, with Snooze 10 min, 1 hour, Tomorrow 09:00 and Dismiss."
     }
   ]

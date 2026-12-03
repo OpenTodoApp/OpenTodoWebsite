@@ -1,0 +1,12 @@
+---
+// The gallery's filters: links to a static page per kind, so filtering needs no script.
+import { KINDS } from '../../lib/themes';
+interface Props { kind?: string }
+const { kind } = Astro.props;
+---
+<nav class="filters" aria-label="Filter themes">
+  <ul class="jump">
+    <li><a href="/themes/" aria-current={!kind ? 'page' : undefined}>All</a></li>
+    {KINDS.map((k) => <li><a href={`/themes/kind/${k.kind}/`} aria-current={kind === k.kind ? 'page' : undefined}>{k.label}</a></li>)}
+  </ul>
+</nav>

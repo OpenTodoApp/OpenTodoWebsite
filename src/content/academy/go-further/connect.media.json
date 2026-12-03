@@ -1,21 +1,21 @@
 {
-  "release": "1.13.3",
-  "recordedOn": "2026-12-02",
+  "release": "1.14.0",
+  "recordedOn": "2026-12-03",
   "files": [
     {
       "name": "webhook.mp4",
       "kind": "clip",
-      "bytes": 627254,
-      "sha256": "41c237df2607cb9a851ea7d3f0c90cae5d2ccd0d6e1f79c2e8e8b99d1228477a",
-      "duration": 18.5,
+      "bytes": 645458,
+      "sha256": "bf67c911131eb9391930b0c7d7c9c267699da11488bc236ee30dacad4e71d56a",
+      "duration": 18.4,
       "cues": [
         {
           "start": 0.4,
-          "end": 3.13,
+          "end": 3.14,
           "text": "In Settings → Integrations, open Webhooks"
         },
         {
-          "start": 3.13,
+          "start": 3.14,
           "end": 7,
           "text": "The receiver is on your own network: allow private targets"
         },
@@ -26,12 +26,12 @@
         },
         {
           "start": 10.67,
-          "end": 14.2,
+          "end": 14.21,
           "text": "Create it, and copy the signing secret: it shows once"
         },
         {
-          "start": 14.2,
-          "end": 18.48,
+          "start": 14.21,
+          "end": 18.4,
           "text": "Send test: the receiver answers HTTP 200"
         }
       ],
@@ -40,48 +40,48 @@
     {
       "name": "webhook-poster.jpg",
       "kind": "poster",
-      "bytes": 45110,
-      "sha256": "da6c48e18602b78588acdcdb535e3c36e2c9bc8941ddc45c094d6a92df534417"
+      "bytes": 44011,
+      "sha256": "9ac9f3adccbeab01b68fe9e4421e6755ce1de93eadbe11776cb78c68310f40c2"
     },
     {
       "name": "webhook.en.vtt",
       "kind": "captions",
       "bytes": 426,
-      "sha256": "120038cee094638b712859143612880b955d5a7805ffce5a674f3b260dc86f14"
+      "sha256": "e5ec599dcb7f79c19baebdc0500c28653fd9d990bd30157bcbd165aed26f4cd5"
+    },
+    {
+      "name": "webhook.webm",
+      "kind": "webm",
+      "bytes": 526736,
+      "sha256": "8f22da05005764563c59e54052f9ff970dd8dd7640b998d2c4e8b45376fb7b06"
     },
     {
       "name": "delivery-log-light.webp",
       "kind": "screenshot",
-      "bytes": 31084,
-      "sha256": "61efc94560a7cc0e08d2a2d14f69c554bf7ff8eb8ca34cb3d239af96601a67fe",
+      "bytes": 26558,
+      "sha256": "f2d15aa9f6a6de8cff4c3aad0162366f8e1562582e4d3ce872405d17ab3afd11",
       "alt": "The webhook to the receiver, for task.completed in all projects, Active. Its delivery log lists two deliveries, both delivered at the first attempt with HTTP 200: task.completed, whose response reads \"Received task.completed: Hang the laundry\", and the test ping below it."
     },
     {
       "name": "delivery-log-dark.webp",
       "kind": "screenshot",
-      "bytes": 29060,
-      "sha256": "271a464e748083fc310ddfcf38e14510f2820caf2f7c40f24f2a565c5cee7bad",
+      "bytes": 25264,
+      "sha256": "85288f6579ad8305dab6e959ea5f9da074b137e391c191a45503bbaa9ae7151e",
       "alt": "The webhook to the receiver, for task.completed in all projects, Active. Its delivery log lists two deliveries, both delivered at the first attempt with HTTP 200: task.completed, whose response reads \"Received task.completed: Hang the laundry\", and the test ping below it."
     },
     {
       "name": "new-token-light.webp",
       "kind": "screenshot",
-      "bytes": 52582,
-      "sha256": "e3a4ab28ffbcdea87cc8af0b269dd3024305fd9fbb0984649fac6c355c343f38",
+      "bytes": 44428,
+      "sha256": "9695dad15016f779bf3974da8c20eaf3060a69a1bc84333d7b092d7db54e5c0c",
       "alt": "The New API token dialog with the name Home Assistant and four kinds of access: Full access, selected, then Read only, Assistant and Admin, each with one line saying what it allows; Cancel and Create token at the bottom."
     },
     {
       "name": "new-token-dark.webp",
       "kind": "screenshot",
-      "bytes": 50246,
-      "sha256": "af99dcf1c13905d1b6106dcdfa86a9275648fb3bfe1473647f6d4cd10127c947",
+      "bytes": 41982,
+      "sha256": "179eb92ce0ba9e4660b4a9dfc91809f7c6fc0bc015f05bbb721a2de52a0b4b3a",
       "alt": "The New API token dialog with the name Home Assistant and four kinds of access: Full access, selected, then Read only, Assistant and Admin, each with one line saying what it allows; Cancel and Create token at the bottom."
-    },
-    {
-      "name": "webhook.webm",
-      "kind": "webm",
-      "bytes": 528942,
-      "sha256": "eb39fe7ecd1ea677a75ae611acf3b286c600f1dccce50163aaabcee0ee798996"
     }
   ]
 }

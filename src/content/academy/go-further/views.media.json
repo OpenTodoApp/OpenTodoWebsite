@@ -1,13 +1,13 @@
 {
-  "release": "1.13.3",
-  "recordedOn": "2026-12-02",
+  "release": "1.14.0",
+  "recordedOn": "2026-12-03",
   "files": [
     {
       "name": "launch-view.mp4",
       "kind": "clip",
-      "bytes": 205918,
-      "sha256": "9b7a098f9b8800f87ed66bdcda9e0080d9214d5b5038c0103d0a2191542a35ba",
-      "duration": 18.2,
+      "bytes": 214641,
+      "sha256": "66ed9defb38a406e2fc637f2af3bc747c8839434baaa90d038c66411ef1f8864",
+      "duration": 18,
       "cues": [
         {
           "start": 0.4,
@@ -16,11 +16,11 @@
         },
         {
           "start": 3.4,
-          "end": 5.6,
+          "end": 5.61,
           "text": "Open Display options, the sliders"
         },
         {
-          "start": 5.6,
+          "start": 5.61,
           "end": 8.34,
           "text": "Group by Due date: Today, Tomorrow, later"
         },
@@ -31,12 +31,12 @@
         },
         {
           "start": 10.94,
-          "end": 14.2,
+          "end": 14.21,
           "text": "Detailed rows: the details on a line of their own"
         },
         {
-          "start": 14.2,
-          "end": 18.24,
+          "start": 14.21,
+          "end": 18.04,
           "text": "Close it: Channel stays on its rows"
         }
       ],
@@ -45,48 +45,48 @@
     {
       "name": "launch-view-poster.jpg",
       "kind": "poster",
-      "bytes": 37879,
-      "sha256": "b52663cfa2c1667dbfb07bd67ee76632a000a5981d4b17b42a0115953d5913cb"
+      "bytes": 37349,
+      "sha256": "de6376af713391be846b88d1119209874f1f3e3dba92f02a3543de39dd746eef"
     },
     {
       "name": "launch-view.en.vtt",
       "kind": "captions",
       "bytes": 453,
-      "sha256": "497c39f63c1f057a369f8e897b33be43847c84f7e9610bd87843328742394fb6"
+      "sha256": "a1d58442fabc56a8659e265bdb27cfe3bd88a348f17b52f7b54328445da0cb25"
+    },
+    {
+      "name": "launch-view.webm",
+      "kind": "webm",
+      "bytes": 215332,
+      "sha256": "24707238f00f32a17a69e0e41449c8481e0a0699f61f4387b849be0b5e269204"
     },
     {
       "name": "fields-light.webp",
       "kind": "screenshot",
-      "bytes": 31668,
-      "sha256": "cfd17aa7b2b8c60da85f18000b27a3e5d9c82ed8b9c05ef2649b319e037629db",
+      "bytes": 28142,
+      "sha256": "cd3b5ade1392dde1b59f772e3bc09a59e88de91b937ee51bce2316bf5f6b3be1",
       "alt": "The dialog Fields of Spring launch: one field, Channel, of type Choice, with buttons to edit, reorder and delete it; below it a Name box, a Type list set to Text and the button Add field."
     },
     {
       "name": "fields-dark.webp",
       "kind": "screenshot",
-      "bytes": 29592,
-      "sha256": "bacd915d34d15864bb00e275f47574bcc695e266bdeb967bf18abad809182486",
+      "bytes": 25658,
+      "sha256": "230361ab81a7f2899ee66c878c2b730a6c2418f0b2d67da57290f346817a1725",
       "alt": "The dialog Fields of Spring launch: one field, Channel, of type Choice, with buttons to edit, reorder and delete it; below it a Name box, a Type list set to Text and the button Add field."
     },
     {
       "name": "columns-light.webp",
       "kind": "screenshot",
-      "bytes": 53296,
-      "sha256": "b2c5ec950fa29f5768b66b0b7fea6192dddd061fc192386f7f0131b86b6a6f24",
+      "bytes": 52440,
+      "sha256": "c5dd5466f979587ecd923bdf37a938984e3b48572a73b0849a46ee33586572f9",
       "alt": "Spring launch in the Columns layout, grouped by due date with detailed rows: a Task column and a Channel column, which reads Newsletter for Draft the newsletter, Social for Share the demo video and Blog for Post on the blog."
     },
     {
       "name": "columns-dark.webp",
       "kind": "screenshot",
-      "bytes": 51320,
-      "sha256": "fa8242d4fac44e64c3b69becb78bda3706fe2f1d0db73e4ab9f9583d8c2551ce",
+      "bytes": 50090,
+      "sha256": "b686b52607df1f31e0fb2036d94b0aa64a7b1c53ed7386317ca5b4396cf33833",
       "alt": "Spring launch in the Columns layout, grouped by due date with detailed rows: a Task column and a Channel column, which reads Newsletter for Draft the newsletter, Social for Share the demo video and Blog for Post on the blog."
-    },
-    {
-      "name": "launch-view.webm",
-      "kind": "webm",
-      "bytes": 216786,
-      "sha256": "b699952f0e3c662db66b88081b82ee4d1cdd08db81b53813d3baf2353f94b6f9"
     }
   ]
 }

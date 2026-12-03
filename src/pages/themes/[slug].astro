@@ -1,0 +1,86 @@
+---
+// A theme's page (theme-library spec "Theme page", "Getting a theme into the app"):
+// its preview in each side, credits, and Open in, Copy theme and Download.
+import Base from '../../layouts/Base.astro';
+import Icon from '../../components/Icon.astro';
+import ThemePreview from '../../components/themes/ThemePreview.astro';
+import ThemeGrid from '../../components/themes/ThemeGrid.astro';
+import ThemeScript from '../../components/themes/ThemeScript.astro';
+import { kindLabel, themes, type LibraryTheme } from '../../lib/themes';
+
+export function getStaticPaths() {
+  return themes.map((t) => ({ params: { slug: t.slug }, props: { theme: t } }));
+}
+const { theme: t } = Astro.props as { theme: LibraryTheme };
+const added = new Date(`${t.added}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const label = { light: 'Light', dark: 'Dark' } as const;
+const others = themes.filter((o) => o.slug !== t.slug).slice(0, 3);
+---
+<Base title={`${t.name} theme`} description={`${t.name}, a ${kindLabel(t).toLowerCase()} theme for OpenTodo by ${t.author}. Preview it, then open it in your own OpenTodo in one click.`} ogType="article">
+  <section class="page-head">
+    <div class="wrap">
+      <p class="breadcrumb"><a href="/themes/">Themes</a></p>
+      <h1>{t.name}</h1>
+      <p class="meta">{kindLabel(t)} · by {t.source ? <a href={t.source}>{t.author}</a> : t.author} · {t.licence} · added {added}</p>
+      <div class="theme-actions" data-theme-actions data-payload={t.payload}>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#instance" data-open-in hidden><Icon name="external-link" size={18} /> <span data-host>Open in your OpenTodo</span></a>
+          <button type="button" class="btn btn-secondary" data-copy-theme hidden><Icon name="copy" size={18} /> <span data-label>Copy theme</span></button>
+          {t.kinds.map((s) => (
+            <a class="btn btn-secondary" href={`/themes/${t.slug}/${s}.json`} download={`${t.sides[s]!.doc.id}.opentodo-theme.json`}><Icon name="download" size={18} /> {t.kinds.length === 2 ? `Download ${label[s].toLowerCase()}` : 'Download'}</a>
+          ))}
+          <button type="button" class="btn btn-secondary btn-icon" data-change-address hidden aria-label="Change the address of your OpenTodo"><Icon name="pencil" size={18} /></button>
+        </div>
+        <form class="address" data-address hidden>
+          <label for="instance">Your OpenTodo address</label>
+          <div class="cta-row">
+            <input id="instance" name="instance" type="text" inputmode="url" autocomplete="url" spellcheck="false" placeholder="todo.example.org" required />
+            <button type="submit" class="btn btn-primary">Open</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top: 0" data-theme-sides={t.kinds.length === 2 ? '' : undefined}>
+    <div class="wrap">
+      {t.kinds.length === 2 && (
+        <div class="segmented" data-side-switch hidden role="group" aria-label="Preview">
+          {t.kinds.map((s) => <button type="button" data-side-button={s} aria-pressed="false">{label[s]}</button>)}
+        </div>
+      )}
+      <div class="theme-sides">
+        {t.kinds.map((s) => (
+          <figure data-side={s}>
+            <ThemePreview side={t.sides[s]!} size="page" label={`${t.sides[s]!.doc.name}: a preview of the app in this theme`} />
+            {t.kinds.length === 2 && <figcaption class="meta">{label[s]}</figcaption>}
+          </figure>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  {others.length > 0 && (
+    <section class="section section-alt" aria-labelledby="more-title">
+      <div class="wrap">
+        <h2 id="more-title" style="font-size: 1.4rem">More themes</h2>
+        <ThemeGrid themes={others} />
+      </div>
+    </section>
+  )}
+  <ThemeScript />
+</Base>
+<style>
+  .theme-actions { margin-top: 1.25rem; }
+  [hidden] { display: none !important; }
+  .btn-icon { padding-inline: 0.6rem; }
+  .address { margin-top: 1rem; display: grid; gap: 0.4rem; max-width: 28rem; }
+  .address label { font-weight: 600; }
+  .address input { flex: 1; min-width: 12rem; min-height: 40px; padding: 0.5rem 0.75rem; border: 1px solid var(--ot-border-input); border-radius: var(--radius-sm); background: var(--surface); color: var(--text); font: inherit; }
+  .segmented { display: inline-flex; border: 1px solid var(--line); border-radius: var(--radius-sm); overflow: hidden; margin-bottom: 1rem; }
+  .segmented button { min-height: 36px; min-width: 4.5rem; padding: 0 1rem; border: 0; background: var(--surface); color: var(--text); font: 550 0.9375rem var(--font); cursor: pointer; }
+  .segmented button[aria-pressed="true"] { background: var(--ot-selected); color: var(--strong); }
+  .theme-sides { display: grid; gap: 1.5rem; max-width: 52rem; }
+  figure { margin: 0; }
+  figcaption { margin-top: 0.5rem; }
+</style>

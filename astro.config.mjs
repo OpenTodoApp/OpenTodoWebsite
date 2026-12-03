@@ -7,11 +7,14 @@ import sitemap from '@astrojs/sitemap';
 import { assertDeployable, resolveBundle } from './scripts/lib/bundle.mjs';
 import { brandIcons, touchIconPng } from './scripts/lib/brand.mjs';
 import { academyHidden } from './scripts/lib/academy-paths.mjs';
+import { themesDir } from './scripts/fetch-themes.mjs';
 
 const bundle = resolveBundle();
 assertDeployable(bundle);
 // Handed to src/lib/bundle.ts, which runs from the prerender chunks where paths differ.
 process.env.OPENTODO_BUNDLE = JSON.stringify(bundle);
+// The theme library, for src/lib/themes.ts, for the same reason.
+process.env.THEMES_DIR = themesDir();
 
 /** @type {Record<string, string>} */
 const MIME = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.webp': 'image/webp', '.jpg': 'image/jpeg', '.woff2': 'font/woff2', '.md': 'text/markdown; charset=utf-8' };

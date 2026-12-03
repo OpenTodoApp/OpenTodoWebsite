@@ -1,41 +1,41 @@
 {
-  "release": "1.13.3",
-  "recordedOn": "2026-12-02",
+  "release": "1.14.0",
+  "recordedOn": "2026-12-03",
   "files": [
     {
       "name": "search-light.webp",
       "kind": "screenshot",
-      "bytes": 39730,
-      "sha256": "8fd3f48c4cfdcbdb15f83342eb9d302d09491c4e23a10673363078251f0060f3",
+      "bytes": 34094,
+      "sha256": "471f81e88cd7d8a5d39365a1b974572851732189bf4fb5e7e8ff5998da24bc2f",
       "alt": "The search box over Today with \"engineer\" typed; the one task found is Book the boiler service, with the matching word highlighted in its notes, followed by Search Help and Add \"engineer\" as a task."
     },
     {
       "name": "search-dark.webp",
       "kind": "screenshot",
-      "bytes": 36926,
-      "sha256": "c63e3c3ae0a278b1847f329c9af86574dc0ff919a6c7c06fee455d3a68a6438a",
+      "bytes": 31114,
+      "sha256": "0987de9683b3a83ef628ce7cabe6a697126b300fbb235cef310c2381ddc2bd90",
       "alt": "The search box over Today with \"engineer\" typed; the one task found is Book the boiler service, with the matching word highlighted in its notes, followed by Search Help and Add \"engineer\" as a task."
     },
     {
       "name": "trash-light.webp",
       "kind": "screenshot",
-      "bytes": 17564,
-      "sha256": "fe941e6e34e0f4c4e3322bad15bf8f1d59ccf70a5e03eb819d2a083efe6e236c",
+      "bytes": 15256,
+      "sha256": "f8f4d9fbbd75fe1dee67b12c0b584d2fb10ebbe10d42be7f72763d8e35f4f1e5",
       "alt": "The Trash, deleted permanently after 30 days: Order new bike lights from Travel, deleted on 2 March at 18:40 with 30 days left, with Restore and Delete permanently beside it."
     },
     {
       "name": "trash-dark.webp",
       "kind": "screenshot",
-      "bytes": 16424,
-      "sha256": "1a02b0c59fb0f06bb46db1a9dcf07a36ad91431fb4ee96ec5b801cc3002f1f83",
+      "bytes": 14226,
+      "sha256": "56e16cf3dbe68ecc30b258d55d16ead1574331164a72218010c0c468c1153e1a",
       "alt": "The Trash, deleted permanently after 30 days: Order new bike lights from Travel, deleted on 2 March at 18:40 with 30 days left, with Restore and Delete permanently beside it."
     },
     {
       "name": "search-and-save.mp4",
       "kind": "clip",
-      "bytes": 384443,
-      "sha256": "cd666870c7688bb2973740e568d2e104cfa57caf1bbbf3a0bdbd949b3caf1641",
-      "duration": 16.4,
+      "bytes": 399275,
+      "sha256": "6d5c08bcb3f0909dbbb1ae1371a332310c065e9af0434b2740c11c4b96ec5ca7",
+      "duration": 16.3,
       "cues": [
         {
           "start": 0.4,
@@ -49,22 +49,22 @@
         },
         {
           "start": 5.73,
-          "end": 7.23,
+          "end": 7.24,
           "text": "Enter opens the task"
         },
         {
-          "start": 7.23,
-          "end": 9.63,
+          "start": 7.24,
+          "end": 9.64,
           "text": "A filter query works in the same box"
         },
         {
-          "start": 9.63,
-          "end": 11.13,
+          "start": 9.64,
+          "end": 11.14,
           "text": "Open it as a new view"
         },
         {
-          "start": 11.13,
-          "end": 16.4,
+          "start": 11.14,
+          "end": 16.28,
           "text": "Save it with a name: it is pinned in the sidebar"
         }
       ],
@@ -73,20 +73,20 @@
     {
       "name": "search-and-save-poster.jpg",
       "kind": "poster",
-      "bytes": 33217,
-      "sha256": "c62fa3f7e5e1922e57834ecaff2a1d0e00968f3b04356960c1e79e8a380eaa7a"
+      "bytes": 32843,
+      "sha256": "1d74a13bacdd369dc30efa8da13bd7c7188b4dce05ea813057664e17d81cd49b"
     },
     {
       "name": "search-and-save.en.vtt",
       "kind": "captions",
       "bytes": 416,
-      "sha256": "513b3bf934556d46c33f4e357f367033bd1c544fc4a04c32fa82bfb2de9dbe98"
+      "sha256": "ed32ec47dedff165e712b10911982839c4b8cef078ebe7a2706437f0bc2e3804"
     },
     {
       "name": "search-and-save.webm",
       "kind": "webm",
-      "bytes": 370493,
-      "sha256": "12a12a34ce9e8444197697f7420e0870fd782c2498b0f2c62966dda3b3be82fb"
+      "bytes": 448957,
+      "sha256": "70cc0f93a8759eacff58f177a542b09d6e54e80302a839958ebf8bb48169796c"
     }
   ]
 }

@@ -1,0 +1,29 @@
+---
+// /themes/kind/<light|dark|both>/: the gallery filtered as a static page.
+import Base from '../../../layouts/Base.astro';
+import ThemeFilters from '../../../components/themes/ThemeFilters.astro';
+import ThemeGrid from '../../../components/themes/ThemeGrid.astro';
+import ThemeScript from '../../../components/themes/ThemeScript.astro';
+import { KINDS, themes } from '../../../lib/themes';
+
+export function getStaticPaths() {
+  return KINDS.map((k) => ({ params: { kind: k.kind }, props: { kind: k.kind, label: k.label } }));
+}
+const { kind, label } = Astro.props;
+const list = themes.filter(KINDS.find((k) => k.kind === kind)!.has);
+---
+<Base schemaType="CollectionPage" title={`${label} themes`} description={`${label} colour themes for OpenTodo, made by its community.`}>
+  <section class="page-head">
+    <div class="wrap">
+      <p class="breadcrumb"><a href="/themes/">Themes</a></p>
+      <h1>{label} themes</h1>
+      <ThemeFilters kind={kind} />
+    </div>
+  </section>
+  <section class="section" style="padding-top: 1rem">
+    <div class="wrap">
+      {list.length ? <ThemeGrid themes={list} /> : <p class="lede">None yet.</p>}
+    </div>
+  </section>
+  <ThemeScript />
+</Base>

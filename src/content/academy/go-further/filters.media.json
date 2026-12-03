@@ -1,41 +1,41 @@
 {
-  "release": "1.13.3",
-  "recordedOn": "2026-12-02",
+  "release": "1.14.0",
+  "recordedOn": "2026-12-03",
   "files": [
     {
       "name": "builder-light.webp",
       "kind": "screenshot",
-      "bytes": 55430,
-      "sha256": "1852af38e3ff16e1d08ea3083719e0d060ef4205d977a59c9c6dcf66dfe1a300",
+      "bytes": 55172,
+      "sha256": "1c619f21386962377a9dcd23e201b412e8ab0441a5c10bcfed5bba9936b589ee",
       "alt": "The New view page with the query @home & (due = this week | no date) & !@waiting. The builder above it reads All of these: Label is home; a group Any of these: Due this week, No due date; and Not Label is waiting. 4 tasks match: Fix the bathroom light, Renew the car insurance online and Sort the photos from the summer in Home, and Write up the meeting notes in Work."
     },
     {
       "name": "builder-dark.webp",
       "kind": "screenshot",
-      "bytes": 52766,
-      "sha256": "341ba6bea8b788756f37062b5a66223b52b5496d7639a208bdedec161ab7f5cf",
+      "bytes": 51922,
+      "sha256": "cdd0cdbaf64f9e60f859897aae3c667327b37f24f915c25554111b0ed70ba316",
       "alt": "The New view page with the query @home & (due = this week | no date) & !@waiting. The builder above it reads All of these: Label is home; a group Any of these: Due this week, No due date; and Not Label is waiting. 4 tasks match: Fix the bathroom light, Renew the car insurance online and Sort the photos from the summer in Home, and Write up the meeting notes in Work."
     },
     {
       "name": "dashboard-light.webp",
       "kind": "screenshot",
-      "bytes": 71426,
-      "sha256": "f2c748df9e882a699f3656691f8afc4ed4ef612b504ec048ab4ea18293374501",
+      "bytes": 60620,
+      "sha256": "d9032287bdcd7b688574141a1071b54241b9168389eccd1fe06a92e4946e82cf",
       "alt": "The dashboard Morning, 3 of 6 panels, with three saved views side by side: Due this week with six tasks from Home and Work, Errands with Buy light bulbs and Pick up the dry cleaning, and Waiting for with Council: date for the new bins and Priya: signed contract."
     },
     {
       "name": "dashboard-dark.webp",
       "kind": "screenshot",
-      "bytes": 69198,
-      "sha256": "f4ada8df5bf09683da3b8739168f02df3d0e7c1fbd76b75ba3021ee91aa85310",
+      "bytes": 58246,
+      "sha256": "ed447d74d751bcb1081955163cc0dbdb45d260ecfe3df3d885564209de0414c4",
       "alt": "The dashboard Morning, 3 of 6 panels, with three saved views side by side: Due this week with six tasks from Home and Work, Errands with Buy light bulbs and Pick up the dry cleaning, and Waiting for with Council: date for the new bins and Priya: signed contract."
     },
     {
       "name": "build-a-filter.mp4",
       "kind": "clip",
-      "bytes": 283866,
-      "sha256": "13d0bdeced50de842b4d7d7a904405d93014b5bbcba582377bca5b5c27fe0386",
-      "duration": 16.9,
+      "bytes": 274832,
+      "sha256": "b343cf5c0342e157118c37de6d96e6522badb238149db5ce6229dedcc643f0fe",
+      "duration": 16.8,
       "cues": [
         {
           "start": 0.4,
@@ -64,7 +64,7 @@
         },
         {
           "start": 12.2,
-          "end": 16.88,
+          "end": 16.76,
           "text": "Name it: the view is pinned in the sidebar"
         }
       ],
@@ -73,20 +73,20 @@
     {
       "name": "build-a-filter-poster.jpg",
       "kind": "poster",
-      "bytes": 45346,
-      "sha256": "2ebf548f030d241fe07d55477ffa7dde772ee26908b0572a2ba8a2c678941443"
+      "bytes": 44812,
+      "sha256": "9e2fad0e7012a3d8e4b92142f0e67fbb39ec08d1ad88b065ce3dbe250f8e0175"
     },
     {
       "name": "build-a-filter.en.vtt",
       "kind": "captions",
       "bytes": 430,
-      "sha256": "f228c7ef1656d6825fec11d3c8f565c4c4d2f1ff03a3dc037c64dcfcb5bde0fc"
+      "sha256": "38487934305c593f3babb9ce064b8ca90eb39618dd843f0e672c43a8611363b7"
     },
     {
       "name": "build-a-filter.webm",
       "kind": "webm",
-      "bytes": 294092,
-      "sha256": "0ced3489eeb66815eb5d8c491a784a729b1d13c3cbb2637af59acf89078b9dcd"
+      "bytes": 276932,
+      "sha256": "c8b51daf027f49a27ba7878a1d833d90172431a334bf2a7f24ed58cf1d8bb74a"
     }
   ]
 }

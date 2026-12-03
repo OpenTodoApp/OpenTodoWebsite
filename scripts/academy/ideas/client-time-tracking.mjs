@@ -25,7 +25,8 @@ export async function scenes({ page, shot, base }) {
   await page.goto(`${base}/stats`);
   await page.getByText('Last week', { exact: true }).click();
   const panel = page.getByRole('heading', { name: 'Where does my time go?' });
-  await page.getByText('Northwind Studio', { exact: true }).last().waitFor();
+  // The bar, not the hidden table behind "Show as table", which now follows the chart.
+  await page.locator('[data-bar="Northwind Studio"]').waitFor();
   // Scroll the panel to just under the sticky period bar.
   await panel.evaluate((el) => {
     el.scrollIntoView({ block: 'start' });

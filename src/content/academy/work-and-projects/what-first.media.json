@@ -1,13 +1,13 @@
 {
-  "release": "1.13.3",
-  "recordedOn": "2026-12-02",
+  "release": "1.14.0",
+  "recordedOn": "2026-12-03",
   "files": [
     {
       "name": "urgency-order.mp4",
       "kind": "clip",
-      "bytes": 194957,
-      "sha256": "aa6c3c9dc8ef80bce0597cadee924731603248316e9277a7e6afac75e9975bc7",
-      "duration": 15.6,
+      "bytes": 176781,
+      "sha256": "6e126477d503663032e805df9ce9d88698bfa44c616241cec1f16f3cbe67250f",
+      "duration": 15.5,
       "cues": [
         {
           "start": 0.4,
@@ -31,7 +31,7 @@
         },
         {
           "start": 11.3,
-          "end": 15.64,
+          "end": 15.48,
           "text": "Why here? shows how the score adds up"
         }
       ],
@@ -40,48 +40,48 @@
     {
       "name": "urgency-order-poster.jpg",
       "kind": "poster",
-      "bytes": 36024,
-      "sha256": "dc2a333d9c37939cbfd9dbe29b0d569a16a28ccc6a2cecc2c5096d43bbd12a73"
+      "bytes": 35598,
+      "sha256": "496d2ccfa026cded2e5e37652df08576d2de3764035aa1f72578409ab2f29e52"
     },
     {
       "name": "urgency-order.en.vtt",
       "kind": "captions",
       "bytes": 373,
-      "sha256": "c61c4c1233f2895891bb88bf4560319fd8f97826f9f0f94b1d644c2e6e82d9ef"
+      "sha256": "8bdd1a9a5d3ccfc93b4bcc7751760d6b063da4ba1be34e36f8e6e9fb64c6e9a1"
+    },
+    {
+      "name": "urgency-order.webm",
+      "kind": "webm",
+      "bytes": 182631,
+      "sha256": "3b8199248aba8f65e08e47e5717fd951943cb28d1326d91a6866527e3125ff6a"
     },
     {
       "name": "scores-light.webp",
       "kind": "screenshot",
-      "bytes": 52438,
-      "sha256": "11442ef1b7e1fd2b7befcd811cec902d0b79d09be577a23bbb611c9e4b5a32b4",
+      "bytes": 44194,
+      "sha256": "e3472ea6b59e4a79d1662bd5a02069112b2117e378319b4c967b60891c6151f5",
       "alt": "The Work project ordered by urgency: Finish the quarterly report on top with the score 13.9, then Reply to Priya about the contract, Prepare the slides for Thursday, Update the expenses sheet and the rest, each with its score at the end of the row; the Why here? popover lists Due in 2 d +7.89, Priority 1 +6.00 and Age 7 d +0.04, an urgency of 13.93."
     },
     {
       "name": "scores-dark.webp",
       "kind": "screenshot",
-      "bytes": 49052,
-      "sha256": "dd07a225ab6083bd297396da0fc102baafbbefdac7d29f3b64eb6b3fe4ea9cc9",
+      "bytes": 41484,
+      "sha256": "b5f269972d875063de7b4ef815f054b9824e83068c5da5d0bf3ca7b2df04b8a4",
       "alt": "The Work project ordered by urgency: Finish the quarterly report on top with the score 13.9, then Reply to Priya about the contract, Prepare the slides for Thursday, Update the expenses sheet and the rest, each with its score at the end of the row; the Why here? popover lists Due in 2 d +7.89, Priority 1 +6.00 and Age 7 d +0.04, an urgency of 13.93."
     },
     {
       "name": "do-now-light.webp",
       "kind": "screenshot",
-      "bytes": 33580,
-      "sha256": "494908fbe0d61d2c8edcb0baebc34589377d01485d9f73e626bb49eaaa617359",
+      "bytes": 28128,
+      "sha256": "e3edb12f9c0c1d9fdd1cdaed25a1e6817341ef6637d68b12f3af42a0798d67c7",
       "alt": "The saved view Do now, 3 tasks, with the conditions Any of 2 conditions, Due on or before 3 days from now and Open: Finish the quarterly report, Reply to Priya about the contract and Prepare the slides for Thursday, each with its urgency score, most urgent first."
     },
     {
       "name": "do-now-dark.webp",
       "kind": "screenshot",
-      "bytes": 31904,
-      "sha256": "5a33b51f879490c57f29c69cf779e6149c3da8bef7d00a07e7cb192bd5874684",
+      "bytes": 26738,
+      "sha256": "b142b7bd89b4ce43fb87db5f15640e149cc28bc0d53aefb0d416cf0a066babef",
       "alt": "The saved view Do now, 3 tasks, with the conditions Any of 2 conditions, Due on or before 3 days from now and Open: Finish the quarterly report, Reply to Priya about the contract and Prepare the slides for Thursday, each with its urgency score, most urgent first."
-    },
-    {
-      "name": "urgency-order.webm",
-      "kind": "webm",
-      "bytes": 202463,
-      "sha256": "fb52501e498b53d7c5e639feb6ca42b8ebd1dcbc5c9a6aaac8642a6874f0473c"
     }
   ]
 }

@@ -103,3 +103,29 @@ test('the survey strip closes and stays closed', async ({ page }) => {
   await page.goto('/de/');
   await expect(page.locator('.survey-strip')).toBeHidden();
 });
+
+// theme-library: the instance address from the app's Browse themes link, Open in, the Light and Dark switch.
+test('theme pages keep the instance from #from=, link Open in to it and switch sides', async ({ page }) => {
+  await page.goto('/themes/#from=https%3A%2F%2Ftodo.example.org');
+  await expect(page).toHaveURL(/\/themes\/$/);
+  expect(await page.evaluate(() => localStorage.getItem('ot.instance'))).toBe('https://todo.example.org');
+  await page.locator('.theme-card').first().click();
+  const open = page.locator('[data-open-in]');
+  await expect(open).toHaveText(/Open in todo\.example\.org/);
+  await expect(open).toHaveAttribute('href', /^https:\/\/todo\.example\.org\/theme#t=1\./);
+  const sides = page.locator('[data-side-switch] button');
+  if (await sides.count()) {
+    await page.getByRole('button', { name: 'Dark', exact: true }).click();
+    await expect(page.locator('figure[data-side="dark"]')).toBeVisible();
+    await expect(page.locator('figure[data-side="light"]')).toBeHidden();
+  }
+});
+
+test('a #from= that is not an http address is dropped, and Open in asks for the address', async ({ page }) => {
+  await page.goto('/themes/#from=javascript%3Aalert(1)');
+  await expect(page).toHaveURL(/\/themes\/$/);
+  expect(await page.evaluate(() => localStorage.getItem('ot.instance'))).toBeNull();
+  await page.locator('.theme-card').first().click();
+  await page.locator('[data-open-in]').click();
+  await expect(page.getByLabel('Your OpenTodo address')).toBeVisible();
+});

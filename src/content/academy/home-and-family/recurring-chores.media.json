@@ -1,21 +1,21 @@
 {
-  "release": "1.13.3",
-  "recordedOn": "2026-12-02",
+  "release": "1.14.0",
+  "recordedOn": "2026-12-03",
   "files": [
     {
       "name": "bins-every-tuesday.mp4",
       "kind": "clip",
-      "bytes": 154834,
-      "sha256": "6f18b712cb312ab680f619b64c37fe65ba87b82f636683f5e74e7a5ccc5e2f54",
+      "bytes": 153809,
+      "sha256": "af3aaa780e1d4ac83be1174e97aabb2b14aac6c854786fb6d9ac87b6a229dcb5",
       "duration": 16.4,
       "cues": [
         {
           "start": 0.4,
-          "end": 3.27,
+          "end": 3.26,
           "text": "Type the chore with its rule in quick add"
         },
         {
-          "start": 3.27,
+          "start": 3.26,
           "end": 6.93,
           "text": "Quick add reads it: every week on Tuesday, from 4 March"
         },
@@ -40,48 +40,48 @@
     {
       "name": "bins-every-tuesday-poster.jpg",
       "kind": "poster",
-      "bytes": 28811,
-      "sha256": "6e5f3f05c3de1b2b7f12455b9c23013c9b49b9b8a41a7ecb1c4d47ddc96de192"
+      "bytes": 28058,
+      "sha256": "cc06e6f02d3e346a72fee190167bd1d67ef3c81b7972f175ec5b88cc5d025c7c"
     },
     {
       "name": "bins-every-tuesday.en.vtt",
       "kind": "captions",
       "bytes": 385,
-      "sha256": "4c54da276547f433b77226a9640c85a511a98abb94a70b263742b54c1f825a4b"
+      "sha256": "5e9376acfff96343845ad2a72c5c13c51c4bc1613fcd1735724bee739304f1fa"
+    },
+    {
+      "name": "bins-every-tuesday.webm",
+      "kind": "webm",
+      "bytes": 142458,
+      "sha256": "2a413a697c76c3a6bfd56bfb56ac10f238015663470665cc3f59f57bf6d6c3e7"
     },
     {
       "name": "chores-light.webp",
       "kind": "screenshot",
-      "bytes": 43188,
-      "sha256": "73d37e0b8358ffe2c18deff5b8029ecc589dcda6e9ef577b1aa964dd5c11be8d",
+      "bytes": 36828,
+      "sha256": "cef2b5362667d46b09ca189c17b6ed7b27d03a2b9c095aee0af8db20d5832d52",
       "alt": "The shared Home project with five chores, each with the repeat symbol: Water the plants today, Change the beds on Saturday, Descale the kettle on 27 Mar, Pay the rent on 1 Apr and Put the bins out on 11 Mar; in the sidebar Home has the people icon of a shared project."
     },
     {
       "name": "chores-dark.webp",
       "kind": "screenshot",
-      "bytes": 41092,
-      "sha256": "176c176e688c61ceb0ede1e650dd933682167b19cf64fea4f2ba2bb933586015",
+      "bytes": 35188,
+      "sha256": "e5c6ea2ad08347615dd7e87449312029db1c9be6b99037335df88f74e9d58c77",
       "alt": "The shared Home project with five chores, each with the repeat symbol: Water the plants today, Change the beds on Saturday, Descale the kettle on 27 Mar, Pay the rent on 1 Apr and Put the bins out on 11 Mar; in the sidebar Home has the people icon of a shared project."
     },
     {
       "name": "repeat-tab-light.webp",
       "kind": "screenshot",
-      "bytes": 75876,
-      "sha256": "14e1e8d9682920b2bb03c9f47106953af92b6eb1b58825b9373aae8e24cd5c82",
+      "bytes": 64984,
+      "sha256": "5921a958562c78698f39ab864c5119dda001da835c78221d679c6a988ea37e7e",
       "alt": "Water the plants open, with the Repeat tab: Every 3 days after completion, the common rules from Every day to Custom…, the rule field, the next dates Thu 6 Mar, Sun 9 Mar and Wed 12 Mar, and the buttons Skip and This occurrence only."
     },
     {
       "name": "repeat-tab-dark.webp",
       "kind": "screenshot",
-      "bytes": 70882,
-      "sha256": "c9d4b00bcaf3c6520bf825ae1651c43981115ba7779cc2463a3da51bcae1d7e7",
+      "bytes": 60726,
+      "sha256": "11b561b7a3c7ea6106120558d8dd1761090585f9b086c37ee181931903cfe65f",
       "alt": "Water the plants open, with the Repeat tab: Every 3 days after completion, the common rules from Every day to Custom…, the rule field, the next dates Thu 6 Mar, Sun 9 Mar and Wed 12 Mar, and the buttons Skip and This occurrence only."
-    },
-    {
-      "name": "bins-every-tuesday.webm",
-      "kind": "webm",
-      "bytes": 146726,
-      "sha256": "69dd7a0b7e31a9cc1a485faeae4f6d1dfca1105fea5575782902ee6b54650a25"
     }
   ]
 }

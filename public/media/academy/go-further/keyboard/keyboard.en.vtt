@@ -1,25 +1,25 @@
 WEBVTT
 
 1
-00:00:00.400 --> 00:00:02.934
+00:00:00.400 --> 00:00:02.936
 J and K move the selection down and up
 
 2
-00:00:02.934 --> 00:00:05.267
+00:00:02.936 --> 00:00:05.271
 Enter opens the task; Esc closes it
 
 3
-00:00:05.267 --> 00:00:07.202
+00:00:05.271 --> 00:00:07.205
 C completes the selected task
 
 4
-00:00:07.202 --> 00:00:09.668
+00:00:07.205 --> 00:00:09.672
 Ctrl+K, then > runs a command by name
 
 5
-00:00:09.668 --> 00:00:12.469
+00:00:09.672 --> 00:00:12.473
 Each command shows its keys; Enter runs it
 
 6
-00:00:12.469 --> 00:00:17.920
+00:00:12.473 --> 00:00:17.880
 ? lists every shortcut, with a search box

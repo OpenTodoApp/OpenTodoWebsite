@@ -1,19 +1,19 @@
 {
-  "release": "1.13.3",
-  "recordedOn": "2026-12-02",
+  "release": "1.14.0",
+  "recordedOn": "2026-12-03",
   "files": [
     {
       "name": "plan-light.webp",
       "kind": "screenshot",
-      "bytes": 56542,
-      "sha256": "a5b3036b0c851661556b4150006a791e99f6cfa102948dcdc9062658716b8688",
+      "bytes": 49674,
+      "sha256": "9534f0d7b7b4470cbc479d12b774afba55933fbe48666df4b626dc71f9ae66b0",
       "alt": "The Plan in OpenTodo: an Objectives strip with two goals for Q1 2031, Finish the garden shed and Run 10 km without stopping, and Lay the shed base for this week, above the days from Monday 3 to Sunday 16 March, with the shed and running tasks placed on them."
     },
     {
       "name": "plan-dark.webp",
       "kind": "screenshot",
-      "bytes": 53636,
-      "sha256": "5e5b538c39ecf5776c75b9db078a3ea79457cc8aa70b1e2da02d96b0f86c381e",
+      "bytes": 46092,
+      "sha256": "eb4c1ebade7a9f41d743ee8fb8b8b2eff052632d3dcb02d706c5e067d147f305",
       "alt": "The Plan in OpenTodo: an Objectives strip with two goals for Q1 2031, Finish the garden shed and Run 10 km without stopping, and Lay the shed base for this week, above the days from Monday 3 to Sunday 16 March, with the shed and running tasks placed on them."
     }
   ]

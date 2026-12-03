@@ -1,42 +1,42 @@
 {
-  "release": "1.13.3",
-  "recordedOn": "2026-12-02",
+  "release": "1.14.0",
+  "recordedOn": "2026-12-03",
   "files": [
     {
       "name": "approve-and-undo.mp4",
       "kind": "clip",
-      "bytes": 234347,
-      "sha256": "a2053aaeb6c61e97e3e410a1771c11bf35c8c18617c69ae5be693f43174d6736",
-      "duration": 13.4,
+      "bytes": 249327,
+      "sha256": "403fa7f36cd990a56c16a53b26fa796968bcb8bf62cca4be036a319cfb044a69",
+      "duration": 17.9,
       "cues": [
         {
           "start": 0.4,
-          "end": 1.65,
+          "end": 5.06,
           "text": "Ask for three tasks (waiting cut)"
         },
         {
-          "start": 1.65,
-          "end": 3.72,
+          "start": 5.06,
+          "end": 7.31,
           "text": "Nothing changes until you apply"
         },
         {
-          "start": 3.72,
-          "end": 5.52,
+          "start": 7.31,
+          "end": 9.11,
           "text": "Uncheck what you don't want"
         },
         {
-          "start": 5.52,
-          "end": 8.18,
+          "start": 9.11,
+          "end": 11.8,
           "text": "The pencil changes an item: its priority"
         },
         {
-          "start": 8.18,
-          "end": 9.72,
+          "start": 11.8,
+          "end": 13.34,
           "text": "Apply the ones you kept"
         },
         {
-          "start": 9.72,
-          "end": 13.36,
+          "start": 13.34,
+          "end": 17.92,
           "text": "Undo takes it all back"
         }
       ],
@@ -45,34 +45,34 @@
     {
       "name": "approve-and-undo-poster.jpg",
       "kind": "poster",
-      "bytes": 46016,
-      "sha256": "529fffb2a99015d07d60d9f10f5099991e1b0c0adbd1a3af9768d8d4ecff01b6"
+      "bytes": 45153,
+      "sha256": "0f01c33ca649b50b67cd784454681fa72b9880dd6921d02d6d626f74d21fb7fa"
     },
     {
       "name": "approve-and-undo.en.vtt",
       "kind": "captions",
       "bytes": 387,
-      "sha256": "e63290d2d6e38e9479b593d2b9fba5bdadb19759d4595d7e842ae20f8eb930fd"
+      "sha256": "0c4cd15486bd3127e65b6389b8abda05979d340d2179368ebce374cce498a350"
+    },
+    {
+      "name": "approve-and-undo.webm",
+      "kind": "webm",
+      "bytes": 296907,
+      "sha256": "2faebba148dd52813aead1fdd01480ac41e363dfc21bf6a6ac7952c4c524a561"
     },
     {
       "name": "small-changes-light.webp",
       "kind": "screenshot",
-      "bytes": 37350,
-      "sha256": "227592abc04b3989036ddd79b18375a789414a94cf1c38f50cedc15af48bd061",
+      "bytes": 37584,
+      "sha256": "06ea4998c80330eade03535456bf6516ba9ae497997d1998ad1988d54fcb0b77",
       "alt": "Part of Sam's assistant settings: this month's usage, and the switch Small changes without review, off, described as this device: up to 3 existing tasks, done, dates, priority or labels, Undo appears. Below it Suggest after adding, also off, and Clear conversations on this device."
     },
     {
       "name": "small-changes-dark.webp",
       "kind": "screenshot",
-      "bytes": 35500,
-      "sha256": "e28ca6f511faa6fc3f7bd1e5ef403075836318fa752aa0a0e342d41881cd9ab7",
+      "bytes": 35846,
+      "sha256": "695624b4e90ceaeeda61c1fb569a046162d1f943ce4b8a477aaaaf4671ceb973",
       "alt": "Part of Sam's assistant settings: this month's usage, and the switch Small changes without review, off, described as this device: up to 3 existing tasks, done, dates, priority or labels, Undo appears. Below it Suggest after adding, also off, and Clear conversations on this device."
-    },
-    {
-      "name": "approve-and-undo.webm",
-      "kind": "webm",
-      "bytes": 234352,
-      "sha256": "aab8b2004673485d0adebb6dcbf3e7fbab3038c6cf6b7e066fe35cbfe9a46720"
     }
   ]
 }
