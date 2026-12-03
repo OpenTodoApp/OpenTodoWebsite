@@ -14,7 +14,7 @@ const layoutIcon: Record<string, string> = { list: 'list', board: 'kanban', cale
     const s = templateSummary(e);
     return (
       <li>
-        <a class="card" href={`/templates/${e.id}/`}>
+        <a class="card" href={`/features/templates/${e.id}/`}>
           <span class="card-icon"><Icon name={layoutIcon[e.data.layout]} size={22} /></span>
           <H style={headingLevel === 2 ? 'font-size: 1.2rem' : undefined}>{e.data.title}</H>
           <p>{e.data.summary}</p>

@@ -54,28 +54,28 @@ test('paths split and join by language', () => {
   assert.equal(alts.length, Object.keys(LANGS).length);
   assert.equal(alts[0].href, '/');
   assert.deepEqual(TRANSLATED_PAGES['/'], OTHER_LANGS);
-  assert.deepEqual(TRANSLATED_PAGES['/apps/'], OTHER_LANGS);
-  assert.equal(alternatesFor('/de/apps/').find((a) => a.lang === 'fr').href, '/fr/apps/');
+  assert.deepEqual(TRANSLATED_PAGES['/get/apps/'], OTHER_LANGS);
+  assert.equal(alternatesFor('/de/get/apps/').find((a) => a.lang === 'fr').href, '/fr/get/apps/');
   assert.equal(alternatesFor('/it/faq/'), null);
 });
 
 // german-pages D1: a page may exist in English and German only.
 test('pages in English and German only have alternates for those two', () => {
-  for (const p of ['/self-host/', '/de/self-host/']) {
+  for (const p of ['/get/run/self-host/', '/de/get/run/self-host/']) {
     assert.deepEqual(alternatesFor(p).map((a) => a.lang), ['en', 'de'], p);
   }
-  assert.equal(alternatesFor('/fr/self-host/'), null);
+  assert.equal(alternatesFor('/fr/get/run/self-host/'), null);
   assert.equal(alternatesFor('/').length, Object.keys(LANGS).length);
   for (const p of GERMAN_PAGES) assert.deepEqual(TRANSLATED_PAGES[p], ['de'], p);
 });
 
 test('links from a German page lead to German pages where they exist', () => {
-  assert.equal(localHref('/install/', 'de'), '/de/install/');
-  assert.equal(localHref('/start/#run', 'de'), '/de/start/#run');
+  assert.equal(localHref('/get/', 'de'), '/de/get/');
+  assert.equal(localHref('/get/#run', 'de'), '/de/get/#run');
   assert.equal(localHref('/about/', 'de'), '/about/');
   assert.equal(localHref('/docs/import/', 'de'), '/docs/import/');
-  assert.equal(localHref('/install/', 'fr'), '/install/');
-  assert.equal(localHref('/install/', 'en'), '/install/');
+  assert.equal(localHref('/get/', 'fr'), '/get/');
+  assert.equal(localHref('/get/', 'en'), '/get/');
   assert.equal(localHref('https://example.org/', 'de'), 'https://example.org/');
 });
 
@@ -85,7 +85,7 @@ test('the German path lists every feature group and platform', async () => {
   const { PLATFORMS } = await import('../../src/lib/install.ts');
   assert.ok(groups.length > 0 && PLATFORMS.length > 0);
   for (const k of groups) assert.ok(GERMAN_PAGES.includes(`/features/${k}/`), `GERMAN_PAGES lacks /features/${k}/`);
-  for (const p of PLATFORMS) assert.ok(GERMAN_PAGES.includes(`/install/${p.slug}/`), `GERMAN_PAGES lacks /install/${p.slug}/`);
+  for (const p of PLATFORMS) assert.ok(GERMAN_PAGES.includes(`/get/${p.slug}/`), `GERMAN_PAGES lacks /get/${p.slug}/`);
 });
 
 // german-pages: the German path's strings, data twins and switch guides.
@@ -135,7 +135,7 @@ test('every German switch guide states the facts of its English guide', async ()
     for (const k of ['app', 'checkedOn', 'importFormat', 'order']) assert.equal(String(de[k]), String(en[k]), `de/${f}: ${k} differs from the English guide`);
     assert.deepEqual(de.sources, en.sources, `de/${f}: sources differ from the English guide`);
     for (const k of ['keeps', 'drops', 'terms']) assert.equal(de[k].length, en[k].length, `de/${f}: ${k} has ${de[k].length} items, the English guide ${en[k].length}`);
-    assert.ok(GERMAN_PAGES.includes(`/switch/${f.replace('.md', '')}/`), `de/${f} is not in GERMAN_PAGES`);
+    assert.ok(GERMAN_PAGES.includes(`/learn/library/switch/${f.replace('.md', '')}/`), `de/${f} is not in GERMAN_PAGES`);
   }
 });
 

@@ -24,13 +24,13 @@ A move is not hard because of any one job. It is hard because there are dozens o
 
 <!-- no-claim -->
 - Your moving day, roughly.
-- The people who move with you on the same server. Lesson 1, [One list for the whole household](/academy/home-and-family/shared-household-list/), shows how to bring them in. [Invite with a link](/docs/sharing/#invite-with-a-link)
+- The people who move with you on the same server. Lesson 1, [One list for the whole household](/learn/home-and-family/shared-household-list/), shows how to bring them in. [Invite with a link](/docs/sharing/#invite-with-a-link)
 
 ## Steps
 
 1. Select **+** next to **Projects** in the sidebar, then **From a template…**. Type `moving` and open **Moving house**. The preview lists its four sections and fifteen tasks with when each falls, *day 4* or *week 5*; nothing is created yet. [Start a project from the library](/docs/templates/#start-a-project-from-the-library)
 2. Choose the **Start on** day and select **Create**. Every date counts from that day: the template puts moving day in week 7, so pick a start day that lands it on yours. [Start a project from the library](/docs/templates/#start-a-project-from-the-library)
-3. Choose **Board** at the top of the project, or press <kbd>v</kbd>: each section becomes a column, from *Six weeks before* to *After the move*. The how-to [Turn a project into a board](/how-to/turn-a-project-into-a-board/) has the rest. [Switch to a board](/docs/sections-and-boards/#switch-to-a-board)
+3. Choose **Board** at the top of the project, or press <kbd>v</kbd>: each section becomes a column, from *Six weeks before* to *After the move*. The how-to [Turn a project into a board](/learn/library/how-tos/turn-a-project-into-a-board/) has the rest. [Switch to a board](/docs/sections-and-boards/#switch-to-a-board)
 4. When a job belongs to another stage, drag its card there, or select it and press <kbd>Shift</kbd> + <kbd>←</kbd> or <kbd>→</kbd>. In the clip the boxes move forward to *Six weeks before*; their date stays as it was, so change it too if the job moves in time. [Move cards between columns](/docs/sections-and-boards/#move-cards-between-columns)
 5. Select **Share** at the top, type each person's email and pick a role; editors can add, edit and tick tasks. [Share a project](/docs/sharing/#share-a-project) Then give each job an owner: select it and press <kbd>Shift</kbd> + <kbd>A</kbd>. [Assign tasks](/docs/roles-and-assignments/#assign-tasks)
 
@@ -51,4 +51,4 @@ Open the column menu of *Moving day* and choose **Flow…**, then **Sequential**
 ## Next level
 
 <!-- no-claim -->
-This is the last lesson of the household path. The same board, inbox and weekly look back work for a job: the path [Keep work under control](/academy/work-and-projects/) starts there.
+This is the last lesson of the household path. The same board, inbox and weekly look back work for a job: the path [Keep work under control](/learn/work-and-projects/) starts there.

@@ -8,8 +8,8 @@ import { TOPICS } from './topics.mjs';
 export type LearnType = 'setup' | 'switch' | 'methods' | 'how-tos' | 'templates';
 
 // The library lives inside the Academy (academy D1); /learn/… redirects here.
-export const ACADEMY = '/academy/';
-export const LIBRARY = '/academy/library/';
+export const ACADEMY = '/learn/';
+export const LIBRARY = '/learn/library/';
 export const libraryType = (type: LearnType) => `${LIBRARY}${type}/`;
 export const libraryTopic = (slug: string) => `${LIBRARY}topic/${slug}/`;
 
@@ -50,11 +50,11 @@ export async function learnEntries(): Promise<LearnEntry[]> {
   const entry = (type: LearnType, href: string, d: { title: string; summary: string; order: number; tags?: string[] }, length: string, group?: string): LearnEntry =>
     ({ type, href, title: d.title, summary: d.summary, order: d.order, tags: d.tags ?? [], topic: topicOf(d.tags)?.title ?? '', length, group });
   const all = [
-    ...toolkit.map((e) => entry('setup', `/toolkit/${e.id}/`, e.data, readTime(e.body))),
-    ...switches.map((e) => entry('switch', `/switch/${e.id}/`, e.data, 'Switch guide')),
-    ...guides.map((e) => entry('methods', `/guides/${e.id}/`, e.data, readTime(e.body))),
-    ...howtos.map((e) => entry('how-tos', `/how-to/${e.id}/`, e.data, e.data.minutes ? `${e.data.minutes} min` : '', e.data.group)),
-    ...templates.map((e) => entry('templates', `/templates/${e.id}/`, e.data, LAYOUT[e.data.layout] ?? '')),
+    ...toolkit.map((e) => entry('setup', `/learn/library/setup/${e.id}/`, e.data, readTime(e.body))),
+    ...switches.map((e) => entry('switch', `/learn/library/switch/${e.id}/`, e.data, 'Switch guide')),
+    ...guides.map((e) => entry('methods', `/learn/library/methods/${e.id}/`, e.data, readTime(e.body))),
+    ...howtos.map((e) => entry('how-tos', `/learn/library/how-tos/${e.id}/`, e.data, e.data.minutes ? `${e.data.minutes} min` : '', e.data.group)),
+    ...templates.map((e) => entry('templates', `/features/templates/${e.id}/`, e.data, LAYOUT[e.data.layout] ?? '')),
   ];
   const groupIndex = (g?: string) => (g ? HOWTO_GROUPS.indexOf(g) : 0);
   return all.sort((a, b) => groupIndex(a.group) - groupIndex(b.group) || a.order - b.order || a.title.localeCompare(b.title));

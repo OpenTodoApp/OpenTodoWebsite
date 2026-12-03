@@ -29,7 +29,7 @@ SD cards fail. Treat the Pi as the thing that runs OpenTodo, not the thing that 
 
 - Turn on scheduled backups to somewhere else: a USB disk mounted into the container, a NAS over WebDAV, or S3-compatible storage. The folder-on-the-server option is on the same card and protects only against mistakes. [Destinations](/docs/backups/#destinations)
 - Restore is one command with the container stopped; try it once on a second card so you know it works. [Restore](/docs/backups/#restore)
-- Everyone can also download their own data as one file at any time. [Download everything](/how-to/download-everything/)
+- Everyone can also download their own data as one file at any time. [Download everything](/learn/library/how-tos/download-everything/)
 
 ## Good to know
 

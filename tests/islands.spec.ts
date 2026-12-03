@@ -3,7 +3,7 @@ import { expect, test } from './fixtures';
 import fs from 'node:fs';
 
 test('sync playground converges after a conflict', async ({ page }) => {
-  await page.goto('/self-host/');
+  await page.goto('/get/run/self-host/');
   await page.getByRole('button', { name: 'Play a conflict' }).click();
   await expect(page.locator('[data-sync-caption]')).toContainText('Converged', { timeout: 20000 });
   for (const device of ['laptop', 'phone']) {
@@ -13,14 +13,14 @@ test('sync playground converges after a conflict', async ({ page }) => {
 });
 
 test('install tabs switch panels', async ({ page }) => {
-  await page.goto('/self-host/');
+  await page.goto('/get/run/self-host/');
   await page.getByRole('tab', { name: 'Coolify' }).click();
   await expect(page.locator('#panel-coolify')).toBeVisible();
   await expect(page.locator('#panel-docker')).toBeHidden();
 });
 
 test('quick-add playground shows chips for a typed line', async ({ page }) => {
-  await page.goto('/playground/');
+  await page.goto('/features/playground/');
   const input = page.getByLabel('Type a task the way you would in the app');
   await input.fill('Call Sam tomorrow at 3pm #work @call p2 +45m');
   const chips = page.locator('[data-qa-chips] .chip');
@@ -36,7 +36,7 @@ test('quick-add playground shows chips for a typed line', async ({ page }) => {
 });
 
 test('filter playground narrows the sample list and reports errors', async ({ page }) => {
-  await page.goto('/playground/');
+  await page.goto('/features/playground/');
   const input = page.getByLabel('Type a filter query');
   await input.fill('overdue & no project');
   await expect(page.locator('[data-fp-status] strong')).toHaveText('1 of 14 sample tasks match');
@@ -50,7 +50,7 @@ test('filter playground narrows the sample list and reports errors', async ({ pa
 });
 
 test('server planner rewrites the compose file from the answers', async ({ page }) => {
-  await page.goto('/self-host/plan/');
+  await page.goto('/get/run/plan/');
   const compose = page.locator('[data-planner-compose]');
   await expect(compose).toContainText('OPENTODO_BASE_URL=https://todo.example.com');
   await expect(compose).toContainText('OPENTODO_BACKUP_DESTINATION=s3');
@@ -70,13 +70,13 @@ test('islands load only where they are used', async ({ page }) => {
   // The home page has no island since website-home-v2.
   await page.goto('/');
   expect(await page.locator('script[type="module"]').count()).toBe(0);
-  await page.goto('/switch/things/');
+  await page.goto('/learn/library/switch/things/');
   expect(await page.locator('script[type="module"]').count()).toBe(0);
 });
 
 // One search over Features, the Academy and the docs (website-catalog D2).
 test('the catalog search finds features, how-tos and docs, and clears with Escape', async ({ page }) => {
-  await page.goto('/academy/');
+  await page.goto('/learn/');
   await page.keyboard.press('/');
   await expect(page.locator('#catalog-q')).toBeFocused();
   await page.keyboard.type('repeat');

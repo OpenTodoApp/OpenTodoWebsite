@@ -13,7 +13,7 @@ related: [reminders-not-arriving-on-iphone, install-on-your-phone]
 ## What you need
 
 <!-- no-claim -->
-- The app installed on the phone (on an iPhone or iPad this is required, not optional). [Put OpenTodo on your phone](/how-to/install-on-your-phone/)
+- The app installed on the phone (on an iPhone or iPad this is required, not optional). [Put OpenTodo on your phone](/learn/library/how-tos/install-on-your-phone/)
 - A server on an `https://` address: browsers require it for push. [Installing the app](/docs/install-app/)
 
 ## Steps
@@ -38,4 +38,4 @@ A push goes through your browser's push service and contains only an id and a ti
 
 - **"Notifications are blocked for this site":** you said no when the browser asked. Allow notifications for your OpenTodo address in the browser's site settings, then **Re-enable**. [When notifications don't arrive](/docs/notifications/#when-notifications-dont-arrive)
 - **"Push notifications are turned off on this server":** the person running your server switched push off. Reminders still show inside the app. [When notifications don't arrive](/docs/notifications/#when-notifications-dont-arrive)
-- On an iPhone, see [reminders not arriving on an iPhone](/how-to/reminders-not-arriving-on-iphone/) for the two things that catch most people. [On iPhone and iPad](/docs/notifications/#on-iphone-and-ipad)
+- On an iPhone, see [reminders not arriving on an iPhone](/learn/library/how-tos/reminders-not-arriving-on-iphone/) for the two things that catch most people. [On iPhone and iPad](/docs/notifications/#on-iphone-and-ipad)

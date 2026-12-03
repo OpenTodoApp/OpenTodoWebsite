@@ -28,4 +28,4 @@ related: [reminders-on-your-phone, sign-in-and-add-your-first-task]
 - The icon opens an old version: close the app completely and open it again; it updates itself when your server is updated. [Updates](/docs/install-app/#updates)
 
 <!-- no-claim -->
-Each platform has its own page with the exact taps and clicks: [install the app](/install/).
+Each platform has its own page with the exact taps and clicks: [install the app](/get/).

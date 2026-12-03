@@ -25,14 +25,14 @@ Some jobs are never done for good: the bins every Tuesday, the plants every few 
 ## What you need
 
 <!-- no-claim -->
-- A project for the house, shared or not. Lesson 1, [One list for the whole household](/academy/home-and-family/shared-household-list/), sets one up.
+- A project for the house, shared or not. Lesson 1, [One list for the whole household](/learn/home-and-family/shared-household-list/), sets one up.
 - Five minutes and three chores you do on a schedule.
 
 ## Steps
 
 1. Type the chore with its rule in quick add: `Put the bins out every tuesday`. A chip reads *every week on Tuesday* with the first date, and the chore is added with its rule and a ↻ on its row. [Make a task repeat](/docs/recurring-and-reminders/#make-a-task-repeat)
 2. For a chore that counts from when you did it, add `after completion`: `Water the plants every 3 days after completion`. [Rules you can write](/docs/repeat-rules/#rules-you-can-write)
-3. To check or change a rule, open the chore and select **Repeat**: the common rules are listed, any rule can be typed, and the next three dates are under the field, so you can see it means what you think. The how-to [Make a task repeat](/how-to/make-a-task-repeat/) has the rest. [Make a task repeat](/docs/recurring-and-reminders/#make-a-task-repeat)
+3. To check or change a rule, open the chore and select **Repeat**: the common rules are listed, any rule can be typed, and the next three dates are under the field, so you can see it means what you think. The how-to [Make a task repeat](/learn/library/how-tos/make-a-task-repeat/) has the rest. [Make a task repeat](/docs/recurring-and-reminders/#make-a-task-repeat)
 4. When the job is done, tick it. That occurrence goes to Completed and the chore moves to its next date: the bins, ticked on Monday, are back on Tuesday 11 March. [Complete, skip or split off one occurrence](/docs/repeat-rules/#complete-skip-or-split-off-one-occurrence)
 
 ## Calendar or completion?
@@ -51,4 +51,4 @@ If a calendar chore was overdue when you tick it, it jumps to the next date from
 ## Next level
 
 <!-- no-claim -->
-Chores that pass from one person to the next each time they are done: lesson 4, [Whose turn is it](/academy/home-and-family/whose-turn/).
+Chores that pass from one person to the next each time they are done: lesson 4, [Whose turn is it](/learn/home-and-family/whose-turn/).

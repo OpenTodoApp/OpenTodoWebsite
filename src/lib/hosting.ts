@@ -1,9 +1,9 @@
 // Managed hosting (hosting-choice): the disclosure shown wherever PikaPods is offered on its own
-// (/start/, /install/), in the maintainer's words. PikaPods sits next to self-hosting, never above it.
+// (/get/ /get/), in the maintainer's words. PikaPods sits next to self-hosting, never above it.
 export { PIKAPODS_NOTE_DE } from './install.de';
 export const PIKAPODS_NOTE = 'PikaPods shares part of its revenue with the OpenTodo project. You get the same open-source OpenTodo, and you can export your data and move to your own server at any time.';
 
-// The facts every option on /hosting/ shows, in this order (hosting-choice-page).
+// The facts every option on /get/run/ shows, in this order (hosting-choice-page).
 export const FACTS = ['Cost', 'Setup', 'Updates', 'Backups', 'HTTPS and domain', 'Leaving'] as const;
 export type Facts = Record<(typeof FACTS)[number], string>;
 
@@ -11,7 +11,7 @@ export interface Host {
   name: string;
   url: string;
   button: string;
-  /** Who it suits, in a few words: the "which one is for me" line at the top of /hosting/. */
+  /** Who it suits, in a few words: the "which one is for me" line at the top of /get/run/./ */
   who: string;
   /** When the facts were read from the host's own pages. Read them again when they change; not shown. */
   checkedOn: string;
@@ -21,7 +21,7 @@ export interface Host {
   guide: string;
 }
 
-// The hosting companies, in the order /hosting/ shows them: how much a person looks after
+// The hosting companies, in the order /get/run/ shows them: how much a person looks after
 // themselves, least first. A company is added only on the owner's word, after they have read its
 // terms (the 2026-11-16 rule asked for a revenue share or a sponsorship; InstaPods was added on
 // 2026-12-03 without one). Facts are the host's own, read on

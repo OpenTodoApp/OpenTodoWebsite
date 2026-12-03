@@ -89,7 +89,7 @@ export default {
     title: 'Applications',
     description: 'Installez OpenTodo depuis votre navigateur sur n’importe quel téléphone ou ordinateur, ou depuis l’App Store ou Google Play. L’inclusion dans F-Droid a été demandée.',
     fdroid: 'Inclusion demandée',
-    version: 'Cette première version de l’app affiche l’application web dans une coque native, une vue web. Sa qualité n’est pas celle que nous voulons : elle ne donne pas l’impression d’une app native, et elle a des défauts. Nous préparons une nouvelle version entièrement native avec React Native, sans doute prête d’ici une à deux semaines. D’ici là, cette app fonctionne, et l’application web installée depuis votre navigateur est une bonne alternative. <a href="/install/">Installer l’application web</a>',
+    version: 'Cette première version de l’app affiche l’application web dans une coque native, une vue web. Sa qualité n’est pas celle que nous voulons : elle ne donne pas l’impression d’une app native, et elle a des défauts. Nous préparons une nouvelle version entièrement native avec React Native, sans doute prête d’ici une à deux semaines. D’ici là, cette app fonctionne, et l’application web installée depuis votre navigateur est une bonne alternative. <a href="/get/">Installer l’application web</a>',
     android: 'Sur Android, installez l’app depuis Google Play. Elle existe aussi en APK sur GitHub ; passer de l’une à l’autre demande de réinstaller l’app. <a href="/docs/android-app/#install-the-app">Installer l’app Android</a>',
     webTitle: 'L’application web',
     webIntro: 'En attendant les applications natives, c’est ce que nous recommandons sur téléphone et ordinateur. C’est l’application complète, installée depuis le navigateur : elle fonctionne hors ligne, se synchronise et se met à jour toute seule. <a href="/docs/install-app/">Installer l’application</a>',
@@ -114,6 +114,6 @@ export default {
     computerOwner: 'Sans <code>OPENTODO_ADDR=127.0.0.1:8080</code>, les autres appareils du même réseau peuvent aussi l’ouvrir, y compris sur un Wi-Fi partagé ou public, et le premier compte créé en devient le propriétaire : créez le vôtre tout de suite.',
     computerLocal: 'Sur Windows, pour le réserver à cet ordinateur, lancez-le plutôt depuis PowerShell :<pre tabindex="0"><code>cd $env:USERPROFILE\\OpenTodo\n$env:OPENTODO_ADDR="127.0.0.1:8080"\n.\\opentodo-windows-amd64.exe</code></pre>Sur Windows Arm, le fichier s’appelle <code>opentodo-windows-arm64.exe</code>. La ligne <code>msg="opentodo listening"</code> affiche alors <code>addr=127.0.0.1:8080</code>. <a href="/docs/self-hosting/configuration/#server-and-network">Serveur et réseau</a>',
     computerAll: 'Tous les téléchargements et sommes de contrôle',
-    more: 'Plugins, intégrations et façons de l’héberger : <a href="/ecosystem/">Écosystème</a>',
+    more: 'Plugins, intégrations et façons de l’héberger : <a href="/get/run/self-host/">Écosystème</a>',
   },
 };

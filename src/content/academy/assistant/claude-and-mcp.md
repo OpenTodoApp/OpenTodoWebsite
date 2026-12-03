@@ -51,4 +51,4 @@ No AI took part in the second picture. A few lines of script sent JSON-RPC to th
 ## Next level
 
 <!-- no-claim -->
-Weigh the three ways to use AI with OpenTodo, the assistant in the app, your own tool and a coding agent, side by side in the toolkit piece [AI on your terms](/toolkit/ai-on-your-terms/).
+Weigh the three ways to use AI with OpenTodo, the assistant in the app, your own tool and a coding agent, side by side in the toolkit piece [AI on your terms](/learn/library/setup/ai-on-your-terms/).

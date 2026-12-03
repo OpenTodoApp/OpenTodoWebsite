@@ -1,24 +1,22 @@
 ---
-// How do you want to run it? (hosting-choice): your own hardware or managed hosting, side by
-// side with the same weight, own hardware first. Used on /start/ and /install/. The disclosure
-// is the maintainer's wording and appears wherever PikaPods is offered. Plain HTML.
+// How do you want to run it? (site-hubs "How to run the server"): your own hardware or managed
+// hosting, side by side with the same weight, own hardware first, in the Run it part of /get/.
+// It names no host: /get/run/ describes each one. Plain HTML.
 import Icon from './Icon.astro';
-import { RELEASES_URL, SITE } from '../lib/site';
-import { PIKAPODS_NOTE, PIKAPODS_NOTE_DE } from '../lib/hosting';
+import { RELEASES_URL } from '../lib/site';
 import { p as strings, href as hrefIn } from '../i18n/path/index.mjs';
 
-interface Props { start?: string; tight?: boolean; lang?: 'en' | 'de' }
-const { start: startProp, tight = false, lang = 'en' } = Astro.props;
+interface Props { tight?: boolean; lang?: 'en' | 'de' }
+const { tight = false, lang = 'en' } = Astro.props;
 const s = strings(lang).runChoice;
 const to = hrefIn(lang);
-const start = startProp ?? to('/start/');
-const note = lang === 'de' ? PIKAPODS_NOTE_DE : PIKAPODS_NOTE;
+const selfHost = to('/get/run/self-host/');
 const own = [
   [s.ownLinks.docker, '/docs/self-hosting/docker/'],
   [s.ownLinks.binary, RELEASES_URL],
-  [s.ownLinks.pi, '/toolkit/raspberry-pi/'],
-  [s.ownLinks.nas, '/self-host/plan/'],
-  [s.ownLinks.stores, `${start}#server`],
+  [s.ownLinks.pi, '/learn/library/setup/raspberry-pi/'],
+  [s.ownLinks.nas, '/get/run/plan/'],
+  [s.ownLinks.stores, `${selfHost}#server`],
 ];
 ---
 <section class="section start-block" id="run" aria-labelledby="run-title" style={tight ? 'padding-top: 1rem' : undefined}>
@@ -29,13 +27,13 @@ const own = [
         <Icon name="house" size={20} />
         <h3>{s.ownTitle}</h3>
         <p>{s.ownLead} {own.map(([name, href], i) => <>{i === 0 ? '' : i === own.length - 1 ? ` ${s.or} ` : ', '}<a href={href}>{name}</a></>)}.</p>
-        <a class="btn btn-secondary" href={`${start}#server`}>{s.ownCta}</a>
+        <a class="btn btn-secondary" href={selfHost}>{s.ownCta}</a>
       </li>
       <li>
         <Icon name="globe" size={20} />
         <h3>{s.hostedTitle}</h3>
-        <p>{s.hostedLead} {note}</p>
-        <a class="btn btn-secondary" href={SITE.pikapods}>{s.hostedCta}</a>
+        <p>{s.hostedLead}</p>
+        <a class="btn btn-secondary" href="/get/run/">{s.hostedCta}</a>
       </li>
     </ul>
   </div>

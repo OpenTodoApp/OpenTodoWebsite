@@ -1,5 +1,5 @@
 ---
-// /switch and /de/switch (website-help-and-howtos D4, german-pages D2): one card per app and the
+// /learn/library/switch/ and /de/learn/library/switch/ (website-help-and-howtos D4, german-pages D2): one card per app and the
 // glossary. On the German page the guides that exist in German link their German page.
 import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
@@ -61,7 +61,7 @@ const apps = entries.slice(0, THEM[0].length).map((e) => e.data.app);
     <div class="wrap">
       <ul class="grid grid-2 plain">
         {entries.map((e) => (
-          <li><a class="card" href={to(`/switch/${e.id}/`)}>
+          <li><a class="card" href={to(`/learn/library/switch/${e.id}/`)}>
             <span class="card-icon"><Icon name="door-open" size={22} /></span>
             <h2 style="font-size: 1.3rem">{fill(s.movingFrom, { app: e.data.app })}</h2>
             <p>{e.data.summary}</p>

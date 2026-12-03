@@ -22,7 +22,7 @@ Weekly chores remind you by themselves: the bin is full, the plants droop. The j
 
 <!-- no-claim -->
 - Ten minutes, and a list of the jobs your home needs: the boiler, the gutters, the smoke alarms, the chimney.
-- A project for them, on its own or in the household's shared list from lesson 1, [One list for the whole household](/academy/home-and-family/shared-household-list/). [Share a project](/docs/sharing/#share-a-project)
+- A project for them, on its own or in the household's shared list from lesson 1, [One list for the whole household](/learn/home-and-family/shared-household-list/). [Share a project](/docs/sharing/#share-a-project)
 
 ## Steps
 

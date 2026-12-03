@@ -12,7 +12,7 @@ tags: [task-management]
 Until yesterday the site had a page called Learn. It listed about sixty guides, how-tos, templates and switch guides, sorted by type. Everything you might want to know was in there somewhere. What it never told you was where to start, or what to read after that.
 
 <!-- no-claim -->
-So Learn is now the [OpenTodo Academy](/academy/), and it starts from you rather than from the features.
+So Learn is now the [OpenTodo Academy](/learn/), and it starts from you rather than from the features.
 
 ## A map, not a catalogue
 
@@ -20,10 +20,10 @@ So Learn is now the [OpenTodo Academy](/academy/), and it starts from you rather
 The Academy is one map with four stages:
 
 <!-- no-claim -->
-1. **[Get started](/academy/get-started/)**: from the first task to a day that fits, on every device.
-2. **[Run the household from one list](/academy/home-and-family/)** or **[Keep work under control](/academy/work-and-projects/)**: pick the one that fits, or do both.
-3. **[Go further](/academy/go-further/)**: the keyboard, filters, views, rules, notes and your other tools. [Keyboard shortcuts](/docs/keyboard/)
-4. **[Work with an assistant](/academy/assistant/)**: let an AI help, and keep the last word on every change. [The assistant](/docs/assistant/)
+1. **[Get started](/learn/get-started/)**: from the first task to a day that fits, on every device.
+2. **[Run the household from one list](/learn/home-and-family/)** or **[Keep work under control](/learn/work-and-projects/)**: pick the one that fits, or do both.
+3. **[Go further](/learn/go-further/)**: the keyboard, filters, views, rules, notes and your other tools. [Keyboard shortcuts](/docs/keyboard/)
+4. **[Work with an assistant](/learn/assistant/)**: let an AI help, and keep the last word on every change. [The assistant](/docs/assistant/)
 
 <!-- no-claim -->
 Each path page says who it is for, what you'll learn and how long it takes, and points you to the next stage if you already know this one. That makes 29 lessons in all, about four hours if you did every one, which nobody has to.
@@ -49,7 +49,7 @@ Because a script records them, every release can record them again. When a butto
 ## Fifteen ideas
 
 <!-- no-claim -->
-Next to the paths there are [ideas](/academy/ideas/): one screen each, for uses you may not have thought of. A few of them:
+Next to the paths there are [ideas](/learn/ideas/): one screen each, for uses you may not have thought of. A few of them:
 
 - Plants watered on their own rhythm, each counted from the day you last watered it. [Repeat rules](/docs/repeat-rules/)
 - A read-only list for the babysitter, opened from a link without an account. [Public links](/docs/public-links/)
@@ -64,9 +64,9 @@ Each path downloads as a project with one task per lesson. Import it, tick a les
 ## What happened to the old pages
 
 <!-- no-claim -->
-Nothing you bookmarked is lost. The how-tos, method guides, templates and switch guides are still there, gathered in the Academy's [library](/academy/library/). Old Learn addresses lead to their new place. The four "OpenTodo in practice" posts became lessons, since that is what they were, and their links now open those lessons.
+Nothing you bookmarked is lost. The how-tos, method guides, templates and switch guides are still there, gathered in the Academy's [library](/learn/library/). Old Learn addresses lead to their new place. The four "OpenTodo in practice" posts became lessons, since that is what they were, and their links now open those lessons.
 
 ## Try it
 
 <!-- no-claim -->
-Start with [Get started](/academy/get-started/), or open the [demo](https://demo.open-todo.app) next to a lesson and follow along. If a step doesn't match what you see, or there's a lesson you wish existed, tell me on Discord or in the issue tracker. The next lessons will come from those requests.
+Start with [Get started](/learn/get-started/), or open the [demo](https://demo.open-todo.app) next to a lesson and follow along. If a step doesn't match what you see, or there's a lesson you wish existed, tell me on Discord or in the issue tracker. The next lessons will come from those requests.

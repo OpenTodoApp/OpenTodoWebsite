@@ -54,7 +54,7 @@ OpenTodo recognises that file as it is. [Microsoft To Do](/docs/import/#microsof
 
 ## Your first week
 
-- Share the lists you shared before, with a role per person. [Share a project](/how-to/share-a-project/) [Share a project](/docs/sharing/#share-a-project)
-- Turn on notifications on each device so the imported reminders arrive while the app is closed. [Set a reminder](/how-to/set-a-reminder/) [Add a reminder](/docs/recurring-and-reminders/#add-a-reminder)
+- Share the lists you shared before, with a role per person. [Share a project](/learn/library/how-tos/share-a-project/) [Share a project](/docs/sharing/#share-a-project)
+- Turn on notifications on each device so the imported reminders arrive while the app is closed. [Set a reminder](/learn/library/how-tos/set-a-reminder/) [Add a reminder](/docs/recurring-and-reminders/#add-a-reminder)
 - Add tasks the way you say them: `Water the plants every monday #Home` sets the repeat rule and the project in one line. [Quick add syntax](/docs/quick-add/) [Repeat and remind](/docs/quick-add/#repeat-and-remind)
 - Keep `todo.json` until you are sure. An import can be undone at any time. [Undo an import](/docs/import-export/#undo-an-import)

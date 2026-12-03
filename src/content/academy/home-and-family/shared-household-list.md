@@ -28,10 +28,10 @@ Two lists for one house means every shared job twice. You both buy light bulbs, 
 ## Steps
 
 1. Make one project for the house: select **+** next to **Projects**, call it *Home* and select **Create**. Add the jobs you share there; quick add inside a project puts tasks in it. [Organise with projects](/docs/projects/#organise-with-projects)
-2. In Home, select **Share** at the top, or press <kbd>Shift</kbd>+<kbd>S</kbd>. Type the other person's email, keep the role **editor** and select **Share**; the how-to [Share a project](/how-to/share-a-project/) has every choice. [Share a project](/docs/sharing/#share-a-project)
+2. In Home, select **Share** at the top, or press <kbd>Shift</kbd>+<kbd>S</kbd>. Type the other person's email, keep the role **editor** and select **Share**; the how-to [Share a project](/learn/library/how-tos/share-a-project/) has every choice. [Share a project](/docs/sharing/#share-a-project)
 3. Someone you share nothing with yet is asked first. The invitation shows in their notifications with **Accept** and **Decline**, and your Share dialog lists them under **Waiting for an answer** until they choose. [When someone is asked first](/docs/roles-and-assignments/#when-someone-is-asked-first)
 4. Once they accept, Home is on both your lists with the same tasks, and a people icon marks it in the sidebar. A job one of you adds or ticks reaches the other within seconds. [Sharing and comments](/docs/sharing/)
-5. No account yet? In Share, select **Create a link…** under **Invite with a link**, pick the role and send the link yourself. It works once, and creates their account when the server allows it; the how-to [Invite someone who has no account yet](/how-to/invite-someone-with-a-link/) walks through it. [Invite with a link](/docs/invite-people/#invite-with-a-link)
+5. No account yet? In Share, select **Create a link…** under **Invite with a link**, pick the role and send the link yourself. It works once, and creates their account when the server allows it; the how-to [Invite someone who has no account yet](/learn/library/how-tos/invite-someone-with-a-link/) walks through it. [Invite with a link](/docs/invite-people/#invite-with-a-link)
 
 ## Who can do what
 
@@ -47,4 +47,4 @@ Each member has a role. Viewers see the project and comment; editors also add, e
 ## Next level
 
 <!-- no-claim -->
-Some of the jobs on that list come back every week. Write them once: lesson 2, [Chores that come back on their own](/academy/home-and-family/recurring-chores/).
+Some of the jobs on that list come back every week. Write them once: lesson 2, [Chores that come back on their own](/learn/home-and-family/recurring-chores/).

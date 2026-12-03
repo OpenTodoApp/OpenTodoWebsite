@@ -27,6 +27,6 @@ test('Under the hood links how it works, building on it, promises, security and 
     assert.ok(root.querySelector(`#${id} a[href="${href}"]`), `#${id} links ${href}`);
   }
   assert.ok(root.querySelector('#promises a[href$="/ROADMAP.md"]'), 'roadmap');
-  assert.ok(load(path.join(dist, 'index.html')).querySelector('footer a[href="/under-the-hood/"]'), 'footer');
+  assert.ok(load(path.join(dist, 'index.html')).querySelector('footer a[href="/developers/"]'), 'footer');
   assert.ok(!fs.existsSync(path.join(dist, 'developers/index.html')), '/developers/ is a redirect now');
 });

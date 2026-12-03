@@ -27,7 +27,7 @@ Subject-based filing puts the mortgage renewal next to articles about mortgages.
 
 ## Make it stick
 
-- The weekly review is where things move between the four: a stalled project becomes an area or an archive, a resource becomes a project when it gets a date. [The weekly review](/guides/weekly-review/)
+- The weekly review is where things move between the four: a stalled project becomes an area or an archive, a resource becomes a project when it gets a date. [The weekly review](/learn/library/methods/weekly-review/)
 - A project you only touch now and then, such as the garden in winter, can be **put in maintenance** instead of archived: its health stops warning and it keeps its tasks. Give it **Review every… month** or **quarter** so it comes up less often. [Maintenance](/docs/review-intervals/#maintenance) [How often a project comes up](/docs/review-intervals/#how-often-a-project-comes-up)
 - Quick add understands nested projects: `#Kitchen` finds "Projects › Kitchen renovation" by prefix, and the chip shows the path. [Tokens](/docs/quick-add/#tokens-any-language)
-- The [GTD setup template](/templates/gtd-setup/) gives you contexts as labels that work across all four folders. [Labels and filters](/docs/labels-and-filters/)
+- The [GTD setup template](/features/templates/gtd-setup/) gives you contexts as labels that work across all four folders. [Labels and filters](/docs/labels-and-filters/)

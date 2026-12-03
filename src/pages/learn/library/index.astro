@@ -1,0 +1,21 @@
+---
+// /learn/library/ (academy D1, formerly /learn): the overview of the guidance library on the
+// Features template: each type's first entries with a link to the type's page. The fixes for
+// common problems are on the Academy home.
+import Catalog from '../../../components/catalog/Catalog.astro';
+import CatalogRows from '../../../components/catalog/CatalogRows.astro';
+import EndCta from '../../../components/EndCta.astro';
+import { ACADEMY, LEARN_TYPES, learnEntries, libraryType, type LearnEntry } from '../../../lib/learn';
+import { learnRail } from '../../../lib/catalog';
+
+const all = await learnEntries();
+const SHOWN = 5;
+const row = (e: LearnEntry) => ({ title: e.title, href: e.href, line: e.summary, meta: e.length });
+---
+<Catalog title="Library · OpenTodo Academy" heading="Library" crumb={{ label: 'Academy', href: ACADEMY }} description="Setup guides, switch guides, methods, how-tos and templates for OpenTodo, searchable together with the features and the docs." rail={learnRail(all)}>
+  {LEARN_TYPES.map((t) => {
+    const items = all.filter((e) => e.type === t.key && e.group !== 'Fix it');
+    return <CatalogRows id={t.key} title={t.title} icon={t.icon} total={all.filter((e) => e.type === t.key).length} more={libraryType(t.key)} items={items.slice(0, SHOWN).map(row)} />;
+  })}
+  <EndCta slot="after" title="Put it into practice." />
+</Catalog>

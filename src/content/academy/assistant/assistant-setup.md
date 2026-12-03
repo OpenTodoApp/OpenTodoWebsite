@@ -50,4 +50,4 @@ Your conversations are kept only in this browser: never synced, shared, exported
 ## Next level
 
 <!-- no-claim -->
-Once you have accepted, give it something to do: lesson 2, [Say what's on your mind](/academy/assistant/capture-by-describing/), turns a paragraph into tasks you review before any of them exist.
+Once you have accepted, give it something to do: lesson 2, [Say what's on your mind](/learn/assistant/capture-by-describing/), turns a paragraph into tasks you review before any of them exist.

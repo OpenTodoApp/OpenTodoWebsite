@@ -73,5 +73,5 @@ A single CSV from Notion looks like any spreadsheet, so choose **Notion (Markdow
 
 - Columns that did not come across, such as a cost or a client: add them as typed fields on the project, and sort the list by a number or date field. [Custom fields](/docs/custom-fields/) [Group and order](/docs/group-and-order/#order-by)
 - Your board: a project switches between its list and its board with <kbd>v</kbd>. [Switch to a board](/docs/sections-and-boards/#switch-to-a-board)
-- Share the projects your team used and assign the tasks again. [Share a project](/how-to/share-a-project/) [Assign tasks](/docs/sharing/#assign-tasks)
+- Share the projects your team used and assign the tasks again. [Share a project](/learn/library/how-tos/share-a-project/) [Assign tasks](/docs/sharing/#assign-tasks)
 - Pages that were not tasks: keep them as project notes or standalone notes, searched on your device. [Notes](/docs/notes/)

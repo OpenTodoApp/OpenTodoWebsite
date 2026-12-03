@@ -90,7 +90,7 @@ export default {
     title: 'Apps voor telefoon en computer',
     description: 'Installeer OpenTodo vanuit je browser op elke telefoon of computer, of haal het uit de App Store of Google Play. Opname in F-Droid is aangevraagd.',
     fdroid: 'Opname aangevraagd',
-    version: 'Deze eerste versie van de app toont de web-app in een native omhulsel, een webweergave. Dat is niet de kwaliteit die we willen: het voelt niet native aan en er zitten haperingen in. We bouwen een nieuwe, volledig native versie met React Native, die waarschijnlijk over een à twee weken klaar is. Tot die tijd werkt deze app, en de web-app die je vanuit je browser installeert is een goed alternatief. <a href="/install/">De web-app installeren</a>',
+    version: 'Deze eerste versie van de app toont de web-app in een native omhulsel, een webweergave. Dat is niet de kwaliteit die we willen: het voelt niet native aan en er zitten haperingen in. We bouwen een nieuwe, volledig native versie met React Native, die waarschijnlijk over een à twee weken klaar is. Tot die tijd werkt deze app, en de web-app die je vanuit je browser installeert is een goed alternatief. <a href="/get/">De web-app installeren</a>',
     android: 'Op Android haal je de app uit Google Play. Hij staat ook als APK op GitHub; wisselen tussen de twee betekent de app opnieuw installeren. <a href="/docs/android-app/#install-the-app">De Android-app installeren</a>',
     webTitle: 'De web-app',
     webIntro: 'Tot de native apps klaar zijn, raden we deze manier aan op telefoons en computers. Het is de volledige app, geïnstalleerd vanuit je browser: hij werkt offline, synchroniseert en werkt zichzelf bij. <a href="/docs/install-app/">De app installeren</a>',
@@ -115,6 +115,6 @@ export default {
     computerOwner: 'Zonder <code>OPENTODO_ADDR=127.0.0.1:8080</code> kunnen andere apparaten in hetzelfde netwerk het ook openen, ook op gedeelde of openbare wifi, en het eerste account dat wordt aangemaakt wordt de eigenaar. Maak het jouwe dus meteen aan.',
     computerLocal: 'Om het op Windows bij deze computer te houden, start je het in plaats daarvan vanuit PowerShell:<pre tabindex="0"><code>cd $env:USERPROFILE\\OpenTodo\n$env:OPENTODO_ADDR="127.0.0.1:8080"\n.\\opentodo-windows-amd64.exe</code></pre>Op Windows met Arm heet het bestand <code>opentodo-windows-arm64.exe</code>. De regel <code>msg="opentodo listening"</code> toont dan <code>addr=127.0.0.1:8080</code>. <a href="/docs/self-hosting/configuration/#server-and-network">Server en netwerk</a>',
     computerAll: 'Alle downloads en controlesommen',
-    more: 'Plugins, koppelingen en manieren om het te hosten: <a href="/ecosystem/">Ecosysteem</a>',
+    more: 'Plugins, koppelingen en manieren om het te hosten: <a href="/get/run/self-host/">Ecosysteem</a>',
   },
 };

@@ -69,7 +69,7 @@ OpenTodo recognises the backup as it is: no renaming, no spreadsheet. The few li
 
 - Start dates: a task can wait until its day and leave Today until then; set them again on the tasks that had one in TickTick. [When a task starts](/docs/deadlines-and-start-dates/#when-a-task-starts)
 - Habits: give a repeating task **Track as a habit** under **Repeat**; its row shows a streak. [Track a habit](/docs/recurring-and-reminders/#track-a-habit)
-- Pomodoro habits: give tasks an estimate (`+25m` in quick add, or <kbd>e</kbd>) and plan them on the Day calendar; the header shows whether the day fits. [Plan your day](/how-to/plan-your-day/) [Estimate how long a task takes](/docs/time-blocking/#estimate-how-long-a-task-takes)
-- Smart lists become saved views: `due <= 7 days & p1`, `@errand & !completed`. [Save a filter as a view](/how-to/save-a-filter-as-a-view/) [Save your own views](/docs/views/#save-your-own-views)
-- Turn on notifications on each device so reminders arrive while the app is closed. [Get reminders on your phone](/how-to/reminders-on-your-phone/) [Get reminders when the app is closed](/docs/notifications/#get-reminders-when-the-app-is-closed)
-- Share the lists you shared before, with a role per person. [Share a project](/how-to/share-a-project/) [Share a project](/docs/sharing/#share-a-project)
+- Pomodoro habits: give tasks an estimate (`+25m` in quick add, or <kbd>e</kbd>) and plan them on the Day calendar; the header shows whether the day fits. [Plan your day](/learn/library/how-tos/plan-your-day/) [Estimate how long a task takes](/docs/time-blocking/#estimate-how-long-a-task-takes)
+- Smart lists become saved views: `due <= 7 days & p1`, `@errand & !completed`. [Save a filter as a view](/learn/library/how-tos/save-a-filter-as-a-view/) [Save your own views](/docs/views/#save-your-own-views)
+- Turn on notifications on each device so reminders arrive while the app is closed. [Get reminders on your phone](/learn/library/how-tos/reminders-on-your-phone/) [Get reminders when the app is closed](/docs/notifications/#get-reminders-when-the-app-is-closed)
+- Share the lists you shared before, with a role per person. [Share a project](/learn/library/how-tos/share-a-project/) [Share a project](/docs/sharing/#share-a-project)

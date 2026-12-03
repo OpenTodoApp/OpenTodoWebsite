@@ -59,4 +59,4 @@ Each phone and computer keeps a full copy and applies your edit there first; the
 It also means there is one way in. The REST API, CalDAV, email to task and the importers write through the same log ([REST writes](/docs/sync/#rest-writes)), so a task created from a script reaches your phone the same way as one typed on the laptop.
 
 <!-- no-claim -->
-If you want to see it, the [sync playground](/playground/) lets you take two devices offline, edit both and bring them back.
+If you want to see it, the [sync playground](/features/playground/) lets you take two devices offline, edit both and bring them back.

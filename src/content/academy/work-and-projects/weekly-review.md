@@ -46,4 +46,4 @@ From Look back, **See statistics** opens **Statistics** (<kbd>g</kbd> then <kbd>
 
 ## Next level
 
-Give the weeks a direction: with objectives on, the review's Look ahead starts with this quarter's goals. The idea [The quarter's goals above every week you plan](/academy/ideas/quarterly-goals/) sets them up. [The seven steps](/docs/review-and-statistics/#the-seven-steps)
+Give the weeks a direction: with objectives on, the review's Look ahead starts with this quarter's goals. The idea [The quarter's goals above every week you plan](/learn/ideas/quarterly-goals/) sets them up. [The seven steps](/docs/review-and-statistics/#the-seven-steps)

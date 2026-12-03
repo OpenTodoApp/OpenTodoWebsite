@@ -45,4 +45,4 @@ Work does not arrive in one place. A client writes, a colleague asks for somethi
 ## Next level
 
 <!-- no-claim -->
-Some of what you sort is a whole project rather than one task. Lesson 2, [A project you can see at a glance](/academy/work-and-projects/project-at-a-glance/), turns forty lines into a board.
+Some of what you sort is a whole project rather than one task. Lesson 2, [A project you can see at a glance](/learn/work-and-projects/project-at-a-glance/), turns forty lines into a board.

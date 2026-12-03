@@ -8,11 +8,11 @@ import { load } from '../checks/lib.mjs';
 
 const dist = path.resolve('dist');
 const built = fs.existsSync(path.join(dist, 'index.html'));
-const ref = path.join(dist, 'api-reference/index.html');
+const ref = path.join(dist, 'developers/api/index.html');
 
 test('the API reference is built and linked exactly when the release has a description', { skip: !built && 'no dist/ (run npm run build first)' }, () => {
-  const hood = load(path.join(dist, 'under-the-hood/index.html'));
-  const linked = hood.querySelectorAll('a[href="/api-reference/"]').length > 0;
+  const hood = load(path.join(dist, 'developers/index.html'));
+  const linked = hood.querySelectorAll('a[href="/developers/api/"]').length > 0;
   if (!fs.existsSync(ref)) {
     assert.equal(linked, false, 'no link to a reference that is not built');
     return;
@@ -21,7 +21,7 @@ test('the API reference is built and linked exactly when the release has a descr
   const index = load(ref).querySelector('main');
   const groups = index.querySelectorAll('.api-groups a');
   assert.ok(groups.length > 5, 'the index lists the groups');
-  assert.ok(index.querySelector('a[href="/api-reference/schemas/"]'), 'the index links the schemas');
+  assert.ok(index.querySelector('a[href="/developers/api/schemas/"]'), 'the index links the schemas');
   // The task routes: method, path, auth and a table of request fields.
   const page = groups.map((a) => a.getAttribute('href')).find((h) => {
     const f = path.join(dist, h, 'index.html');

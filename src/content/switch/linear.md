@@ -68,8 +68,8 @@ OpenTodo recognises Linear's export as it is: no renaming, no spreadsheet. [Line
 
 ## Your first week
 
-- Share each project with the team, editors for everyone, and assign the issues again. Assignees get a notification and an **Assigned to me** list. [Share a project](/how-to/share-a-project/) [Assign tasks](/docs/sharing/#assign-tasks)
-- Switch the project to a board with <kbd>v</kbd>; the sections you imported are its columns. [Turn a project into a board](/how-to/turn-a-project-into-a-board/) [Switch to a board](/docs/sections-and-boards/#switch-to-a-board)
-- Cycles: a saved view `#Launch & due <= 14 days` pinned to the sidebar is the two-week window; a dashboard puts the team's views side by side. [Save a filter as a view](/how-to/save-a-filter-as-a-view/) [Save your own views](/docs/views/#save-your-own-views)
+- Share each project with the team, editors for everyone, and assign the issues again. Assignees get a notification and an **Assigned to me** list. [Share a project](/learn/library/how-tos/share-a-project/) [Assign tasks](/docs/sharing/#assign-tasks)
+- Switch the project to a board with <kbd>v</kbd>; the sections you imported are its columns. [Turn a project into a board](/learn/library/how-tos/turn-a-project-into-a-board/) [Switch to a board](/docs/sections-and-boards/#switch-to-a-board)
+- Cycles: a saved view `#Launch & due <= 14 days` pinned to the sidebar is the two-week window; a dashboard puts the team's views side by side. [Save a filter as a view](/learn/library/how-tos/save-a-filter-as-a-view/) [Save your own views](/docs/views/#save-your-own-views)
 - Work that lives in GitHub or GitLab: connect your account and the open issues assigned to you become tasks that close when the issue closes. Nothing is written back. [Issue import](/docs/issue-import/)
 - Automations: routines run on your server when a label is added, a date passes, on a schedule or when you run them, and their steps find, change and create tasks. The REST API and the `ot` command line write to the same place as the app, and webhooks fire on changes. [Routines](/docs/routines/) [HTTP API](/docs/api/)

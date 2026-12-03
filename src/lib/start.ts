@@ -1,4 +1,4 @@
-// Where OpenTodo runs, for /start/ (website-get-started D2): each target is shown while the
+// Where OpenTodo runs, for /get/ (website-get-started D2): each target is shown while the
 // pinned bundle has its self-hosting guide, so a new guide appears with the release that
 // ships it and a removed one disappears.
 import { docExists } from './bundle';

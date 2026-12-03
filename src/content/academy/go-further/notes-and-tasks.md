@@ -45,4 +45,4 @@ Not every note belongs to one project. Switch the sidebar to **Notes**, or press
 
 ## Next level
 
-For notes that belong to a day rather than a project, turn on daily notes and keep a few lines each evening: the idea [A journal in your daily notes](/academy/ideas/daily-journal/) sets it up in three steps. [Daily notes](/docs/daily-notes/)
+For notes that belong to a day rather than a project, turn on daily notes and keep a few lines each evening: the idea [A journal in your daily notes](/learn/ideas/daily-journal/) sets it up in three steps. [Daily notes](/docs/daily-notes/)

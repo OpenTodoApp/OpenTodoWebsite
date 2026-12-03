@@ -38,11 +38,17 @@ export function wrap(text, max = 26, lines = 3) {
 
 /** The section word under the title, from the first path segment. */
 export function sectionOf(pathname) {
-  const seg = pathname.split('/').filter(Boolean)[0] ?? '';
+  // The section a card names follows the hubs (site-hubs): the library type inside Learn, the
+  // templates inside Features, otherwise the first segment.
+  const segs = pathname.split('/').filter(Boolean);
+  const seg = segs[0] ?? '';
+  const library = { methods: 'Methods', 'how-tos': 'How-to', setup: 'Setup', switch: 'Moving from another app', topic: 'Topics' };
+  if (seg === 'learn' && segs[1] === 'library') return library[segs[2]] ?? 'Library';
+  if (seg === 'features' && segs[1] === 'templates') return 'Templates';
+  if (seg === 'get' && segs[1] === 'run') return 'Run it';
   const names = {
-    '': 'open-todo.app', vs: 'Compare', templates: 'Templates', guides: 'Guides', toolkit: 'Toolkit', blog: 'Blog',
-    'how-to': 'How-to', install: 'Install the app', switch: 'Moving from another app', topics: 'Topics',
-    'whats-new': "What's new", help: 'Help', faq: 'FAQ', cost: 'What it costs', about: 'About', 'self-host': 'Self-host', developers: 'Developers',
+    '': 'open-todo.app', features: 'Features', themes: 'Themes', learn: 'Learn', get: 'Get OpenTodo', blog: 'Blog',
+    changelog: 'Changelog', developers: 'Developers', about: 'About', support: 'Support', security: 'Security',
   };
   return names[seg] ?? 'open-todo.app';
 }

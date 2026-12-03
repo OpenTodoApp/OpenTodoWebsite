@@ -89,7 +89,7 @@ export default {
     title: 'Aplicações',
     description: 'Instale o OpenTodo a partir do navegador em qualquer telemóvel ou computador, ou descarregue-o da App Store ou do Google Play. A inclusão no F-Droid foi pedida.',
     fdroid: 'Inclusão pedida',
-    version: 'Esta primeira versão da aplicação mostra a aplicação web dentro de uma camada nativa, uma vista web. A qualidade não é a que queremos: não parece nativa e tem falhas. Estamos a criar uma nova versão totalmente nativa com React Native, provavelmente pronta dentro de uma a duas semanas. Até lá, esta aplicação funciona, e a aplicação web instalada a partir do browser é uma boa alternativa. <a href="/install/">Instalar a aplicação web</a>',
+    version: 'Esta primeira versão da aplicação mostra a aplicação web dentro de uma camada nativa, uma vista web. A qualidade não é a que queremos: não parece nativa e tem falhas. Estamos a criar uma nova versão totalmente nativa com React Native, provavelmente pronta dentro de uma a duas semanas. Até lá, esta aplicação funciona, e a aplicação web instalada a partir do browser é uma boa alternativa. <a href="/get/">Instalar a aplicação web</a>',
     android: 'No Android, descarregue a aplicação do Google Play. Também está disponível como APK no GitHub; mudar de uma para a outra obriga a reinstalar a aplicação. <a href="/docs/android-app/#install-the-app">Instalar a aplicação Android</a>',
     webTitle: 'A aplicação web',
     webIntro: 'Até as aplicações nativas estarem prontas, é a forma que recomendamos em telemóveis e computadores. É a aplicação completa, instalada a partir do navegador: funciona sem ligação, sincroniza e atualiza-se sozinha. <a href="/docs/install-app/">Instalar a aplicação</a>',
@@ -114,6 +114,6 @@ export default {
     computerOwner: 'Sem <code>OPENTODO_ADDR=127.0.0.1:8080</code>, outros dispositivos da mesma rede também o podem abrir, incluindo numa rede Wi-Fi partilhada ou pública, e a primeira conta criada torna-se a proprietária, por isso crie a sua logo.',
     computerLocal: 'No Windows, para o manter só neste computador, inicie-o antes a partir do PowerShell:<pre tabindex="0"><code>cd $env:USERPROFILE\\OpenTodo\n$env:OPENTODO_ADDR="127.0.0.1:8080"\n.\\opentodo-windows-amd64.exe</code></pre>No Windows com Arm, o ficheiro é <code>opentodo-windows-arm64.exe</code>. A linha <code>msg="opentodo listening"</code> mostra então <code>addr=127.0.0.1:8080</code>. <a href="/docs/self-hosting/configuration/#server-and-network">Servidor e rede</a>',
     computerAll: 'Todas as transferências e somas de verificação',
-    more: 'Plugins, integrações e formas de o alojar: <a href="/ecosystem/">Ecossistema</a>',
+    more: 'Plugins, integrações e formas de o alojar: <a href="/get/run/self-host/">Ecossistema</a>',
   },
 };

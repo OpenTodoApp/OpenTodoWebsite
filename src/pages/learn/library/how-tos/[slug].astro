@@ -1,0 +1,61 @@
+---
+// One how-to (website-help-and-howtos D2): one task, numbered steps, an optional
+// bundle screenshot, the docs it relies on, and the next how-tos of its group.
+import { getCollection, render } from 'astro:content';
+import Base from '../../../../layouts/Base.astro';
+import ArticleLayout from '../../../../components/ArticleLayout.astro';
+import EndCta from '../../../../components/EndCta.astro';
+import ScreenshotFrame from '../../../../components/ScreenshotFrame.astro';
+import JsonLd from '../../../../components/JsonLd.astro';
+import { SITE } from '../../../../lib/site';
+import authors from '../../../../content/authors.json';
+import { manifest } from '../../../../lib/bundle';
+import { learnEntries } from '../../../../lib/learn';
+import { reusedBy } from '../../../../lib/academy';
+
+export async function getStaticPaths() {
+  return (await getCollection('howto', (e) => !e.data.draft)).map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+}
+const { entry } = Astro.props;
+const d = entry.data;
+const { Content, headings } = await render(entry);
+if (d.shot && !manifest.shots[d.shot]) throw new Error(`how-to "${entry.id}" names screenshot "${d.shot}", which is not in the bundle manifest`);
+const all = (await getCollection('howto', (e) => !e.data.draft)).sort((a, b) => a.data.order - b.data.order);
+const related = all.filter((e) => d.related.includes(e.id));
+const siblings = all.filter((e) => e.data.group === d.group && e.id !== entry.id && !d.related.includes(e.id)).slice(0, 3);
+// Where the how-to sits in the Learn list of how-tos, in their groups (website-article-layout D2).
+const href = `/learn/library/how-tos/${entry.id}/`;
+const list = (await learnEntries()).filter((e) => e.type === 'how-tos');
+const at = list.findIndex((e) => e.href === href);
+const position = { label: 'How-to', index: at + 1, total: list.length, prev: list[at - 1], next: list[at + 1] };
+// The Academy lessons that build on this how-to follow its neighbours (academy D8).
+const next = [...[...related, ...siblings].slice(0, 2).map((e) => ({ href: `/learn/library/how-tos/${e.id}/`, title: e.data.title })), ...(await reusedBy('howto', entry.id)).map((l) => ({ href: l.href, title: `Lesson: ${l.title}` }))];
+const reviewed = d.lastReviewed.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+---
+<Base title={d.title} description={d.summary} ogType="article" crumbs={[{ name: 'How-tos', href: '/learn/library/how-tos/' }, { name: d.title, href: Astro.url.pathname }]}>
+  <JsonLd slot="head" data={[
+    { '@type': 'TechArticle', headline: d.title, description: d.summary, dateModified: d.lastReviewed.toISOString().slice(0, 10), inLanguage: 'en', author: { '@type': 'Person', name: authors.raffaele.name, url: authors.raffaele.url }, publisher: { '@type': 'Organization', name: 'OpenTodo', url: SITE.url }, mainEntityOfPage: `${SITE.url}/how-to/${entry.id}/`, about: 'OpenTodo' },
+    { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Academy', item: `${SITE.url}/academy/` }, { '@type': 'ListItem', position: 2, name: 'Library', item: `${SITE.url}/academy/library/` }, { '@type': 'ListItem', position: 3, name: 'How-tos', item: `${SITE.url}/academy/library/how-tos/` }, { '@type': 'ListItem', position: 4, name: d.title, item: `${SITE.url}/how-to/${entry.id}/` }] },
+  ]} />
+  <ArticleLayout
+    title={d.title}
+    summary={d.summary}
+    crumbs={[{ href: '/learn/', label: 'Academy' }, { href: '/learn/library/', label: 'Library' }, { href: '/learn/library/how-tos/', label: 'How-tos' }]}
+    position={position}
+    headings={headings}
+    facts={[
+      ...(d.minutes ? [{ label: 'Takes', value: `About ${d.minutes} ${d.minutes === 1 ? 'minute' : 'minutes'}` }] : []),
+      { label: 'Group', value: d.group },
+      { label: 'For', value: d.audience === 'operator' ? 'The person who runs the server' : 'Everyone who uses the app' },
+      { label: 'Reviewed', value: reviewed },
+    ]}
+    sources={d.sources}
+    next={next}
+  >
+    {d.shot && <div slot="before" class="article-shot"><ScreenshotFrame shot={d.shot} alt={`OpenTodo: ${d.title}`} eager /></div>}
+    <div class="howto-body"><Content /></div>
+    <p class="meta">The docs are also inside the app: select Help at the bottom of the sidebar. <a href="/docs/getting-started/#help-inside-the-app">Help inside the app</a></p>
+  </ArticleLayout>
+
+  <EndCta title="Put it into practice." />
+</Base>
