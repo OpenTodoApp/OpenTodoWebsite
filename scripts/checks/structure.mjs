@@ -215,11 +215,11 @@ export function checkStructure(distDir, opts = {}) {
     if (clash.size) problems.push(`${[...clash].join(', ')}: headings: share the <h1> "${text}"; retitle one or declare the pair with a reason in structure-pairs.json`);
   }
 
-  // 5. Depth (D3): breadth-first from the home pages over links inside <main>.
+  // 5. Depth (D3): breadth-first from the home pages. Links inside <main> count, and so do the
+  // header's and footer's: every page carries them, so what they link is one click from home.
   const mainLinks = (p) => {
-    const main = p.root.querySelector('main');
-    if (!main) return [];
-    return main.querySelectorAll('a[href]').map((a) => target(a.getAttribute('href'), p.url)).filter((t) => t && pages.has(t));
+    const scopes = ['main', 'header.site-header', 'footer.site-footer'].map((sel) => p.root.querySelector(sel)).filter(Boolean);
+    return scopes.flatMap((el) => el.querySelectorAll('a[href]').map((a) => target(a.getAttribute('href'), p.url))).filter((t) => t && pages.has(t));
   };
   const skip = (p) => p.noindex || p.redirect;
   const homes = [...pages.keys()].filter((u) => englishPath(u) === '/' && isPage(u));
@@ -240,7 +240,7 @@ export function checkStructure(distDir, opts = {}) {
   const trail = (u) => { const out = []; for (let x = u; x != null; x = parent.get(x)) out.unshift(x); return out.join(' → '); };
   for (const p of pages.values()) {
     if (!isPage(p.url) || skip(p) || shippedDocs(p.url)) continue;
-    if (!depth.has(p.url)) problems.push(`${p.url}: depth: not reachable from the home page through links in <main>; link it from its hub or a page at most ${MAX_DEPTH - 1} links deep`);
+    if (!depth.has(p.url)) problems.push(`${p.url}: depth: not reachable from the home page through links; link it from its hub or a page at most ${MAX_DEPTH - 1} links deep`);
     else if (depth.get(p.url) > MAX_DEPTH) problems.push(`${p.url}: depth: ${depth.get(p.url)} links from the home page (${trail(p.url)}); link it from a page at most ${MAX_DEPTH - 1} links deep`);
   }
 
@@ -284,7 +284,7 @@ export function checkStructure(distDir, opts = {}) {
       const items = [...(list.itemListElement ?? [])].sort((a, b) => (a?.position ?? 0) - (b?.position ?? 0));
       const crumbs = items.map(crumbPath).filter(Boolean).filter((c) => englishPath(c) !== '/');
       if (!crumbs.length) continue;
-      if (!englishPath(crumbs[0]).startsWith(hub.href)) problems.push(`${p.url}: breadcrumbs: the BreadcrumbList starts at ${crumbs[0]}; start it at its hub, ${hub.label} (${hub.href})`);
+      if (!hub.prefixes.some((pre) => englishPath(crumbs[0]).startsWith(pre))) problems.push(`${p.url}: breadcrumbs: the BreadcrumbList starts at ${crumbs[0]}; start it at its hub, ${hub.label} (${hub.href})`);
     }
   }
 

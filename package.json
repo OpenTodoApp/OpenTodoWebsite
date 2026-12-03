@@ -17,7 +17,7 @@
     "check:emoji": "node scripts/checks/emoji.mjs dist",
     "check:scripts": "node scripts/checks/scripts.mjs dist",
     "check:redirects": "node scripts/checks/redirects.mjs dist nginx.conf",
-    "check:dist": "npm run check:links && npm run check:emoji && npm run check:scripts && npm run check:redirects && npm run check:seo",
+    "check:dist": "npm run check:links && npm run check:emoji && npm run check:scripts && npm run check:redirects && npm run check:seo && npm run check:structure",
     "test:browser": "playwright test",
     "test:browser:full": "BROWSER_PAGES=all playwright test",
     "templates:check": "node scripts/templates-check.mjs --shots",

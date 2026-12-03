@@ -9,7 +9,7 @@ import Icon from './Icon.astro';
 import LangSwitch from './LangSwitch.astro';
 import { versionTag } from '../lib/bundle';
 import { publishedPosts } from '../lib/blog';
-import { splitLang } from '../i18n/index.mjs';
+import { hreflangOf, splitLang } from '../i18n/index.mjs';
 import { chromeLabel, href as hrefIn, p as strings } from '../i18n/path/index.mjs';
 // German pages get German labels, and links to German pages where they exist (german-pages).
 const [lang] = splitLang(Astro.url.pathname) as ['en' | 'de'];
@@ -38,7 +38,7 @@ const community: { label: string; href: string; icon: string; data: string }[] =
   <div class="wrap">
     <div class="footer-top">
       <div class="footer-brand">
-        <a class="brand" href={to('/')}><img src={BRAND.favicon} width="24" height="24" alt="" /><span>OpenTodo</span></a>
+        <a class="brand" href={to('/')} hreflang={hreflangOf(to('/'), lang)}><img src={BRAND.favicon} width="24" height="24" alt="" /><span>OpenTodo</span></a>
         <p>{strings(lang).chrome.footerTagline}</p>
         <div class="footer-brand-tools">
           <LangSwitch up />
@@ -49,7 +49,7 @@ const community: { label: string; href: string; icon: string; data: string }[] =
         <nav aria-label={title} class="footer-group">
           <h2>{title}</h2>
           <ul>
-            {items.map(([label, href]) => <li><a href={href}>{label}</a></li>)}
+            {items.map(([label, href]) => <li><a href={href} hreflang={hreflangOf(href, lang)}>{label}</a></li>)}
           </ul>
         </nav>
       ))}
@@ -59,7 +59,7 @@ const community: { label: string; href: string; icon: string; data: string }[] =
             <details>
               <summary><span>{title}</span><Icon name="chevron-down" size={16} class="chev" /></summary>
               <ul>
-                {items.map(([label, href]) => <li><a href={href}>{label}</a></li>)}
+                {items.map(([label, href]) => <li><a href={href} hreflang={hreflangOf(href, lang)}>{label}</a></li>)}
               </ul>
             </details>
           </nav>
@@ -68,7 +68,7 @@ const community: { label: string; href: string; icon: string; data: string }[] =
     </div>
     <nav class="footer-community" aria-label={t('Community')}>
       <ul>
-        {community.map((c) => <li><a href={c.href} {...{ [c.data]: '' }}><Icon name={c.icon} size={16} />{c.label}</a></li>)}
+        {community.map((c) => <li><a href={c.href} hreflang={hreflangOf(c.href, lang)} {...{ [c.data]: '' }}><Icon name={c.icon} size={16} />{c.label}</a></li>)}
       </ul>
     </nav>
     <p class="footer-legal">

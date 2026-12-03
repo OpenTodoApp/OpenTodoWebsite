@@ -88,6 +88,6 @@ export default {
     computerOwner: '不加 <code>OPENTODO_ADDR=127.0.0.1:8080</code> 时，同一网络中的其他设备也能打开它，包括共享或公共 Wi-Fi，第一个创建的账户会成为所有者，所以请立即创建你的账户。',
     computerLocal: '在 Windows 上，若只想让这台电脑访问，请改为在 PowerShell 中启动：<pre tabindex="0"><code>cd $env:USERPROFILE\\OpenTodo\n$env:OPENTODO_ADDR="127.0.0.1:8080"\n.\\opentodo-windows-amd64.exe</code></pre>在 Arm 版 Windows 上，文件是 <code>opentodo-windows-arm64.exe</code>。随后 <code>msg="opentodo listening"</code> 这一行会显示 <code>addr=127.0.0.1:8080</code>。<a href="/docs/self-hosting/configuration/#server-and-network">服务器与网络</a>',
     computerAll: '所有下载和校验和',
-    more: '插件、集成和托管方式：<a href="/get/run/self-host/">生态</a>',
+    more: '插件与集成：<a href="/developers/#integrations">开发者</a>（英文）',
   },
 };
