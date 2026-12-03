@@ -1,0 +1,299 @@
+# Spec Delta
+
+## MODIFIED Requirements
+
+### Requirement: Hosting page
+The site SHALL have an English page at `/get/run/` titled "Where to run OpenTodo", with a title and meta description, listed in the sitemap and the search index Features and Learn share. Under the title it SHALL say in at most three short lines which option suits whom, each line linking its option. It SHALL then show the options side by side from 768 px wide and one below the other below that, in the order of how much a person looks after themselves, least first, and SHALL say that this is the order: each hosting company on the site-wide list of hosts, then the person's own server. Every option SHALL show the same facts in the same order: cost and how it is billed, what setup takes, updates, backups, HTTPS and an own domain, and how to leave with the data. Each SHALL have one button of the same weight and its setup steps; the own server's button SHALL link `/get/run/self-host/`, and the option SHALL also link `/get/`. A host's facts SHALL be that host's own, read from its pages on the day and kept with the date they were checked in one site constant per host, which the page does not show; a host's guide in the app's docs SHALL be linked once it is in the pinned bundle. The page SHALL say nothing about any arrangement between a host and the project: no disclosure line and no note. It SHALL NOT call any option recommended, best or the easiest, compare prices, or show a logo. It SHALL read and link without JavaScript at 360 px wide, in light and dark.
+
+#### Scenario: A visitor who will not run a server
+- **WHEN** a visitor on a 360 px wide phone without JavaScript opens `/get/run/`
+- **THEN** they see "Where to run OpenTodo", the lines on which option suits whom, then PikaPods, InstaPods and their own server one below the other, each with the six facts and one button, and the page does not scroll sideways
+
+#### Scenario: The same facts in the same order
+- **WHEN** a visitor compares two options on `/get/run/`
+- **THEN** both show cost and billing, setup, updates, backups, HTTPS and an own domain, and leaving with the data, in that order, and no "checked on" line
+
+#### Scenario: The arrangement is stated
+- **WHEN** a visitor reads `/get/run/`
+- **THEN** no sentence about an arrangement between a host and the project appears; the support page is where the project names what supports it
+
+#### Scenario: Own server instead
+- **WHEN** a visitor would rather run OpenTodo themselves
+- **THEN** the own server option links `/get/run/self-host/` and `/get/`, which cover Docker, Raspberry Pi, NAS and server app stores
+
+#### Scenario: A host is added to the list
+- **WHEN** the owner adds a hosting company to the site-wide list with its facts and the site is rebuilt
+- **THEN** `/get/run/` shows it as one more option with the same facts, button and steps
+
+### Requirement: API reference
+When the pinned release bundle carries `api/openapi.json`, the site SHALL publish an API reference rendered from it at build time:
+- an index at `/developers/api/` that lists the groups of routes with their number of routes and links the shared schemas;
+- one page per group at `/developers/api/<group>/`;
+- a page of the shared schemas at `/developers/api/schemas/`.
+
+For each route, the group page SHALL show:
+- the method and path;
+- the summary;
+- whether it takes a token or a session, or no authentication;
+- its description;
+- its path parameters, and its request and response fields as tables of name, type, whether required, and description.
+
+A type that names a shared schema SHALL link to it. The pages SHALL be static HTML with no script and no request to another site, SHALL read at 360 px wide without JavaScript and without sideways scrolling, and SHALL take every fact from the pinned description.
+
+While the pinned bundle has no description, no reference page SHALL be built and no page SHALL link to one. The Developers page SHALL link the reference when it exists.
+
+#### Scenario: A route on a phone
+- **WHEN** a visitor opens the page of the group that holds the task routes, at 360 px wide without JavaScript
+- **THEN** they see `POST /api/v1/tasks` with its summary, its authentication and a table of its request fields, and the page does not scroll sideways
+
+#### Scenario: A release without a description
+- **WHEN** the site is built against a bundle whose release has no `api/openapi.json`
+- **THEN** no page exists under `/developers/api/` and the Developers page has no link to it
+
+### Requirement: Audience pages
+The site SHALL have a self-hosting page with the sync demo, footprint, container, Coolify and one-click install instructions, and a technical entry point, "Developers" at `/developers/`, with groups of link rows: how it works (architecture, sync protocol, offline and sync, shared contracts), building on it (the API, the command line, MCP, webhooks, CalDAV), what it promises (stability, performance budgets, the roadmap, the changelog), security (the Security page, end-to-end encryption) and releases and source (verifying the image, downloads and Android app, the repository, the open specifications). Every row SHALL link the pinned docs or the repository, read at 360 px wide without JavaScript, and add nothing to the home page. Both SHALL be linked from the footer of every page.
+
+#### Scenario: Navigation
+- **WHEN** a visitor is on any page
+- **THEN** the footer links Self-host and Under the hood
+
+### Requirement: Build your own client page
+The site SHALL have an English page at `/developers/build/`, "Build your own client", listed in the sitemap, linked from the Developers page and from the footer's Developers group. It SHALL show, as groups of link rows: three ways in (the REST API, the sync protocol, webhooks with MCP), each linking its docs page of the pinned release; where to start, saying that a client signs in with an API token the person creates and that there is no sign-in flow for other apps, and linking the client guide and the OpenAPI description; the clients to learn from (the `ot` command line, the Obsidian plugin, the n8n nodes, the browser extension and the Home Assistant integration), each with what it uses, its docs page and its source; and community clients. Anything the page links that is not in the pinned release SHALL be linked on GitHub and labelled "On GitHub, not in a release yet", and the guide SHALL link its docs page once the pinned bundle has it. Community clients SHALL come from a list committed in the website repository, which anyone can add to by pull request, and each SHALL be marked "Not vetted by OpenTodo"; while the list is empty the page SHALL say "None yet". The page SHALL say how to be listed: the repository topic `opentodo-client` and a pull request adding the client to the list. The build SHALL NOT call GitHub. The page SHALL read and link without JavaScript at 360 px wide, in light and dark.
+
+#### Scenario: A developer looking for a way in
+- **WHEN** a visitor on a 360 px wide phone without JavaScript opens `/developers/build/`
+- **THEN** they see the three ways in, how a client signs in, the guide, the OpenAPI description and the clients to learn from, each linked, and the page does not scroll sideways
+
+#### Scenario: Not released yet
+- **WHEN** the pinned release has no client guide
+- **THEN** the guide links the file on GitHub with the label "On GitHub, not in a release yet", and once a pinned release has the guide, it links its docs page without the label
+
+#### Scenario: No community clients yet
+- **WHEN** the committed list is empty
+- **THEN** the community clients group says "None yet" and how to be listed
+
+#### Scenario: A client is added
+- **WHEN** a pull request adds a client to the list and the site is rebuilt
+- **THEN** the community clients group shows it as a link row marked "Not vetted by OpenTodo"
+
+#### Scenario: Found from the technical pages
+- **WHEN** a visitor opens the Developers page or any page's footer
+- **THEN** each links `/developers/build/`
+
+### Requirement: Five-destination navigation
+From 768 px wide, the header SHALL show the logo, then Features, Learn, Get OpenTodo, Blog and Docs on one line, then one primary action, Try the demo, and nothing else.
+
+Below 768 px the header SHALL show the logo, Try the demo and a menu button. Its panel opens without JavaScript, by keyboard and pointer, and lists the same five destinations and nothing else.
+
+A page whose address belongs to a destination SHALL mark that destination as current, and only that one:
+- Features: `/features/` and `/themes/`;
+- Learn: `/learn/`;
+- Get OpenTodo: `/get/`;
+- Blog: `/blog/` and `/changelog/`;
+- Docs: `/docs/` and `/developers/`.
+
+Any other page SHALL mark none. The language switch, the Star link and community links SHALL be in the footer, not the header. The header SHALL NOT link PikaPods or another host.
+
+#### Scenario: Learn without JavaScript on a laptop
+- **WHEN** a visitor at 1280 px wide with JavaScript disabled activates Learn with the keyboard
+- **THEN** the Learn page opens and links the paths, the ideas and the library
+
+#### Scenario: Blog follows the content
+- **WHEN** no post is published
+- **THEN** the header and the phone menu list no Blog link, as the blog specification requires
+
+#### Scenario: Phone menu
+- **WHEN** a visitor on a 360 px wide screen without JavaScript opens the menu
+- **THEN** it shows Features, Learn, Get OpenTodo, Blog and Docs and nothing else, each works, and Try the demo stays visible in the bar
+
+#### Scenario: Current destination deep in a hub
+- **WHEN** a visitor opens `/learn/library/how-tos/add-a-passkey/`
+- **THEN** Learn is marked as the current page on desktop and in the phone menu, and no other header item is
+
+#### Scenario: A page outside the hubs
+- **WHEN** a visitor opens `/about/`
+- **THEN** no header item is marked current
+
+#### Scenario: Hosting is current on its page
+- **WHEN** a visitor opens `/get/run/`, the page that `/hosting/` became
+- **THEN** the header's Get OpenTodo link, on desktop and in the phone menu, is marked as the current page
+
+#### Scenario: Tablet width
+- **WHEN** the header is shown at 768 px wide in English and in German
+- **THEN** every header item stays on one line and the page does not scroll sideways
+
+### Requirement: Paths to get OpenTodo on the home page
+The home page in every language SHALL end its story with two equal cards:
+- **Use it**: the phone and computer apps, a server someone else runs (open their invitation link) and the demo. It links the Get OpenTodo page's Use it part in the page's language.
+- **Run it**: hosting and your own server. It links `/get/run/`.
+
+Only Try the demo SHALL use the primary button style. The block SHALL say OpenTodo has no cloud of its own, so there is nothing to sign up for on the site. It SHALL name no host. It SHALL read and link without JavaScript at 360 px wide, the cards stacked.
+
+#### Scenario: A visitor who will not run a server
+- **WHEN** a visitor reads the block on a 360 px wide phone without JavaScript
+- **THEN** the Use it card tells them to open the invitation link they were sent and links the Get OpenTodo page's Use it part
+
+#### Scenario: No hosted sign-up is implied
+- **WHEN** a visitor looks for a "sign up" or "start for free" path
+- **THEN** the block says OpenTodo has no cloud of its own and offers the demo, the apps and the ways to run a server
+
+#### Scenario: Demo lifetime from the docs
+- **WHEN** the Use it card states how long a demo sandbox lives
+- **THEN** the statement matches the demo documentation of the pinned release and links to it
+
+#### Scenario: Equal weight
+- **WHEN** a visitor compares the cards at 1280 px
+- **THEN** the two cards stand side by side with the same size, layout and button style
+
+#### Scenario: A host changes
+- **WHEN** a hosting company is added to or removed from the site-wide list
+- **THEN** the home page does not change, because only `/get/run/` names hosts
+
+### Requirement: Outcome-first home page
+The home page SHALL open with the outcome for people who use a task app, not with implementation details. Its parts, in this order:
+1. The hero: a headline about the person's day, home and team; a one-sentence promise; Try the demo (primary) and Get OpenTodo (secondary). Nothing else: no store badges, no notes, no label above the headline.
+2. The real app of the pinned release: a stage that crossfades the Today, quick-add and board screenshots with their captions (only Today when the visitor prefers reduced motion), with the phone app beside it from 1024 px wide.
+3. Three everyday pillars, each linked to its documentation.
+4. The promises in one compact row, as the differentiators requirement lists them.
+5. The two paths, then the three latest posts.
+
+Architecture terms SHALL NOT appear above the fold. No section numbers.
+
+#### Scenario: A Todoist user lands on the home page
+- **WHEN** a visitor opens the home page on a 390 px wide phone
+- **THEN** the first screenful shows the headline, the promise and the two actions, and the Today screenshot is reachable by scrolling once, without any mention of servers, op logs, clocks or SQLite
+
+#### Scenario: Without JavaScript
+- **WHEN** a visitor opens `/` at 360 px wide with JavaScript disabled
+- **THEN** all five parts show in order, every link works, and the stage shows the Today screenshot
+
+#### Scenario: Stays true with a new release
+- **WHEN** the pin moves to a release with new screenshots
+- **THEN** the stage shows them with no edit to the home page
+
+### Requirement: How to run the server
+The Run it part of the Get OpenTodo page (`/get/`) SHALL show a choice titled "How do you want to run it?" with two options of the same layout and button style, in this order:
+1. "On your own hardware": free and in full control, linking Docker, the binary, Raspberry Pi, NAS and server app stores, and `/get/run/self-host/`.
+2. "Managed hosting": linking `/get/run/`, where each host is described.
+
+It SHALL NOT call an option recommended or the easiest way. The header and navigation SHALL NOT link a host. The choice SHALL read at 360 px wide without JavaScript, the options stacked.
+
+#### Scenario: A visitor who will not run a server
+- **WHEN** a visitor reads the choice on `/get/` at 360 px wide without JavaScript
+- **THEN** they see "On your own hardware" first and "Managed hosting" second, each with one button of the same style, and the managed option opens `/get/run/`
+
+#### Scenario: A host is added
+- **WHEN** the owner adds a hosting company to the site-wide list
+- **THEN** the choice on `/get/` stays the same and `/get/run/` shows the new host
+
+#### Scenario: The wording changes
+- **WHEN** the maintainer changes the text of the managed hosting option
+- **THEN** one site constant changes and `/get/` shows the new wording
+
+## ADDED Requirements
+
+### Requirement: Get OpenTodo page
+The site SHALL have a page at `/get/`, titled "Get OpenTodo", in English and German, opened by the header's Get OpenTodo link. It has two parts.
+
+**Use it**:
+- every platform with a link to its page under `/get/<platform>/`;
+- the store apps and desktop downloads, linking `/get/apps/`;
+- joining a server someone else runs;
+- the demo.
+
+**Run it**: the choice of how to run the server.
+
+Under both parts, one row SHALL link the switch guides. Every platform, store, download and switch guide SHALL come from the bundle or site constants. The page reads at 360 px without JavaScript.
+
+#### Scenario: Phone without JavaScript
+- **WHEN** a visitor opens `/get/` at 360 px wide with JavaScript disabled
+- **THEN** Use it and Run it show one under the other, every link works, and nothing scrolls sideways
+
+#### Scenario: A new deploy guide
+- **WHEN** the pinned bundle adds a self-hosting guide for a platform the site knows
+- **THEN** `/get/run/self-host/` lists that platform with a link to its guide, with no other edit
+
+#### Scenario: A new import format
+- **WHEN** the pin moves to a release whose manifest adds an import format for an app with a switch guide
+- **THEN** the switch row on `/get/` marks that guide as one-step import, with no edit to the page
+
+### Requirement: Developers page
+The site SHALL have an English page at `/developers/`, titled "Build on OpenTodo". It holds the groups of link rows that Under the hood had (how it works, building on it, what it promises, security), plus:
+- the API reference, when the pinned bundle carries it;
+- Build your own client;
+- the integrations and plugins that the Ecosystem page listed, each with its status and docs link;
+- the changelog;
+- the demo status.
+
+Every row SHALL link a page of the site or a docs page of the pinned release. Docs is marked current in the header, the footer's Developers group links the page, and it reads at 360 px without JavaScript.
+
+#### Scenario: A developer on a phone
+- **WHEN** a visitor opens `/developers/` at 360 px wide without JavaScript
+- **THEN** every group is shown as link rows that work, and the page does not scroll sideways
+
+#### Scenario: A plugin is released
+- **WHEN** the pinned release's docs add a plugin page that the integrations list names
+- **THEN** its row links that docs page and shows it as available, with no other edit
+
+### Requirement: API reference navigation
+Every page under `/developers/api/` SHALL show:
+- a breadcrumb "Developers / API reference / <group>";
+- a list of every group, as a rail from 900 px wide and as a closed disclosure above the content below that, with the current group marked.
+
+Each group page SHALL open with a list of its routes (method and path) linking each route's section. The group's description SHALL come first in at most two sentences, with implementation notes in a closed disclosure. Without JavaScript the disclosures open by keyboard and pointer.
+
+#### Scenario: Finding a route on a phone
+- **WHEN** a visitor at 360 px wide without JavaScript opens `/developers/api/calendar-sync/`
+- **THEN** the route list shows `GET /api/v1/calendar-sync/connections` among the others and following it jumps to that route, without sideways scrolling
+
+#### Scenario: Another group
+- **WHEN** a visitor opens the groups disclosure on that page and chooses Routines
+- **THEN** `/developers/api/routines/` opens with Routines marked current
+
+### Requirement: Microsoft To Do notice
+Until the end date set once in `src/components/MsTodoLink.astro` (2027-06-30), the home page in every language SHALL carry one line in its Use it card asking whether the visitor is leaving Microsoft To Do. The line SHALL link the post `/blog/leaving-microsoft-to-do/`, with `hreflang="en"` on translated pages. The switch row on Get OpenTodo SHALL name Microsoft To Do first. Neither appears in the header. Plain HTML, at 360 px and without JavaScript.
+
+#### Scenario: Before the end date
+- **WHEN** a visitor opens `/de/` at 360 px wide without JavaScript before the end date
+- **THEN** the Use it card shows "Von Microsoft To Do wechseln?" linking the post, and the header shows no such link
+
+#### Scenario: After the end date
+- **WHEN** the site is built on 2027-07-01 (UTC) or later
+- **THEN** no page shows the line, and the switch row lists apps in its usual order
+
+### Requirement: Home page length
+The home page in every language SHALL have exactly the five parts the outcome-first requirement lists, and at 390 px wide its height SHALL be at most five screen heights of 844 px. The home page SHALL NOT list features, integrations or import apps by name. It links the features page for them.
+
+#### Scenario: A part is added
+- **WHEN** a change adds a sixth part to the home page
+- **THEN** the browser test fails naming the page and the part count
+
+#### Scenario: Too long on a phone
+- **WHEN** the home page at 390 px wide is taller than 4,220 px
+- **THEN** the browser test fails naming the language and the height
+
+## REMOVED Requirements
+
+### Requirement: Get started page
+**Reason**: `/start/` was one of six pages answering "how do I get it?" (audit 2026-12-03, finding 1.1). The Get OpenTodo page now gives that answer once.
+**Migration**: `/start/` redirects permanently to `/get/`. The deploy targets and Docker command are on `/get/run/self-host/`, the devices in the Use it part of `/get/`, and the switch guides in its switch row.
+
+### Requirement: Capture landing page
+**Reason**: `/capture/` repeated the Capture group of the features catalogue. It was linked only from inside pages (audit finding 1.1).
+**Migration**: `/capture/` redirects permanently to `/features/capture/`. That group page links the capture documentation of the pinned release, which carries the extension's install steps and the share sheet by platform.
+
+### Requirement: Everything included on the home page
+**Reason**: The home page was 8.4 phone screens long. Listing about 30 integrations and importers there repeated the features page (audit finding 3).
+**Migration**: The features overview already shows the integrations, the import apps and that nothing costs extra. The home page links it from the pillars part.
+
+### Requirement: Microsoft To Do link in the header
+**Reason**: The header carries only the five destinations and Try the demo.
+**Migration**: The ADDED requirement "Microsoft To Do notice" keeps the link until the same end date, on the home page and in the switch row of Get OpenTodo.
+
+### Requirement: The Microsoft To Do link stays secondary
+**Reason**: The link leaves the header, so its place in the header row no longer applies.
+**Migration**: See "Microsoft To Do notice". The line is plain text with a link inside the Use it card, never a button.
+
+### Requirement: The Microsoft To Do link reads everywhere
+**Reason**: Folded into "Microsoft To Do notice", which states its behaviour without JavaScript, at 360 px, and with `hreflang`.
+**Migration**: None needed beyond that requirement.
