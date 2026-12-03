@@ -1,13 +1,13 @@
 {
-  "release": "1.13.3",
-  "recordedOn": "2026-12-02",
+  "release": "1.14.0",
+  "recordedOn": "2026-12-03",
   "files": [
     {
       "name": "launch-board.mp4",
       "kind": "clip",
-      "bytes": 341533,
-      "sha256": "a9990ce0b6ea2b5bad2a40e185bb766c39b2eb5d0ff3c9415df8c6934bffb262",
-      "duration": 19.1,
+      "bytes": 314910,
+      "sha256": "48c55a9723e215e263ec970b967f7a304cfbfa2bd29327ebb8ef781b5151cc9b",
+      "duration": 18.8,
       "cues": [
         {
           "start": 0.4,
@@ -16,11 +16,11 @@
         },
         {
           "start": 3.2,
-          "end": 5.73,
+          "end": 5.74,
           "text": "Press V: each section becomes a column"
         },
         {
-          "start": 5.73,
+          "start": 5.74,
           "end": 8.47,
           "text": "Select the new card, Shift + →: into Plan"
         },
@@ -36,7 +36,7 @@
         },
         {
           "start": 13.98,
-          "end": 19.08,
+          "end": 18.8,
           "text": "Tick the first step: the next one is ready"
         }
       ],
@@ -45,48 +45,48 @@
     {
       "name": "launch-board-poster.jpg",
       "kind": "poster",
-      "bytes": 38345,
-      "sha256": "69337a1a5031bcefab8751fd674c3498d37d99d5c0df97471cc705e4f38ec098"
+      "bytes": 36930,
+      "sha256": "8ab18bbb8702d0dfde4406ad3e0da8623862e7166e6083dbac9e72d5a5b78f07"
     },
     {
       "name": "launch-board.en.vtt",
       "kind": "captions",
       "bytes": 458,
-      "sha256": "2c23330b2d49663603ceefec58dba6107a7e029373a8e9a288f43585e863d6ee"
+      "sha256": "4077fae0bc22dcd308a93aed8f71ab3ea7c173315b8dae457ca730c6513a41fd"
+    },
+    {
+      "name": "launch-board.webm",
+      "kind": "webm",
+      "bytes": 329208,
+      "sha256": "4a05cc4f7d2ae61dc3b49d3e468ef5767d63c374d9dd44f4871094758a02c383"
     },
     {
       "name": "board-light.webp",
       "kind": "screenshot",
-      "bytes": 45200,
-      "sha256": "cf6ea303c645fd957f57f2e6598ba579bdb10d7004865cf688858a7b07a1bfba",
+      "bytes": 44258,
+      "sha256": "e9dde630b5ba86b3149941c0b021368ce8381e0388b0ccc19b604f969c27ef5f",
       "alt": "Spring launch as a board, sequential, with a column per phase: Plan holds Write the one-page brief and Book the room for the launch call; Build, Announce and After launch hold their tasks, each marked After Plan."
     },
     {
       "name": "board-dark.webp",
       "kind": "screenshot",
-      "bytes": 44478,
-      "sha256": "75329d854ce9776687d1f71bc3ba08585953277682f857abdf7b2e5c00030bf7",
+      "bytes": 41448,
+      "sha256": "d37cfb2f59afdaf92926e32c74e610a88795103cfd07161e1ade6bc9ace58c31",
       "alt": "Spring launch as a board, sequential, with a column per phase: Plan holds Write the one-page brief and Book the room for the launch call; Build, Announce and After launch hold their tasks, each marked After Plan."
     },
     {
       "name": "steps-light.webp",
       "kind": "screenshot",
-      "bytes": 33728,
-      "sha256": "d1b3d67dff589622b5e8c99f2aededbde13efe3725c665c57b04c6bcb2cb7af5",
+      "bytes": 31818,
+      "sha256": "fe303c170e58ff9bb257767f841814e69cf01b9b8339e8e7ee2417158498cf23",
       "alt": "Spring launch as a list with the headings Plan and Build: Write the one-page brief is the current step; Book the room for the launch call reads After Write the one-page brief, and the Build tasks read After Plan."
     },
     {
       "name": "steps-dark.webp",
       "kind": "screenshot",
-      "bytes": 32006,
-      "sha256": "21fb115e129c0fda29cc5ee9c87628f679007f1a72a169b4bcb345bb5b603d16",
+      "bytes": 30104,
+      "sha256": "6e197f4a54ab2fd73fb451c1f17eb66c12f6f8f61b8a101df3e675c131d0a2bc",
       "alt": "Spring launch as a list with the headings Plan and Build: Write the one-page brief is the current step; Book the room for the launch call reads After Write the one-page brief, and the Build tasks read After Plan."
-    },
-    {
-      "name": "launch-board.webm",
-      "kind": "webm",
-      "bytes": 329578,
-      "sha256": "8cd481a556cddd37214094687a04010d2ed166685d5d45ddc015b7150a9a3f12"
     }
   ]
 }

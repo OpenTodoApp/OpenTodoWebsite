@@ -1,27 +1,27 @@
 {
-  "release": "1.13.3",
-  "recordedOn": "2026-12-02",
+  "release": "1.14.0",
+  "recordedOn": "2026-12-03",
   "files": [
     {
       "name": "start-guide-light.webp",
       "kind": "screenshot",
-      "bytes": 46880,
-      "sha256": "6fc9a6846229b1a33cd3f5b57e7c4b93b50e15af5cd9a3ad06334001ec6cfa37",
+      "bytes": 45808,
+      "sha256": "bbc16681d58eaaa28abe6bda93cc67a08373231f7b98f9b3409d5ff72ba6e511",
       "alt": "A new account's Inbox with the start guide open over it: \"Add your first task\", step 1 of 3, with its own Add a task box and the buttons Skip this step, Start with three sample tasks and Skip all."
     },
     {
       "name": "start-guide-dark.webp",
       "kind": "screenshot",
-      "bytes": 42830,
-      "sha256": "d5b2f7e52e9d1079a99f33981754bad15dcb804655ae152fc53c824447120421",
+      "bytes": 41412,
+      "sha256": "13d789054c4aee779ba08f8d3ae412d8a6b6897cfc4200df0d7cbfb352a05bb9",
       "alt": "A new account's Inbox with the start guide open over it: \"Add your first task\", step 1 of 3, with its own Add a task box and the buttons Skip this step, Start with three sample tasks and Skip all."
     },
     {
       "name": "empty-your-head.mp4",
       "kind": "clip",
-      "bytes": 100578,
-      "sha256": "cbbf0f6104cb2011a4cc68c8ccdb1709c04f7289fe2de97184d5026d3bfed2be",
-      "duration": 12.3,
+      "bytes": 106197,
+      "sha256": "edfa4be929403ca793b0215b96347793dd4ac802e9d8afc941d0d226ecd1fd26",
+      "duration": 12.1,
       "cues": [
         {
           "start": 0.4,
@@ -30,17 +30,17 @@
         },
         {
           "start": 2.4,
-          "end": 6.34,
+          "end": 6.3,
           "text": "The box stays open: type the next"
         },
         {
-          "start": 6.34,
-          "end": 8.34,
+          "start": 6.3,
+          "end": 8.3,
           "text": "Done already? Click its circle"
         },
         {
-          "start": 8.34,
-          "end": 12.32,
+          "start": 8.3,
+          "end": 12.12,
           "text": "It moves to Completed, under More"
         }
       ],
@@ -49,34 +49,34 @@
     {
       "name": "empty-your-head-poster.jpg",
       "kind": "poster",
-      "bytes": 24751,
-      "sha256": "159334a9bb0fb88b70aaa4624898b9ccb2f53ed1b6bb33ff63890f9632900a5d"
+      "bytes": 24685,
+      "sha256": "55c0af48bf3d0c51f8b1d910e62e24c96b6cbe17c1e547184c3a4c8c58c9a674"
     },
     {
       "name": "empty-your-head.en.vtt",
       "kind": "captions",
       "bytes": 269,
-      "sha256": "b544aefa5e6f058436a8aaafbe5b19fc8b4c4a76c78dc7ecbf7acea94d9dddbb"
+      "sha256": "e074f624b20da509c9732a22267c47866f2c289c2c2ab7e5d5f357f74e89409e"
+    },
+    {
+      "name": "empty-your-head.webm",
+      "kind": "webm",
+      "bytes": 108720,
+      "sha256": "41f0f35f2287fff8d9cf1522c83a1f0d868240aa4a3cb1b0dde07bd43803396d"
     },
     {
       "name": "completed-light.webp",
       "kind": "screenshot",
-      "bytes": 29998,
-      "sha256": "8986c07d8ab5a3ad41c615ae383f2239224a94b497881db2b167a01504b61e1f",
+      "bytes": 26476,
+      "sha256": "fc1507602625060847efcabf80984b295f6c27aa5de2f3ac8e8dac0763b28244",
       "alt": "The Completed view: under the heading Today, \"1 done\", Buy light bulbs with a ticked circle; the Inbox in the sidebar counts three open tasks."
     },
     {
       "name": "completed-dark.webp",
       "kind": "screenshot",
-      "bytes": 29012,
-      "sha256": "744ec35c413645d27cce6e657dcc33076ffb026d77935db2eb117b7f9271bd9e",
+      "bytes": 25644,
+      "sha256": "f06b316659d236eafd28771639aee3500075faccba046eb4aec665cca4b0aab1",
       "alt": "The Completed view: under the heading Today, \"1 done\", Buy light bulbs with a ticked circle; the Inbox in the sidebar counts three open tasks."
-    },
-    {
-      "name": "empty-your-head.webm",
-      "kind": "webm",
-      "bytes": 108323,
-      "sha256": "7db022be59571950dddc01182ffc660057bad1f907160a18a03cf9c292d4dc39"
     }
   ]
 }

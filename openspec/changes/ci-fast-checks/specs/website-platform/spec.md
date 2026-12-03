@@ -37,3 +37,11 @@ The checks that need a browser (accessibility, horizontal scrolling and the pass
 #### Scenario: A red night
 - **WHEN** the nightly run fails on a page
 - **THEN** an issue labelled `ci-nightly` names the run and the failed job, and it closes after the next green nightly run
+
+#### Scenario: A second heading of the first level
+- **WHEN** a page is built with two `<h1>` elements
+- **THEN** `npm run check:dist` fails and names the page
+
+#### Scenario: An image from another site's script
+- **WHEN** a page loads a resource the Content-Security-Policy of `nginx.conf` does not allow
+- **THEN** `npm run test:browser` fails and names the page and the refused resource

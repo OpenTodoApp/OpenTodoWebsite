@@ -1,37 +1,37 @@
 {
-  "release": "1.13.3",
-  "recordedOn": "2026-12-02",
+  "release": "1.14.0",
+  "recordedOn": "2026-12-03",
   "files": [
     {
       "name": "meeting-to-tasks.mp4",
       "kind": "clip",
-      "bytes": 208573,
-      "sha256": "5d4223fdf754b0da512c170e15e78ba632d249063fc4e72436a8f56c09fbcc71",
-      "duration": 19.6,
+      "bytes": 198750,
+      "sha256": "b9cc1a1d083ffc850b6ef914dec87a643389ea98b7d06ec84ec87f556a5d56df",
+      "duration": 19.5,
       "cues": [
         {
           "start": 0.4,
-          "end": 4.2,
+          "end": 4.21,
           "text": "Shift+P opens the meeting notes at the top of the project"
         },
         {
-          "start": 4.2,
-          "end": 7.87,
+          "start": 4.21,
+          "end": 7.88,
           "text": "Under Follow-ups, write each action as a checklist line"
         },
         {
-          "start": 7.87,
-          "end": 10.73,
+          "start": 7.88,
+          "end": 10.75,
           "text": "Select the lines and press Ctrl+Shift+Enter"
         },
         {
-          "start": 10.73,
-          "end": 13.93,
+          "start": 10.75,
+          "end": 13.95,
           "text": "Each line is now a task, dated, and a link to it"
         },
         {
-          "start": 13.93,
-          "end": 19.6,
+          "start": 13.95,
+          "end": 19.48,
           "text": "Done: the notes on top, the tasks right under them"
         }
       ],
@@ -40,20 +40,26 @@
     {
       "name": "meeting-to-tasks-poster.jpg",
       "kind": "poster",
-      "bytes": 41443,
-      "sha256": "dfa46bd1bcfc688d1ffe467edca6d328976457a8f4e07570960e6daff1a0083c"
+      "bytes": 40615,
+      "sha256": "c9219e0accdb19684c0724e94d44c8582c7b56e97ab894d19a467249b6b4875a"
     },
     {
       "name": "meeting-to-tasks.en.vtt",
       "kind": "captions",
       "bytes": 430,
-      "sha256": "35d43354fdd85461d48c5dc6498a94b781a7a9834632a0bb387c3b23519a20a5"
+      "sha256": "287ccaf565744926468ad25065fafbf7a1aa1bad14543979ca54b56335064f56"
+    },
+    {
+      "name": "meeting-to-tasks.webm",
+      "kind": "webm",
+      "bytes": 220076,
+      "sha256": "759beacc75fd45debd8eac51532b91f0e22687134ebdd3190e9928c371941971"
     },
     {
       "name": "linked-back-light.webp",
       "kind": "screenshot",
-      "bytes": 30924,
-      "sha256": "b09a6873cc9cfde1dc47c40a5b9a2e97ebfb76cbe86c005a67f51c54d040d057",
+      "bytes": 30922,
+      "sha256": "7f6fcc602710bdc9260cb05d78fdfaad03d23678c693da052117ea36a809cb69",
       "alt": "The task Send Priya the slides, in Spring launch, due Friday. Under its empty notes, Linked references 1 lists the Spring launch project, whose note links to the task."
     },
     {
@@ -62,12 +68,6 @@
       "bytes": 28830,
       "sha256": "1fdc4fd3a8ef431c862bf5595184670cdab27f5115b0290f59e8dda299deb6d5",
       "alt": "The task Send Priya the slides, in Spring launch, due Friday. Under its empty notes, Linked references 1 lists the Spring launch project, whose note links to the task."
-    },
-    {
-      "name": "meeting-to-tasks.webm",
-      "kind": "webm",
-      "bytes": 217304,
-      "sha256": "a68905409d1c31201d73c8e06e219578f21a499146559ff2cbb0d15988a265bd"
     }
   ]
 }

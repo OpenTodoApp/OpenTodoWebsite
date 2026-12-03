@@ -11,5 +11,5 @@
 
 ## 3. Release and checks
 
-- [ ] 3.1 `bundle.json` pins the first release with `theme-kit/`; `themes.json` pins the themes repository's first commit. Verify: `npm run build` against the release.
-- [ ] 3.2 Website checks. Verify: `npm test`, `npm run check`, `npm run build`, `npm run check:dist`, `npm run test:browser`, `openspec validate --all --strict`.
+- [x] 3.1 `bundle.json` pins the first release with `theme-kit/`; `themes.json` pins the themes repository's first commit. Verify: `npm run build` against the release.
+- [x] 3.2 Website checks. Verify: `npm test`, `npm run check`, `npm run build`, `npm run check:dist`, `npm run test:browser`, `openspec validate --all --strict`.

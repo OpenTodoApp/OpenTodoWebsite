@@ -1,12 +1,12 @@
 {
-  "release": "1.13.3",
-  "recordedOn": "2026-12-02",
+  "release": "1.14.0",
+  "recordedOn": "2026-12-03",
   "files": [
     {
       "name": "connect-token.mp4",
       "kind": "clip",
-      "bytes": 359498,
-      "sha256": "8ac0d3df1f3963888560f3a401aec347fc484596f0432d2169f2b345596b9df2",
+      "bytes": 506979,
+      "sha256": "f4bba3036dfcdacc53d6e80ea321cfef447ab4a942d4917da4ff2ba73ff166bd",
       "duration": 17.8,
       "cues": [
         {
@@ -31,7 +31,7 @@
         },
         {
           "start": 12.14,
-          "end": 17.84,
+          "end": 17.76,
           "text": "Step 3 has the entry to paste into your assistant, token included"
         }
       ],
@@ -40,48 +40,48 @@
     {
       "name": "connect-token-poster.jpg",
       "kind": "poster",
-      "bytes": 59874,
-      "sha256": "9b90a38bb9d890f7e6ba7a542e0bea73065589a99bcc79a363fe6b9d679c19ca"
+      "bytes": 58739,
+      "sha256": "97045208ddb78846c58c4731c22991534fac13689af54ffc6e9eda12e3632607"
     },
     {
       "name": "connect-token.en.vtt",
       "kind": "captions",
       "bytes": 420,
-      "sha256": "a32496605fa22e79d347e912e36b5f2022414d0bdee8ed75e55fc50e944d37f4"
+      "sha256": "bdcf9e3587edcfb2f36b7aeb88444f9e269a76540e78eef4891011bdc6390c30"
+    },
+    {
+      "name": "connect-token.webm",
+      "kind": "webm",
+      "bytes": 427630,
+      "sha256": "e193f0da64893de05f9450a26d7a7777bfa4bbee19534b3283068f513afb07e6"
     },
     {
       "name": "changes-allowed-light.webp",
       "kind": "screenshot",
-      "bytes": 61016,
-      "sha256": "fae76021c31ccb2588ca371266a94b14fab6cb0611206552cac53e929a9fbb17",
+      "bytes": 60610,
+      "sha256": "050304e59a85b00ea61ec3704fe16a4b035c3e591da3b0a69116f6776f8a09b8",
       "alt": "Settings, AI assistants (MCP): Allow AI assistants and Assistants may make changes are on for this server, Changes to my tasks is on for this account; under 1 Endpoint the server's /mcp address with Copy URL; under 2 Token the two choices Read only and Can make changes, and Create token."
     },
     {
       "name": "changes-allowed-dark.webp",
       "kind": "screenshot",
-      "bytes": 58104,
-      "sha256": "7f1baf3d54d9730b1bf2f05f6ef08f69a6d156ae31078be4ddab2df4665208d3",
+      "bytes": 57678,
+      "sha256": "bd957f64b4cfaa30a6e52733eb8b704966574ebb17974fda0dbf33015e41714f",
       "alt": "Settings, AI assistants (MCP): Allow AI assistants and Assistants may make changes are on for this server, Changes to my tasks is on for this account; under 1 Endpoint the server's /mcp address with Copy URL; under 2 Token the two choices Read only and Can make changes, and Create token."
     },
     {
       "name": "history-light.webp",
       "kind": "screenshot",
-      "bytes": 76624,
-      "sha256": "7be5896d0f7bf9dd38ca747a3550767cfcd221914b61f8ab4e047c2f40b8ffb9",
+      "bytes": 72832,
+      "sha256": "fb12f91e9adabfdf42818b869587c3cc80fcefdc27cdbfb25e2fc8ccf00f55fb",
       "alt": "The task Water the tomatoes, now due Friday, with its History tab open: the newest version, Rescheduled, made by You through AI assistant (Test script), opened to show Due date 3 Mar struck through, then 7 Mar, with Restore this value and Restore this version; below it the version Created, through the API."
     },
     {
       "name": "history-dark.webp",
       "kind": "screenshot",
-      "bytes": 73130,
-      "sha256": "f3f82ec96e23c8e94aba2a331a109cc1f97172a68757915b92ceb562c4e0efc1",
+      "bytes": 69340,
+      "sha256": "92c05bcd8be1fab364312b91e8276391f23c0a66ad3c5eca8ea335191c2a1c91",
       "alt": "The task Water the tomatoes, now due Friday, with its History tab open: the newest version, Rescheduled, made by You through AI assistant (Test script), opened to show Due date 3 Mar struck through, then 7 Mar, with Restore this value and Restore this version; below it the version Created, through the API."
-    },
-    {
-      "name": "connect-token.webm",
-      "kind": "webm",
-      "bytes": 377210,
-      "sha256": "93ae6f3f142b3ee87af4b88696b032c9b8f37a9f91d3d7c4873a310562409ef2"
     }
   ]
 }
