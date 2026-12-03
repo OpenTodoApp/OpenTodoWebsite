@@ -1,6 +1,6 @@
 // No page scrolls sideways at tablet width, where the header carries the most
 // links on one line (website-blog D7). Light only: layout does not depend on theme.
-import { expect, test } from '@playwright/test';
+import { expect, test } from './fixtures';
 import { sitePages } from './pages';
 
 test.use({ viewport: { width: 768, height: 900 } });

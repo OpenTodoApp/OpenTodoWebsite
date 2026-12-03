@@ -1,6 +1,6 @@
 // The Academy's lessons (academy D3, D7): every lesson reads without JavaScript with its clip,
 // English captions and transcript, and stays within 350 KB at 360 px before the clip plays.
-import { expect, test } from '@playwright/test';
+import { expect, test } from './fixtures';
 import fs from 'node:fs';
 import path from 'node:path';
 
