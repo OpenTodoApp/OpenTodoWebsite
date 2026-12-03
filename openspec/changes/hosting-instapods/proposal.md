@@ -9,6 +9,10 @@ The owner, 3 December 2026: Railway leaves the site, and InstaPods joins it afte
 - The rule in `src/lib/hosting.ts` that listed only companies that share revenue now says a company is added on the owner's word.
 - The app repository's README: Railway leaves the managed-hosting and support lines, and InstaPods follows PikaPods, with its deploy button. That is a separate pull request in OpenTodoApp/OpenTodo.
 
+## Changed after review (3 December 2026)
+
+The owner removed the "checked on" line under each host and the disclosure line from `/hosting/`. The date stays in `src/lib/hosting.ts`, to know when to read the hosts' pages again; the page says nothing about an arrangement with a host. The PikaPods note on `/start/` and `/install/` and the support page's line are unchanged.
+
 ## Out of scope
 
 - The Railway guide in the app's docs (`/docs/self-hosting/railway/`) and its template. They stay in the app repository until the owner decides otherwise.

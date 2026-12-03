@@ -55,7 +55,6 @@ test('no page calls PikaPods recommended or the easiest', { skip }, () => {
 // server, in one stated order, each with the same facts in the same order, one button of the same
 // weight and its steps; the hosts' facts dated; the disclosure exactly once.
 const FACTS = ['Cost', 'Setup', 'Updates', 'Backups', 'HTTPS and domain', 'Leaving'];
-const DISCLOSURE = 'The PikaPods link supports the project, which receives a share when it’s used. InstaPods is listed without one.';
 
 test('/hosting/ helps a person choose: the options side by side with the same facts', { skip }, () => {
   const root = load(path.join(dist, 'hosting/index.html'));
@@ -75,16 +74,16 @@ test('/hosting/ helps a person choose: the options side by side with the same fa
   }
   assert.equal(new Set(buttons.map((b) => b[0].getAttribute('class'))).size, 1, 'buttons of the same weight');
   assert.deepEqual(buttons.map((b) => b[0].getAttribute('href')), [PIKAPODS, 'https://instapods.com/apps/opentodo/', '/self-host/']);
-  for (const o of options.slice(0, 2)) assert.ok(o.querySelector('.hosting-meta time[datetime]'), 'a host’s facts carry the day they were checked');
+  assert.ok(!/checked \d/.test(text(main)), 'no “checked on” line (the owner, 2026-12-03)');
   for (const href of ['/self-host/', '/install/']) assert.ok(main.querySelector(`#own a[href="${href}"]`), `own server links ${href}`);
   assert.ok(text(main.querySelector('#instapods')).includes('setup token'), 'InstaPods’ setup token step');
   assert.ok(!text(main).includes('Railway'), 'Railway is no longer listed');
 });
 
-test('/hosting/ states the arrangement exactly once, and no logo', { skip }, () => {
+test('/hosting/ says nothing about the arrangement, and shows no logo', { skip }, () => {
   const main = load(path.join(dist, 'hosting/index.html')).querySelector('main');
-  assert.equal(text(main).split(DISCLOSURE).length - 1, 1, 'the disclosure once');
-  assert.ok(!text(main).includes(NOTE), 'no second disclosure');
+  assert.ok(!/receives a share|listed without one/.test(text(main)), 'no sentence about the arrangement (the owner, 2026-12-03)');
+  assert.ok(!text(main).includes(NOTE), 'no PikaPods note here either');
   assert.equal(main.querySelectorAll('img').length, 0, 'no logos');
   assert.doesNotMatch(text(main), /\bbest\b|cheapest|recommended|easiest/i);
 });

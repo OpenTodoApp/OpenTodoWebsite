@@ -13,7 +13,7 @@ export interface Host {
   button: string;
   /** Who it suits, in a few words: the "which one is for me" line at the top of /hosting/. */
   who: string;
-  /** When the facts were read from the host's own pages. Read them again when they change. */
+  /** When the facts were read from the host's own pages. Read them again when they change; not shown. */
   checkedOn: string;
   facts: Facts;
   steps: string[];
@@ -24,7 +24,7 @@ export interface Host {
 // The hosting companies, in the order /hosting/ shows them: how much a person looks after
 // themselves, least first. A company is added only on the owner's word, after they have read its
 // terms (the 2026-11-16 rule asked for a revenue share or a sponsorship; InstaPods was added on
-// 2026-12-03 without one, and the note below says which link carries a share). Facts are the host's own, read on
+// 2026-12-03 without one). Facts are the host's own, read on
 // `checkedOn`; strings are trusted HTML written here.
 export const MANAGED_HOSTS: Host[] = [
   {
@@ -74,8 +74,6 @@ export const MANAGED_HOSTS: Host[] = [
     guide: '/docs/self-hosting/instapods/',
   },
 ];
-// Only PikaPods passes a share to the project; the note says so and no more (hosting-instapods).
-export const MANAGED_HOSTS_NOTE = 'The PikaPods link supports the project, which receives a share when it’s used. InstaPods is listed without one.';
 
 // Your own server, the last option: free, and everything is yours to look after.
 export const OWN_SERVER: Facts = {
