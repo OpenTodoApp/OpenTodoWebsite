@@ -43,7 +43,7 @@ const switches = (await getCollection('switch', (e) => e.data.lang === 'en'))
         <ul class="rows">
           <li><Icon name="smartphone" size={16} /><a class="row-title" href={to('/get/apps/')}>{s.apps}</a><span class="row-prop">{s.appsProp}</span></li>
           {platforms(lang).map((p) => <li><Icon name={p.icon} size={16} /><a class="row-title" href={to(`/get/${p.slug}/`)}>{p.name}</a><span class="row-prop">{p.short}</span></li>)}
-          <li><Icon name="globe" size={16} /><a class="row-title" href="/features/capture/">{s.capture}</a><span class="row-prop">{s.captureProp}</span></li>
+          <li><Icon name="globe" size={16} /><a class="row-title" href={to('/features/capture/')}>{s.capture}</a><span class="row-prop">{s.captureProp}</span></li>
           <li><Icon name="terminal" size={16} /><a class="row-title" href="/docs/cli/">{s.cli}</a><span class="row-prop">{s.cliProp}</span></li>
         </ul>
       </div>
