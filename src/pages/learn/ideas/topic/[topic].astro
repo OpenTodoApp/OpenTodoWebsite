@@ -1,0 +1,32 @@
+---
+// /learn/ideas/topic/<topic> (academy D4): the ideas of one life area, the area marked current.
+import Base from '../../../../layouts/Base.astro';
+import EndCta from '../../../../components/EndCta.astro';
+import IdeaCard from '../../../../components/academy/IdeaCard.astro';
+import { IDEA_TOPIC_LINES, ideaTopics, ideas, topicHref, topicSlug } from '../../../../lib/ideas';
+
+export async function getStaticPaths() {
+  return (await ideaTopics()).map((g) => ({ params: { topic: topicSlug(g.topic) }, props: { topic: g.topic } }));
+}
+const { topic } = Astro.props as { topic: string };
+const groups = await ideaTopics();
+const all = await ideas();
+const items = groups.find((g) => g.topic === topic)!.items;
+---
+<Base title={`${topic} ideas · OpenTodo Academy`} description={`${IDEA_TOPIC_LINES[topic]} ${items.length} ideas for OpenTodo, each set up in a few steps.`} crumbs={[{ name: 'Academy', href: '/learn/' }, { name: 'Ideas', href: '/learn/ideas/' }, { name: topic, href: topicHref(topic) }]} schemaType="CollectionPage">
+  <section class="page-head ideas-head">
+    <div class="wrap">
+      <p class="catalog-crumb"><a href="/learn/">Academy</a> · <a href="/learn/ideas/">Ideas</a></p>
+      <h1>{topic} ideas</h1>
+      <p class="lede">{IDEA_TOPIC_LINES[topic]}</p>
+      <nav class="idea-topics" aria-label="Ideas by area">
+        <a href="/learn/ideas/">All <span class="count">{all.length}</span></a>
+        {groups.map((g) => <a href={topicHref(g.topic)} aria-current={g.topic === topic ? 'page' : undefined}>{g.topic} <span class="count">{g.items.length}</span></a>)}
+      </nav>
+    </div>
+  </section>
+  <div class="wrap ideas-body">
+    <div class="idea-grid">{items.map((i) => <IdeaCard idea={i} showTopic={false} />)}</div>
+  </div>
+  <EndCta title="Try one in the real app." />
+</Base>

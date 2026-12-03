@@ -23,6 +23,6 @@ export function academyPaths(root = process.cwd()) {
 /** Addresses of lessons whose path is not live: built with noindex, kept out of the sitemaps. */
 export function academyHidden(root = process.cwd()) {
   const out = new Set();
-  for (const p of academyPaths(root)) if (!p.live) for (const l of p.published) out.add(`/academy/${p.path}/${l}/`);
+  for (const p of academyPaths(root)) if (!p.live) for (const l of p.published) out.add(`/learn/${p.path}/${l}/`);
   return out;
 }

@@ -30,8 +30,10 @@ test('the footer offers every way to support the project', { skip: !built && 'no
   const sponsor = /'([^']+)'/.exec(siteSource.split('sponsor:')[1])[1];
   const coffee = /'([^']+)'/.exec(siteSource.split('coffee:')[1])[1];
   const root = load(path.join(dist, 'index.html'));
+  // Star sits on the footer's brand line, the others in its Community row (site-hubs).
   const hrefs = root.querySelectorAll('footer nav[aria-label="Community"] a').map((a) => a.getAttribute('href'));
-  for (const h of [SITE.appRepo, sponsor, coffee, SITE.discord]) assert.ok(hrefs.includes(h), `footer links ${h}`);
+  for (const h of [sponsor, coffee, SITE.discord]) assert.ok(hrefs.includes(h), `footer links ${h}`);
+  assert.ok(root.querySelector(`footer .footer-brand a[href="${SITE.appRepo}"]`), 'footer brand line links the repository');
 });
 
 // The Discord button (website-discord-invite): blurple, the logo hidden from assistive
@@ -45,7 +47,7 @@ test('the Discord button invites people on the home pages, on Support and the Ac
   assert.ok(section.querySelector(`a.btn-discord[href="${SITE.discord}"]`), 'home: the button in the community section');
   const de = load(path.join(dist, 'de/index.html')).querySelector('#community a.btn-discord');
   assert.ok(de && /Discord/.test(de.text) && !/Join us/.test(de.text), 'German home: a German button label');
-  for (const page of ['support/index.html', 'academy/index.html']) {
+  for (const page of ['support/index.html', 'learn/index.html']) {
     const root = load(path.join(dist, page));
     const inMain = root.querySelectorAll('a.btn-discord').filter((a) => !a.closest('footer'));
     assert.ok(inMain.length >= 1, `${page}: a Discord button outside the footer`);
@@ -62,7 +64,7 @@ test('About and the Academy link to Discord beside the issue tracker', { skip: !
   const item = about.querySelectorAll('#who li').find((li) => li.querySelector(`a[href="${SITE.discord}"]`));
   assert.ok(item, 'about: a "Who makes it" item links to Discord');
   assert.ok(item.querySelector(`a[href="${SITE.appRepo}/issues"]`), 'about: the same item links to the issue tracker');
-  const help = load(path.join(dist, 'academy/index.html'));
+  const help = load(path.join(dist, 'learn/index.html'));
   const lede = help.querySelector('#fix .catalog-help');
   const hrefs = lede.querySelectorAll('a').map((a) => a.getAttribute('href'));
   assert.deepEqual(hrefs, [SITE.discord, `${SITE.appRepo}/issues`], 'academy: Discord then the issue tracker');
@@ -104,8 +106,8 @@ test('every way in leads to the support page', { skip: !built && 'no dist/ (run 
     assert.ok(root.querySelectorAll('footer nav[aria-label="Project"] a[href="/support/"]').length >= 1, `${page}: the footer links to it`);
   }
   // One action per page end (website-restyle-cta D1): a guide ends with the demo, a post with the support line.
-  const guide = fs.readdirSync(path.join(dist, 'guides')).find((d) => fs.existsSync(path.join(dist, 'guides', d, 'index.html')) && d !== 'quiz');
-  const end = load(path.join(dist, 'guides', guide, 'index.html')).querySelector('.end-cta');
+  const guide = fs.readdirSync(path.join(dist, 'learn/library/methods')).find((d) => fs.existsSync(path.join(dist, 'learn/library/methods', d, 'index.html')));
+  const end = load(path.join(dist, 'learn/library/methods', guide, 'index.html')).querySelector('.end-cta');
   assert.equal(end.querySelectorAll('a').length, 1, 'end of a guide: one action');
   const post = fs.readdirSync(path.join(dist, 'blog')).find((d) => fs.existsSync(path.join(dist, 'blog', d, 'index.html')) && !['page', 'category'].includes(d));
   assert.ok(load(path.join(dist, 'blog', post, 'index.html')).querySelector('.end-cta a[href="/support/"]'), 'end of a post');

@@ -20,7 +20,7 @@ A server is a computer that stays on and that your phone can reach. OpenTodo on 
 Cheapest first:
 
 - **A machine already at home:** a NAS, a mini PC, an old laptop. Costs nothing more than it does today; reaching it from outside the house is the part to learn.
-- **A Raspberry Pi:** a one-off purchase and a few watts. OpenTodo ships for its processor. [Running OpenTodo on a Raspberry Pi](/toolkit/raspberry-pi/)
+- **A Raspberry Pi:** a one-off purchase and a few watts. OpenTodo ships for its processor. [Running OpenTodo on a Raspberry Pi](/learn/library/setup/raspberry-pi/)
 - **A small rented server (a VPS):** a provider gives you a computer in their data centre with a public address, for a monthly fee for the whole household. The smallest plan of any provider is more than enough; OpenTodo idles at about 20 MB of memory. [Resource usage](/docs/self-hosting/docker/#resource-usage)
 
 Prices are in words on purpose: they change, and the smallest plan of any provider is enough.
@@ -34,23 +34,23 @@ Coolify is a free program that turns a rented server into a place you deploy thi
 2. In Coolify, choose **+ New → Docker Compose**, paste the OpenTodo service template, and set **Domains** to `https://todo.example.com`. [One-click template](/docs/self-hosting/coolify/#one-click-template-not-yet-in-coolifys-service-list)
 3. Select **Deploy**, then open the domain right away: the first visitor creates the owner account, and sign-up closes after that. [Deploying on Coolify](/docs/self-hosting/coolify/)
 4. Open **Settings → Backups** and turn on a daily backup to storage that is not on the same server. [Backups](/docs/backups/#quick-start)
-5. Invite your household from **Settings → Administration → Members**, one link each. [Invite people to your server](/how-to/invite-people-to-your-server/) [Invite someone new](/docs/sharing/#invite-someone-new)
-6. Install the app on your phone from the browser and turn on notifications in it. [Install the app](/install/) [Installing the app](/docs/install-app/)
+5. Invite your household from **Settings → Administration → Members**, one link each. [Invite people to your server](/learn/library/how-tos/invite-people-to-your-server/) [Invite someone new](/docs/sharing/#invite-someone-new)
+6. Install the app on your phone from the browser and turn on notifications in it. [Install the app](/get/) [Installing the app](/docs/install-app/)
 
 If you already run Docker somewhere, the plain Docker path is three commands. [Docker Compose](/docs/self-hosting/docker/#docker-compose)
 
 <!-- no-claim -->
-Not sure which of these fits? [Plan your server](/self-host/plan/) asks four questions and gives you the checklist and the compose file for your answers.
+Not sure which of these fits? [Plan your server](/get/run/plan/) asks four questions and gives you the checklist and the compose file for your answers.
 
 ## What a month looks like
 
-- **Updates:** when a release comes out, pull the new image and restart; the database updates itself. A few minutes, every few weeks. [Update the server](/how-to/update-the-server/)
+- **Updates:** when a release comes out, pull the new image and restart; the database updates itself. A few minutes, every few weeks. [Update the server](/learn/library/how-tos/update-the-server/)
 - **Backups:** nothing, once they are scheduled. Glance at **Settings → Backups** now and then to see the last run succeeded. [Schedule and retention](/docs/backups/#schedule-and-retention)
 - **People:** a forgotten password means you create a reset link and send it; nothing is emailed by the server. [Managing users](/docs/self-hosting/docker/#managing-users)
-- **The rest:** [keeping your server healthy](/toolkit/keeping-your-server-healthy/) is the longer checklist.
+- **The rest:** [keeping your server healthy](/learn/library/setup/keeping-your-server-healthy/) is the longer checklist.
 
 ## When something goes wrong
 
 - The app cannot be installed on a phone or shows no **Security** section: the address is not `https://`. Coolify gives you that when the domain starts with `https://`. [Passkeys](/docs/self-hosting/coolify/#passkeys)
-- The owner forgot the password: one command on the server prints a reset link. [Recover the owner password](/how-to/recover-the-owner-password/)
+- The owner forgot the password: one command on the server prints a reset link. [Recover the owner password](/learn/library/how-tos/recover-the-owner-password/)
 - Anything else: the troubleshooting page, then an issue on GitHub. [Troubleshooting](/docs/troubleshooting/)

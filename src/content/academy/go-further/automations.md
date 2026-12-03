@@ -35,7 +35,7 @@ Some steps always follow others. The design is finished, so someone has to revie
 
 ## Rules that only change a task
 
-When the next step is a change rather than a new task, one **Change tasks** card is enough: when the label *waiting* is added, move the task to a Waiting section; when a task is assigned to you, give it a date. The changes include priority, dates, labels, project and section, a comment, a notification and a webhook. A saved view's menu offers **Make an automation rule**, which starts one from the view's filter, as in [Everything you're waiting on](/academy/ideas/waiting-for-list/). [Turn a filter into a rule](/docs/automations/#turn-a-filter-into-a-rule)
+When the next step is a change rather than a new task, one **Change tasks** card is enough: when the label *waiting* is added, move the task to a Waiting section; when a task is assigned to you, give it a date. The changes include priority, dates, labels, project and section, a comment, a notification and a webhook. A saved view's menu offers **Make an automation rule**, which starts one from the view's filter, as in [Everything you're waiting on](/learn/ideas/waiting-for-list/). [Turn a filter into a rule](/docs/automations/#turn-a-filter-into-a-rule)
 
 ## Good to know
 

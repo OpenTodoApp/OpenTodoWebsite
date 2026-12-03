@@ -89,7 +89,7 @@ export default {
     title: 'OpenTodo-Apps',
     description: 'Installiere OpenTodo aus dem Browser auf jedem Smartphone oder Computer, oder hol es dir aus dem App Store oder von Google Play. Die Aufnahme in F-Droid ist beantragt.',
     fdroid: 'Aufnahme beantragt',
-    version: 'Diese erste Version der App zeigt die Web-App in einer nativen Hülle, einer Web-Ansicht. Sie hat noch nicht die Qualität, die wir wollen: Sie fühlt sich nicht nativ an und hat Macken. Wir bauen eine neue, vollständig native Version mit React Native, die voraussichtlich in ein bis zwei Wochen fertig ist. Bis dahin funktioniert diese App, und die im Browser installierte Web-App ist eine gute Alternative. <a href="/de/install/">Web-App installieren</a>',
+    version: 'Diese erste Version der App zeigt die Web-App in einer nativen Hülle, einer Web-Ansicht. Sie hat noch nicht die Qualität, die wir wollen: Sie fühlt sich nicht nativ an und hat Macken. Wir bauen eine neue, vollständig native Version mit React Native, die voraussichtlich in ein bis zwei Wochen fertig ist. Bis dahin funktioniert diese App, und die im Browser installierte Web-App ist eine gute Alternative. <a href="/de/get/">Web-App installieren</a>',
     android: 'Unter Android holst du dir die App von Google Play. Es gibt sie auch als APK auf GitHub; wer zwischen beiden wechselt, installiert die App neu. <a href="/docs/android-app/#install-the-app">Android-App installieren</a>',
     webTitle: 'Die Web-App',
     webIntro: 'Bis die nativen Apps fertig sind, empfehlen wir diesen Weg auf Smartphones und Computern. Es ist die vollständige App, aus dem Browser installiert: Sie funktioniert offline, synchronisiert und aktualisiert sich selbst. <a href="/docs/install-app/">Die App installieren</a>',
@@ -114,6 +114,6 @@ export default {
     computerOwner: 'Ohne <code>OPENTODO_ADDR=127.0.0.1:8080</code> können auch andere Geräte im selben Netzwerk es öffnen, auch in einem geteilten oder öffentlichen WLAN, und das erste angelegte Konto wird zum Eigentümer. Lege deines also gleich an.',
     computerLocal: 'Damit unter Windows nur dieser Computer es erreicht, starte es stattdessen in PowerShell:<pre tabindex="0"><code>cd $env:USERPROFILE\\OpenTodo\n$env:OPENTODO_ADDR="127.0.0.1:8080"\n.\\opentodo-windows-amd64.exe</code></pre>Auf Windows mit Arm heißt die Datei <code>opentodo-windows-arm64.exe</code>. Die Zeile <code>msg="opentodo listening"</code> zeigt dann <code>addr=127.0.0.1:8080</code>. <a href="/docs/self-hosting/configuration/#server-and-network">Server und Netzwerk</a>',
     computerAll: 'Alle Downloads und Prüfsummen',
-    more: 'Plugins, Integrationen und Wege zum Hosten: <a href="/ecosystem/">Ökosystem</a>',
+    more: 'Plugins, Integrationen und Wege zum Hosten: <a href="/get/run/self-host/">Ökosystem</a>',
   },
 };

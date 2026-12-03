@@ -37,4 +37,4 @@ When the morning slips anyway, the header says how many blocks are behind and of
 
 ## Templates that use it
 
-The [Study plan](/templates/study-plan/) puts fixed study blocks on repeat, and the [Product launch](/templates/product-launch/) carries [estimates](/docs/time-blocking/) on every task so a team can check the plan fits.
+The [Study plan](/features/templates/study-plan/) puts fixed study blocks on repeat, and the [Product launch](/features/templates/product-launch/) carries [estimates](/docs/time-blocking/) on every task so a team can check the plan fits.

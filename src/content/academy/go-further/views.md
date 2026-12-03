@@ -24,7 +24,7 @@ A shopping list needs nothing more than a title and a tick box. A launch is diff
 
 <!-- no-claim -->
 - A project with a few weeks of work in it, some tasks with dates and priorities. The clip uses *Spring launch*, in three sections: Plan, Build and Announce.
-- Lesson 2 of the work path, [A project you can see at a glance](/academy/work-and-projects/project-at-a-glance/), if you would rather see it as a board. [Switch to a board](/docs/sections-and-boards/#switch-to-a-board)
+- Lesson 2 of the work path, [A project you can see at a glance](/learn/work-and-projects/project-at-a-glance/), if you would rather see it as a board. [Switch to a board](/docs/sections-and-boards/#switch-to-a-board)
 
 ## Steps
 
@@ -49,4 +49,4 @@ On a wide screen, **Columns** above the tasks gives each field a column of its o
 ## Next level
 
 <!-- no-claim -->
-When a view is right for the week, stop rebuilding it by hand. The next lesson, [Let rules do the routine](/academy/go-further/automations/), lets OpenTodo add the follow-up tasks for you.
+When a view is right for the week, stop rebuilding it by hand. The next lesson, [Let rules do the routine](/learn/go-further/automations/), lets OpenTodo add the follow-up tasks for you.

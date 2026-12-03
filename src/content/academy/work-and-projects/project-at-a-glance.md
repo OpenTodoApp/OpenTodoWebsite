@@ -27,7 +27,7 @@ A launch, a report or a move to a new system starts as one long list. By the sec
 
 ## Steps
 
-1. Give the project a section for each phase, such as Plan, Build, Announce and After launch, and put each task in its phase. [Turn a project into a board](/how-to/turn-a-project-into-a-board/) shows how. [Add a section](/docs/sections-and-boards/#add-a-section)
+1. Give the project a section for each phase, such as Plan, Build, Announce and After launch, and put each task in its phase. [Turn a project into a board](/learn/library/how-tos/turn-a-project-into-a-board/) shows how. [Add a section](/docs/sections-and-boards/#add-a-section)
 2. Press <kbd>V</kbd> at the top of the project, or choose **Board**: each phase becomes a column, with the open tasks counted at the top. [Switch to a board](/docs/sections-and-boards/#switch-to-a-board)
 3. New tasks land under **No section**, the first column. Select one and press <kbd>Shift</kbd>+<kbd>→</kbd> to move it into its phase; it goes last in the new column. [Move cards between columns](/docs/sections-and-boards/#move-cards-between-columns)
 4. When the phases must happen in order, make the project sequential: press <kbd>Ctrl</kbd>+<kbd>K</kbd>, type `flow`, choose **Set project flow…** and then **Sequential**. [Sequential projects](/docs/project-flows/#sequential-projects)

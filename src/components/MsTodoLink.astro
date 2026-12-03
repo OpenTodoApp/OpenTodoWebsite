@@ -1,11 +1,10 @@
 ---
-// The Microsoft To Do link (ms-todo-home-notice): a quiet header link, just before Try the demo, to the
-// post on bringing To Do lists across, until Microsoft retires the To Do apps. SiteHeader includes it
-// twice (the wide header and the menu below 960 px) from one line each. To remove it, delete this file
-// and its two lines in SiteHeader.astro; a build after END leaves it out anyway.
+// The Microsoft To Do notice (site-hubs "Microsoft To Do notice"): one line in the home page's Use it
+// card, linking the post on bringing To Do lists across, until Microsoft retires the To Do apps
+// (src/lib/mstodo.ts). Plain text with a link, never a button, and never in the header.
 import { DEFAULT_LANG } from '../i18n/index.mjs';
+import { msTodoActive } from '../lib/mstodo';
 
-const END = '2027-06-30';
 const POST = '/blog/leaving-microsoft-to-do/';
 const ASK: Record<string, string> = {
   en: 'Leaving Microsoft To Do?',
@@ -18,12 +17,10 @@ const ASK: Record<string, string> = {
   nl: 'Stop je met Microsoft To Do?',
 };
 
-interface Props { lang: string; class?: string; /** Wrap the link in an <li> (the menu's list). */ item?: boolean }
-const { lang, class: cls, item = false } = Astro.props;
+interface Props { lang: string; class?: string }
+const { lang, class: cls } = Astro.props;
 const ask = ASK[lang];
 if (!ask) throw new Error(`MsTodoLink: no text for "${lang}"`);
-const active = new Date().toISOString().slice(0, 10) <= END;
+const active = msTodoActive();
 ---
-{active && (item
-  ? <li><a class:list={['nav-link', 'ms-todo-link', cls]} href={POST} hreflang={lang === DEFAULT_LANG ? undefined : 'en'}>{ask}</a></li>
-  : <a class:list={['nav-link', 'ms-todo-link', cls]} href={POST} hreflang={lang === DEFAULT_LANG ? undefined : 'en'}>{ask}</a>)}
+{active && <p class:list={['ms-todo-line', cls]}><a href={POST} hreflang={lang === DEFAULT_LANG ? undefined : 'en'}>{ask}</a></p>}

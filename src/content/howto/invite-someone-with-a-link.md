@@ -34,4 +34,4 @@ A link creates a new account only when the server allows it: when the link was c
 
 ## If it does not work
 
-- See [an invite link does not work](/how-to/invite-link-does-not-work/) for the four reasons a link stops working. [Invite with a link](/docs/sharing/#invite-with-a-link)
+- See [an invite link does not work](/learn/library/how-tos/invite-link-does-not-work/) for the four reasons a link stops working. [Invite with a link](/docs/sharing/#invite-with-a-link)

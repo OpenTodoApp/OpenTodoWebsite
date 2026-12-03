@@ -43,7 +43,7 @@ You can now import from **OmniFocus**, **Vikunja**, **Notion**, **Super Producti
 To make the start easier, the Import screen now opens with **Switching from…**: choose the app you use now, and its export steps appear right there with the format already set. The guides list fifteen apps, each with what comes with you, what stays behind and when the import was last checked against a real export. As always, nothing is written before you have seen the preview, and an import can be undone. See [Switch from another app](/docs/switch/README/) and [Undo an import](/docs/import-export/#undo-an-import).
 
 <!-- no-claim -->
-On this site, each new app has its own page with the export steps and a word list: [OmniFocus](/switch/omnifocus/), [Vikunja](/switch/vikunja/), [Notion](/switch/notion/), [Super Productivity](/switch/super-productivity/) and [Tududi](/switch/tududi/).
+On this site, each new app has its own page with the export steps and a word list: [OmniFocus](/learn/library/switch/omnifocus/), [Vikunja](/learn/library/switch/vikunja/), [Notion](/learn/library/switch/notion/), [Super Productivity](/learn/library/switch/super-productivity/) and [Tududi](/learn/library/switch/tududi/).
 
 ## Sort by custom fields
 

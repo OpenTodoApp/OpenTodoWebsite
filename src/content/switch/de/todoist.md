@@ -69,8 +69,8 @@ OpenTodo erkennt die Sicherung so, wie sie ist: nichts umbenennen, keine Tabelle
 
 ## Deine erste Woche
 
-- Bau deine Todoist-Filter als gespeicherte Ansichten nach: `@waiting & open`, `#Work & p1 & due <= tomorrow`. Die Syntax ist der von Todoist ähnlich. [Einen Filter als Ansicht speichern](/how-to/save-a-filter-as-a-view/) [Aufgaben mit einem Filter finden](/docs/labels-and-filters/#find-tasks-with-a-filter)
-- Schalte auf jedem Gerät die Benachrichtigungen ein, damit die importierten Erinnerungen ankommen, während die App geschlossen ist. [Eine Erinnerung setzen](/how-to/set-a-reminder/) [Eine Erinnerung hinzufügen](/docs/recurring-and-reminders/#add-a-reminder)
-- Teile die Projekte, die du vorher geteilt hast, mit einer Rolle pro Person. [Ein Projekt teilen](/how-to/share-a-project/) [Ein Projekt teilen](/docs/sharing/#share-a-project)
+- Bau deine Todoist-Filter als gespeicherte Ansichten nach: `@waiting & open`, `#Work & p1 & due <= tomorrow`. Die Syntax ist der von Todoist ähnlich. [Einen Filter als Ansicht speichern](/learn/library/how-tos/save-a-filter-as-a-view/) [Aufgaben mit einem Filter finden](/docs/labels-and-filters/#find-tasks-with-a-filter)
+- Schalte auf jedem Gerät die Benachrichtigungen ein, damit die importierten Erinnerungen ankommen, während die App geschlossen ist. [Eine Erinnerung setzen](/learn/library/how-tos/set-a-reminder/) [Eine Erinnerung hinzufügen](/docs/recurring-and-reminders/#add-a-reminder)
+- Teile die Projekte, die du vorher geteilt hast, mit einer Rolle pro Person. [Ein Projekt teilen](/learn/library/how-tos/share-a-project/) [Ein Projekt teilen](/docs/sharing/#share-a-project)
 - Die Schnelleingabe funktioniert wie die von Todoist: `Call Sam tomorrow 3pm #Work @call p2`, und `every monday` setzt eine Wiederholungsregel. [Syntax der Schnelleingabe](/docs/quick-add/) [Wiederholen und erinnern](/docs/quick-add/#repeat-and-remind)
 - Behalte die Sicherung, bis du dir sicher bist. Ein Import lässt sich jederzeit rückgängig machen, und dieselbe Datei zweimal importiert legt nichts Neues an. [Duplikate](/docs/import-export/#duplicates)

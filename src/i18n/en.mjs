@@ -89,7 +89,7 @@ export default {
     title: 'Apps',
     description: 'Install OpenTodo from your browser on any phone or computer, or get it from the App Store or Google Play. F-Droid inclusion has been requested.',
     fdroid: 'Inclusion requested',
-    version: 'This first version of the app shows the web app inside a native shell, a web view. It isn’t the quality we want: it doesn’t feel native, and it has glitches. We’re building a new, fully native version with React Native, likely ready in one to two weeks. Until then this app works, and the web app installed from your browser is a good alternative. <a href="/install/">Install the web app</a>',
+    version: 'This first version of the app shows the web app inside a native shell, a web view. It isn’t the quality we want: it doesn’t feel native, and it has glitches. We’re building a new, fully native version with React Native, likely ready in one to two weeks. Until then this app works, and the web app installed from your browser is a good alternative. <a href="/get/">Install the web app</a>',
     android: 'On Android, get the app from Google Play. It is also an APK on GitHub; switching between the two means reinstalling the app. <a href="/docs/android-app/#install-the-app">Install the Android app</a>',
     webTitle: 'The web app',
     webIntro: 'Until the native apps are ready, this is the way we recommend on phones and computers. It’s the full app, installed from your browser: it works offline, syncs, and updates itself. <a href="/docs/install-app/">Installing the app</a>',
@@ -114,6 +114,6 @@ export default {
     computerOwner: 'Without <code>OPENTODO_ADDR=127.0.0.1:8080</code>, other devices on the same network can open it too, including on shared or public Wi-Fi, and the first account created becomes the owner, so create yours right away.',
     computerLocal: 'On Windows, to keep it to this computer only, start it from PowerShell instead:<pre tabindex="0"><code>cd $env:USERPROFILE\\OpenTodo\n$env:OPENTODO_ADDR="127.0.0.1:8080"\n.\\opentodo-windows-amd64.exe</code></pre>On Windows on Arm, the file is <code>opentodo-windows-arm64.exe</code>. The line <code>msg="opentodo listening"</code> then shows <code>addr=127.0.0.1:8080</code>. <a href="/docs/self-hosting/configuration/#server-and-network">Server and network</a>',
     computerAll: 'All downloads and checksums',
-    more: 'Plugins, integrations and ways to host it: <a href="/ecosystem/">Ecosystem</a>',
+    more: 'Plugins, integrations and ways to host it: <a href="/get/run/self-host/">Ecosystem</a>',
   },
 };

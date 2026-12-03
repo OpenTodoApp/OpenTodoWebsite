@@ -14,14 +14,14 @@ Most of this is a few minutes a month. The one thing that must not slip is the b
 1. Confirm the address is `https://`, so the app installs on phones and passkeys are offered. With Coolify this comes with the domain; with plain Docker, a reverse proxy gives it to you. [Passkeys need an https base URL](/docs/self-hosting/docker/#passkeys-need-an-https-base-url)
 2. Turn on scheduled backups to storage that is not on the same disk, with a passphrase if you like, and run **Back up now** once. [Quick start](/docs/backups/#quick-start)
 3. Send yourself a test notification from **Settings → Notifications** on your phone, so you know reminders reach it. [Check that it works](/docs/notifications/#check-that-it-works)
-4. Invite the people who will use it, one link each. [Invite people to your server](/how-to/invite-people-to-your-server/) [Invite someone new](/docs/sharing/#invite-someone-new)
+4. Invite the people who will use it, one link each. [Invite people to your server](/learn/library/how-tos/invite-people-to-your-server/) [Invite someone new](/docs/sharing/#invite-someone-new)
 5. Pin a release line (`0.3`) in your compose file rather than `latest`. [Option A: Docker Compose](/docs/self-hosting/coolify/#option-a-docker-compose-from-the-repository)
 
 ## Every month
 
 - Open **Settings → Backups** and check that the last run succeeded. [Schedule and retention](/docs/backups/#schedule-and-retention)
 - Glance at **Settings → Activity → Audit log** for sign-ins you do not recognise. [Audit log](/docs/self-hosting/docker/#audit-log)
-- Check the [release notes](https://github.com/OpenTodoApp/OpenTodo/releases) for a release, and update if there is one. [Update the server](/how-to/update-the-server/)
+- Check the [release notes](https://github.com/OpenTodoApp/OpenTodo/releases) for a release, and update if there is one. [Update the server](/learn/library/how-tos/update-the-server/)
 
 ## Twice a year
 
@@ -39,4 +39,4 @@ Most of this is a few minutes a month. The one thing that must not slip is the b
 
 - "I forgot my password": create a reset link in **Settings → Administration → Users** and send it. [Managing users](/docs/self-hosting/docker/#managing-users)
 - "I lost my phone with the two-factor codes": reset their second factor from the same place. [Managing users](/docs/self-hosting/docker/#managing-users)
-- "I can't install it" or "reminders don't arrive": the [install pages](/install/) and the [reminders how-to](/how-to/reminders-on-your-phone/) walk them through it. [Notifications](/docs/notifications/)
+- "I can't install it" or "reminders don't arrive": the [install pages](/get/) and the [reminders how-to](/learn/library/how-tos/reminders-on-your-phone/) walk them through it. [Notifications](/docs/notifications/)

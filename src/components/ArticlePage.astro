@@ -1,4 +1,5 @@
 ---
+import { entryHref } from '../../scripts/lib/moves.mjs';
 // Shared page for guides and toolkit pieces: last-reviewed date, the
 // templates the piece uses, its docs sources, and the closing calls to action.
 import { getEntries, render, type CollectionEntry } from 'astro:content';
@@ -19,7 +20,7 @@ const d = entry.data;
 const { Content, headings } = await render(entry);
 // Where the piece sits in its Learn list, and what follows it (website-article-layout D2).
 const type = entry.collection === 'guides' ? 'methods' : 'setup';
-const href = `/${entry.collection}/${entry.id}/`;
+const href = entryHref(entry.collection, entry.id);
 const list = (await learnEntries()).filter((e) => e.type === type);
 const at = list.findIndex((e) => e.href === href);
 const me = list[at];
@@ -38,7 +39,7 @@ const reviewed = d.lastReviewed.toLocaleDateString('en-GB', { day: 'numeric', mo
   <ArticleLayout
     title={d.title}
     summary={d.summary}
-    crumbs={[{ href: '/academy/', label: 'Academy' }, { href: '/academy/library/', label: 'Library' }, section]}
+    crumbs={[{ href: '/learn/', label: 'Academy' }, { href: '/learn/library/', label: 'Library' }, section]}
     position={position}
     headings={headings}
     facts={[
@@ -57,7 +58,7 @@ const reviewed = d.lastReviewed.toLocaleDateString('en-GB', { day: 'numeric', mo
         <h2 id="related-templates" style="font-size: 1.5rem">Templates for this</h2>
         <div class="grid grid-3">
           {templates.map((t) => t && (
-            <a class="card" href={`/templates/${t.id}/`}>
+            <a class="card" href={`/features/templates/${t.id}/`}>
               <span class="card-icon"><Icon name="layout-template" size={22} /></span>
               <h3>{t.data.title}</h3>
               <p>{t.data.summary}</p>

@@ -10,7 +10,7 @@ const lessons = (() => {
   const out: string[] = [];
   for (const p of fs.readdirSync(dir, { withFileTypes: true })) {
     if (!p.isDirectory() || p.name === 'library' || p.name === 'ideas') continue;
-    for (const l of fs.readdirSync(path.join(dir, p.name), { withFileTypes: true })) if (l.isDirectory()) out.push(`/academy/${p.name}/${l.name}/`);
+    for (const l of fs.readdirSync(path.join(dir, p.name), { withFileTypes: true })) if (l.isDirectory()) out.push(`/learn/${p.name}/${l.name}/`);
   }
   return out.sort();
 })();
@@ -51,7 +51,7 @@ test.describe('ideas without JavaScript', () => {
   test.use({ javaScriptEnabled: false });
   test('a topic filter opens its page with the topic marked current', async ({ page }) => {
     test.skip(!fs.existsSync('dist/academy/ideas/index.html'), 'no ideas built');
-    await page.goto('/academy/ideas/');
+    await page.goto('/learn/ideas/');
     const link = page.locator('.idea-topics a').nth(1);
     const name = (await link.innerText()).replace(/\s*\d+$/, '').trim();
     await link.click();

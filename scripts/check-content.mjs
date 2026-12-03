@@ -2,6 +2,7 @@
 // Runs before every build: the claim-and-source lint over guides, toolkit,
 // templates (website-content-hub D3) and blog posts (website-blog D5).
 // Fails naming file and line.
+import { entryHref } from './lib/moves.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { parse as parseYaml } from 'yaml';
@@ -33,21 +34,20 @@ const posts = (fs.existsSync(blogDir) ? fs.readdirSync(blogDir, { withFileTypes:
     return { slug: e.name, file, text, inDevelopment: fm.inDevelopment === true, live, series: fm.series };
   });
 
-const pages = new Set(['/', '/about/', '/install/', '/self-host/', '/under-the-hood/', '/security/', '/changelog/', '/templates/', '/switch/', '/features/', '/academy/', '/academy/library/', '/start/', '/feed.xml', '/blog/', '/blog/feed.xml']);
-for (const p of ['iphone-ipad', 'android', 'windows', 'mac', 'linux', 'chromeos']) pages.add(`/install/${p}/`);
+const pages = new Set(['/', '/about/', '/get/', '/get/run/self-host/', '/developers/', '/security/', '/changelog/', '/features/templates/', '/learn/library/switch/', '/features/', '/learn/', '/learn/library/', '/get/', '/feed.xml', '/blog/', '/blog/feed.xml']);
+for (const p of ['iphone-ipad', 'android', 'windows', 'mac', 'linux', 'chromeos']) pages.add(`/get/${p}/`);
 // Methods catalogue, quiz and topics (website-templates-and-methods): filter pages and topics are static routes.
-for (const a of TEMPLATE_AUDIENCES) pages.add(`/templates/for/${slugify(a)}/`);
-for (const l of TEMPLATE_LAYOUTS) pages.add(`/templates/layout/${l}/`);
+for (const a of TEMPLATE_AUDIENCES) pages.add(`/features/templates/for/${slugify(a)}/`);
+for (const l of TEMPLATE_LAYOUTS) pages.add(`/features/templates/layout/${l}/`);
 // The Academy's library (academy D1, formerly Learn): one page per type and per topic.
-for (const t of ['setup', 'switch', 'methods', 'how-tos', 'templates']) pages.add(`/academy/library/${t}/`);
-for (const t of TOPICS) pages.add(`/academy/library/topic/${t.slug}/`);
-pages.add('/guides/quiz/');
+for (const t of ['setup', 'switch', 'methods', 'how-tos', 'templates']) pages.add(`/learn/library/${t}/`);
+for (const t of TOPICS) pages.add(`/learn/library/topic/${t.slug}/`);
+pages.add('/learn/library/methods/');
 // The German path (german-pages): its pages, so German content may link them.
 for (const p of (await import('../src/i18n/index.mjs')).GERMAN_PAGES) pages.add(`/de${p}`);
-for (const p of ['/apps/', '/ecosystem/', '/capture/', '/accessibility/', '/privacy/', '/status/', '/playground/', '/self-host/plan/', '/support/', '/hosting/']) pages.add(p);
-const route = { howto: 'how-to' };
-for (const c of COLLECTIONS) for (const s of slugs(c)) pages.add(`/${route[c] ?? c}/${s}/`);
-for (const s of slugs('templates')) pages.add(`/templates/${s}.json`);
+for (const p of ['/get/apps/', '/get/run/self-host/', '/features/capture/', '/accessibility/', '/privacy/', '/status/', '/features/playground/', '/get/run/plan/', '/support/', '/get/run/']) pages.add(p);
+for (const c of COLLECTIONS) for (const s of slugs(c)) pages.add(entryHref(c, s));
+for (const s of slugs('templates')) pages.add(`/features/templates/${s}.json`);
 for (const c of BLOG_CATEGORIES) pages.add(`/blog/category/${c}/`);
 for (const p of posts) if (p.live) pages.add(`/blog/${p.slug}/`);
 // A series page exists once one of its parts is published (website-blog-series D3).
@@ -56,21 +56,21 @@ for (const p of posts) if (p.live && p.series) pages.add(`/blog/series/${p.serie
 const academyDir = path.join(contentDir, 'academy');
 const lessons = [];
 for (const p of slugs('academy/paths')) {
-  pages.add(`/academy/${p}/`);
-  pages.add(`/academy/${p}.json`);
+  pages.add(`/learn/${p}/`);
+  pages.add(`/learn/${p}.json`);
   for (const l of slugs(`academy/${p}`)) {
     const file = path.join('src/content/academy', p, `${l}.md`);
-    pages.add(`/academy/${p}/${l}/`);
+    pages.add(`/learn/${p}/${l}/`);
     lessons.push({ id: `${p}/${l}`, file, text: fs.readFileSync(path.join(ROOT, file), 'utf8') });
   }
 }
 // Ideas (academy D4): their pages and topic pages.
 const ideaFiles = slugs('ideas').map((slug) => ({ slug, file: path.join('src/content/ideas', `${slug}.md`) }));
-if (ideaFiles.length) pages.add('/academy/ideas/');
+if (ideaFiles.length) pages.add('/learn/ideas/');
 for (const i of ideaFiles) {
-  pages.add(`/academy/ideas/${i.slug}/`);
+  pages.add(`/learn/ideas/${i.slug}/`);
   const topic = frontMatter(fs.readFileSync(path.join(ROOT, i.file), 'utf8')).topic;
-  if (topic) pages.add(`/academy/ideas/topic/${String(topic).toLowerCase()}/`);
+  if (topic) pages.add(`/learn/ideas/topic/${String(topic).toLowerCase()}/`);
 }
 const pageExists = (href) => pages.has(href.split('#')[0]);
 const docExists = (h) => docExistsIn(bundle.dir, h);

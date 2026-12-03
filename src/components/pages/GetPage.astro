@@ -1,0 +1,71 @@
+---
+// /get/ and /de/get/ (site-hubs "Get OpenTodo page"): one page for every way to get OpenTodo.
+// Use it: the devices, the store and desktop apps, joining a server, the demo. Run it: how the
+// server runs. Then the switch guides. The deploy targets are on /get/run/self-host/#server.
+// Plain HTML, so it reads without JavaScript.
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import EndCta from '../EndCta.astro';
+import Icon from '../Icon.astro';
+import LangNote from '../LangNote.astro';
+import RunChoice from '../RunChoice.astro';
+import { canImport, manifest, versionTag } from '../../lib/bundle';
+import { platforms } from '../../lib/platforms';
+import { SITE } from '../../lib/site';
+import { deployTargets } from '../../lib/start';
+import { msTodoActive } from '../../lib/mstodo';
+import { p as strings, href as hrefIn } from '../../i18n/path/index.mjs';
+import { fill } from '../../i18n/dict.mjs';
+
+interface Props { lang?: 'en' | 'de' }
+const { lang = 'en' } = Astro.props;
+const s = strings(lang).start;
+const to = hrefIn(lang);
+const targets = deployTargets(lang);
+// Microsoft To Do first until its end date (site-hubs "Microsoft To Do notice").
+const switches = (await getCollection('switch', (e) => e.data.lang === 'en'))
+  .sort((a, b) => (msTodoActive() ? Number(b.id === 'microsoft-todo') - Number(a.id === 'microsoft-todo') : 0) || a.data.order - b.data.order);
+---
+<Base title={s.title} description={fill(s.description, { version: versionTag, more: targets.length - 4 })} lang={lang}>
+  <section class="page-head">
+    <div class="wrap">
+      <h1>{s.h1}</h1>
+      <p class="lede">{s.lede}</p>
+    </div>
+  </section>
+  {lang !== 'en' && <LangNote lang={lang} />}
+
+  <section class="section start-block" id="use" aria-labelledby="use-title">
+    <div class="wrap split" style="align-items: start">
+      <div>
+        <h2 id="use-title">{s.useH2}</h2>
+        <p class="lede">{s.useLede}</p>
+        <ul class="rows">
+          <li><Icon name="smartphone" size={16} /><a class="row-title" href={to('/get/apps/')}>{s.apps}</a><span class="row-prop">{s.appsProp}</span></li>
+          {platforms(lang).map((p) => <li><Icon name={p.icon} size={16} /><a class="row-title" href={to(`/get/${p.slug}/`)}>{p.name}</a><span class="row-prop">{p.short}</span></li>)}
+          <li><Icon name="globe" size={16} /><a class="row-title" href="/features/capture/">{s.capture}</a><span class="row-prop">{s.captureProp}</span></li>
+          <li><Icon name="terminal" size={16} /><a class="row-title" href="/docs/cli/">{s.cli}</a><span class="row-prop">{s.cliProp}</span></li>
+        </ul>
+      </div>
+      <div class="get-aside">
+        <p>{s.join}</p>
+        <p>{s.demo}</p>
+        <p><a class="btn btn-primary" href={SITE.demo}>{s.demoCta}</a></p>
+      </div>
+    </div>
+  </section>
+
+  <RunChoice lang={lang} />
+
+  <section class="section start-block" id="switch" aria-labelledby="switch-title">
+    <div class="wrap">
+      <h2 id="switch-title">{s.switchH2}</h2>
+      <p class="lede">{s.switchLede}</p>
+      <ul class="rows">
+        {switches.map((e) => <li><Icon name="folder-input" size={16} /><a class="row-title" href={to(`/learn/library/switch/${e.id}/`)}>{fill(s.from, { app: e.data.app })}</a><span class="row-prop">{canImport(e.data.importFormat) ? s.importsExport : s.throughGuide}</span></li>)}
+        <li><Icon name="file" size={16} /><a class="row-title" href="/docs/import/">{s.otherApps}</a><span class="row-prop">{fill(s.formats, { n: manifest.importFormats.length })}</span></li>
+      </ul>
+    </div>
+  </section>
+  <EndCta lang={lang} />
+</Base>

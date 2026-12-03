@@ -1,4 +1,4 @@
-// How do you want to run it? (hosting-choice): /start/ and /install/ offer your own hardware and
+// How do you want to run it? (hosting-choice): /get/ and /get/ offer your own hardware and
 // managed hosting side by side, own hardware first; PikaPods always comes with the disclosure and
 // is never called recommended or the easiest. Runs over dist/ after a build.
 import fs from 'node:fs';
@@ -17,21 +17,19 @@ const PIKAPODS = 'https://www.pikapods.com/apps/opentodo';
 const NOTE = 'PikaPods shares part of its revenue with the OpenTodo project. You get the same open-source OpenTodo, and you can export your data and move to your own server at any time.';
 const text = (el) => el.text.replace(/\s+/g, ' ').trim();
 
-test('/start/ and /install/ offer own hardware first, then PikaPods with the disclosure', { skip }, () => {
-  for (const page of ['start/index.html', 'install/index.html']) {
-    const choice = load(path.join(dist, page)).querySelector('#run');
-    assert.ok(choice, `${page}: a #run section`);
-    assert.equal(text(choice.querySelector('h2')), 'How do you want to run it?');
-    const items = choice.querySelectorAll('li');
-    assert.deepEqual(items.map((li) => text(li.querySelector('h3'))), ['On your own hardware', 'Managed hosting'], page);
-    assert.match(text(items[0]), /Free/);
-    for (const name of ['Docker', 'the binary', 'Raspberry Pi', 'NAS', 'server app stores']) {
-      assert.ok(items[0].querySelectorAll('a').some((a) => text(a) === name), `${page}: links ${name}`);
-    }
-    assert.ok(text(items[1]).includes(NOTE), `${page}: the disclosure`);
-    assert.ok(items[1].querySelector(`a[href="${PIKAPODS}"]`), `${page}: links PikaPods`);
-    assert.equal(items[0].querySelector('a.btn').getAttribute('class'), items[1].querySelector('a.btn').getAttribute('class'), `${page}: equal weight`);
+test('/get/ offers own hardware first, then managed hosting, naming no host (site-hubs)', { skip }, () => {
+  const choice = load(path.join(dist, 'get/index.html')).querySelector('#run');
+  assert.ok(choice, 'a #run section');
+  assert.equal(text(choice.querySelector('h2')), 'How do you want to run it?');
+  const items = choice.querySelectorAll('li');
+  assert.deepEqual(items.map((li) => text(li.querySelector('h3'))), ['On your own hardware', 'Managed hosting']);
+  assert.match(text(items[0]), /Free/);
+  for (const name of ['Docker', 'the binary', 'Raspberry Pi', 'NAS', 'server app stores']) {
+    assert.ok(items[0].querySelectorAll('a').some((a) => text(a) === name), `links ${name}`);
   }
+  assert.equal(items[1].querySelector('a.btn').getAttribute('href'), '/get/run/', 'managed hosting leads to /get/run/');
+  assert.doesNotMatch(text(choice), /PikaPods|InstaPods/, 'no host named in the choice');
+  assert.equal(items[0].querySelector('a.btn').getAttribute('class'), items[1].querySelector('a.btn').getAttribute('class'), 'equal weight');
 });
 
 test('Support names hosting on PikaPods as a way to help', { skip }, () => {
@@ -48,7 +46,7 @@ test('no page calls PikaPods recommended or the easiest', { skip }, () => {
     assert.doesNotMatch(text(body), /recommended|easiest/i, path.relative(dist, file));
     checked.push(path.relative(dist, file));
   }
-  for (const page of ['hosting/index.html', 'start/index.html', 'install/index.html', 'index.html']) assert.ok(checked.includes(page), `${page} is checked`);
+  for (const page of ['get/run/index.html', 'support/index.html']) assert.ok(checked.includes(page), `${page} is checked`);
 });
 
 // The hosting page (hosting-choice-page): where to run OpenTodo. Every listed host and your own
@@ -56,8 +54,8 @@ test('no page calls PikaPods recommended or the easiest', { skip }, () => {
 // weight and its steps; the hosts' facts dated; the disclosure exactly once.
 const FACTS = ['Cost', 'Setup', 'Updates', 'Backups', 'HTTPS and domain', 'Leaving'];
 
-test('/hosting/ helps a person choose: the options side by side with the same facts', { skip }, () => {
-  const root = load(path.join(dist, 'hosting/index.html'));
+test('/get/run/ helps a person choose: the options side by side with the same facts', { skip }, () => {
+  const root = load(path.join(dist, 'get/run/index.html'));
   const main = root.querySelector('main');
   assert.match(text(root.querySelector('head title')), /^Where to run OpenTodo/);
   assert.equal(text(main.querySelector('h1')), 'Where to run OpenTodo');
@@ -73,42 +71,42 @@ test('/hosting/ helps a person choose: the options side by side with the same fa
     assert.ok(o.querySelectorAll('ol.steps > li').length >= 3, 'its setup steps');
   }
   assert.equal(new Set(buttons.map((b) => b[0].getAttribute('class'))).size, 1, 'buttons of the same weight');
-  assert.deepEqual(buttons.map((b) => b[0].getAttribute('href')), [PIKAPODS, 'https://instapods.com/apps/opentodo/', '/self-host/']);
+  assert.deepEqual(buttons.map((b) => b[0].getAttribute('href')), [PIKAPODS, 'https://instapods.com/apps/opentodo/', '/get/run/self-host/']);
   assert.ok(!/checked \d/.test(text(main)), 'no “checked on” line (the owner, 2026-12-03)');
-  for (const href of ['/self-host/', '/install/']) assert.ok(main.querySelector(`#own a[href="${href}"]`), `own server links ${href}`);
+  for (const href of ['/get/run/self-host/', '/get/']) assert.ok(main.querySelector(`#own a[href="${href}"]`), `own server links ${href}`);
   assert.ok(text(main.querySelector('#instapods')).includes('setup token'), 'InstaPods’ setup token step');
   assert.ok(!text(main).includes('Railway'), 'Railway is no longer listed');
 });
 
-test('/hosting/ says nothing about the arrangement, and shows no logo', { skip }, () => {
-  const main = load(path.join(dist, 'hosting/index.html')).querySelector('main');
+test('/get/run/ says nothing about the arrangement, and shows no logo', { skip }, () => {
+  const main = load(path.join(dist, 'get/run/index.html')).querySelector('main');
   assert.ok(!/receives a share|listed without one/.test(text(main)), 'no sentence about the arrangement (the owner, 2026-12-03)');
   assert.ok(!text(main).includes(NOTE), 'no PikaPods note here either');
   assert.equal(main.querySelectorAll('img').length, 0, 'no logos');
   assert.doesNotMatch(text(main), /\bbest\b|cheapest|recommended|easiest/i);
 });
 
-test('the header lists Features, Academy, Docs, Blog, Hosting, Ecosystem, with Hosting current only on /hosting/', { skip }, () => {
-  for (const page of ['index.html', 'de/index.html', 'blog/index.html', 'start/index.html', 'hosting/index.html']) {
+test('the header lists the five hubs, each marked current on its own pages (site-hubs)', { skip }, () => {
+  const current = { 'index.html': null, 'de/index.html': null, 'blog/index.html': 'Blog', 'get/index.html': 'Get OpenTodo', 'get/run/index.html': 'Get OpenTodo', 'features/index.html': 'Features' };
+  for (const [page, hub] of Object.entries(current)) {
     const header = load(path.join(dist, page)).querySelector('header.site-header');
     for (const nav of [header.querySelector('.nav-desktop'), header.querySelector('.nav-menu nav')]) {
-      const links = nav.querySelectorAll('a.nav-link').map((a) => text(a));
+      const links = nav.querySelectorAll('a.nav-link');
+      const names = ['Features', 'Learn', 'Get OpenTodo', 'Blog', 'Docs'];
       // German pages have a German header (german-pages D7).
-      const names = ['Features', 'Academy', 'Docs', 'Blog', 'Hosting', 'Ecosystem'];
-      assert.deepEqual(links.slice(0, 6), page.startsWith('de/') ? names.map((n) => deChrome[n]) : names, page);
-      const hosting = nav.querySelectorAll('a.nav-link')[4];
-      assert.equal(hosting.getAttribute('href'), '/hosting/');
-      assert.equal(hosting.getAttribute('aria-current'), page === 'hosting/index.html' ? 'page' : undefined, `${page}: Hosting current`);
+      assert.deepEqual(links.map((a) => text(a)), page.startsWith('de/') ? names.map((n) => deChrome[n]) : names, page);
+      const marked = links.filter((a) => a.getAttribute('aria-current') === 'page').map((a) => text(a));
+      assert.deepEqual(marked, hub ? [hub] : [], `${page}: current item`);
     }
     assert.equal(header.querySelectorAll('a[href*="pikapods"]').length, 0, `${page}: the header never links PikaPods`);
   }
 });
 
-test('the search index and the sitemap list /hosting/', { skip }, () => {
+test('the search index and the sitemap list /get/run/', { skip }, () => {
   const index = JSON.parse(fs.readFileSync(path.join(dist, 'search.json'), 'utf8'));
-  assert.ok(index.some((e) => e.u === '/hosting/'), 'search.json');
+  assert.ok(index.some((e) => e.u === '/get/run/'), 'search.json');
   const maps = fs.readdirSync(dist).filter((n) => /^sitemap-\d+\.xml$/.test(n)).map((n) => fs.readFileSync(path.join(dist, n), 'utf8')).join('');
-  assert.ok(maps.includes('<loc>https://open-todo.app/hosting/</loc>'), 'sitemap');
+  assert.ok(maps.includes('<loc>https://open-todo.app/get/run/</loc>'), 'sitemap');
 });
 
 // The home page's ways in (landing-hosted-card): four equal cards in every language, the hosted

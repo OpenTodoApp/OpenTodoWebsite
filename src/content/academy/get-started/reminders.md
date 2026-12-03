@@ -29,7 +29,7 @@ Most of what you forget is not lost. It is on the list, at the right time, and y
 ## Steps
 
 1. Open the task. Under **Schedule**, next to **Reminder**, select **Add a reminder**; the **Reminders** tab opens with **+ Add reminder**. [Add a reminder](/docs/task-reminders/#add-a-reminder)
-2. Pick **30 minutes before**. The reminder is listed with its day and time, and it moves with the task if you change the time. Every other choice, from **At due time** to a fixed moment, is in the how-to [Set a reminder](/how-to/set-a-reminder/). [Add a reminder](/docs/task-reminders/#add-a-reminder)
+2. Pick **30 minutes before**. The reminder is listed with its day and time, and it moves with the task if you change the time. Every other choice, from **At due time** to a fixed moment, is in the how-to [Set a reminder](/learn/library/how-tos/set-a-reminder/). [Add a reminder](/docs/task-reminders/#add-a-reminder)
 3. Or say it in quick add: `Pay the gas bill friday remind me 1 day before`. The reminder gets its own chip and stays out of the title; a task with a date and no time counts from 09:00. [Repeat and remind](/docs/quick-add/#repeat-and-remind)
 4. When the time comes and OpenTodo is open, the reminder shows in the corner of the screen with **Snooze 10 min**, **1 hour**, **Tomorrow 09:00** and **Dismiss**. It needs no connection and no permission. [When a reminder goes off](/docs/task-reminders/#when-a-reminder-goes-off)
 5. Snooze it if you cannot act yet: it comes back at the new time. Dismiss it, or press <kbd>Esc</kbd>, once you are on your way. Either choice reaches all your devices. [Snooze and dismiss](/docs/reminders/#snooze-and-dismiss)
@@ -45,7 +45,7 @@ If you always want a nudge, set it once in **Settings → Notifications → Remi
 - Reminders are personal. In a shared project yours are yours alone: nobody else sees or gets them, and you can add them even if you can only view the project. [Shared projects](/docs/reminders/#shared-projects)
 - A task can have several reminders, say 1 day before and 30 minutes before. On a repeating task they carry over to the next occurrence. [Add a reminder](/docs/task-reminders/#add-a-reminder)
 - Deleted tasks don't remind you. Restore one and its reminders come back. [Tips](/docs/task-reminders/#tips)
-- With the app closed, reminders arrive as push notifications once you turn them on for each device; lesson 5, [On your phone too](/academy/get-started/on-your-phone/), sets that up. [Get reminders when the app is closed](/docs/notifications/#get-reminders-when-the-app-is-closed)
+- With the app closed, reminders arrive as push notifications once you turn them on for each device; lesson 5, [On your phone too](/learn/get-started/on-your-phone/), sets that up. [Get reminders when the app is closed](/docs/notifications/#get-reminders-when-the-app-is-closed)
 
 ## Next level
 

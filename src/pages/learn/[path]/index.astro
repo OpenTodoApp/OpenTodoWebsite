@@ -1,0 +1,79 @@
+---
+// A path (academy D3): its stage, who it is for, what you'll learn, the total time, where to start
+// instead if you already know this, the lessons as a list of tasks, the path as a project to open
+// in OpenTodo, and the next stage. Built only once every lesson it lists is published (D8).
+import Base from '../../../layouts/Base.astro';
+import JsonLd from '../../../components/JsonLd.astro';
+import EndCta from '../../../components/EndCta.astro';
+import Icon from '../../../components/Icon.astro';
+import { SITE } from '../../../lib/site';
+import { STAGE_TITLES, lessonHref, lessonsOf, livePaths, minutesOf, pathHref, type AcademyPath } from '../../../lib/academy';
+
+export async function getStaticPaths() {
+  const live = await livePaths();
+  return live.map((p) => ({ params: { path: p.id }, props: { p, live } }));
+}
+const { p, live } = Astro.props as { p: AcademyPath; live: AcademyPath[] };
+const d = p.data;
+const lessons = await lessonsOf(p);
+const minutes = minutesOf(lessons);
+const later = live.filter((x) => x.data.stage > d.stage);
+const nextStage = later.length ? later.filter((x) => x.data.stage === later[0].data.stage) : [];
+const href = pathHref(p.id);
+---
+<Base title={`${d.title} · OpenTodo Academy`} description={`${d.summary} ${lessons.length} short lessons, about ${minutes} minutes, with video and captions.`.slice(0, 160)} crumbs={[{ name: 'Academy', href: '/learn/' }, { name: d.title, href }]} schemaType="CollectionPage">
+  <JsonLd slot="head" data={{ '@type': 'ItemList', name: d.title, url: `${SITE.url}${href}`, numberOfItems: lessons.length, itemListElement: lessons.map((l, i) => ({ '@type': 'ListItem', position: i + 1, name: l.data.title, url: `${SITE.url}${lessonHref(l.id)}` })) }} />
+  <section class="page-head path-head">
+    <div class="wrap">
+      <p class="catalog-crumb"><a href="/learn/">Academy</a> · Stage {d.stage}</p>
+      <h1>{d.title}</h1>
+      <p class="lede">{d.summary}</p>
+      <p class="path-meta"><span><Icon name="clock" size={16} /> {lessons.length} lessons, about {minutes} minutes</span><span>{d.audience}</span></p>
+    </div>
+  </section>
+  <div class="wrap path-body">
+    <div class="path-main">
+      <h2 id="lessons">Lessons</h2>
+      <ol class="path-lessons">
+        {lessons.map((l, i) => (
+          <li>
+            <a href={lessonHref(l.id)}>
+              <span class="path-ring" aria-hidden="true"><span>{i + 1}</span></span>
+              <span class="path-lesson">
+                <span class="path-lesson-title">{l.data.title}</span>
+                <span class="path-lesson-need">{l.data.need}</span>
+              </span>
+              <span class="path-lesson-min">{l.data.minutes} min</span>
+            </a>
+          </li>
+        ))}
+      </ol>
+      <h2 id="in-the-app">Follow it in OpenTodo</h2>
+      <p>Download the path as a project with one task per lesson. Tick each task when you finish its lesson; your progress stays in your own app.</p>
+      <ol class="path-steps">
+        <li><a href={`/learn/${p.id}.json`} download>Download “Academy: {d.title}”</a>.</li>
+        <li>In OpenTodo, select <strong>+</strong> next to Projects, then <strong>From a template…</strong> and <strong>Upload a file…</strong> (<a href="/docs/templates/#start-a-project-from-a-file">Start a project from a file</a>).</li>
+        <li>Choose a start day and select <strong>Create</strong>. Starting it twice makes a second project.</li>
+      </ol>
+      <p><a class="btn btn-secondary btn-small" href={SITE.demo}><Icon name="monitor" size={16} /> Try it in the demo</a></p>
+    </div>
+    <aside class="path-side" aria-label="About this path">
+      <h2>What you'll learn</h2>
+      <ul class="path-learn">{d.learn.map((x) => <li><Icon name="check" size={16} />{x}</li>)}</ul>
+      {nextStage.length > 0 && (
+        <>
+          <h2>Already doing this?</h2>
+          <p>Go on to {nextStage.map((x, i) => <>{i > 0 && ' or '}<a href={pathHref(x.id)}>{x.data.title}</a></>)}.</p>
+        </>
+      )}
+      {d.note && <p class="path-note">{d.note}</p>}
+    </aside>
+  </div>
+  {nextStage.length > 0 && (
+    <section class="wrap path-next" aria-labelledby="next-stage">
+      <h2 id="next-stage">Next on the map: {STAGE_TITLES[nextStage[0].data.stage]}</h2>
+      <ul>{nextStage.map((x) => <li><a href={pathHref(x.id)}><strong>{x.data.title}</strong><span>{x.data.summary}</span></a></li>)}</ul>
+    </section>
+  )}
+  <EndCta title="Learn it in the real app." />
+</Base>

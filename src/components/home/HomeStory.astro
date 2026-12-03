@@ -43,17 +43,17 @@ const dayRows = [
   { icon: 'kanban', doc: '/docs/sections-and-boards/' },
 ].map((d, i) => ({ ...d, ...s.day.rows[i] }));
 const yours = [
-  { icon: 'wallet', href: '/self-host/plan/' },
+  { icon: 'wallet', href: '/get/run/plan/' },
   { icon: 'server', href: '/docs/self-hosting/docker/' },
   { icon: 'wifi-off', href: '/docs/offline-and-sync/' },
   { icon: 'lock', href: '/docs/e2ee/' },
-  { icon: 'bot', href: '/toolkit/ai-on-your-terms/' },
+  { icon: 'bot', href: '/learn/library/setup/ai-on-your-terms/' },
 ].map((y, i) => ({ ...y, ...s.yours.rows[i] }));
 const ways = [
   { icon: 'monitor', href: SITE.demo, moreHref: '/docs/self-hosting/demo/', primary: true },
-  { icon: 'globe', href: SITE.pikapods, moreHref: '/start/#run' },
-  { icon: 'smartphone', href: '/install/', moreHref: '/docs/install-app/' },
-  { icon: 'server', href: '/self-host/', moreHref: '/self-host/plan/' },
+  { icon: 'globe', href: SITE.pikapods, moreHref: '/get/#run' },
+  { icon: 'smartphone', href: '/get/', moreHref: '/docs/install-app/' },
+  { icon: 'server', href: '/get/run/self-host/', moreHref: '/get/run/plan/' },
 ].map((w, i) => ({ ...w, ...s.ways.items[i] }));
 ---
 <section class="lp-hero" aria-labelledby="hero-title">
@@ -62,10 +62,10 @@ const ways = [
     <p class="lp-lede">{s.hero.lede}</p>
     <div class="cta-row lp-ctas">
       <a class="btn btn-primary btn-large" href={SITE.demo} data-demo>{s.hero.tryDemo} <Icon name="arrow-right" size={18} /></a>
-      <a class="btn btn-secondary btn-large" href={localHref(NAV.start, lang)}>{s.hero.getStarted}</a>
+      <a class="btn btn-secondary btn-large" href={localHref(NAV.get, lang)}>{s.hero.getStarted}</a>
     </div>
     <p class="lp-note">{s.hero.note}</p>
-    <p class="lp-app"><a href={localePath('/apps/', lang)}><img src="/badges/app-store.svg" width="120" height="40" alt="Download on the App Store" /></a><a href={localePath('/apps/', lang)}><img src="/badges/google-play.svg" width="135" height="40" alt="Get it on Google Play" /></a>{desktopDownloads.length > 0 && <a class="lp-desktop" href={`${localePath('/apps/', lang)}#computer`}><Icon name="laptop" size={18} />{s.hero.desktop}</a>}<span>{s.hero.iosApp}</span></p>
+    <p class="lp-app"><a href={localePath('/get/apps/', lang)}><img src="/badges/app-store.svg" width="120" height="40" alt="Download on the App Store" /></a><a href={localePath('/get/apps/', lang)}><img src="/badges/google-play.svg" width="135" height="40" alt="Get it on Google Play" /></a>{desktopDownloads.length > 0 && <a class="lp-desktop" href={`${localePath('/get/apps/', lang)}#computer`}><Icon name="laptop" size={18} />{s.hero.desktop}</a>}<span>{s.hero.iosApp}</span></p>
   </div>
   <div class="wrap">
     <div class="lp-stage" id="tour">
@@ -149,7 +149,7 @@ const ways = [
         </li>
       ))}
     </ol>
-    <p class="lp-switch"><Icon name="folder-input" size={16} /> {s.ways.switch} <a href={localHref('/start/#switch', lang)}>{s.ways.switchLink}</a></p>
+    <p class="lp-switch"><Icon name="folder-input" size={16} /> {s.ways.switch} <a href={localHref('/get/#switch', lang)}>{s.ways.switchLink}</a></p>
   </div>
 </section>
 
@@ -166,7 +166,7 @@ const ways = [
 <section class="lp-end" id="blog" aria-labelledby="end-title">
   <div class="wrap">
     <h2 id="end-title">{s.end.h2}</h2>
-    <div class="cta-row lp-ctas"><a class="btn btn-primary btn-large" href={SITE.demo} data-demo>{s.hero.tryDemo} <Icon name="arrow-right" size={18} /></a><a class="btn btn-secondary btn-large" href={localHref(NAV.start, lang)}>{s.hero.getStarted}</a></div>
+    <div class="cta-row lp-ctas"><a class="btn btn-primary btn-large" href={SITE.demo} data-demo>{s.hero.tryDemo} <Icon name="arrow-right" size={18} /></a><a class="btn btn-secondary btn-large" href={localHref(NAV.get, lang)}>{s.hero.getStarted}</a></div>
     {latestPosts.length > 0 && (
       <div class="lp-news" lang={enLang}>
         <h3>{s.end.news}</h3>

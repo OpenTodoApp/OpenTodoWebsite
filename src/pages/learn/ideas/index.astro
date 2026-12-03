@@ -1,0 +1,36 @@
+---
+// /learn/ideas/ (academy D4): every idea as a card, grouped by life area, with the areas as
+// static filter pages, so the filters work without JavaScript.
+import Base from '../../../layouts/Base.astro';
+import EndCta from '../../../components/EndCta.astro';
+import JsonLd from '../../../components/JsonLd.astro';
+import IdeaCard from '../../../components/academy/IdeaCard.astro';
+import { SITE } from '../../../lib/site';
+import { IDEA_TOPIC_LINES, ideaHref, ideaTopics, ideas, topicHref } from '../../../lib/ideas';
+
+const groups = await ideaTopics();
+const all = await ideas();
+---
+<Base title="Ideas · OpenTodo Academy" description={`${all.length} ideas for OpenTodo you may not have thought of: chores, school weeks, habits, journals and a task when the washing machine finishes.`} crumbs={[{ name: 'Academy', href: '/learn/' }, { name: 'Ideas', href: '/learn/ideas/' }]} schemaType="CollectionPage">
+  <JsonLd slot="head" data={{ '@type': 'ItemList', name: 'OpenTodo Academy ideas', numberOfItems: all.length, itemListElement: all.map((i, n) => ({ '@type': 'ListItem', position: n + 1, name: i.data.title, url: `${SITE.url}${ideaHref(i.id)}` })) }} />
+  <section class="page-head ideas-head">
+    <div class="wrap">
+      <p class="catalog-crumb"><a href="/learn/">Academy</a></p>
+      <h1>Ideas</h1>
+      <p class="lede">Uses of OpenTodo you may not have thought of. One screen each: what it is for, how to set it up, and what it looks like.</p>
+      <nav class="idea-topics" aria-label="Ideas by area">
+        <a href="/learn/ideas/" aria-current="page">All <span class="count">{all.length}</span></a>
+        {groups.map((g) => <a href={topicHref(g.topic)}>{g.topic} <span class="count">{g.items.length}</span></a>)}
+      </nav>
+    </div>
+  </section>
+  <div class="wrap ideas-body">
+    {groups.map((g) => (
+      <section class="ideas-group" aria-labelledby={`t-${g.topic.toLowerCase()}`}>
+        <h2 id={`t-${g.topic.toLowerCase()}`}><a href={topicHref(g.topic)}>{g.topic}</a> <span class="ideas-group-line">{IDEA_TOPIC_LINES[g.topic]}</span></h2>
+        <div class="idea-grid">{g.items.map((i) => <IdeaCard idea={i} showTopic={false} />)}</div>
+      </section>
+    ))}
+  </div>
+  <EndCta title="Try one in the real app." />
+</Base>

@@ -23,7 +23,7 @@ Daily planning is about today. A week is long enough for things to drift (a prom
 
 ## Set it up in OpenTodo
 
-Download the [Weekly review template](/templates/weekly-review/) and import it. It creates a project whose tasks [repeat every Friday](/docs/recurrence/), each with a small estimate so the review fits into half an hour on your [Week calendar](/docs/time-blocking/).
+Download the [Weekly review template](/features/templates/weekly-review/) and import it. It creates a project whose tasks [repeat every Friday](/docs/recurrence/), each with a small estimate so the review fits into half an hour on your [Week calendar](/docs/time-blocking/).
 
 Then create a saved view with the query `@review & due <= today` and pin it to the sidebar. When Friday comes, that view is your review checklist. [Saved views](/docs/views/) show a live count, so you can see at a glance whether the review is done.
 

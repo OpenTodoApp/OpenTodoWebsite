@@ -1,9 +1,10 @@
 ---
-// Footer (website-restyle-chrome D3): the brand line and the language switch, three short link
+// Footer (site-hubs): the brand line with the language switch and Star, four short link
 // groups, one quiet row of ways to support and follow the project, and one line of licences.
-// Below 768 px the three groups show as disclosures that open without JavaScript.
+// Below 768 px the four groups show as disclosures that open without JavaScript.
 import { BRAND } from '../lib/brand';
-import { NAV, SITE } from '../lib/site';
+import { SITE } from '../lib/site';
+import { api } from '../lib/openapi';
 import Icon from './Icon.astro';
 import LangSwitch from './LangSwitch.astro';
 import { versionTag } from '../lib/bundle';
@@ -16,15 +17,16 @@ const t = chromeLabel(lang);
 const to = hrefIn(lang);
 const blog = (await publishedPosts()).length > 0;
 const year = new Date().getFullYear();
+// Four groups (site-hubs "Shared layout and navigation"); a link whose page is not built is left out.
 const groups: [string, [string, string][]][] = [
-  ['Product', [['Features', NAV.features], ['Get started', NAV.start], ['Install the app', '/install/'], ['Apps', '/apps/'], ['Self-host', '/self-host/'], ['Ecosystem', '/ecosystem/'], ['Themes', '/themes/'], ['Templates', '/templates/'], ['Changelog', '/changelog/']]],
-  ['Academy', [['Academy', NAV.academy], ['Guides and how-tos', '/academy/library/'], ['Docs', '/docs/'], ['Under the hood', '/under-the-hood/'], ['Build your own client', '/build/'], ['Moving from another app', '/switch/'], ...(blog ? [['Blog', '/blog/'] as [string, string]] : [])]],
-  ['Project', [['About', '/about/'], ['Press kit', '/press-kit/'], ['Support OpenTodo', '/support/'], ['Demo status', '/status/'], ['Security', '/security/'], ['Accessibility', '/accessibility/'], ['Privacy', '/privacy/']]],
+  ['Product', [['Features', '/features/'], ['Themes', '/themes/'], ['Templates', '/features/templates/'], ['Get OpenTodo', '/get/'], ['Changelog', '/changelog/']]],
+  ['Learn', [['Learn', '/learn/'], ['Moving from another app', '/learn/library/switch/'], ['Docs', '/docs/'], ...(blog ? [['Blog', '/blog/'] as [string, string]] : [])]],
+  ['Developers', [['Developers', '/developers/'], ...(api ? [['API reference', '/developers/api/'] as [string, string]] : []), ['Build your own client', '/developers/build/'], ['Demo status', '/status/']]],
+  ['Project', [['About', '/about/'], ['Support OpenTodo', '/support/'], ['Security', '/security/'], ['Accessibility', '/accessibility/'], ['Privacy', '/privacy/'], ['Press kit', '/press-kit/']]],
 ];
 const localGroups = groups.map(([title, items]) => [t(title), items.map(([label, href]) => [t(label), to(href)])] as [string, [string, string][]]);
 // Ways to help and follow (website-restyle-chrome D4): plain text links, nothing loaded from the services.
 const community: { label: string; href: string; icon: string; data: string }[] = [
-  { label: t('Star on GitHub'), href: SITE.appRepo, icon: 'star', data: 'data-star' },
   { label: t('Buy me a coffee'), href: SITE.coffee, icon: 'coffee', data: 'data-coffee' },
   { label: t('Sponsor'), href: SITE.sponsor, icon: 'heart', data: 'data-sponsor' },
   { label: 'Discord', href: SITE.discord, icon: 'messages-square', data: 'data-discord' },
@@ -38,7 +40,10 @@ const community: { label: string; href: string; icon: string; data: string }[] =
       <div class="footer-brand">
         <a class="brand" href={to('/')}><img src={BRAND.favicon} width="24" height="24" alt="" /><span>OpenTodo</span></a>
         <p>{strings(lang).chrome.footerTagline}</p>
-        <LangSwitch up />
+        <div class="footer-brand-tools">
+          <LangSwitch up />
+          <a class="footer-star" href={SITE.appRepo} data-star><Icon name="star" size={16} />{t('Star on GitHub')}</a>
+        </div>
       </div>
       {localGroups.map(([title, items]) => (
         <nav aria-label={title} class="footer-group">

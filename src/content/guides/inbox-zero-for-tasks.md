@@ -33,4 +33,4 @@ Five minutes in the morning is usually enough. The goal is an Inbox with nothing
 
 ## Pair it with GTD
 
-Inbox zero is the "clarify" step of Getting Things Done. The [GTD guide](/guides/getting-things-done/) and the [GTD setup template](/templates/gtd-setup/) give you the lists to file into.
+Inbox zero is the "clarify" step of Getting Things Done. The [GTD guide](/learn/library/methods/getting-things-done/) and the [GTD setup template](/features/templates/gtd-setup/) give you the lists to file into.

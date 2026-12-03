@@ -29,4 +29,4 @@ Big tasks are vague and vagueness breeds delay. A pomodoro is never vague: it is
 - Read the day's header before you start: if it says more than your day holds, cut a set rather than skip the breaks. [See whether the day fits](/docs/time-blocking/#see-whether-the-day-fits)
 - A session ended mid-sentence? **+5 min** carries on with the same task for a few more minutes, and background noise (white, pink or brown, made on your device) plays only while you work. [A few more minutes](/docs/focus-options/#a-few-more-minutes) [Background noise](/docs/focus-options/#background-noise)
 - Note interruptions as tasks in the Inbox with <kbd>q</kbd> instead of acting on them; they wait until the break. [Add a task](/docs/tasks-and-projects/#add-a-task)
-- The [study plan template](/templates/study-plan/) is built from fixed blocks with estimates, a ready-made set of pomodoros on the [Week calendar](/docs/time-blocking/#open-the-calendar).
+- The [study plan template](/features/templates/study-plan/) is built from fixed blocks with estimates, a ready-made set of pomodoros on the [Week calendar](/docs/time-blocking/#open-the-calendar).

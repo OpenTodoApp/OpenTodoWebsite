@@ -47,4 +47,4 @@ Turn on **Settings → General → Keyboard → Vim keybindings** on that device
 
 ## Next level
 
-<kbd>g</kbd> then <kbd>f</kbd> opens a page where you write your own list. The next lesson, [Lists that answer a question](/academy/go-further/filters/), turns a question like "what can I do from home this week?" into a view in the sidebar.
+<kbd>g</kbd> then <kbd>f</kbd> opens a page where you write your own list. The next lesson, [Lists that answer a question](/learn/go-further/filters/), turns a question like "what can I do from home this week?" into a view in the sidebar.

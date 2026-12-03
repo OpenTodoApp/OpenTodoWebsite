@@ -55,7 +55,7 @@ OpenTodo erkennt diese Datei so, wie sie ist. [Microsoft To Do](/docs/import/#mi
 
 ## Deine erste Woche
 
-- Teile die Listen, die du vorher geteilt hast, mit einer Rolle pro Person. [Ein Projekt teilen](/how-to/share-a-project/) [Ein Projekt teilen](/docs/sharing/#share-a-project)
-- Schalte auf jedem Gerät die Benachrichtigungen ein, damit die importierten Erinnerungen ankommen, während die App geschlossen ist. [Eine Erinnerung setzen](/how-to/set-a-reminder/) [Eine Erinnerung hinzufügen](/docs/recurring-and-reminders/#add-a-reminder)
+- Teile die Listen, die du vorher geteilt hast, mit einer Rolle pro Person. [Ein Projekt teilen](/learn/library/how-tos/share-a-project/) [Ein Projekt teilen](/docs/sharing/#share-a-project)
+- Schalte auf jedem Gerät die Benachrichtigungen ein, damit die importierten Erinnerungen ankommen, während die App geschlossen ist. [Eine Erinnerung setzen](/learn/library/how-tos/set-a-reminder/) [Eine Erinnerung hinzufügen](/docs/recurring-and-reminders/#add-a-reminder)
 - Füge Aufgaben so hinzu, wie du sie sagst: `Water the plants every monday #Home` setzt die Wiederholungsregel und das Projekt in einer Zeile. [Syntax der Schnelleingabe](/docs/quick-add/) [Wiederholen und erinnern](/docs/quick-add/#repeat-and-remind)
 - Behalte `todo.json`, bis du dir sicher bist. Ein Import lässt sich jederzeit rückgängig machen. [Einen Import rückgängig machen](/docs/import-export/#undo-an-import)

@@ -90,7 +90,7 @@ export default {
     title: '应用',
     description: '在任何手机或电脑上通过浏览器安装 OpenTodo，或从 App Store、Google Play 下载。F-Droid 收录申请已提交。',
     fdroid: '已申请收录',
-    version: '这个应用的首个版本是在原生外壳（WebView）中显示网页应用。它的质量还没有达到我们的要求：用起来不像原生应用，也有一些小故障。我们正在用 React Native 开发一个全新的、完全原生的版本，大约一到两周内完成。在此之前，现有应用可以正常使用，从浏览器安装的网页应用也是一个不错的选择。<a href="/install/">安装网页应用</a>',
+    version: '这个应用的首个版本是在原生外壳（WebView）中显示网页应用。它的质量还没有达到我们的要求：用起来不像原生应用，也有一些小故障。我们正在用 React Native 开发一个全新的、完全原生的版本，大约一到两周内完成。在此之前，现有应用可以正常使用，从浏览器安装的网页应用也是一个不错的选择。<a href="/get/">安装网页应用</a>',
     android: '在 Android 上，请从 Google Play 获取应用。GitHub 上也提供 APK；在两者之间切换需要重新安装应用。<a href="/docs/android-app/#install-the-app">安装 Android 应用</a>',
     webTitle: '网页应用',
     webIntro: '在原生应用准备好之前，我们推荐在手机和电脑上使用它。它是完整的应用，从浏览器安装：可离线使用、会同步，并自动更新。<a href="/docs/install-app/">安装应用</a>',
@@ -115,6 +115,6 @@ export default {
     computerOwner: '不加 <code>OPENTODO_ADDR=127.0.0.1:8080</code> 时，同一网络中的其他设备也能打开它，包括共享或公共 Wi-Fi，第一个创建的账户会成为所有者，所以请立即创建你的账户。',
     computerLocal: '在 Windows 上，若只想让这台电脑访问，请改为在 PowerShell 中启动：<pre tabindex="0"><code>cd $env:USERPROFILE\\OpenTodo\n$env:OPENTODO_ADDR="127.0.0.1:8080"\n.\\opentodo-windows-amd64.exe</code></pre>在 Arm 版 Windows 上，文件是 <code>opentodo-windows-arm64.exe</code>。随后 <code>msg="opentodo listening"</code> 这一行会显示 <code>addr=127.0.0.1:8080</code>。<a href="/docs/self-hosting/configuration/#server-and-network">服务器与网络</a>',
     computerAll: '所有下载和校验和',
-    more: '插件、集成和托管方式：<a href="/ecosystem/">生态</a>',
+    more: '插件、集成和托管方式：<a href="/get/run/self-host/">生态</a>',
   },
 };
