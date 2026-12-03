@@ -39,7 +39,7 @@ The documentation site from the bundle SHALL be served under `/docs/` without mo
 - **THEN** the search works over the bundle's index and no query leaves the browser
 
 ### Requirement: Shared layout and navigation
-Every page SHALL share one header (Features, Learn, Docs, the Blog while a post exists, the language switch, a Star link and the primary Try the demo) and one footer: the brand line with the language switch, three link groups (Product, Learn, Project), a Community row of text links (Star on GitHub, Sponsor, Buy me a coffee, Discord, X, RSS) and one line of version and licence links. Targets SHALL be defined once in the site constants and checked by the link check. The layout SHALL follow the visitor's colour preference, use the bundle's tokens, typeface and icons, and collapse into a menu below 768 px that works without JavaScript. Below 768 px the footer SHALL be compact: the three link groups as disclosures that open by keyboard and pointer without JavaScript to the same links as the wider footer, the Community row and licence line visible, and every link at least 24 px tall.
+Every page SHALL share one header (Features, Academy, Docs, the Blog while a post exists, the language switch, a Star link and the primary Try the demo) and one footer: the brand line with the language switch, three link groups (Product, Academy, Project), a Community row of text links (Star on GitHub, Sponsor, Buy me a coffee, Discord, X, RSS) and one line of version and licence links. Targets SHALL be defined once in the site constants and checked by the link check. The layout SHALL follow the visitor's colour preference, use the bundle's tokens, typeface and icons, and collapse into a menu below 768 px that works without JavaScript. Below 768 px the footer SHALL be compact: the three link groups as disclosures that open by keyboard and pointer without JavaScript to the same links as the wider footer, the Community row and licence line visible, and every link at least 24 px tall.
 
 #### Scenario: Phone navigation without JavaScript
 - **WHEN** a visitor on a 360 px wide screen with JavaScript disabled opens the menu
@@ -51,7 +51,7 @@ Every page SHALL share one header (Features, Learn, Docs, the Blog while a post 
 
 #### Scenario: Header on a laptop
 - **WHEN** a visitor opens any page at 1280 px wide with JavaScript disabled
-- **THEN** the header shows Features, Learn, Docs and Blog on one line with the language switch, Star and Try the demo, and each link opens its page
+- **THEN** the header shows Features, Academy, Docs and Blog on one line with the language switch, Star and Try the demo, and each link opens its page
 
 #### Scenario: Footer on a phone
 - **WHEN** a visitor opens the home page at 390 px wide without JavaScript
@@ -73,11 +73,10 @@ Every pull request and every build of the main branch SHALL run checks that fail
 - a page whose main text, navigation or links do not work without JavaScript
 - horizontal scrolling at 360 px wide
 - a page without a title, a meta description, a canonical link or a built social card; two pages with the same title
-- a page without exactly one `<h1>`, or with an image that has no `alt` attribute
-- a page of the site itself (the docs excluded) without structured data, or with structured data that does not parse
 - an hreflang alternate that is not built, is not reciprocal or lacks an x-default
 - a page that is not marked noindex and is missing from the sitemap
-- a page that logs an error in the browser console, including a resource the Content-Security-Policy refuses
+
+The checks that need a browser (accessibility, horizontal scrolling and the pass without JavaScript) SHALL visit every page on the main branch, in a nightly run and in a manual run. On a pull request they SHALL visit one page of every page template, every page of the home page in each language, and every page no template accounts for, derived from the templates and the built pages on each run so that a new template is included without a change to the checks. When a pull request changes only Markdown and images of the site's content, they SHALL instead visit the pages whose HTML differs from the last recorded build of the main branch, or the template set when no build is recorded. A failed nightly run SHALL open or update one issue, and the next green nightly run SHALL close it.
 
 #### Scenario: Third-party script added
 - **WHEN** a change adds a script loaded from another origin than the site or the self-hosted analytics
@@ -91,6 +90,18 @@ Every pull request and every build of the main branch SHALL run checks that fail
 - **WHEN** a change lowers the contrast of body text below 4.5:1 in dark
 - **THEN** the accessibility check fails and names the page, theme and element
 
+#### Scenario: A new page template
+- **WHEN** a pull request adds a page template under `src/pages/`
+- **THEN** the browser checks of that pull request visit one page built from it, in light and dark at 360 and 1280 px and without JavaScript
+
+#### Scenario: A new blog post
+- **WHEN** a pull request only adds a post's Markdown and images
+- **THEN** the browser checks visit the post and the pages that list it, and every page again once it merges
+
+#### Scenario: A red night
+- **WHEN** the nightly run fails on a page
+- **THEN** an issue labelled `ci-nightly` names the run and the failed job, and it closes after the next green nightly run
+
 #### Scenario: A second heading of the first level
 - **WHEN** a page is built with two `<h1>` elements
 - **THEN** `npm run check:dist` fails and names the page
@@ -100,7 +111,7 @@ Every pull request and every build of the main branch SHALL run checks that fail
 - **THEN** `npm run test:browser` fails and names the page and the refused resource
 
 ### Requirement: Sitemap and robots
-The build SHALL write a sitemap index that lists every page of the site and every documentation page of the pinned bundle, excluding the not-found page, and `robots.txt` SHALL point at it.
+The build SHALL write a sitemap index that lists every page of the site meant for search and every documentation page of the pinned bundle, excluding the not-found page and pages marked `noindex`, plus a video sitemap with every Academy clip. `robots.txt` SHALL point at the index.
 
 #### Scenario: Docs in the sitemap
 - **WHEN** the site is built
@@ -109,6 +120,10 @@ The build SHALL write a sitemap index that lists every page of the site and ever
 #### Scenario: New page
 - **WHEN** a content entry is added and the site rebuilt
 - **THEN** its URL appears in the sitemap without any edit to the sitemap configuration
+
+#### Scenario: Video sitemap
+- **WHEN** the site is built with published lessons
+- **THEN** the sitemap index lists `/sitemap-video.xml`, which has one entry per clip of a published, indexable lesson or idea
 
 ### Requirement: Social card per page
 Every page SHALL declare a social preview image of its own, drawn at build time from that page's title and description with the app's typeface, unless the page provides an image of its own (such as a post's cover). The card SHALL render identically on every build machine, using font files kept in the repository.
@@ -122,11 +137,23 @@ Every page SHALL declare a social preview image of its own, drawn at build time 
 - **THEN** its social image is the cover and no card is rendered for it
 
 ### Requirement: Structured data
-Pages SHALL carry inline schema.org JSON-LD built from their own data. Every page of the site SHALL carry a WebPage entity (a CollectionPage on a list of pieces, an AboutPage on the About page) with its canonical URL, title, description, language and social image, part of the site's WebSite and published by its Organization, and pages with a place in the site (posts, switch guides, how-tos, guides, toolkit pieces) a BreadcrumbList that the page entity refers to. In addition: the home page a WebSite, an Organization (name, address, logo, the repository, X and Discord) and a SoftwareApplication with the bundle's version, the operating systems, the licence and an offer of price 0, how-tos, guides, toolkit pieces and posts an article entity with author and dates, and templates a Dataset with the download. The page entity is built by the shared layout from the page's own title and description, so it stays true without a second edit. No third-party script SHALL be loaded for it, and no rating or user count, and no price other than the free offer, SHALL be stated. Structured data is not shown, so it reads the same at phone width and without JavaScript.
+Pages SHALL carry inline schema.org JSON-LD built from their own data. Every page of the site SHALL carry a WebPage entity (a CollectionPage on a list of pieces, an AboutPage on the About page) with its canonical URL, title, description, language and social image, part of the site's WebSite and published by its Organization; the page entity is built by the shared layout from the page's own title and description, so it stays true without a second edit, and refers to the page's BreadcrumbList when it has one. In addition:
+- the home page: a WebSite, an Organization (name, address, logo, the repository, X and Discord) and a SoftwareApplication with the bundle's version, the operating systems, the licence and an offer of price 0;
+- how-tos, guides, toolkit pieces, posts, Academy lessons and ideas: an article entity with author and dates;
+- every clip on an Academy page: a VideoObject with its transcript;
+- Academy path pages and the Academy home: an ItemList;
+- templates: a Dataset with the download;
+- pages with a place in the site (posts, switch guides, how-tos, guides, toolkit pieces, lessons, ideas, paths): a BreadcrumbList.
+
+No third-party script SHALL be loaded for it. No rating or user count, and no price other than the free offer, SHALL be stated. Structured data is not shown, so it reads the same at phone width and without JavaScript.
 
 #### Scenario: FAQ questions follow the page
 - **WHEN** a how-to is published
 - **THEN** its page carries an article entity with its author and dates without a second edit
+
+#### Scenario: A lesson with a clip
+- **WHEN** a lesson with one clip is built
+- **THEN** its page carries an Article, a BreadcrumbList and a VideoObject whose transcript is the clip's caption text
 
 #### Scenario: Still no third-party scripts
 - **WHEN** the website checks scan the built pages
@@ -137,11 +164,15 @@ Pages SHALL carry inline schema.org JSON-LD built from their own data. Every pag
 - **THEN** it carries a WebPage entity with its own title, description and canonical URL, with no edit to the page for it
 
 ### Requirement: Moved pages keep their addresses
-When a page moves or is folded into another, its old address SHALL answer with a permanent redirect to the page that now holds its content, defined in the server configuration. The website checks SHALL fail when a redirect leads to a page or fragment that is not built, or when a redirect hides a page that is still built. Redirects SHALL work without JavaScript, as they are answered by the server.
+When a page moves or is folded into another, its old address SHALL answer with a permanent redirect to the page that now holds its content, defined in the server configuration. A redirect SHALL lead straight to the final address, never to another redirect. The website checks SHALL fail when a redirect leads to a page or fragment that is not built, when a redirect leads to another redirect, or when a redirect hides a page that is still built. Redirects SHALL work without JavaScript, as they are answered by the server.
 
 #### Scenario: An old index
-- **WHEN** a visitor opens `/help/`
-- **THEN** the server answers with a permanent redirect to `/learn/`
+- **WHEN** a visitor opens `/help/` or `/learn/`
+- **THEN** the server answers with one permanent redirect to `/academy/`
+
+#### Scenario: A post folded into a lesson
+- **WHEN** a visitor opens `/blog/write-it-the-way-you-say-it/`
+- **THEN** the server answers with one permanent redirect to `/academy/get-started/quick-add/`
 
 #### Scenario: Compare is gone
 - **WHEN** a visitor opens `/vs/todoist/`
@@ -154,6 +185,10 @@ When a page moves or is folded into another, its old address SHALL answer with a
 #### Scenario: A broken redirect
 - **WHEN** a redirect in the server configuration names a target that the build does not produce
 - **THEN** `npm run check:dist` fails naming the line and the target
+
+#### Scenario: A chain
+- **WHEN** a redirect's target is itself redirected
+- **THEN** `npm run check:dist` fails naming both lines
 
 ### Requirement: Search metadata
 Every page SHALL have a unique title and a meta description of at most 160 characters (a longer description is cut at the last sentence or word that fits), a canonical link and a social card. A title SHALL end with " · OpenTodo" unless it already names OpenTodo. Every page SHALL carry the Open Graph title, description, image and URL, the same as Twitter card tags with the project's account from the site constants, and SHALL allow search results to show its large preview image; a preview build SHALL be marked noindex instead. Descriptions SHALL say what the page offers in plain words, without repeated keywords. The site SHALL emit search-engine ownership tags only when their tokens are set in the site constants. The docs' default card (`/assets/og.png`) SHALL be built from the home page's card. The quiz's steps and results SHALL have titles that name their question or the answer that led to them.
@@ -217,3 +252,25 @@ Hover and navigation feedback SHALL be drawn from the bundle's tokens and stay s
 #### Scenario: Without JavaScript
 - **WHEN** a visitor without JavaScript hovers "Try the demo"
 - **THEN** the button changes colour and its arrow moves as with JavaScript
+
+### Requirement: Survey strip
+Until the end date set once in `src/lib/survey.mjs` (2026-12-11), every page built from the shared layout SHALL show one line above the header, in the page's language, asking for five minutes for the anonymous user survey, with a plain link to the survey and no script or frame from the survey service. Pages not in English SHALL say that the survey is in English. A build on a later day (UTC) SHALL leave the strip out, so it ends without an edit.
+
+#### Scenario: Translated page
+- **WHEN** a visitor opens the German home page
+- **THEN** the strip is in German and says the survey is in English
+
+#### Scenario: After the end date
+- **WHEN** the site is built on 2026-12-12 (UTC) or later
+- **THEN** no page contains the strip or its script
+
+### Requirement: Closing the survey strip
+The survey strip SHALL have a close button with an accessible name, reachable by keyboard, that hides it and remembers that in the browser, so later pages do not show it, not even for a moment. Without JavaScript the strip SHALL stay visible without the close button. The strip SHALL meet WCAG 2.2 AA in light and dark and fit from 360 px without sideways scrolling.
+
+#### Scenario: Phone without JavaScript
+- **WHEN** a visitor opens the home page at 360 px wide with JavaScript disabled before the end date
+- **THEN** the strip shows the line and the "Take the survey" link, no close button, and the page does not scroll sideways
+
+#### Scenario: Closing the strip
+- **WHEN** a visitor with JavaScript closes the strip with the keyboard and opens another page
+- **THEN** the strip is gone on both pages
