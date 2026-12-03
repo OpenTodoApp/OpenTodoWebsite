@@ -22,9 +22,9 @@ export interface Host {
 }
 
 // The hosting companies, in the order /hosting/ shows them: how much a person looks after
-// themselves, least first. The owner's rule (2026-11-16): a company is listed when it shares
-// revenue with the project or sponsors it, and on no other ground; no favours case by case. Add one
-// only on the owner's word, after they have read its terms. Facts are the host's own, read on
+// themselves, least first. A company is added only on the owner's word, after they have read its
+// terms (the 2026-11-16 rule asked for a revenue share or a sponsorship; InstaPods was added on
+// 2026-12-03 without one, and the note below says which link carries a share). Facts are the host's own, read on
 // `checkedOn`; strings are trusted HTML written here.
 export const MANAGED_HOSTS: Host[] = [
   {
@@ -50,32 +50,32 @@ export const MANAGED_HOSTS: Host[] = [
     guide: '/docs/self-hosting/pikapods/',
   },
   {
-    // Template kickback (template programme), published and tested by the owner on 2026-11-16.
-    // Facts from https://railway.com/pricing, https://docs.railway.com/volumes/backups and
-    // https://railway.com/deploy/opentodo.
-    name: 'Railway',
-    url: 'https://railway.com/deploy/opentodo?referralCode=nbgVDr',
-    button: 'Deploy on Railway',
-    who: 'Already on Railway, or want it next to your other services there',
-    checkedOn: '2026-11-16',
+    // Added on the owner's word (2026-12-03). The link is InstaPods' plain OpenTodo page, with no
+    // affiliate code: InstaPods passes no share to the project. Facts from
+    // https://instapods.com/apps/opentodo/; the page says nothing about updates.
+    name: 'InstaPods',
+    url: 'https://instapods.com/apps/opentodo/',
+    button: 'Run it on InstaPods',
+    who: 'A small server of your own, with SSH if you want it',
+    checkedOn: '2026-12-03',
     facts: {
-      Cost: 'The Hobby plan is $5 a month and includes $5 of usage; only usage above that costs more. New accounts start with a 30-day trial with $5 of credit. What OpenTodo uses in a month hasn’t been measured.',
-      Setup: 'Deploy the template: one service from the released image, with a volume for your data.',
-      Updates: 'You start them: redeploy the service and Railway pulls the new release. Back up first.',
-      Backups: 'Volume backups daily, weekly or monthly, from the service’s Backups tab, billed like storage. OpenTodo can also back up to your own S3 or WebDAV storage.',
-      'HTTPS and domain': 'HTTPS on a railway.app address. Add your own domain in the service’s Networking settings, then set <code>OPENTODO_BASE_URL</code> to it.',
+      Cost: 'From $3 a month on the Launch plan, the smallest OpenTodo runs on: 1 vCPU, 512 MB of memory and 10 GB of storage. New accounts start with $10 of free credit, and you can change plan at any time.',
+      Setup: 'Deploy from InstaPods’ OpenTodo page. It starts a Linux server with OpenTodo installed and HTTPS set up, and emails you a one-time setup token.',
+      Updates: 'InstaPods’ page doesn’t say how updates are handled. SSH access to the server is included.',
+      Backups: 'Daily backups, one kept. OpenTodo can also back up to your own S3 or WebDAV storage: <a href="/docs/backups/">Backups</a>.',
+      'HTTPS and domain': 'HTTPS included, and your own domain too.',
       Leaving: 'Back up with OpenTodo, then restore the archive on any other server: <a href="/docs/backups/#restore">Restore</a>.',
     },
     steps: [
-      'Deploy the template.',
-      'If the first deploy fails with “OPENTODO_BASE_URL must be an absolute URL”, open Settings, then Networking, choose Generate Domain with port 8080, and redeploy.',
-      'Copy <code>OPENTODO_SETUP_TOKEN</code> from the service’s Variables tab, open the service’s address and create the owner account with it.',
+      'Deploy OpenTodo and pick your plan.',
+      'Open your pod’s address, enter the setup token from InstaPods’ email and create the owner account. Nobody else can claim it before you.',
       'Sign-up stays closed. Invite people from Settings, then People.',
     ],
-    guide: '/docs/self-hosting/railway/',
+    guide: '/docs/self-hosting/instapods/',
   },
 ];
-export const MANAGED_HOSTS_NOTE = 'These links support the project, which receives a share when they’re used.';
+// Only PikaPods passes a share to the project; the note says so and no more (hosting-instapods).
+export const MANAGED_HOSTS_NOTE = 'The PikaPods link supports the project, which receives a share when it’s used. InstaPods is listed without one.';
 
 // Your own server, the last option: free, and everything is yours to look after.
 export const OWN_SERVER: Facts = {
