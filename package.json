@@ -7,7 +7,7 @@
     "node": ">=22"
   },
   "scripts": {
-    "bundle": "node scripts/fetch-bundle.mjs",
+    "bundle": "node scripts/fetch-bundle.mjs && node scripts/fetch-themes.mjs",
     "dev": "npm run bundle && astro dev",
     "prebuild": "npm run bundle && node scripts/check-content.mjs && node scripts/checks/search-intent.mjs",
     "build": "astro build",

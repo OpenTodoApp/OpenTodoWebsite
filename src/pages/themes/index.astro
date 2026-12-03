@@ -1,0 +1,25 @@
+---
+// /themes/ (theme-library spec "Theme gallery"): the library, featured first, then newest.
+import Base from '../../layouts/Base.astro';
+import ThemeFilters from '../../components/themes/ThemeFilters.astro';
+import ThemeGrid from '../../components/themes/ThemeGrid.astro';
+import ThemeScript from '../../components/themes/ThemeScript.astro';
+import { themes } from '../../lib/themes';
+import { SITE } from '../../lib/site';
+---
+<Base schemaType="CollectionPage" title="Themes" description="Colour themes for OpenTodo, made by its community. Preview each one in light and dark, then open it in your own OpenTodo in one click.">
+  <section class="page-head">
+    <div class="wrap">
+      <h1>Themes</h1>
+      <p class="lede">Open one in your OpenTodo in one click, or copy it and paste it in Settings.</p>
+      <ThemeFilters />
+    </div>
+  </section>
+  <section class="section" style="padding-top: 1rem">
+    <div class="wrap">
+      <ThemeGrid themes={themes} />
+      <p class="meta" style="margin-top: 2rem"><a href="https://github.com/OpenTodoApp/themes/blob/main/CONTRIBUTING.md">Add your theme</a> · <a href={`${SITE.appRepo}/blob/main/docs/themes.md`}>Theme files</a></p>
+    </div>
+  </section>
+  <ThemeScript />
+</Base>

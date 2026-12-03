@@ -1,0 +1,27 @@
+---
+// Theme cards (theme-library spec "Theme gallery"): a preview of the theme's first
+// side, its name, author and kind.
+import ThemePreview from './ThemePreview.astro';
+import { kindLabel, type LibraryTheme } from '../../lib/themes';
+interface Props { themes: LibraryTheme[] }
+const { themes } = Astro.props;
+---
+<ul class="grid grid-3 plain theme-grid">
+  {themes.map((t) => {
+    const side = (t.sides.light ?? t.sides.dark)!;
+    return (
+      <li>
+        <a class="card theme-card" href={`/themes/${t.slug}/`}>
+          <ThemePreview side={side} label={`${t.name}: a preview of the app in this theme`} />
+          <h3>{t.name}</h3>
+          <p class="meta">{kindLabel(t)} · by {t.author}</p>
+        </a>
+      </li>
+    );
+  })}
+</ul>
+<style>
+  .theme-card { display: flex; flex-direction: column; gap: 0.6rem; padding: 0.75rem; text-decoration: none; color: inherit; height: 100%; }
+  .theme-card h3 { font-size: 1.05rem; margin: 0.15rem 0 0; }
+  .theme-card .meta { margin: 0; }
+</style>

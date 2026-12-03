@@ -1,0 +1,54 @@
+---
+// A sketch of the app coloured by a theme's derived tokens (theme-library D2): the
+// `--ot-*` custom properties the app's stylesheet uses, set on this box only.
+import { tokenStyle } from '../../../scripts/lib/themes.mjs';
+import type { ThemeSide } from '../../lib/themes';
+interface Props { side: ThemeSide; size?: 'card' | 'page'; label: string }
+const { side, size = 'card', label } = Astro.props;
+const rows = [
+  { title: 'Call the plumber', meta: 'Today', p: 'p1' },
+  { title: 'Plan the weekend trip', meta: 'Tomorrow', p: 'p2', selected: true },
+  { title: 'Send the invoice', meta: '', done: true },
+  { title: 'Read chapter four', meta: 'Fri', p: 'p3' },
+];
+---
+<div class:list={['pv', `pv-${size}`]} style={tokenStyle(side.tokens, side.font)} role="img" aria-label={label}>
+  <div class="pv-side">
+    <span class="pv-nav pv-on">Today</span>
+    <span class="pv-nav">Inbox</span>
+    <span class="pv-nav">Upcoming</span>
+    {size === 'page' && <span class="pv-nav"><i class="pv-dot"></i>Home</span>}
+  </div>
+  <div class="pv-main">
+    <span class="pv-title">Today</span>
+    {rows.slice(0, size === 'page' ? 4 : 3).map((r) => (
+      <span class:list={['pv-row', { 'pv-sel': r.selected, 'pv-done': r.done }]}>
+        <i class:list={['pv-check', r.p && `pv-${r.p}`]}></i>
+        <span class="pv-text">{r.title}</span>
+        {r.meta && <span class="pv-meta">{r.meta}</span>}
+      </span>
+    ))}
+    <span class="pv-add">Add task</span>
+  </div>
+</div>
+<style>
+  .pv { display: grid; grid-template-columns: 30% 1fr; background: var(--ot-canvas); color: var(--ot-text); border: 1px solid var(--ot-border); border-radius: 10px; overflow: hidden; font-family: var(--pv-font, var(--font)); font-size: 11px; line-height: 1.3; aspect-ratio: 16 / 10; }
+  .pv-page { font-size: clamp(11px, 0.6rem + 0.5vw, 15px); }
+  .pv-side { background: var(--ot-sidebar); border-right: 1px solid var(--ot-border-soft); padding: 0.9em 0.6em; display: flex; flex-direction: column; gap: 0.25em; min-width: 0; }
+  .pv-nav { padding: 0.35em 0.6em; border-radius: 6px; color: var(--ot-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: flex; align-items: center; gap: 0.5em; }
+  .pv-on { background: var(--ot-selected); color: var(--ot-text-strong); font-weight: 600; }
+  .pv-dot { width: 0.6em; height: 0.6em; border-radius: 50%; background: var(--ot-accent); flex: none; }
+  .pv-main { background: var(--ot-surface); padding: 0.9em 1em; display: flex; flex-direction: column; gap: 0.15em; min-width: 0; }
+  .pv-title { font-weight: 700; font-size: 1.35em; color: var(--ot-text-strong); margin-bottom: 0.35em; }
+  .pv-row { display: flex; align-items: center; gap: 0.6em; padding: 0.45em 0.5em; border-radius: 6px; border-bottom: 1px solid var(--ot-border-soft); min-width: 0; }
+  .pv-sel { background: var(--ot-selected-row); }
+  .pv-check { width: 1em; height: 1em; border-radius: 50%; border: 1.5px solid var(--ot-p4); flex: none; }
+  .pv-p1 { border-color: var(--ot-p1); background: var(--ot-p1-soft); }
+  .pv-p2 { border-color: var(--ot-p2); background: var(--ot-p2-soft); }
+  .pv-p3 { border-color: var(--ot-p3); background: var(--ot-p3-soft); }
+  .pv-done .pv-check { background: var(--ot-success); border-color: var(--ot-success); }
+  .pv-done .pv-text { color: var(--ot-faint); text-decoration: line-through; }
+  .pv-text { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .pv-meta { color: var(--ot-accent-text); font-size: 0.9em; flex: none; }
+  .pv-add { margin-top: auto; align-self: flex-start; background: var(--ot-accent); color: var(--ot-on-accent); padding: 0.4em 0.9em; border-radius: 6px; font-weight: 600; }
+</style>
