@@ -753,7 +753,6 @@ a.btn-discord, a.btn-discord:hover, a.btn-discord:visited { color: #fff; text-de
 .hosting-facts dt:first-child { margin-top: 0; }
 .hosting-facts dd { margin: 0.15rem 0 0; color: var(--muted); }
 .hosting-meta { margin: 0.75rem 0 0; color: var(--muted); font-size: 0.875rem; }
-.hosting-note { margin: 1.5rem 0 0; color: var(--muted); font-size: 0.9375rem; }
 @media (min-width: 768px) {
   .hosting-options { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .hosting-option { padding: 1.5rem 1.5rem 1.5rem 0; border-bottom: 0; }

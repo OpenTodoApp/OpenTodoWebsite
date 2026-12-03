@@ -1,7 +1,7 @@
 ## MODIFIED Requirements
 
 ### Requirement: Hosting page
-The site SHALL have an English page at `/hosting/` titled "Where to run OpenTodo", with a title and meta description, listed in the sitemap and the search index Features and Learn share. Under the title it SHALL say in at most three short lines which option suits whom, each line linking its option. It SHALL then show the options side by side from 768 px wide and one below the other below that, in the order of how much a person looks after themselves, least first, and SHALL say that this is the order: each hosting company on the site-wide list of hosts, then the person's own server. Every option SHALL show the same facts in the same order: cost and how it is billed, what setup takes, updates, backups, HTTPS and an own domain, and how to leave with the data. Each SHALL have one button of the same weight and its setup steps; the own server's button SHALL link `/self-host/`, and the option SHALL also link `/install/`. A host's facts SHALL be that host's own, read from its pages on the day, kept with the date they were checked in one site constant per host, and shown with that date; a host's guide in the app's docs SHALL be linked once it is in the pinned bundle. The page SHALL show, exactly once, a disclosure that names which links pass a share to the project and which host is listed without one ("The PikaPods link supports the project, which receives a share when it's used. InstaPods is listed without one."), and nothing else about the arrangement. It SHALL NOT call any option recommended, best or the easiest, compare prices, or show a logo. It SHALL read and link without JavaScript at 360 px wide, in light and dark.
+The site SHALL have an English page at `/hosting/` titled "Where to run OpenTodo", with a title and meta description, listed in the sitemap and the search index Features and Learn share. Under the title it SHALL say in at most three short lines which option suits whom, each line linking its option. It SHALL then show the options side by side from 768 px wide and one below the other below that, in the order of how much a person looks after themselves, least first, and SHALL say that this is the order: each hosting company on the site-wide list of hosts, then the person's own server. Every option SHALL show the same facts in the same order: cost and how it is billed, what setup takes, updates, backups, HTTPS and an own domain, and how to leave with the data. Each SHALL have one button of the same weight and its setup steps; the own server's button SHALL link `/self-host/`, and the option SHALL also link `/install/`. A host's facts SHALL be that host's own, read from its pages on the day and kept with the date they were checked in one site constant per host, which the page does not show; a host's guide in the app's docs SHALL be linked once it is in the pinned bundle. The page SHALL say nothing about any arrangement between a host and the project: no disclosure line and no note. It SHALL NOT call any option recommended, best or the easiest, compare prices, or show a logo. It SHALL read and link without JavaScript at 360 px wide, in light and dark.
 
 #### Scenario: A visitor who will not run a server
 - **WHEN** a visitor on a 360 px wide phone without JavaScript opens `/hosting/`
@@ -9,11 +9,11 @@ The site SHALL have an English page at `/hosting/` titled "Where to run OpenTodo
 
 #### Scenario: The same facts in the same order
 - **WHEN** a visitor compares two options on `/hosting/`
-- **THEN** both show cost and billing, setup, updates, backups, HTTPS and an own domain, and leaving with the data, in that order, and each host's facts carry the date they were checked
+- **THEN** both show cost and billing, setup, updates, backups, HTTPS and an own domain, and leaving with the data, in that order, and no "checked on" line
 
 #### Scenario: The arrangement is stated
 - **WHEN** a visitor reads `/hosting/`
-- **THEN** the disclosure saying that the PikaPods link supports the project and that InstaPods is listed without a share appears exactly once
+- **THEN** no sentence about an arrangement between a host and the project appears; the support page is where the project names what supports it
 
 #### Scenario: Own server instead
 - **WHEN** a visitor would rather run OpenTodo themselves
@@ -21,4 +21,4 @@ The site SHALL have an English page at `/hosting/` titled "Where to run OpenTodo
 
 #### Scenario: A host is added to the list
 - **WHEN** the owner adds a hosting company to the site-wide list with its facts and the site is rebuilt
-- **THEN** `/hosting/` shows it as one more option with the same facts, button and steps, and the disclosure still appears once
+- **THEN** `/hosting/` shows it as one more option with the same facts, button and steps
