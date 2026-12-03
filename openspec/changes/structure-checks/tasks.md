@@ -12,5 +12,5 @@
 ## 2. Turn it on
 
 - [x] 2.1 Add `check:structure` to `package.json` and to `check:dist`. Verify: `npm run check:dist` runs it and prints the rule count. (`check:structure` is added; it joins `check:dist` with 2.2, once the site passes it.)
-- [ ] 2.2 Run it on the built site after `site-hubs`, and fix or declare every finding (pairs with reasons). Verify: `npm run build && npm run check:dist` passes on main.
-- [ ] 2.3 Document the rules and `structure-pairs.json` in `AGENTS.md` under "Non-negotiables". Verify: the section names the command and the file, and both exist.
+- [x] 2.2 Run it on the built site after `site-hubs`, and fix or declare every finding (pairs with reasons). Verify: `npm run build && npm run check:dist` passes on main.
+- [x] 2.3 Document the rules and `structure-pairs.json` in `AGENTS.md` under "Non-negotiables". Verify: the section names the command and the file, and both exist.

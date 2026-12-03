@@ -47,7 +47,7 @@ const others = all.filter((o) => o.slug !== p.slug);
       <p>{p.reminders.text} <a href={p.reminders.doc}>{s.remindersLink}</a></p>
 
       <h2>{s.shareH2}</h2>
-      <p>{p.share.text} <a href={p.share.doc}>{s.shareLink}</a> · <a href="/features/capture/">{s.shareMore}</a></p>
+      <p>{p.share.text} <a href={p.share.doc}>{s.shareLink}</a> · <a href={to('/features/capture/')}>{s.shareMore}</a></p>
 
       <h2>{s.offlineH2}</h2>
       <p>{s.offline} <a href="/docs/install-app/#keep-using-it-offline">{s.offlineLink}</a></p>

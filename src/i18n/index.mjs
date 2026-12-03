@@ -55,6 +55,14 @@ export function alternatesFor(pathname) {
 }
 
 /** Where a link to an English page leads from a page in `lang`: its translation when it has one, else the English page. */
+/** `'en'` when a page in `lang` links a page of this site that has no `lang` version, else undefined (site-hubs). */
+export function hreflangOf(href, lang) {
+  if (lang === DEFAULT_LANG || !href.startsWith('/')) return undefined;
+  const path = href.split('#')[0];
+  if (path.startsWith(`/${lang}/`) || TRANSLATED_PAGES[path]?.includes(lang)) return undefined;
+  return 'en';
+}
+
 export function localHref(href, lang) {
   if (lang === DEFAULT_LANG || !href.startsWith('/')) return href;
   const [path, hash] = href.split('#');

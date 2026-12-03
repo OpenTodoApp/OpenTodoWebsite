@@ -52,6 +52,38 @@ function bundleDocs() {
 }
 
 /**
+ * Links from a translated page to a page that exists only in English say so (site-hubs, structure
+ * check "languages"): after the build, every <a href="/..."> in a translated page whose target has
+ * no version in that language gets hreflang="en", unless it already names a language. One rule for
+ * every component, from the one list of translated pages (src/i18n/index.mjs).
+ */
+function hreflangLinks() {
+  return {
+    name: 'opentodo:hreflang',
+    hooks: {
+      'astro:build:done': async (/** @type {{ dir: URL }} */ { dir }) => {
+        const { hreflangOf, LANGS } = await import('./src/i18n/index.mjs');
+        const root = new URL(dir).pathname;
+        for (const lang of Object.keys(LANGS).filter((l) => l !== 'en')) {
+          const base = path.join(root, lang);
+          if (!fs.existsSync(base)) continue;
+          /** @type {(d: string) => string[]} */
+          const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(d, e.name)) : e.name.endsWith('.html') ? [path.join(d, e.name)] : []));
+          for (const file of walk(base)) {
+            const html = fs.readFileSync(file, 'utf8');
+            const out = html.replace(/<a\b([^>]*?)\shref="(\/[^"]*)"([^>]*)>/g, (tag, before, href, after) => {
+              if (/\shreflang=/.test(tag) || hreflangOf(href, lang) !== 'en') return tag;
+              return `<a${before} href="${href}" hreflang="en"${after}>`;
+            });
+            if (out !== html) fs.writeFileSync(file, out);
+          }
+        }
+      },
+    },
+  };
+}
+
+/**
  * The site's mark comes from the bundle (brand-from-bundle D1): the favicon is the
  * bundle's brand/mark-colour.svg byte for byte and the touch icon a 180 px render of
  * it, written to dist/assets/ after the build and served from the bundle in dev. The
@@ -142,6 +174,7 @@ export default defineConfig({
   integrations: [
     bundleDocs(),
     bundleBrand(),
+    hreflangLinks(),
     // Preview builds are noindex, so they get no sitemap entries beyond the structure.
     sitemap({
       customPages: docsUrls(),
