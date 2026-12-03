@@ -13,10 +13,10 @@ const groups = await ideaTopics();
 const all = await ideas();
 const items = groups.find((g) => g.topic === topic)!.items;
 ---
-<Base title={`${topic} ideas · OpenTodo Academy`} description={`${IDEA_TOPIC_LINES[topic]} ${items.length} ideas for OpenTodo, each set up in a few steps.`} crumbs={[{ name: 'Academy', href: '/learn/' }, { name: 'Ideas', href: '/learn/ideas/' }, { name: topic, href: topicHref(topic) }]} schemaType="CollectionPage">
+<Base title={`${topic} ideas · Learn OpenTodo`} description={`${IDEA_TOPIC_LINES[topic]} ${items.length} ideas for OpenTodo, each set up in a few steps.`} crumbs={[{ name: 'Learn', href: '/learn/' }, { name: 'Ideas', href: '/learn/ideas/' }, { name: topic, href: topicHref(topic) }]} schemaType="CollectionPage">
   <section class="page-head ideas-head">
     <div class="wrap">
-      <p class="catalog-crumb"><a href="/learn/">Academy</a> · <a href="/learn/ideas/">Ideas</a></p>
+      <p class="catalog-crumb"><a href="/learn/">Learn</a> · <a href="/learn/ideas/">Ideas</a></p>
       <h1>{topic} ideas</h1>
       <p class="lede">{IDEA_TOPIC_LINES[topic]}</p>
       <nav class="idea-topics" aria-label="Ideas by area">

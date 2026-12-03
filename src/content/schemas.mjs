@@ -218,7 +218,7 @@ export const blogSlugProblem = (slug) =>
  * exists is checked where the collections are loaded.
  */
 export const ACADEMY_MAX_AGE_DAYS = 180;
-export const ACADEMY_SUFFIX = ' · OpenTodo Academy';
+export const ACADEMY_SUFFIX = ' · Learn OpenTodo';
 export const ACADEMY_STAGES = [1, 2, 3, 4];
 
 export function academyPathSchema({ today = () => new Date() } = {}) {
@@ -245,7 +245,7 @@ export function lessonSchema({ docExists, today = () => new Date() }) {
     query: searchQuery(),
     // The words that carry the search come first and stay visible in results; the page title
     // adds ACADEMY_SUFFIX, which a result may cut (academy D8).
-    seoTitle: z.string().min(1).max(50, { message: '"seoTitle" is at most 50 characters; the page title adds " · OpenTodo Academy"' }),
+    seoTitle: z.string().min(1).max(50, { message: '"seoTitle" is at most 50 characters; the page title adds " · Learn OpenTodo"' }),
     description: z.string().min(50).max(155),
     minutes: z.number().int().min(3).max(15),
     sources: z.array(docPath(docExists)).min(1),
@@ -268,7 +268,7 @@ export function ideaSchema({ docExists, today = () => new Date() }) {
     title: z.string().min(1).max(70),
     trigger: z.string().min(1).max(160),
     query: searchQuery(),
-    seoTitle: z.string().min(1).max(50, { message: '"seoTitle" is at most 50 characters; the page title adds " · OpenTodo Academy"' }),
+    seoTitle: z.string().min(1).max(50, { message: '"seoTitle" is at most 50 characters; the page title adds " · Learn OpenTodo"' }),
     description: z.string().min(50).max(155),
     topic: z.enum(IDEA_TOPICS, { error: () => `"topic" must be one of ${IDEA_TOPICS.join(', ')}` }),
     sources: z.array(docPath(docExists)).min(1),

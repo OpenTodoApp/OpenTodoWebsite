@@ -18,7 +18,7 @@ const has = (tags: string[] | undefined) => (tags ?? []).some((t) => topic.tags.
 const posts = (await publishedPosts()).filter((p) => has(p.data.tags) || (topic.slug === 'owning-your-data' && p.data.category === 'ownership')).slice(0, 3);
 const row = (e: LearnEntry) => ({ title: e.title, href: e.href, line: e.summary, meta: e.length });
 ---
-<Catalog title={`${topic.title} · Library · OpenTodo Academy`} heading={topic.title} crumb={{ label: 'Library', href: '/learn/library/' }} description={`${topic.lede} Guides, templates, how-tos and posts on ${topic.title.toLowerCase()}.`} rail={learnRail(all)}>
+<Catalog title={`${topic.title} · Library · Learn OpenTodo`} heading={topic.title} crumb={{ label: 'Library', href: '/learn/library/' }} description={`${topic.lede} Guides, templates, how-tos and posts on ${topic.title.toLowerCase()}.`} rail={learnRail(all)}>
   {LEARN_TYPES.map((t) => ({ t, items: entries.filter((e) => e.type === t.key) })).filter((g) => g.items.length).map(({ t, items }) => (
     <CatalogRows id={t.key} title={t.title} icon={t.icon} items={items.map(row)} />
   ))}

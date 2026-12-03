@@ -14,7 +14,7 @@ export async function pathExport(p: AcademyPath) {
   const lessons = await lessonsOf(p);
   return toExport(`academy-${p.id}`, {
     projects: [{
-      name: `Academy: ${p.data.title}`,
+      name: `Learn: ${p.data.title}`,
       tasks: lessons.map((l) => ({ title: l.data.title, description: `${l.data.need}\n\n${SITE.url}${lessonHref(l.id)}` })),
     }],
   }, { today: new Date() });

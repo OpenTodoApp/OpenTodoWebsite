@@ -26,12 +26,12 @@ const href = ideaHref(idea.id);
 const more = (await ideas()).filter((i) => i.id !== idea.id && i.data.topic === d.topic).slice(0, 3);
 const PLAYGROUND: Record<string, string> = { 'quick-add': 'Try the line here, without an account', filter: 'Try the query here, without an account' };
 ---
-<Base title={lessonTitle(d.seoTitle)} description={d.description} ogType="article" crumbs={[{ name: 'Academy', href: '/learn/' }, { name: 'Ideas', href: '/learn/ideas/' }, { name: d.title, href }]}>
+<Base title={lessonTitle(d.seoTitle)} description={d.description} ogType="article" crumbs={[{ name: 'Learn', href: '/learn/' }, { name: 'Ideas', href: '/learn/ideas/' }, { name: d.title, href }]}>
   <JsonLd slot="head" data={{ '@type': 'Article', headline: d.title, description: d.description, dateModified: d.lastReviewed.toISOString().slice(0, 10), inLanguage: 'en', author: { '@type': 'Person', name: authors.raffaele.name, url: authors.raffaele.url }, publisher: { '@type': 'Organization', name: 'OpenTodo', url: SITE.url }, mainEntityOfPage: `${SITE.url}${href}` }} />
   <article class="wrap idea">
     <nav class="article-bar" aria-label="Where this page is">
       <ol class="article-crumbs">
-        <li><a href="/learn/">Academy</a></li>
+        <li><a href="/learn/">Learn</a></li>
         <li><a href="/learn/ideas/">Ideas</a></li>
         <li><a href={topicHref(d.topic)}>{d.topic}</a></li>
         <li aria-current="page">{d.title}</li>

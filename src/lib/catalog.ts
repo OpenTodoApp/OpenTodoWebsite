@@ -15,7 +15,7 @@ export const featuresRail = (lang: 'en' | 'de' = 'en'): RailSection[] => {
 };
 
 export const learnRail = (all: LearnEntry[]): RailSection[] => [
-  { items: [{ label: 'Academy', href: ACADEMY }, { label: 'Library', href: LIBRARY }, ...LEARN_TYPES.map((t) => ({ label: t.title, href: libraryType(t.key), count: all.filter((e) => e.type === t.key).length }))] },
+  { items: [{ label: 'Learn', href: ACADEMY }, { label: 'Library', href: LIBRARY }, ...LEARN_TYPES.map((t) => ({ label: t.title, href: libraryType(t.key), count: all.filter((e) => e.type === t.key).length }))] },
   { title: 'Topics', items: TOPICS.map((t) => ({ label: t.title, href: libraryTopic(t.slug), count: inTopic(all, t.slug).length })) },
   { title: 'Also', items: [{ label: 'Which method fits you?', href: '/learn/library/methods/' }, { label: 'Features', href: '/features/' }, { label: 'Docs', href: '/docs/' }] },
 ];

@@ -111,14 +111,17 @@ test('the search index and the sitemap list /get/run/', { skip }, () => {
 
 // The home page's ways in (landing-hosted-card): four equal cards in every language, the hosted
 // one second, and no PikaPods link in the header or navigation.
-test('every home page shows four ways in, hosted for you second', { skip }, () => {
+test('every home page ends with two equal paths, Use it and Run it, naming no host (site-hubs)', { skip }, () => {
   for (const page of ['index.html', ...['de', 'fr', 'it', 'es', 'pt', 'zh', 'nl'].map((l) => `${l}/index.html`)]) {
     const root = load(path.join(dist, page));
     const cards = root.querySelectorAll('#get-it .lp-ways > li');
-    assert.equal(cards.length, 4, `${page}: four cards`);
-    assert.ok(cards[1].querySelector(`a.btn[href="${PIKAPODS}"]`), `${page}: the second card links PikaPods`);
+    assert.equal(cards.length, 2, `${page}: two cards`);
     const classes = cards.map((li) => li.querySelector('a.btn').getAttribute('class'));
-    assert.deepEqual(classes.slice(1), [classes[1], classes[1], classes[1]], `${page}: the hosted card weighs the same as join and run your own`);
+    assert.equal(classes[0], classes[1], `${page}: equal weight`);
+    assert.match(cards[0].querySelector('a.btn').getAttribute('href'), /\/get\/apps\/$/, `${page}: Use it leads to the apps`);
+    assert.equal(cards[1].querySelector('a.btn').getAttribute('href'), '/get/run/', `${page}: Run it leads to /get/run/`);
+    assert.doesNotMatch(text(root.querySelector('#get-it')), /PikaPods|InstaPods/, `${page}: no host named`);
+    assert.equal(root.querySelectorAll('[data-home-part]').length, 5, `${page}: five parts`);
     assert.equal(root.querySelectorAll(`header a[href*="pikapods"], nav a[href*="pikapods"]`).length, 0, `${page}: no PikaPods link in the header or navigation`);
   }
 });

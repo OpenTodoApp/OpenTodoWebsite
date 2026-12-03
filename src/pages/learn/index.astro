@@ -25,12 +25,12 @@ const allIdeas = await ideas();
 const featured = [...new Map(allIdeas.map((i) => [i.data.topic, i])).values(), ...allIdeas].filter((i, n, a) => a.indexOf(i) === n).slice(0, 6);
 const cards = await Promise.all(live.map(async (p) => { const ls = await lessonsOf(p); return { p, lessons: ls.length, minutes: minutesOf(ls) }; }));
 ---
-<Base title="OpenTodo Academy" description="Learn OpenTodo one need at a time, in the real app: short lessons with captioned video, ideas, setup guides, methods, how-tos and fixes for common problems." schemaType="CollectionPage">
-  {live.length > 0 && <JsonLd slot="head" data={{ '@type': 'ItemList', name: 'OpenTodo Academy paths', itemListElement: live.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.data.title, url: `${SITE.url}${pathHref(p.id)}` })) }} />}
+<Base title="Learn OpenTodo" description="Learn OpenTodo one need at a time, in the real app: short lessons with captioned video, ideas, setup guides, methods, how-tos and fixes for common problems." schemaType="CollectionPage">
+  {live.length > 0 && <JsonLd slot="head" data={{ '@type': 'ItemList', name: 'Learn OpenTodo: paths', itemListElement: live.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.data.title, url: `${SITE.url}${pathHref(p.id)}` })) }} />}
   <section class="page-head academy-head">
     <div class="wrap">
-      <h1>OpenTodo Academy</h1>
-      <p class="lede">Learn OpenTodo one need at a time, in the real app.</p>
+      <h1>Learn OpenTodo</h1>
+      <p class="lede">Learn OpenTodo one need at a time, in the real app. The OpenTodo Academy now lives here.</p>
       <CatalogSearch />
     </div>
   </section>

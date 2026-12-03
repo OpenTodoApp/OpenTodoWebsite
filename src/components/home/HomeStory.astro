@@ -1,22 +1,21 @@
 ---
-// The landing page in every language (website-landing): a claim, two actions and the real app
-// moving through Today, quick add and a board; then why it is different, everything included,
-// yours for good, the four ways in, the community and the latest posts. Plain HTML and CSS: the
+// The home page in every language (site-hubs "Outcome-first home page"), in five parts, each marked
+// data-home-part: the hero with two actions, the real app moving through Today, quick add and a
+// board, three everyday pillars, the promises in one row, then Use it / Run it and the latest posts. Plain HTML and CSS: the
 // product stage is a CSS crossfade of the pinned release's screenshots that stays on Today when
 // the visitor prefers reduced motion. Strings come from src/i18n/<lang>.mjs; feature names,
 // integrations, app names and posts stay English (lang="en").
-import DiscordButton from '../DiscordButton.astro';
 import Icon from '../Icon.astro';
 import ScreenshotFrame from '../ScreenshotFrame.astro';
 import LangNote from '../LangNote.astro';
 import PostRow from '../blog/PostRow.astro';
 import { NAV, SITE } from '../../lib/site';
-import { desktopDownloads, manifest } from '../../lib/bundle';
+import { manifest } from '../../lib/bundle';
+import MsTodoLink from '../MsTodoLink.astro';
 // How many languages quick add reads, from the pinned release (dutch-site): the count changes with a release.
 const quickAdd = manifest.facts.quickAddLanguages?.length;
 if (!quickAdd) throw new Error('home: the pinned bundle does not list quickAddLanguages');
 import { publishedPosts } from '../../lib/blog';
-import { featureCount, featureGroups, importApps, integrations } from '../../lib/features';
 import { DEFAULT_LANG, localePath, localHref } from '../../i18n/index.mjs';
 import { fill } from '../../i18n/dict.mjs';
 import type en from '../../i18n/en.mjs';
@@ -27,9 +26,6 @@ const translated = lang !== DEFAULT_LANG;
 const enLang = translated ? 'en' : undefined;
 
 const latestPosts = (await publishedPosts()).slice(0, 3);
-const groups = featureGroups();
-const count = featureCount();
-const groupTitle = (key: string, fallback: string) => (s.features.groups as Record<string, string>)[key] ?? fallback;
 
 // The stage: three real screens of the pinned release, each with its caption.
 const slides = [
@@ -49,25 +45,18 @@ const yours = [
   { icon: 'lock', href: '/docs/e2ee/' },
   { icon: 'bot', href: '/learn/library/setup/ai-on-your-terms/' },
 ].map((y, i) => ({ ...y, ...s.yours.rows[i] }));
-const ways = [
-  { icon: 'monitor', href: SITE.demo, moreHref: '/docs/self-hosting/demo/', primary: true },
-  { icon: 'globe', href: SITE.pikapods, moreHref: '/get/#run' },
-  { icon: 'smartphone', href: '/get/', moreHref: '/docs/install-app/' },
-  { icon: 'server', href: '/get/run/self-host/', moreHref: '/get/run/plan/' },
-].map((w, i) => ({ ...w, ...s.ways.items[i] }));
+const enLink = translated ? 'en' : undefined;
 ---
 <section class="lp-hero" aria-labelledby="hero-title">
-  <div class="wrap lp-hero-text">
+  <div class="wrap lp-hero-text" data-home-part="hero">
     <h1 id="hero-title">{s.hero.ledeStrong}</h1>
     <p class="lp-lede">{s.hero.lede}</p>
     <div class="cta-row lp-ctas">
       <a class="btn btn-primary btn-large" href={SITE.demo} data-demo>{s.hero.tryDemo} <Icon name="arrow-right" size={18} /></a>
       <a class="btn btn-secondary btn-large" href={localHref(NAV.get, lang)}>{s.hero.getStarted}</a>
     </div>
-    <p class="lp-note">{s.hero.note}</p>
-    <p class="lp-app"><a href={localePath('/get/apps/', lang)}><img src="/badges/app-store.svg" width="120" height="40" alt="Download on the App Store" /></a><a href={localePath('/get/apps/', lang)}><img src="/badges/google-play.svg" width="135" height="40" alt="Get it on Google Play" /></a>{desktopDownloads.length > 0 && <a class="lp-desktop" href={`${localePath('/get/apps/', lang)}#computer`}><Icon name="laptop" size={18} />{s.hero.desktop}</a>}<span>{s.hero.iosApp}</span></p>
   </div>
-  <div class="wrap">
+  <div class="wrap" data-home-part="stage">
     <div class="lp-stage" id="tour">
       <div class="lp-slides">
         {slides.map((sl, i) => (
@@ -86,7 +75,7 @@ const ways = [
 
 {translated && <LangNote lang={lang as any} />}
 
-<section class="lp-sec" id="day" aria-labelledby="day-title">
+<section class="lp-sec" id="day" aria-labelledby="day-title" data-home-part="pillars">
   <div class="wrap">
     <h2 id="day-title">{s.day.h2}</h2>
     <ul class="lp-trio">
@@ -101,72 +90,35 @@ const ways = [
   </div>
 </section>
 
-<section class="lp-sec lp-band" id="features" aria-labelledby="features-title">
+<section class="lp-sec" id="yours" aria-labelledby="yours-title" data-home-part="promises">
   <div class="wrap">
-    <div class="lp-split">
-      <div>
-        <h2 id="features-title">{s.features.h2}</h2>
-        <p class="lp-intro">{fill(s.features.intro, { count, groups: groups.length })}</p>
-        <a class="link-arrow" href={localHref('/features/', lang)}>{s.features.all} <Icon name="arrow-right" size={16} /></a>
-      </div>
-      <div>
-        <ul class="lp-groups">
-          {groups.map((g) => <li><a href={localHref(`/features/${g.key}/`, lang)}><Icon name={g.icon} size={18} /><span>{groupTitle(g.key, g.title)}</span><span class="count">{g.items.length}</span></a></li>)}
-        </ul>
-        <dl class="lp-strips">
-          <div><dt>{s.features.connects}</dt><dd lang={enLang}>{integrations().join(' · ')}</dd></div>
-          <div><dt>{s.features.imports}</dt><dd lang={enLang}>{importApps().join(' · ')}</dd></div>
-        </dl>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="lp-sec" id="yours" aria-labelledby="yours-title">
-  <div class="wrap lp-split">
-    <div>
-      <h2 id="yours-title">{s.yours.h2}</h2>
-      <p class="lp-intro" set:html={s.yours.intro} />
-    </div>
-    <ul class="rows">
-      {yours.map((y) => <li><Icon name={y.icon} size={18} /><div><h3 class="row-title"><a href={localHref(y.href, lang)}>{y.title}</a></h3><p class="row-line">{y.text}</p></div><span /></li>)}
+    <h2 id="yours-title">{s.yours.h2}</h2>
+    <p class="lp-intro" set:html={s.yours.intro} />
+    <ul class="lp-promises">
+      {yours.map((y) => <li><a href={localHref(y.href, lang)}><Icon name={y.icon} size={18} /><span>{y.title}</span></a></li>)}
     </ul>
   </div>
 </section>
 
-<section class="lp-sec lp-band" id="get-it" aria-labelledby="get-it-title">
+<section class="lp-sec lp-band" id="get-it" aria-labelledby="get-it-title" data-home-part="paths">
   <div class="wrap">
     <h2 id="get-it-title">{s.ways.h2}</h2>
     <p class="lp-intro">{s.ways.intro}</p>
-    <ol class="lp-ways" id="self-host">
-      {ways.map((w) => (
-        <li>
-          <Icon name={w.icon} size={20} />
-          <h3>{w.title}</h3>
-          <p>{w.text}</p>
-          <a class:list={['btn', w.primary ? 'btn-primary' : 'btn-secondary']} href={localHref(w.href, lang)}>{w.cta}</a>
-          <a class="lp-more" href={localHref(w.moreHref, lang)}>{w.more}</a>
-        </li>
-      ))}
-    </ol>
-    <p class="lp-switch"><Icon name="folder-input" size={16} /> {s.ways.switch} <a href={localHref('/get/#switch', lang)}>{s.ways.switchLink}</a></p>
-  </div>
-</section>
-
-<section class="lp-sec" id="community" aria-labelledby="community-title">
-  <div class="wrap lp-community">
-    <div>
-      <h2 id="community-title">{s.community.h2}</h2>
-      <p class="lp-intro">{s.community.intro}</p>
-    </div>
-    <DiscordButton label={s.community.button} />
-  </div>
-</section>
-
-<section class="lp-end" id="blog" aria-labelledby="end-title">
-  <div class="wrap">
-    <h2 id="end-title">{s.end.h2}</h2>
-    <div class="cta-row lp-ctas"><a class="btn btn-primary btn-large" href={SITE.demo} data-demo>{s.hero.tryDemo} <Icon name="arrow-right" size={18} /></a><a class="btn btn-secondary btn-large" href={localHref(NAV.get, lang)}>{s.hero.getStarted}</a></div>
+    <ul class="lp-ways lp-ways-2">
+      <li>
+        <Icon name="smartphone" size={20} />
+        <h3>{s.ways.use.title}</h3>
+        <p>{s.ways.use.text}</p>
+        <a class="btn btn-secondary" href={localePath('/get/apps/', lang)}>{s.ways.use.cta}</a>
+        <MsTodoLink lang={lang} />
+      </li>
+      <li>
+        <Icon name="server" size={20} />
+        <h3>{s.ways.run.title}</h3>
+        <p>{s.ways.run.text}</p>
+        <a class="btn btn-secondary" href="/get/run/" hreflang={enLink}>{s.ways.run.cta}</a>
+      </li>
+    </ul>
     {latestPosts.length > 0 && (
       <div class="lp-news" lang={enLang}>
         <h3>{s.end.news}</h3>

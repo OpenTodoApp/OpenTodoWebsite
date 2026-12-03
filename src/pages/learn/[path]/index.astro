@@ -21,11 +21,11 @@ const later = live.filter((x) => x.data.stage > d.stage);
 const nextStage = later.length ? later.filter((x) => x.data.stage === later[0].data.stage) : [];
 const href = pathHref(p.id);
 ---
-<Base title={`${d.title} · OpenTodo Academy`} description={`${d.summary} ${lessons.length} short lessons, about ${minutes} minutes, with video and captions.`.slice(0, 160)} crumbs={[{ name: 'Academy', href: '/learn/' }, { name: d.title, href }]} schemaType="CollectionPage">
+<Base title={`${d.title} · Learn OpenTodo`} description={`${d.summary} ${lessons.length} short lessons, about ${minutes} minutes, with video and captions.`.slice(0, 160)} crumbs={[{ name: 'Learn', href: '/learn/' }, { name: d.title, href }]} schemaType="CollectionPage">
   <JsonLd slot="head" data={{ '@type': 'ItemList', name: d.title, url: `${SITE.url}${href}`, numberOfItems: lessons.length, itemListElement: lessons.map((l, i) => ({ '@type': 'ListItem', position: i + 1, name: l.data.title, url: `${SITE.url}${lessonHref(l.id)}` })) }} />
   <section class="page-head path-head">
     <div class="wrap">
-      <p class="catalog-crumb"><a href="/learn/">Academy</a> · Stage {d.stage}</p>
+      <p class="catalog-crumb"><a href="/learn/">Learn</a> · Stage {d.stage}</p>
       <h1>{d.title}</h1>
       <p class="lede">{d.summary}</p>
       <p class="path-meta"><span><Icon name="clock" size={16} /> {lessons.length} lessons, about {minutes} minutes</span><span>{d.audience}</span></p>
@@ -51,7 +51,7 @@ const href = pathHref(p.id);
       <h2 id="in-the-app">Follow it in OpenTodo</h2>
       <p>Download the path as a project with one task per lesson. Tick each task when you finish its lesson; your progress stays in your own app.</p>
       <ol class="path-steps">
-        <li><a href={`/learn/${p.id}.json`} download>Download “Academy: {d.title}”</a>.</li>
+        <li><a href={`/learn/${p.id}.json`} download>Download “Learn: {d.title}”</a>.</li>
         <li>In OpenTodo, select <strong>+</strong> next to Projects, then <strong>From a template…</strong> and <strong>Upload a file…</strong> (<a href="/docs/templates/#start-a-project-from-a-file">Start a project from a file</a>).</li>
         <li>Choose a start day and select <strong>Create</strong>. Starting it twice makes a second project.</li>
       </ol>
