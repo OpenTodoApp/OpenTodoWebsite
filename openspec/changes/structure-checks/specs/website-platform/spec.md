@@ -1,0 +1,40 @@
+# Spec Delta
+
+## ADDED Requirements
+
+### Requirement: Structure checks
+`npm run check:dist` SHALL fail, naming the page and the rule, when the built site breaks one of the structure rules below.
+
+1. **Top-level sections.** A built page sits under a first path segment not in this list: `features`, `themes`, `learn`, `get`, `blog`, `changelog`, `docs`, `developers`, `about`, `support`, `security`, `privacy`, `accessibility`, `press-kit`, `status`, plus the language prefixes `de`, `fr`, `it`, `es`, `pt`, `zh` and `nl`. The check reads the list from this paragraph, so adding a section is a change to this requirement.
+2. **Header.** The header has more than six links, a page marks more than one as current, or a page under a hub's prefixes marks none.
+3. **Shared chrome.** A page lacks the site's shared header or footer. Docs served as shipped are exempt while the bundle has no `docs-content/`.
+4. **Headings.** Two pages share an `<h1>` and the pair isn't declared, with a reason, in `structure-pairs.json`.
+5. **Depth.** A page that isn't `noindex` is more than three links from the home page. A Docs or API page is missing from its section's navigation.
+6. **Breadcrumbs.** A page's BreadcrumbList starts with a crumb other than its hub.
+7. **Languages.** A translated page links the English address of a page built in its own language, or links an English-only page without `hreflang="en"`.
+
+These rules read the built HTML only, so they behave the same at every width and with or without JavaScript.
+
+#### Scenario: A new section
+- **WHEN** a change builds a page at `/resources/`
+- **THEN** `npm run check:dist` fails naming `/resources/` and the rule "top-level sections", until this requirement's list names `resources`
+
+#### Scenario: Wrong current item
+- **WHEN** a template page at `/features/templates/weekly-review/` marks Learn as current
+- **THEN** the check fails naming the page, Learn, and the expected item, Features
+
+#### Scenario: A repeated heading
+- **WHEN** a new how-to is titled "Calendar sync" while the Docs page `/docs/calendar-sync/` has the same `<h1>`
+- **THEN** the check fails naming both pages, until the how-to is retitled or the pair is declared with a reason
+
+#### Scenario: A deep page
+- **WHEN** a page is linked only from a page that is itself three links from home
+- **THEN** the check fails naming the page and its shortest path
+
+#### Scenario: A German page linking English
+- **WHEN** `/de/get/` links `/learn/library/switch/todoist/` while `/de/learn/library/switch/todoist/` is built
+- **THEN** the check fails naming the German page and the link to fix
+
+#### Scenario: Docs served as shipped
+- **WHEN** the pinned bundle has no `docs-content/` and its Docs carry their own header
+- **THEN** the shared-chrome rule skips `/docs/` pages and the other rules still apply to them

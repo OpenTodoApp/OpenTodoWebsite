@@ -1,5 +1,5 @@
 // The interactive parts work, and load only on the pages that use them.
-import { expect, test } from '@playwright/test';
+import { expect, test } from './fixtures';
 import fs from 'node:fs';
 
 test('sync playground converges after a conflict', async ({ page }) => {
