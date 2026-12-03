@@ -23,6 +23,7 @@ export default {
     'Install the app': 'App installieren',
     'Apps': 'Apps',
     'Self-host': 'Selbst hosten',
+    'Themes': 'Themes',
     'Templates': 'Vorlagen',
     'Changelog': 'Änderungen',
     'Guides and how-tos': 'Anleitungen',
