@@ -7,4 +7,4 @@
 ## 2. Checks
 
 - [x] 2.1 `npm run check`, `npm run check:dist`, `openspec validate --all --strict`. Verify all pass against the pinned bundle and against a preview bundle from app main.
-- [ ] 2.2 Ships with the release pin of the first release whose bundle carries `api/openapi.json`. Verify the reference builds from the pinned bundle before merging.
+- [x] 2.2 Ships with the release pin of the first release whose bundle carries `api/openapi.json`. Verify the reference builds from the pinned bundle before merging. Done 2026-12-04: v1.14.0, pinned by #193, carries `api/openapi.json`, and `/api-reference/` builds from it.

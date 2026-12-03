@@ -9,7 +9,7 @@
 
 - [x] 2.1 Add the `changes` job, the page choice, the hashes, the caches, the Docker condition, `schedule`, `workflow_dispatch` and the nightly alert to `.github/workflows/checks.yml`; add `scripts/ci/nightly-alert.sh`. Verify the alert with `DRY_RUN=1` for a red and a green result.
 - [x] 2.2 Verify on the pull request: the template set runs, the image builds (the workflow changed), and a manual run checks every page and saves the hashes.
-- [ ] 2.3 After merging, measure a content-only pull request (a blog post) and a layout pull request against the timings in design.md.
+- [x] 2.3 After merging, measure a content-only pull request (a blog post) and a layout pull request against the timings in design.md. Done 2026-12-04: measured on checks.yml runs: the content-only pull request #187 (a blog post) took 3 min, layout pull requests #189 and #186 took 4 and 7 min, against 8 to 15 min before the change.
 
 ## 3. Docs and checks
 

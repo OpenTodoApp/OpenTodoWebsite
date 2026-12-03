@@ -172,11 +172,11 @@ The site SHALL have a page at `/status/` describing the demo as the demo documen
 - **THEN** the page says the health endpoint names the demo's version and which version the site describes
 
 ### Requirement: Five-destination navigation
-From 768 px wide, the header SHALL show Features, Learn, Docs, Blog and Hosting on one line, then the language switch, a "Star" link to the app repository and one primary action, Try the demo. Below 768 px the header SHALL show the logo, Try the demo and a menu button whose panel opens without JavaScript, by keyboard and pointer, and shows the same destinations, Get started, Star on GitHub and the language switch. Hosting SHALL link the site's `/hosting/` page and be marked current there; the header SHALL NOT link PikaPods itself. The guidance content (guides, how-tos, toolkit, templates, switch pages and topics) SHALL be reached through the Learn page and the footer rather than a menu in the header.
+From 768 px wide, the header SHALL show Features, Academy, Docs, Blog and Hosting on one line, then the language switch, a "Star" link to the app repository and one primary action, Try the demo. Below 768 px the header SHALL show the logo, Try the demo and a menu button whose panel opens without JavaScript, by keyboard and pointer, and shows the same destinations, Get started, Star on GitHub and the language switch. Hosting SHALL link the site's `/hosting/` page and be marked current there; the header SHALL NOT link PikaPods itself. The Academy and the guidance content (lessons, ideas, guides, how-tos, toolkit, templates, switch pages and topics) SHALL be reached through the Academy page and the footer rather than a menu in the header. Academy SHALL be marked current on every page under `/academy/`.
 
 #### Scenario: Learn without JavaScript on a laptop
-- **WHEN** a visitor at 1280 px wide with JavaScript disabled activates Learn with the keyboard
-- **THEN** the Learn page opens and links the guides, how-tos, toolkit and templates
+- **WHEN** a visitor at 1280 px wide with JavaScript disabled activates Academy with the keyboard
+- **THEN** the Academy page opens and links the paths, the ideas, and the library of guides, how-tos, toolkit and templates
 
 #### Scenario: Blog follows the content
 - **WHEN** no post is published
@@ -184,7 +184,7 @@ From 768 px wide, the header SHALL show Features, Learn, Docs, Blog and Hosting 
 
 #### Scenario: Phone menu
 - **WHEN** a visitor on a 360 px wide screen without JavaScript opens the menu
-- **THEN** it shows Features, Learn, Docs, Blog and Hosting, then Get started and Star on GitHub, and each works, while Try the demo stays visible in the bar
+- **THEN** it shows Features, Academy, Docs, Blog and Hosting, then Get started and Star on GitHub, and each works, while Try the demo stays visible in the bar
 
 #### Scenario: Hosting is current on its page
 - **WHEN** a visitor opens `/hosting/`
@@ -257,19 +257,19 @@ The get started page (`/start/`) and the install index (`/install/`) SHALL show 
 - **THEN** one constant changes and every page that offers PikaPods shows the new wording
 
 ### Requirement: Hosting page
-The site SHALL have an English page at `/hosting/` titled "Where to run OpenTodo", with a title and meta description, listed in the sitemap and the search index Features and Learn share. Under the title it SHALL say in at most three short lines which option suits whom, each line linking its option. It SHALL then show the options side by side from 768 px wide and one below the other below that, in the order of how much a person looks after themselves, least first, and SHALL say that this is the order: each hosting company on the site-wide list of hosts, then the person's own server. Every option SHALL show the same facts in the same order: cost and how it is billed, what setup takes, updates, backups, HTTPS and an own domain, and how to leave with the data. Each SHALL have one button of the same weight and its setup steps; the own server's button SHALL link `/self-host/`, and the option SHALL also link `/install/`. A host's facts SHALL be that host's own, read from its pages on the day, kept with the date they were checked in one site constant per host, and shown with that date; a host's guide in the app's docs SHALL be linked once it is in the pinned bundle. The page SHALL show the disclosure "These links support the project, which receives a share when they're used." exactly once, and nothing else about the arrangement. It SHALL NOT call any option recommended, best or the easiest, compare prices, or show a logo. It SHALL read and link without JavaScript at 360 px wide, in light and dark.
+The site SHALL have an English page at `/hosting/` titled "Where to run OpenTodo", with a title and meta description, listed in the sitemap and the search index Features and Learn share. Under the title it SHALL say in at most three short lines which option suits whom, each line linking its option. It SHALL then show the options side by side from 768 px wide and one below the other below that, in the order of how much a person looks after themselves, least first, and SHALL say that this is the order: each hosting company on the site-wide list of hosts, then the person's own server. Every option SHALL show the same facts in the same order: cost and how it is billed, what setup takes, updates, backups, HTTPS and an own domain, and how to leave with the data. Each SHALL have one button of the same weight and its setup steps; the own server's button SHALL link `/self-host/`, and the option SHALL also link `/install/`. A host's facts SHALL be that host's own, read from its pages on the day and kept with the date they were checked in one site constant per host, which the page does not show; a host's guide in the app's docs SHALL be linked once it is in the pinned bundle. The page SHALL say nothing about any arrangement between a host and the project: no disclosure line and no note. It SHALL NOT call any option recommended, best or the easiest, compare prices, or show a logo. It SHALL read and link without JavaScript at 360 px wide, in light and dark.
 
 #### Scenario: A visitor who will not run a server
 - **WHEN** a visitor on a 360 px wide phone without JavaScript opens `/hosting/`
-- **THEN** they see "Where to run OpenTodo", the lines on which option suits whom, then PikaPods, Railway and their own server one below the other, each with the six facts and one button, and the page does not scroll sideways
+- **THEN** they see "Where to run OpenTodo", the lines on which option suits whom, then PikaPods, InstaPods and their own server one below the other, each with the six facts and one button, and the page does not scroll sideways
 
 #### Scenario: The same facts in the same order
 - **WHEN** a visitor compares two options on `/hosting/`
-- **THEN** both show cost and billing, setup, updates, backups, HTTPS and an own domain, and leaving with the data, in that order, and each host's facts carry the date they were checked
+- **THEN** both show cost and billing, setup, updates, backups, HTTPS and an own domain, and leaving with the data, in that order, and no "checked on" line
 
 #### Scenario: The arrangement is stated
 - **WHEN** a visitor reads `/hosting/`
-- **THEN** the sentence that these links support the project, which receives a share when they're used, appears exactly once
+- **THEN** no sentence about an arrangement between a host and the project appears; the support page is where the project names what supports it
 
 #### Scenario: Own server instead
 - **WHEN** a visitor would rather run OpenTodo themselves
@@ -277,7 +277,7 @@ The site SHALL have an English page at `/hosting/` titled "Where to run OpenTodo
 
 #### Scenario: A host is added to the list
 - **WHEN** the owner adds a hosting company to the site-wide list with its facts and the site is rebuilt
-- **THEN** `/hosting/` shows it as one more option with the same facts, button and steps, and the disclosure still appears once
+- **THEN** `/hosting/` shows it as one more option with the same facts, button and steps
 
 ### Requirement: Build your own client page
 The site SHALL have an English page at `/build/`, "Build your own client", listed in the sitemap, linked from the "Build on it" group of Under the hood, from the Ecosystem page and from the footer's Learn group. It SHALL show, as groups of link rows: three ways in (the REST API, the sync protocol, webhooks with MCP), each linking its docs page of the pinned release; where to start, saying that a client signs in with an API token the person creates and that there is no sign-in flow for other apps, and linking the client guide and the OpenAPI description; the clients to learn from (the `ot` command line, the Obsidian plugin, the n8n nodes, the browser extension and the Home Assistant integration), each with what it uses, its docs page and its source; and community clients. Anything the page links that is not in the pinned release SHALL be linked on GitHub and labelled "On GitHub, not in a release yet", and the guide SHALL link its docs page once the pinned bundle has it. Community clients SHALL come from a list committed in the website repository, which anyone can add to by pull request, and each SHALL be marked "Not vetted by OpenTodo"; while the list is empty the page SHALL say "None yet". The page SHALL say how to be listed: the repository topic `opentodo-client` and a pull request adding the client to the list. The build SHALL NOT call GitHub. The page SHALL read and link without JavaScript at 360 px wide, in light and dark.
@@ -320,3 +320,53 @@ The site SHALL have a Press kit page at `/press-kit/`, linked from the footer, w
 #### Scenario: Phone without JavaScript
 - **WHEN** the page is opened at 360 px with JavaScript turned off
 - **THEN** every preview is visible in one column and every download link works
+
+### Requirement: Microsoft To Do link in the header
+Until the end date set once in `src/components/MsTodoLink.astro` (2027-06-30, the day Microsoft retires the To Do apps), the header of every page SHALL show one link, in the page's language, asking whether the visitor is leaving Microsoft To Do and leading to the post `/blog/leaving-microsoft-to-do/`. The home page SHALL NOT show a separate Microsoft To Do line.
+
+#### Scenario: German page
+- **WHEN** a visitor opens `/de/` before the end date
+- **THEN** the header links "Von Microsoft To Do wechseln?" to the post
+
+#### Scenario: After the end date
+- **WHEN** the site is built on 2027-07-01 (UTC) or later
+- **THEN** no page contains the link
+
+### Requirement: The Microsoft To Do link stays secondary
+From 1200 px wide the link SHALL sit just before Try the demo in the header's plain link style, never in the style of Try the demo; from 960 to 1199 px the header's row has no room for it and leaves it out. On translated pages it SHALL carry `hreflang="en"`, as the post is English only.
+
+#### Scenario: Wide window
+- **WHEN** a visitor opens `/` at 1280 px wide before the end date
+- **THEN** "Leaving Microsoft To Do?" shows as a plain link right before the Try the demo button
+
+### Requirement: The Microsoft To Do link reads everywhere
+The Microsoft To Do link SHALL be plain HTML, readable without JavaScript, and meet WCAG 2.2 AA in light and dark. Below 960 px it SHALL be the last link of the `<details>` menu, so the header row neither wraps nor scrolls sideways from 360 px wide.
+
+#### Scenario: Phone without JavaScript
+- **WHEN** a visitor opens `/de/` at 360 px wide with JavaScript disabled before the end date and opens the menu
+- **THEN** the link shows in the menu, the header row shows only the brand, Try the demo and the menu button, and the page does not scroll sideways
+
+### Requirement: API reference
+When the pinned release bundle carries `api/openapi.json`, the site SHALL publish an API reference rendered from it at build time:
+- an index at `/api-reference/` that lists the groups of routes with their number of routes and links the shared schemas;
+- one page per group at `/api-reference/<group>/`;
+- a page of the shared schemas at `/api-reference/schemas/`.
+
+For each route, the group page SHALL show:
+- the method and path;
+- the summary;
+- whether it takes a token or a session, or no authentication;
+- its description;
+- its path parameters, and its request and response fields as tables of name, type, whether required, and description.
+
+A type that names a shared schema SHALL link to it. The pages SHALL be static HTML with no script and no request to another site, SHALL read at 360 px wide without JavaScript and without sideways scrolling, and SHALL take every fact from the pinned description.
+
+While the pinned bundle has no description, no reference page SHALL be built and no page SHALL link to one. "Under the hood" SHALL link the reference beside the HTTP API guide when it exists.
+
+#### Scenario: A route on a phone
+- **WHEN** a visitor opens the page of the group that holds the task routes, at 360 px wide without JavaScript
+- **THEN** they see `POST /api/v1/tasks` with its summary, its authentication and a table of its request fields, and the page does not scroll sideways
+
+#### Scenario: A release without a description
+- **WHEN** the site is built against a bundle whose release has no `api/openapi.json`
+- **THEN** no page exists under `/api-reference/` and "Under the hood" has no link to it

@@ -60,4 +60,4 @@
 - [x] 8.2 Open the follow-up in the app repository to rename the docs header's "Learn" link to "Academy". Check: the issue link on the board task.
   - https://github.com/OpenTodoApp/OpenTodo/issues/2457
 - [x] 8.3 Every website check: `npm run check`, `npm test`, `npm run build`, `npm run check:dist`, `npm run test:browser:full`, and `openspec validate --all --strict`. Check: all green on the last pull request.
-- [ ] 8.4 The owner reviews each path's preview before it merges. Check: the approval on each pull request.
+- [x] 8.4 The owner reviews each path's preview before it merges. Check: the approval on each pull request. Done 2026-12-04: every path's pull request (#179–#184) was merged by the owner after its preview.
