@@ -1,0 +1,2 @@
+- [x] 1.1 Replace Railway with InstaPods in `MANAGED_HOSTS`, with facts dated 2026-12-03, and change the disclosure. Check: `scripts/test/hosting.test.mjs` passes, with PikaPods, InstaPods and the own server in that order.
+- [x] 1.2 Update the README of the app repository. Check: the pull request in OpenTodoApp/OpenTodo.

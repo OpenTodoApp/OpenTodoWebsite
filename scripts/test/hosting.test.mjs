@@ -55,7 +55,7 @@ test('no page calls PikaPods recommended or the easiest', { skip }, () => {
 // server, in one stated order, each with the same facts in the same order, one button of the same
 // weight and its steps; the hosts' facts dated; the disclosure exactly once.
 const FACTS = ['Cost', 'Setup', 'Updates', 'Backups', 'HTTPS and domain', 'Leaving'];
-const DISCLOSURE = 'These links support the project, which receives a share when they’re used.';
+const DISCLOSURE = 'The PikaPods link supports the project, which receives a share when it’s used. InstaPods is listed without one.';
 
 test('/hosting/ helps a person choose: the options side by side with the same facts', { skip }, () => {
   const root = load(path.join(dist, 'hosting/index.html'));
@@ -63,10 +63,10 @@ test('/hosting/ helps a person choose: the options side by side with the same fa
   assert.match(text(root.querySelector('head title')), /^Where to run OpenTodo/);
   assert.equal(text(main.querySelector('h1')), 'Where to run OpenTodo');
   const which = main.querySelectorAll('.hosting-which li');
-  assert.deepEqual(which.map((li) => li.querySelector('a').getAttribute('href')), ['#pikapods', '#railway', '#own'], 'which one is for me, linking each option');
+  assert.deepEqual(which.map((li) => li.querySelector('a').getAttribute('href')), ['#pikapods', '#instapods', '#own'], 'which one is for me, linking each option');
   assert.match(text(main.querySelector('.hosting-order')), /least first/);
   const options = main.querySelectorAll('.hosting-option');
-  assert.deepEqual(options.map((o) => text(o.querySelector('h2'))), ['PikaPods', 'Railway', 'Your own server'], 'the order');
+  assert.deepEqual(options.map((o) => text(o.querySelector('h2'))), ['PikaPods', 'InstaPods', 'Your own server'], 'the order');
   const buttons = options.map((o) => o.querySelectorAll('a.btn'));
   for (const [i, o] of options.entries()) {
     assert.deepEqual(o.querySelectorAll('dt').map(text), FACTS, `${text(o.querySelector('h2'))}: the same facts in the same order`);
@@ -74,10 +74,11 @@ test('/hosting/ helps a person choose: the options side by side with the same fa
     assert.ok(o.querySelectorAll('ol.steps > li').length >= 3, 'its setup steps');
   }
   assert.equal(new Set(buttons.map((b) => b[0].getAttribute('class'))).size, 1, 'buttons of the same weight');
-  assert.deepEqual(buttons.map((b) => b[0].getAttribute('href')), [PIKAPODS, 'https://railway.com/deploy/opentodo?referralCode=nbgVDr', '/self-host/']);
+  assert.deepEqual(buttons.map((b) => b[0].getAttribute('href')), [PIKAPODS, 'https://instapods.com/apps/opentodo/', '/self-host/']);
   for (const o of options.slice(0, 2)) assert.ok(o.querySelector('.hosting-meta time[datetime]'), 'a host’s facts carry the day they were checked');
   for (const href of ['/self-host/', '/install/']) assert.ok(main.querySelector(`#own a[href="${href}"]`), `own server links ${href}`);
-  assert.ok(text(main.querySelector('#railway')).includes('Generate Domain with port 8080'), 'Railway’s public domain step');
+  assert.ok(text(main.querySelector('#instapods')).includes('setup token'), 'InstaPods’ setup token step');
+  assert.ok(!text(main).includes('Railway'), 'Railway is no longer listed');
 });
 
 test('/hosting/ states the arrangement exactly once, and no logo', { skip }, () => {
