@@ -24,6 +24,7 @@
     "serve": "node scripts/serve.mjs 4321",
     "og": "node scripts/og.mjs dist",
     "check:seo": "node scripts/checks/seo.mjs dist",
+    "check:structure": "node scripts/checks/structure.mjs dist",
     "check:intent": "node scripts/checks/search-intent.mjs",
     "academy:record": "node scripts/record-academy.mjs",
     "academy:webm": "node scripts/academy-webm.mjs"
