@@ -3,7 +3,7 @@
 // the page writes to the console as an error: a script that throws, a file that does not load,
 // or something the Content-Security-Policy of nginx.conf refuses (site-polish D4).
 import AxeBuilder from '@axe-core/playwright';
-import { expect, test } from '@playwright/test';
+import { expect, test } from './fixtures';
 import { sitePages } from './pages';
 
 const pages = sitePages();

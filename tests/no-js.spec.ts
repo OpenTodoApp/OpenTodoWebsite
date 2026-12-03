@@ -1,5 +1,5 @@
 // Every page reads and navigates without JavaScript at 360 px (website-platform D6.4).
-import { expect, test } from '@playwright/test';
+import { expect, test } from './fixtures';
 import fs from 'node:fs';
 import { sitePages } from './pages';
 import de from '../src/i18n/path/de.mjs';
