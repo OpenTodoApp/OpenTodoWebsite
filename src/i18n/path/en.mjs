@@ -128,7 +128,7 @@ export default {
     description: 'Everything OpenTodo {version} does: {count} features in {groups} groups, every one free and open source, each linked to its documentation.',
     overview: 'Overview',
     also: 'Also',
-    learn: 'Academy',
+    learn: 'Learn',
     underTheHood: 'Under the hood',
     connectsTo: 'Connects to',
     importsFrom: 'Imports from',

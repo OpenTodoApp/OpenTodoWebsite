@@ -8,7 +8,8 @@ import '../styles/site.css';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import SurveyStrip from '../components/SurveyStrip.astro';
-import { SURVEY, surveyActive } from '../lib/survey.mjs';
+import { SURVEY } from '../lib/survey.mjs';
+import { currentNotice } from '../../scripts/lib/notices.mjs';
 import { bundle } from '../lib/bundle';
 import { SITE } from '../lib/site';
 import { ogPathFor } from '../../scripts/lib/og.mjs';
@@ -71,7 +72,8 @@ const graph = {
   ],
 };
 // The survey strip is built until its end date (survey-strip), then leaves on its own.
-const survey = surveyActive();
+// At most one notice shows at a time (site-hubs "One notice at a time").
+const survey = currentNotice()?.id === 'survey';
 ---
 <!doctype html>
 <html lang={LANGS[lang].hreflang} class="no-js">

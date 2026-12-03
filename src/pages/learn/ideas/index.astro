@@ -11,11 +11,11 @@ import { IDEA_TOPIC_LINES, ideaHref, ideaTopics, ideas, topicHref } from '../../
 const groups = await ideaTopics();
 const all = await ideas();
 ---
-<Base title="Ideas · OpenTodo Academy" description={`${all.length} ideas for OpenTodo you may not have thought of: chores, school weeks, habits, journals and a task when the washing machine finishes.`} crumbs={[{ name: 'Academy', href: '/learn/' }, { name: 'Ideas', href: '/learn/ideas/' }]} schemaType="CollectionPage">
-  <JsonLd slot="head" data={{ '@type': 'ItemList', name: 'OpenTodo Academy ideas', numberOfItems: all.length, itemListElement: all.map((i, n) => ({ '@type': 'ListItem', position: n + 1, name: i.data.title, url: `${SITE.url}${ideaHref(i.id)}` })) }} />
+<Base title="Ideas · Learn OpenTodo" description={`${all.length} ideas for OpenTodo you may not have thought of: chores, school weeks, habits, journals and a task when the washing machine finishes.`} crumbs={[{ name: 'Learn', href: '/learn/' }, { name: 'Ideas', href: '/learn/ideas/' }]} schemaType="CollectionPage">
+  <JsonLd slot="head" data={{ '@type': 'ItemList', name: 'Learn OpenTodo: ideas', numberOfItems: all.length, itemListElement: all.map((i, n) => ({ '@type': 'ListItem', position: n + 1, name: i.data.title, url: `${SITE.url}${ideaHref(i.id)}` })) }} />
   <section class="page-head ideas-head">
     <div class="wrap">
-      <p class="catalog-crumb"><a href="/learn/">Academy</a></p>
+      <p class="catalog-crumb"><a href="/learn/">Learn</a></p>
       <h1>Ideas</h1>
       <p class="lede">Uses of OpenTodo you may not have thought of. One screen each: what it is for, how to set it up, and what it looks like.</p>
       <nav class="idea-topics" aria-label="Ideas by area">

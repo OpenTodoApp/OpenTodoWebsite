@@ -1,7 +1,7 @@
 # Working on the OpenTodo website (guide for AI coding agents and humans)
 
 ## What this is
-The public website of [OpenTodo](https://github.com/OpenTodoApp/OpenTodo), live at https://open-todo.app (demo: https://demo.open-todo.app): home page, features, self-hosting and developer pages, templates, guides, toolkit, blog and what's new. The app, its docs sources (`docs/*.md`) and its specs live in the app repository; this repository only builds and serves the site.
+The public website of [OpenTodo](https://github.com/OpenTodoApp/OpenTodo), live at https://open-todo.app (demo: https://demo.open-todo.app). It has five hubs, one per header item: **Features** (`/features/`, with themes and templates), **Learn** (`/learn/`, paths, lessons, ideas and the library), **Get OpenTodo** (`/get/`, apps, platforms, hosting and self-hosting), **Blog** (`/blog/`, with the changelog) and **Docs** (`/docs/`, with `/developers/`). The app, its docs sources (`docs/*.md`) and its specs live in the app repository; this repository only builds and serves the site.
 
 ## Non-negotiables
 1. **Specs before behaviour.** Changes start as an OpenSpec change (`openspec/changes/<name>/`): `/opsx:propose`, `/opsx:apply`, `/opsx:archive`. Validate with `openspec validate --all --strict`. Constraints are in `openspec/config.yaml`.
@@ -11,7 +11,9 @@ The public website of [OpenTodo](https://github.com/OpenTodoApp/OpenTodo), live 
 5. **Agents publish their own posts.** Changes arrive as pull requests with a preview, and agents merge their own once every check passes. Since 2026-10-30 the maintainer lets agents publish blog and release posts without review: write them without `draft`, with `publishedAt` no later than the build day (UTC).
 
 ## Layout
-- `src/layouts/Base.astro`: header, navigation (a `<details>` menu below 768 px), footer, preview banner, analytics.
+- `scripts/lib/hubs.mjs`: the five hubs and the address prefixes each owns. The header, the current item and the structure checks read it. A new page goes under a hub; a new top-level section is a spec change.
+- `scripts/lib/moves.mjs`: every page that moved, old prefix to new. `node scripts/moves.mjs nginx` writes the redirects in `nginx.conf`, `node scripts/moves.mjs links` rewrites links under `src/`. When you move a page, add it there and run both.
+- `src/layouts/Base.astro`: header, navigation (a `<details>` menu below 768 px), footer, at most one notice (`scripts/lib/notices.mjs`), preview banner, analytics.
 - `src/components/`: `Icon`, `ScreenshotFrame`, `EndCta`, and the islands `HeroDemo`, `FeatureTour`, `SyncPlayground`, `InstallTabs` (each ships its script only to pages that use it, and reads without JavaScript).
 - `src/content/`: collections (`compare`, `templates`, `guides`, `toolkit`, `blog`, plus `authors.json`); schemas and freshness rules in `src/content/schemas.mjs`.
 - `scripts/`: `fetch-bundle.mjs`, `check-content.mjs` (claim lint), `templates-check.mjs`, `og.mjs` (social cards per page, fonts in `og/fonts/`), `checks/` (links, emoji, scripts), `serve.mjs`.

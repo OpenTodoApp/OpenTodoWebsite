@@ -45,7 +45,7 @@ for (const [kind, slugs] of Object.entries(d.reuses)) for (const s of slugs ?? [
 }
 const playground = d.playground ? { href: '/features/playground/', label: d.playground === 'quick-add' ? 'Try quick add here, without an account' : 'Try a filter here, without an account' } : undefined;
 ---
-<Base title={lessonTitle(d.seoTitle)} description={d.description} ogType="article" noindex={!live} crumbs={[{ name: 'Academy', href: '/learn/' }, { name: p.data.title, href: pathHref(p.id) }, { name: d.title, href }]}>
+<Base title={lessonTitle(d.seoTitle)} description={d.description} ogType="article" noindex={!live} crumbs={[{ name: 'Learn', href: '/learn/' }, { name: p.data.title, href: pathHref(p.id) }, { name: d.title, href }]}>
   <JsonLd slot="head" data={[
     { '@type': 'Article', headline: d.title, description: d.description, ...(d.datePublished && { datePublished: d.datePublished.toISOString().slice(0, 10) }), dateModified: d.lastReviewed.toISOString().slice(0, 10), inLanguage: 'en', author: { '@type': 'Person', name: authors.raffaele.name, url: authors.raffaele.url }, publisher: { '@type': 'Organization', name: 'OpenTodo', url: SITE.url }, mainEntityOfPage: `${SITE.url}${href}`, isPartOf: { '@type': 'ItemList', name: p.data.title, url: `${SITE.url}${pathHref(p.id)}` } },
     ...d.clips.map((c) => videoObject(lesson.id, c.name, c.caption, d.title)),
@@ -53,7 +53,7 @@ const playground = d.playground ? { href: '/features/playground/', label: d.play
   <ArticleLayout
     title={d.title}
     summary={`Try this if… ${d.need}`}
-    crumbs={[{ href: '/learn/', label: 'Academy' }, { href: pathHref(p.id), label: p.data.title }]}
+    crumbs={[{ href: '/learn/', label: 'Learn' }, { href: pathHref(p.id), label: p.data.title }]}
     position={{ label: 'Lesson', index: at + 1, total: p.data.lessons.length, prev: prev && { href: lessonHref(prev.id), title: prev.data.title }, next: next && { href: lessonHref(next.id), title: next.data.title } }}
     headings={headings}
     facts={[

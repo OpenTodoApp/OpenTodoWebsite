@@ -39,14 +39,12 @@ test('the footer offers every way to support the project', { skip: !built && 'no
 // The Discord button (website-discord-invite): blurple, the logo hidden from assistive
 // technology, a label that names Discord, on the home pages, at the end of content
 // pages, on About and the Academy home (which took over Learn and Help, academy D1).
-test('the Discord button invites people on the home pages, on Support and the Academy', { skip: !built && 'no dist/ (run npm run build first)' }, () => {
-  const home = load(path.join(dist, 'index.html'));
-  const section = home.querySelector('#community');
-  assert.ok(section, 'home: a community section');
-  assert.match(section.querySelector('h2').text, /say hello/);
-  assert.ok(section.querySelector(`a.btn-discord[href="${SITE.discord}"]`), 'home: the button in the community section');
-  const de = load(path.join(dist, 'de/index.html')).querySelector('#community a.btn-discord');
-  assert.ok(de && /Discord/.test(de.text) && !/Join us/.test(de.text), 'German home: a German button label');
+test('the Discord button is on Support and Learn, not on the home page (site-hubs)', { skip: !built && 'no dist/ (run npm run build first)' }, () => {
+  for (const page of ['index.html', 'de/index.html']) {
+    const root = load(path.join(dist, page));
+    assert.equal(root.querySelector('#community'), null, `${page}: no community section`);
+    assert.equal(root.querySelectorAll('main a.btn-discord').length, 0, `${page}: no Discord button above the footer`);
+  }
   for (const page of ['support/index.html', 'learn/index.html']) {
     const root = load(path.join(dist, page));
     const inMain = root.querySelectorAll('a.btn-discord').filter((a) => !a.closest('footer'));

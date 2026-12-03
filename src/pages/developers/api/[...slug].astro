@@ -1,6 +1,8 @@
 ---
-// /developers/api/ (api-reference): the REST API of the pinned release, rendered at build time from
-// the bundle's api/openapi.json. One index page and one page per group of routes; plain HTML, no
+// /developers/api/ (api-reference, site-hubs "API reference navigation"): the REST API of the pinned
+// release, rendered at build time from the bundle's api/openapi.json. One index page and one page per
+// group of routes, each with the groups as a rail from 900 px (a disclosure below), a breadcrumb,
+// the group's routes as a list of links, and its implementation notes folded away. Plain HTML, no
 // script. No page is built while the pinned bundle has no description.
 import Base from '../../../layouts/Base.astro';
 import { api, inline } from '../../../lib/openapi';
@@ -29,20 +31,46 @@ const description = group
 const anchor = (o: { method: string; path: string }) => `${o.method.toLowerCase()}-${o.path.replace(/[^a-z0-9]+/gi, '-').replace(/^-|-$/g, '')}`;
 const schemaHref = (name: string) => `/developers/api/schemas/#${name.toLowerCase()}`;
 const schemaNames = new Set(a.schemas.map((s) => s.name));
+// The group's description: its first sentence as the summary (without the change and guide
+// names written for maintainers), the rest folded as implementation notes (site-hubs D5).
+const split = (text: string) => {
+  const parts = text.split(/(?<=[.!?])\s+(?=[A-Z`(/])/);
+  const summary = parts[0].replace(/\s*\((?:OpenSpec|change|see)[^()]*(?:\([^()]*\)[^()]*)*\)/gi, '').replace(/\s+([.,;])/g, '$1');
+  return { summary, notes: parts.length > 1 || summary !== parts[0] ? text : '' };
+};
+const desc = group && group.description && group.description !== `The ${group.name} routes.` ? split(group.description) : null;
+const crumbs = [{ name: 'Developers', href: '/developers/' }, { name: 'API reference', href: '/developers/api/' }, ...(group ? [{ name: group.name, href: `/developers/api/${group.slug}/` }] : isSchemas ? [{ name: 'Schemas', href: '/developers/api/schemas/' }] : [])];
+const railItems = [...a.groups.map((g) => ({ name: g.name, href: `/developers/api/${g.slug}/`, current: g === group })), { name: 'Schemas', href: '/developers/api/schemas/', current: isSchemas }];
 ---
-<Base title={title} description={description}>
+<Base title={title} description={description} crumbs={crumbs}>
   <section class="page-head tech-head">
-    <div class="wrap narrow">
-      <p class="eyebrow">{group || isSchemas ? <a href="/developers/api/">API reference</a> : 'OpenTodo ' + a.version}</p>
+    <div class="wrap">
+      <p class="breadcrumb"><a href="/developers/">Developers</a> / {group || isSchemas ? <><a href="/developers/api/">API reference</a> / {group ? group.name : 'Schemas'}</> : 'API reference'}</p>
       <h1>{group ? group.name : isSchemas ? 'Schemas' : 'API reference'}</h1>
       {!group && !isSchemas && (
         <p class="lede">Every route of the REST API under <code>/api/v1/</code>, generated from its <a href={`${SITE.appRepo}/releases/tag/v${a.version}`}>OpenAPI description</a>. Your server serves the same file at <code>/api/v1/openapi.json</code>. The <a href="/docs/api/">HTTP API guide</a> explains authentication, errors and examples.</p>
       )}
-      {group && group.description && group.description !== `The ${group.name} routes.` && <p class="lede" set:html={inline(group.description)} />}
+      {desc && <p class="lede" set:html={inline(desc.summary)} />}
     </div>
   </section>
 
-  <div class="wrap narrow tech-body api-ref">
+  <div class="wrap api-layout">
+    <nav class="api-rail" aria-label="API reference groups">
+      <details class="api-rail-fold">
+        <summary>All groups</summary>
+        <ul>{railItems.map((r) => <li><a href={r.href} aria-current={r.current ? 'page' : undefined}>{r.name}</a></li>)}</ul>
+      </details>
+      <ul class="api-rail-list">{railItems.map((r) => <li><a href={r.href} aria-current={r.current ? 'page' : undefined}>{r.name}</a></li>)}</ul>
+    </nav>
+  <div class="tech-body api-ref">
+    {desc && desc.notes && (
+      <details class="api-notes"><summary>Implementation notes</summary><p set:html={inline(desc.notes)} /></details>
+    )}
+    {group && (
+      <ul class="api-routes" aria-label="Routes in this group">
+        {group.operations.map((o) => <li><a href={`#${anchor(o)}`}><span class="api-method">{o.method}</span> <code>{o.path}</code></a></li>)}
+      </ul>
+    )}
     {!group && !isSchemas && (
       <>
         <ul class="api-groups">
@@ -71,5 +99,6 @@ const schemaNames = new Set(a.schemas.map((s) => s.name));
         {s.fields.length > 0 && <Fields title="Fields" fields={s.fields} schemaNames={schemaNames} schemaHref={schemaHref} />}
       </section>
     ))}
+  </div>
   </div>
 </Base>

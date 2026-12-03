@@ -127,7 +127,7 @@ export default {
     description: 'Alles, was OpenTodo {version} kann: {count} Funktionen in {groups} Gruppen, alle frei und quelloffen, jede mit ihrer Dokumentation verlinkt.',
     overview: 'Überblick',
     also: 'Außerdem',
-    learn: 'Academy (auf Englisch)',
+    learn: 'Lernen (auf Englisch)',
     underTheHood: 'Unter der Haube (auf Englisch)',
     connectsTo: 'Verbindet sich mit',
     importsFrom: 'Importiert aus',

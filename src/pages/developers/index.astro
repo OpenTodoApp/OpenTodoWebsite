@@ -1,7 +1,8 @@
 ---
-// /developers/ (website-under-the-hood): the technical entry point. How OpenTodo works, how to
-// build on it, what it promises, how it is secured and how to check a release, as rows of links
-// into the pinned docs and the repository. Replaces /developers/ (redirected).
+// /developers/ (site-hubs "Developers page"): the technical entry point, which took over Under the
+// hood and the Ecosystem page's integrations. How OpenTodo works, how to build on it, the plugins
+// and integrations, what it promises, how it is secured and how to check a release, as rows of
+// links into the pinned docs and the repository.
 import Base from '../../layouts/Base.astro';
 import EndCta from '../../components/EndCta.astro';
 import LinkRows, { type LinkRow } from '../../components/LinkRows.astro';
@@ -24,11 +25,21 @@ const build: LinkRow[] = [
   { icon: 'webhook', title: 'Webhooks', href: '/docs/webhooks/', line: 'Signed events with retries, and recipes for Home Assistant, n8n and Telegram.' },
   { icon: 'calendar-sync', title: 'CalDAV', href: '/docs/caldav/', line: 'Apple Reminders, Thunderbird and Android task apps, with an app password per device.' },
 ];
+const AVAILABLE = 'Available';
+const integrations: LinkRow[] = [
+  { icon: 'notebook-pen', title: 'Obsidian plugin', href: '/docs/obsidian/', line: 'Send a line or a selection from a note as tasks. Install it from Obsidian’s community plugins.', note: AVAILABLE, actions: [{ label: 'Source', href: 'https://github.com/OpenTodoApp/obsidian-opentodo' }] },
+  { icon: 'bot', title: 'Claude Code plugin', href: '/docs/claude/', line: 'Install it from OpenTodo’s plugin marketplace.', note: AVAILABLE, actions: [{ label: 'Plugin', href: 'https://github.com/OpenTodoApp/opentodo-claude' }] },
+  { icon: 'house', title: 'Home Assistant integration', href: '/docs/home-assistant/', line: 'Your lists as to-do lists, counts, a calendar and events. Installs through HACS as a custom repository.', note: 'HACS', actions: [{ label: 'Source', href: 'https://github.com/OpenTodoApp/opentodo-homeassistant' }] },
+  { icon: 'calendar-days', title: 'Calendar sync', href: '/docs/calendar-sync/', line: 'Your dated tasks as events in Google, Microsoft or a CalDAV calendar, and changes back.', note: AVAILABLE },
+  { icon: 'globe', title: 'Browser extension', href: '/docs/capture/', line: 'Save pages, selections and screenshots from Chromium and Firefox. Not in the browser stores yet.', note: 'From source', actions: [{ label: 'Releases', href: 'https://github.com/OpenTodoApp/OpenTodo/releases/latest' }] },
+  { icon: 'folder-input', title: 'Importers', href: '/docs/import/', line: 'Your own export, CSV and other apps’ exports. <a href="/learn/library/switch/">Moving from another app</a>', note: AVAILABLE },
+];
 const promises: LinkRow[] = [
   { icon: 'anchor', title: 'Stability and compatibility', href: '/docs/stability/', line: 'What every 1.x release keeps: the v1 API, the sync protocol, the export format, the MCP tools and the ot command.' },
   { icon: 'gauge', title: 'Performance budgets', href: '/docs/performance/', line: 'How fast OpenTodo is held to be with 10,000 tasks, how it is checked, and the latest results.' },
   { icon: 'flag', title: 'Roadmap', href: `${SITE.appRepo}/blob/main/ROADMAP.md`, line: 'What comes next after 1.0, and what shipped on the way.' },
   { icon: 'history', title: 'Changelog', href: '/changelog/', line: 'Every release, with its upgrade notes.' },
+  { icon: 'activity', title: 'Demo status', href: '/status/', line: 'The public demo, and whether it is up.' },
 ];
 const trust: LinkRow[] = [
   { icon: 'shield-check', title: 'Security and trust', href: '/security/', line: 'How to report a vulnerability, what protects your data, the threat model, how it is verified and its limits.' },
@@ -41,10 +52,11 @@ const releases: LinkRow[] = [
   { icon: 'book-open', title: 'Open specifications', href: `${SITE.appRepo}/tree/main/openspec/specs`, line: 'Every feature’s behaviour, written as testable scenarios before it was built.' },
 ];
 ---
-<Base title="Under the hood" description="How OpenTodo works, how to build on it, what it promises, how it is secured and how to verify a release.">
+<Base title="Build on OpenTodo" description="How OpenTodo works, how to build on it, its plugins and integrations, what it promises, how it is secured and how to verify a release.">
   <section class="page-head tech-head">
     <div class="wrap narrow">
-      <h1>Under the hood</h1>
+      <h1>Build on OpenTodo</h1>
+      <p class="lede">An open API, a sync protocol and an MCP server, under the AGPL-3.0.</p>
       <pre class="uth-sample" tabindex="0" aria-label="Example: add a task with curl or the ot command"><code>curl -X POST "$OPENTODO/api/v1/tasks" \
   -H "Authorization: Bearer $TOKEN" \
   -H "Content-Type: application/json" \
@@ -56,6 +68,7 @@ ot add "Renew passport" --priority 1 --due tomorrow</code></pre>
   <div class="wrap narrow tech-body">
     <LinkRows id="how-it-works" title="How it works" items={works} />
     <LinkRows id="build" title="Build on it" items={build} />
+    <LinkRows id="integrations" title="Plugins and integrations" items={integrations} />
     <LinkRows id="promises" title="What it promises" items={promises} />
     <LinkRows id="security" title="Security" items={trust} />
     <LinkRows id="releases" title="Releases and source" items={releases} />

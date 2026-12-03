@@ -19,7 +19,7 @@ const groups = t.key === 'how-tos'
   ? HOWTO_GROUPS.map((g) => ({ id: g.toLowerCase().replace(/[^a-z]+/g, '-'), title: g, items: entries.filter((e) => e.group === g) })).filter((g) => g.items.length)
   : [{ id: t.key, title: 'All', items: entries }];
 ---
-<Catalog title={`${t.title} · Library · OpenTodo Academy`} heading={t.title} crumb={{ label: 'Library', href: '/learn/library/' }} description={`${t.lede} ${entries.length} in the OpenTodo library.`} rail={learnRail(all)}>
+<Catalog title={`${t.title} · Library · Learn OpenTodo`} heading={t.title} crumb={{ label: 'Library', href: '/learn/library/' }} description={`${t.lede} ${entries.length} in the OpenTodo library.`} rail={learnRail(all)}>
   {groups.map((g) => <CatalogRows id={g.id} title={g.title} items={g.items.map(row)} />)}
   <EndCta slot="after" title="Put it into practice." />
 </Catalog>
