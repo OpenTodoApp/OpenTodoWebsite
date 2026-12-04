@@ -32,18 +32,37 @@ The version, documentation, screenshots, colour tokens, icons, changelog and sup
 - **THEN** the build fails with a message naming the version and the URL tried
 
 ### Requirement: Documentation served as shipped
-The documentation site from the bundle SHALL be served under `/docs/` without modification, so its search, version and links behave as the app built them.
+While the pinned bundle has no `docs-content/` folder, the documentation site from the bundle SHALL be served under `/docs/` without modification, so its search, version and links behave as the app built them. Once the pinned bundle carries `docs-content/`, the site SHALL build `/docs/` itself as the "Docs in the site's layout" requirement states, and SHALL NOT copy the bundle's `docs/` folder.
 
 #### Scenario: Docs search
 - **WHEN** a visitor searches the docs on the website
 - **THEN** the search works over the bundle's index and no query leaves the browser
 
+#### Scenario: A bundle with Docs content
+- **WHEN** `bundle.json` pins a release whose bundle has `docs-content/nav.json`
+- **THEN** `dist/docs/` contains pages built by the site, and none of the bundle's `docs/*.html` files is copied
+
 ### Requirement: Shared layout and navigation
-Every page SHALL share one header (Features, Academy, Docs, the Blog while a post exists, the language switch, a Star link and the primary Try the demo) and one footer: the brand line with the language switch, three link groups (Product, Academy, Project), a Community row of text links (Star on GitHub, Sponsor, Buy me a coffee, Discord, X, RSS) and one line of version and licence links. Targets SHALL be defined once in the site constants and checked by the link check. The layout SHALL follow the visitor's colour preference, use the bundle's tokens, typeface and icons, and collapse into a menu below 768 px that works without JavaScript. Below 768 px the footer SHALL be compact: the three link groups as disclosures that open by keyboard and pointer without JavaScript to the same links as the wider footer, the Community row and licence line visible, and every link at least 24 px tall.
+Every page SHALL share one header and one footer. The header is as "Five-destination navigation" states. The footer has:
+- the brand line, with the language switch and a Star link to the app repository;
+- four link groups:
+  - **Product**: Features, Themes, Templates, Get OpenTodo, Changelog;
+  - **Learn**: Learn, Moving from another app, Docs, Blog;
+  - **Developers**: Developers, API reference, Build your own client, Demo status;
+  - **Project**: About, Support OpenTodo, Security, Accessibility, Privacy, Press kit;
+- a Community row of text links: Discord, Sponsor, Buy me a coffee, X, RSS;
+- one line of version and licence links.
+
+A footer link SHALL be left out while its target is not built. Targets SHALL be defined once in the site constants and checked by the link check. The layout SHALL follow the visitor's colour preference, use the bundle's tokens, typeface and icons, and collapse into a menu below 768 px that works without JavaScript.
+
+Below 768 px the footer SHALL be compact:
+- the four link groups as disclosures that open by keyboard and pointer without JavaScript, to the same links as the wider footer;
+- the brand line, the Community row and the licence line visible;
+- every link at least 24 px tall.
 
 #### Scenario: Phone navigation without JavaScript
 - **WHEN** a visitor on a 360 px wide screen with JavaScript disabled opens the menu
-- **THEN** the navigation links are shown and work
+- **THEN** the header's destinations are shown and work
 
 #### Scenario: Colours match the app
 - **WHEN** the bundle's accent token changes in a new release and the site is rebuilt
@@ -51,11 +70,15 @@ Every page SHALL share one header (Features, Academy, Docs, the Blog while a pos
 
 #### Scenario: Header on a laptop
 - **WHEN** a visitor opens any page at 1280 px wide with JavaScript disabled
-- **THEN** the header shows Features, Academy, Docs and Blog on one line with the language switch, Star and Try the demo, and each link opens its page
+- **THEN** the header shows Features, Learn, Get OpenTodo, Blog and Docs on one line with Try the demo, and each link opens its page
 
 #### Scenario: Footer on a phone
 - **WHEN** a visitor opens the home page at 390 px wide without JavaScript
-- **THEN** the footer is at most 600 px tall, and opening its three groups shows every link of the wider footer
+- **THEN** the footer is at most 600 px tall, the language switch and Star are on the brand line, and opening its four groups shows every link of the wider footer
+
+#### Scenario: A release without an API description
+- **WHEN** the pinned bundle has no `api/openapi.json`
+- **THEN** the Developers group lists no API reference link and the link check passes
 
 ### Requirement: Typed content
 Content pages that make claims (switch guides, templates, guides and how-tos) SHALL be written as content entries whose required fields are checked at build time, including a "checked on" date and source links where the content kind requires them. A missing or malformed field SHALL fail the build and name the entry.
@@ -164,23 +187,40 @@ No third-party script SHALL be loaded for it. No rating or user count, and no pr
 - **THEN** it carries a WebPage entity with its own title, description and canonical URL, with no edit to the page for it
 
 ### Requirement: Moved pages keep their addresses
-When a page moves or is folded into another, its old address SHALL answer with a permanent redirect to the page that now holds its content, defined in the server configuration. A redirect SHALL lead straight to the final address, never to another redirect. The website checks SHALL fail when a redirect leads to a page or fragment that is not built, when a redirect leads to another redirect, or when a redirect hides a page that is still built. Redirects SHALL work without JavaScript, as they are answered by the server.
+When a page moves or is folded into another, its old address SHALL answer with a permanent redirect, defined in the server configuration, to the page that now holds its content. A redirect SHALL lead straight to the final address, never to another redirect. The website checks SHALL fail when:
+- a redirect leads to a page or fragment that is not built;
+- a redirect leads to another redirect;
+- a redirect hides a page that is still built.
+
+Redirects SHALL work without JavaScript, as the server answers them.
 
 #### Scenario: An old index
-- **WHEN** a visitor opens `/help/` or `/learn/`
-- **THEN** the server answers with one permanent redirect to `/academy/`
+- **WHEN** a visitor opens `/help/` or `/academy/`
+- **THEN** the server answers with one permanent redirect to `/learn/`
+
+#### Scenario: A lesson keeps its place
+- **WHEN** a visitor opens `/academy/get-started/quick-add/`
+- **THEN** one permanent redirect takes them to `/learn/get-started/quick-add/`
 
 #### Scenario: A post folded into a lesson
 - **WHEN** a visitor opens `/blog/write-it-the-way-you-say-it/`
-- **THEN** the server answers with one permanent redirect to `/academy/get-started/quick-add/`
+- **THEN** the server answers with one permanent redirect to `/learn/get-started/quick-add/`
+
+#### Scenario: A how-to moves into the library
+- **WHEN** a visitor opens `/how-to/add-a-passkey/`
+- **THEN** one permanent redirect takes them to `/learn/library/how-tos/add-a-passkey/`
+
+#### Scenario: Getting OpenTodo
+- **WHEN** a visitor opens `/start/`, `/install/`, `/hosting/` or `/apps/#computer`
+- **THEN** each answers with one permanent redirect to `/get/`, `/get/`, `/get/run/` and `/get/apps/#computer` respectively
 
 #### Scenario: Compare is gone
 - **WHEN** a visitor opens `/vs/todoist/`
-- **THEN** the server answers with a permanent redirect to `/switch/todoist/`
+- **THEN** the server answers with one permanent redirect to `/learn/library/switch/todoist/`
 
 #### Scenario: Developers became Under the hood
-- **WHEN** a visitor opens `/developers/`
-- **THEN** the server answers with a permanent redirect to `/under-the-hood/`
+- **WHEN** a visitor opens `/under-the-hood/`, the page that took over `/developers/` before this change
+- **THEN** the server answers with one permanent redirect to `/developers/`, which is a page again, not a redirect
 
 #### Scenario: A broken redirect
 - **WHEN** a redirect in the server configuration names a target that the build does not produce
@@ -274,3 +314,51 @@ The survey strip SHALL have a close button with an accessible name, reachable by
 #### Scenario: Closing the strip
 - **WHEN** a visitor with JavaScript closes the strip with the keyboard and opens another page
 - **THEN** the strip is gone on both pages
+
+### Requirement: One notice at a time
+A page SHALL show at most one notice above the header, such as the survey strip or a time-limited announcement. When two are due at once, only the one with the earlier end date shows. A notice SHALL NOT shift the header out of the first screen at 360 px wide, and closing it SHALL work without JavaScript, as the survey strip's requirement states.
+
+#### Scenario: Two notices due
+- **WHEN** the survey strip and another notice are both within their dates at build time
+- **THEN** every page shows only the one that ends first
+
+#### Scenario: Phone
+- **WHEN** a visitor opens any page at 360 px wide while a notice shows
+- **THEN** the notice and the whole header fit within the first 160 px of the page
+
+### Requirement: Structure checks
+`npm run check:dist` SHALL fail, naming the page and the rule, when the built site breaks one of the structure rules below.
+
+1. **Top-level sections.** A built page sits under a first path segment not in this list: `features`, `themes`, `learn`, `get`, `blog`, `changelog`, `docs`, `developers`, `about`, `support`, `security`, `privacy`, `accessibility`, `press-kit`, `status`, plus the language prefixes `de`, `fr`, `it`, `es`, `pt`, `zh` and `nl`. The check reads the list from this paragraph, so adding a section is a change to this requirement.
+2. **Header.** The header has more than six links, a page marks more than one as current, or a page under a hub's prefixes marks none.
+3. **Shared chrome.** A page lacks the site's shared header or footer. Docs served as shipped are exempt while the bundle has no `docs-content/`.
+4. **Headings.** Two pages share an `<h1>` and the pair isn't declared, with a reason, in `structure-pairs.json`.
+5. **Depth.** A page that isn't `noindex` is more than three links from the home page. A Docs or API page is missing from its section's navigation.
+6. **Breadcrumbs.** A page's BreadcrumbList starts with a crumb other than its hub.
+7. **Languages.** A translated page links the English address of a page built in its own language, or links an English-only page without `hreflang="en"`.
+
+These rules read the built HTML only, so they behave the same at every width and with or without JavaScript.
+
+#### Scenario: A new section
+- **WHEN** a change builds a page at `/resources/`
+- **THEN** `npm run check:dist` fails naming `/resources/` and the rule "top-level sections", until this requirement's list names `resources`
+
+#### Scenario: Wrong current item
+- **WHEN** a template page at `/features/templates/weekly-review/` marks Learn as current
+- **THEN** the check fails naming the page, Learn, and the expected item, Features
+
+#### Scenario: A repeated heading
+- **WHEN** a new how-to is titled "Calendar sync" while the Docs page `/docs/calendar-sync/` has the same `<h1>`
+- **THEN** the check fails naming both pages, until the how-to is retitled or the pair is declared with a reason
+
+#### Scenario: A deep page
+- **WHEN** a page is linked only from a page that is itself three links from home
+- **THEN** the check fails naming the page and its shortest path
+
+#### Scenario: A German page linking English
+- **WHEN** `/de/get/` links `/learn/library/switch/todoist/` while `/de/learn/library/switch/todoist/` is built
+- **THEN** the check fails naming the German page and the link to fix
+
+#### Scenario: Docs served as shipped
+- **WHEN** the pinned bundle has no `docs-content/` and its Docs carry their own header
+- **THEN** the shared-chrome rule skips `/docs/` pages and the other rules still apply to them

@@ -88,13 +88,13 @@ test('/get/run/ says nothing about the arrangement, and shows no logo', { skip }
   assert.doesNotMatch(text(main), /\bbest\b|cheapest|recommended|easiest/i);
 });
 
-test('the header lists the five hubs, each marked current on its own pages (site-hubs)', { skip }, () => {
-  const current = { 'index.html': null, 'de/index.html': null, 'blog/index.html': 'Blog', 'get/index.html': 'Get OpenTodo', 'get/run/index.html': 'Get OpenTodo', 'features/index.html': 'Features' };
+test('the header lists the hubs, each marked current on its own pages (site-hubs, hosting-in-header)', { skip }, () => {
+  const current = { 'index.html': null, 'de/index.html': null, 'blog/index.html': 'Blog', 'get/index.html': 'Get OpenTodo', 'get/run/index.html': 'Hosting', 'get/run/self-host/index.html': 'Hosting', 'get/apps/index.html': 'Get OpenTodo', 'features/index.html': 'Features' };
   for (const [page, hub] of Object.entries(current)) {
     const header = load(path.join(dist, page)).querySelector('header.site-header');
     for (const nav of [header.querySelector('.nav-desktop'), header.querySelector('.nav-menu nav')]) {
       const links = nav.querySelectorAll('a.nav-link');
-      const names = ['Features', 'Learn', 'Get OpenTodo', 'Blog', 'Docs'];
+      const names = ['Features', 'Learn', 'Get OpenTodo', 'Hosting', 'Blog', 'Docs'];
       // German pages have a German header (german-pages D7).
       assert.deepEqual(links.map((a) => text(a)), page.startsWith('de/') ? names.map((n) => deChrome[n]) : names, page);
       const marked = links.filter((a) => a.getAttribute('aria-current') === 'page').map((a) => text(a));

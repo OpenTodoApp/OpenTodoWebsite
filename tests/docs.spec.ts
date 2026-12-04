@@ -7,7 +7,7 @@ import fs from 'node:fs';
 const built = fs.existsSync('dist/docs/index.html') && !fs.existsSync('dist/docs/docs.css');
 test.skip(!built, 'the pinned bundle ships the Docs as pages');
 
-const HUBS = ['Features', 'Learn', 'Get OpenTodo', 'Docs'];
+const HUBS = ['Features', 'Learn', 'Get OpenTodo', 'Hosting', 'Docs'];
 
 test('a Docs page has the site header with Docs current, the sidebar, version and pager', async ({ page }) => {
   await page.setViewportSize({ width: 1280, height: 900 });

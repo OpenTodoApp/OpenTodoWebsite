@@ -39,11 +39,15 @@ The site SHALL offer an RSS feed listing new guides, templates, essays, posts an
 - **THEN** the feed lists it, linking its release post once that is published and its release notes until then
 
 ### Requirement: Content navigation
-Every page SHALL reach the Academy, the templates and the guidance content through the Academy link in the main navigation and through the footer's Academy group, once at least one entry of each is published. Every content page except the legal and accessibility pages SHALL end with one next step: a short title and one action chosen for the page (try the demo, get started, install with Docker, import, read the source, or follow the blog), never more than one button. At 360 px wide and without JavaScript these links SHALL work as on a laptop.
+Every page SHALL reach Learn and its library through the header's Learn link and the footer's Learn group, and the templates through Features and the footer's Product group, once at least one entry of each is published.
+
+Every content page except the legal and accessibility pages SHALL end with one next step: a short title and one action chosen for the page, never more than one button. The action is one of: try the demo, get OpenTodo, run a server, import, read the source, or follow the blog.
+
+At 360 px wide and without JavaScript these links SHALL work as on a laptop.
 
 #### Scenario: Navigation appears with content
 - **WHEN** the first template and the first guide are published
-- **THEN** every page's footer shows Templates and Guides and how-tos under Academy, the Academy page links both, and both work at 360 px without JavaScript
+- **THEN** every page's footer shows Templates under Product and Learn under Learn, the Learn page links the library, and both work at 360 px without JavaScript
 
 #### Scenario: End of a guide
 - **WHEN** a visitor reaches the end of a guide at 360 px wide without JavaScript
@@ -83,29 +87,18 @@ Every template page SHALL show how to use the template and how to adapt it (at l
 - **THEN** the build fails naming the template and the field
 
 ### Requirement: Methods catalogue
-Guides SHALL carry tags from one vocabulary shared with templates, how-tos and posts, and the Academy library's methods page SHALL list every guide with its topic, with the topic pages as its filters. The catalogue SHALL include at least ten methods, each setting the method up with features of the pinned release, every claim linked to its documentation page. A tag outside the vocabulary SHALL fail the build.
+Guides SHALL carry tags from one vocabulary shared with templates, how-tos and posts, and the Learn library's methods page SHALL list every guide with its topic, with the topic pages as its filters. The catalogue SHALL include at least ten methods, each setting the method up with features of the pinned release, every claim linked to its documentation page. A tag outside the vocabulary SHALL fail the build.
 
 #### Scenario: Filter by tag
 - **WHEN** a visitor follows the old address of the procrastination tag, or chooses the topic that holds it
-- **THEN** the "Task management" topic page under `/academy/library/topic/` lists the guides and templates carrying the tag
+- **THEN** the "Task management" topic page under `/learn/library/topic/` lists the guides and templates carrying the tag
 
 #### Scenario: Unknown tag
 - **WHEN** a guide declares a tag that is not in the vocabulary
 - **THEN** the build fails and names the guide and the tag
 
-### Requirement: Method quiz
-The site SHALL offer a short quiz under the guides that leads, through static pages where every answer is a link, to a result naming a method, its guide and a template, with a reason and an alternative. A result that names a guide or template that does not exist SHALL fail the build. The quiz SHALL work without JavaScript at 360 px wide.
-
-#### Scenario: Two answers to a result
-- **WHEN** a visitor answers the first question and the second
-- **THEN** the result page names a method, links its guide and a template, and offers to start again
-
-#### Scenario: Broken result
-- **WHEN** a result names a guide slug that has no entry
-- **THEN** the build fails and names the slug
-
 ### Requirement: Topic pages
-The site SHALL have topic pages at `/academy/library/topic/<slug>/` that collect the guides, templates, how-tos, toolkit pieces and switch guides carrying the topic's tags, and the posts that carry them, linked from the library rail. Empty sections SHALL be left out. The former addresses `/learn/topic/<slug>/` SHALL redirect permanently to them. The pages SHALL read and link without JavaScript at 360 px wide.
+The site SHALL have topic pages at `/learn/library/topic/<slug>/` that collect the guides, templates, how-tos, toolkit pieces and switch guides carrying the topic's tags, and the posts that carry them, linked from the library rail. Empty sections SHALL be left out. The former addresses `/learn/topic/<slug>/` and `/academy/library/topic/<slug>/` SHALL redirect permanently to them. The pages SHALL read and link without JavaScript at 360 px wide.
 
 #### Scenario: A tagged how-to
 - **WHEN** a how-to carries the teamwork tag
@@ -117,31 +110,41 @@ The site SHALL have topic pages at `/academy/library/topic/<slug>/` that collect
 
 #### Scenario: Old topic address
 - **WHEN** a visitor opens `/learn/topic/working-together/`
-- **THEN** one permanent redirect takes them to `/academy/library/topic/working-together/`
+- **THEN** one permanent redirect takes them to `/learn/library/topic/working-together/`
 
 ### Requirement: Learn library
-The site SHALL have a library inside the Academy at `/academy/library/`, titled "Library", on the catalog layout Features shares. It SHALL show:
-- each type's first five entries (guides, how-tos, toolkit pieces, switch guides and templates) with the type's count and a link to the type's page at `/academy/library/<type>/`;
+The site SHALL have a library inside Learn at `/learn/library/`, titled "Library", on the catalog layout Features shares. It SHALL show:
+- the first five entries of each type, with the type's count and a link to the type's page at `/learn/library/<type>/`. The types are methods, how-tos, setup, switch guides and templates;
 - one row per entry with its title, summary and length, built from the content collections so it follows what is published;
 - a rail linking every type and topic page with their counts.
 
-The fixes for common problems SHALL be on the Academy home, not on the library. The former addresses `/learn/` and `/learn/<type>/` SHALL redirect permanently to `/academy/` and `/academy/library/<type>/`, and no redirect SHALL lead to another redirect. Without JavaScript and at 360 px wide the rail SHALL work and every row SHALL keep its title and length.
+Each entry SHALL live at `/learn/library/<type>/<slug>/`, except templates, which live at `/features/templates/<slug>/`. The fixes for common problems SHALL be on the Learn home, not on the library.
+
+These former addresses SHALL redirect permanently, and no redirect SHALL lead to another redirect:
+- `/academy/library/<type>/` and `/learn/<type>/` to `/learn/library/<type>/`;
+- `/guides/<slug>/`, `/how-to/<slug>/`, `/toolkit/<slug>/` and `/switch/<slug>/` to the entry's new address.
+
+Without JavaScript and at 360 px wide the rail SHALL work and every row SHALL keep its title and length.
 
 #### Scenario: Filter without JavaScript
 - **WHEN** a visitor on a 360 px wide screen without JavaScript chooses "How-to"
-- **THEN** `/academy/library/how-tos/` opens and lists only how-tos, in their groups
+- **THEN** `/learn/library/how-tos/` opens and lists only how-tos, in their groups
 
 #### Scenario: A new guide
 - **WHEN** a guide is published
-- **THEN** it appears on `/academy/library/`, on `/academy/library/methods/` and on the topic page of its tags, and the counts include it
+- **THEN** it appears at `/learn/library/methods/<slug>/`, on `/learn/library/`, on `/learn/library/methods/` and on the topic page of its tags, and the counts include it
 
 #### Scenario: An old link
-- **WHEN** a visitor opens `/learn/how-tos/` or the older `/how-to/`
-- **THEN** one permanent redirect takes them to `/academy/library/how-tos/`
+- **WHEN** a visitor opens `/learn/how-tos/`, `/academy/library/how-tos/` or the older `/how-to/`
+- **THEN** one permanent redirect takes them to `/learn/library/how-tos/`
+
+#### Scenario: A template in the library
+- **WHEN** a visitor follows a template's row on `/learn/library/templates/`
+- **THEN** its page opens at `/features/templates/<slug>/`
 
 ### Requirement: Article layout
 Guides, toolkit pieces and how-tos SHALL share one article layout. It SHALL show:
-- a breadcrumb through the Academy's library ("Academy / Library / <type>");
+- a breadcrumb through the Learn library ("Learn / Library / <type>");
 - the page's position in its library list, with links to the previous and next entry;
 - the content;
 - a facts column with its sections, length, topic and review date, what to read next, and the Academy lessons and ideas that reuse the article, built from their `reuses`.
@@ -194,7 +197,7 @@ The site SHALL have a page at `/changelog/` listing every released version in th
 - **THEN** each release's page holds as many items as the bundle's changelog has for that version, and `/changelog/` stays under 250 KB
 
 ### Requirement: Catalog search
-The Features, Academy and library pages SHALL offer one search box over:
+The Features, Learn and library pages SHALL offer one search box over:
 - every feature of the pinned release;
 - every Academy lesson and idea;
 - every library entry;
@@ -203,7 +206,7 @@ The Features, Academy and library pages SHALL offer one search box over:
 The index SHALL be built with the site (`/search.json`, with title, summary, address and kind) and fetched on first use; no request SHALL leave the site while typing. Results SHALL replace the page's content while the box has text, show each entry's kind (feature and its group, Lesson and its path, Idea, the library type, or Docs) and summary, rank title matches above summary matches, announce their count to assistive technology, and clear with Escape; `/` SHALL focus the box. Without JavaScript the box SHALL be hidden and the page's links SHALL reach the same pages. The index SHALL stay under 150 KB, every address in it SHALL be a built page, and lessons with `noindex` SHALL be left out.
 
 #### Scenario: Searching a word
-- **WHEN** a visitor types "repeat" into the search on `/academy/`
+- **WHEN** a visitor types "repeat" into the search on `/learn/`
 - **THEN** results include the lesson "Chores that come back on their own", the how-to "Make a task repeat", features and docs pages about repeating tasks, and the Academy's sections are hidden until the box is cleared
 
 #### Scenario: A new docs page
