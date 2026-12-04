@@ -13,7 +13,7 @@ related: [turn-on-backups, app-looks-out-of-date]
 ## What you need
 
 <!-- no-claim -->
-- A recent backup, or at least a backup schedule that ran. [Turn on backups](/how-to/turn-on-backups/)
+- A recent backup, or at least a backup schedule that ran. [Turn on backups](/learn/library/how-tos/turn-on-backups/)
 - The release notes for what changed: [release notes](https://github.com/OpenTodoApp/OpenTodo/releases).
 
 ## With Docker Compose

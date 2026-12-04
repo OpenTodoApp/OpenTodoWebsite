@@ -8,7 +8,7 @@ import { KIT_CARD, cardSvg, defaultCardSource, ogFileFor, ogPathFor, sectionOf, 
 test('every page maps to its own card path', () => {
   assert.equal(ogPathFor('/'), '/og/index.png');
   assert.equal(ogPathFor('/vs/things/'), '/og/vs/things.png');
-  assert.equal(ogPathFor('/how-to/set-a-reminder'), '/og/how-to/set-a-reminder.png');
+  assert.equal(ogPathFor('/learn/library/how-tos/set-a-reminder/'), '/og/learn/library/how-tos/set-a-reminder.png');
   assert.equal(ogFileFor('/d', '/cost/'), '/d/og/cost.png');
 });
 
@@ -21,8 +21,10 @@ test('titles wrap to at most three lines and end with an ellipsis when cut', () 
 });
 
 test('the card names the section and escapes markup', () => {
-  assert.equal(sectionOf('/how-to/x/'), 'How-to');
+  assert.equal(sectionOf('/learn/library/how-tos/x/'), 'How-to');
   assert.equal(sectionOf('/'), 'open-todo.app');
+  assert.equal(sectionOf('/features/templates/gtd-setup/'), 'Templates');
+  assert.equal(sectionOf('/get/run/'), 'Run it');
   const mark = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64"/></svg>';
   const svg = cardSvg({ title: 'A <b>bold</b> & brave title', description: 'desc', section: 'Guides', mark });
   assert.ok(svg.includes('&lt;b&gt;bold&lt;/b&gt; &amp; brave'));

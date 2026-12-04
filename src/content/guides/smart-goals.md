@@ -31,5 +31,5 @@ The method forces the vague wish into shapes a task list can hold: a date, a cou
 
 ## Make it stick
 
-- The [new job template](/templates/new-job/) is three SMART goals in a row: learn, contribute, lead, each with dated subtasks. [Tasks and projects](/docs/tasks-and-projects/)
+- The [new job template](/features/templates/new-job/) is three SMART goals in a row: learn, contribute, lead, each with dated subtasks. [Tasks and projects](/docs/tasks-and-projects/)
 - When a goal is reached, archive its project rather than deleting it; the record of how it went is worth keeping. [Archived projects](/docs/trash-and-history/#archived-projects)

@@ -1,0 +1,71 @@
+---
+// An idea (academy D4): one screen. The trigger, the result as a picture, the recipe line with
+// what it shows, at most three steps, where to start from, and the docs it relies on.
+import { render } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import JsonLd from '../../../components/JsonLd.astro';
+import EndCta from '../../../components/EndCta.astro';
+import Icon from '../../../components/Icon.astro';
+import LessonShot from '../../../components/academy/LessonShot.astro';
+import IdeaCard from '../../../components/academy/IdeaCard.astro';
+import { SITE } from '../../../lib/site';
+import { docTitle } from '../../../lib/bundle';
+import authors from '../../../content/authors.json';
+import { lessonTitle } from '../../../lib/academy';
+import { ideaHref, ideas, newIn, startFrom, topicHref, type Idea } from '../../../lib/ideas';
+
+export async function getStaticPaths() {
+  return (await ideas()).map((idea) => ({ params: { idea: idea.id }, props: { idea } }));
+}
+const { idea } = Astro.props as { idea: Idea };
+const d = idea.data;
+const { Content } = await render(idea);
+const start = await startFrom(idea);
+const label = newIn(idea);
+const href = ideaHref(idea.id);
+const more = (await ideas()).filter((i) => i.id !== idea.id && i.data.topic === d.topic).slice(0, 3);
+const PLAYGROUND: Record<string, string> = { 'quick-add': 'Try the line here, without an account', filter: 'Try the query here, without an account' };
+---
+<Base title={lessonTitle(d.seoTitle)} description={d.description} ogType="article" crumbs={[{ name: 'Learn', href: '/learn/' }, { name: 'Ideas', href: '/learn/ideas/' }, { name: d.title, href }]}>
+  <JsonLd slot="head" data={{ '@type': 'Article', headline: d.title, description: d.description, dateModified: d.lastReviewed.toISOString().slice(0, 10), inLanguage: 'en', author: { '@type': 'Person', name: authors.raffaele.name, url: authors.raffaele.url }, publisher: { '@type': 'Organization', name: 'OpenTodo', url: SITE.url }, mainEntityOfPage: `${SITE.url}${href}` }} />
+  <article class="wrap idea">
+    <nav class="article-bar" aria-label="Where this page is">
+      <ol class="article-crumbs">
+        <li><a href="/learn/">Learn</a></li>
+        <li><a href="/learn/ideas/">Ideas</a></li>
+        <li><a href={topicHref(d.topic)}>{d.topic}</a></li>
+        <li aria-current="page">{d.title}</li>
+      </ol>
+    </nav>
+    <header class="idea-head">
+      <p class="idea-card-meta"><a href={topicHref(d.topic)}>{d.topic}</a>{label && <span class="idea-new">{label}</span>}</p>
+      <h1>{d.title}</h1>
+      <p class="lede">Try this if… {d.trigger}</p>
+    </header>
+    <div class="idea-grid-page">
+      <div class="idea-text">
+        {d.recipe && (
+          <div class="idea-recipe">
+            <p class="idea-recipe-kind">{d.recipe.kind === 'filter' ? 'The filter' : 'The line to type'}</p>
+            <pre><code>{d.recipe.line}</code></pre>
+            <p><strong>Shows you:</strong> {d.recipe.shows}</p>
+            <p class="idea-recipe-try"><a href="/features/playground/">{PLAYGROUND[d.recipe.kind]}</a></p>
+          </div>
+        )}
+        <div class="prose idea-body"><Content /></div>
+        {start && <p class="idea-start"><Icon name="arrow-right" size={16} /> <span>Start from the {start.label.toLowerCase()} <a href={start.href}>{start.title}</a></span></p>}
+        <p class="idea-docs"><span>In the docs:</span> {d.sources.map((s, i) => <>{i > 0 && ', '}<a href={s}>{docTitle(s)}</a></>)}</p>
+      </div>
+      <div class="idea-pic">
+        <LessonShot id={`ideas/${idea.id}`} name={d.shot.name} caption={d.shot.caption} eager />
+      </div>
+    </div>
+    {more.length > 0 && (
+      <section class="idea-more" aria-labelledby="more-ideas">
+        <h2 id="more-ideas">More {d.topic.toLowerCase()} ideas</h2>
+        <div class="idea-grid">{more.map((i) => <IdeaCard idea={i} showTopic={false} />)}</div>
+      </section>
+    )}
+  </article>
+  <EndCta title="Try it in the real app." />
+</Base>

@@ -14,7 +14,7 @@ To Do is a good app. It is free, it is calm, and many people have years of lists
 
 ## What OpenTodo is
 
-OpenTodo is a free, open-source task manager (AGPL-3.0). It runs on a server you choose, your own or one a [host runs for you](/hosting/), so your lists stay with you and no company can retire them. [Set up your own server](/docs/getting-started/#set-up-your-own-server)
+OpenTodo is a free, open-source task manager (AGPL-3.0). It runs on a server you choose, your own or one a [host runs for you](/get/run/), so your lists stay with you and no company can retire them. [Set up your own server](/docs/getting-started/#set-up-your-own-server)
 
 You use it [in the browser or installed as an app](/docs/install-app/) on your computer, on [Android](/docs/android-app/) and on [iPhone and iPad](/docs/ios-app/), and it keeps working offline. To look around first, open the [demo](https://demo.open-todo.app): a private sandbox with sample tasks, no account needed. [Try the demo](/docs/getting-started/#try-the-demo)
 

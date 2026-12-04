@@ -68,8 +68,8 @@ OpenTodo recognises the backup as it is: no renaming, no spreadsheet. [Todoist](
 
 ## Your first week
 
-- Rebuild your Todoist filters as saved views: `@waiting & open`, `#Work & p1 & due <= tomorrow`. The syntax is close to Todoist's. [Save a filter as a view](/how-to/save-a-filter-as-a-view/) [Find tasks with a filter](/docs/labels-and-filters/#find-tasks-with-a-filter)
-- Turn on notifications on each device so the imported reminders arrive while the app is closed. [Set a reminder](/how-to/set-a-reminder/) [Add a reminder](/docs/recurring-and-reminders/#add-a-reminder)
-- Share the projects you shared before, with a role per person. [Share a project](/how-to/share-a-project/) [Share a project](/docs/sharing/#share-a-project)
+- Rebuild your Todoist filters as saved views: `@waiting & open`, `#Work & p1 & due <= tomorrow`. The syntax is close to Todoist's. [Save a filter as a view](/learn/library/how-tos/save-a-filter-as-a-view/) [Find tasks with a filter](/docs/labels-and-filters/#find-tasks-with-a-filter)
+- Turn on notifications on each device so the imported reminders arrive while the app is closed. [Set a reminder](/learn/library/how-tos/set-a-reminder/) [Add a reminder](/docs/recurring-and-reminders/#add-a-reminder)
+- Share the projects you shared before, with a role per person. [Share a project](/learn/library/how-tos/share-a-project/) [Share a project](/docs/sharing/#share-a-project)
 - Quick add works like Todoist's: `Call Sam tomorrow 3pm #Work @call p2`, and `every monday` sets a repeat rule. [Quick add syntax](/docs/quick-add/) [Repeat and remind](/docs/quick-add/#repeat-and-remind)
 - Keep the backup until you are sure. An import can be undone at any time, and the same file imported twice creates nothing new. [Duplicates](/docs/import-export/#duplicates)

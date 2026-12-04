@@ -31,4 +31,4 @@ Then put all four on a dashboard, side by side; a [dashboard](/docs/views/) show
 
 ## Use it in your review
 
-The matrix works best once a week, during your [weekly review](/guides/weekly-review/): empty the Drop box, give Schedule tasks a date, and hand Delegate tasks to someone (assign them in a [shared project](/docs/sharing/)).
+The matrix works best once a week, during your [weekly review](/learn/library/methods/weekly-review/): empty the Drop box, give Schedule tasks a date, and hand Delegate tasks to someone (assign them in a [shared project](/docs/sharing/)).

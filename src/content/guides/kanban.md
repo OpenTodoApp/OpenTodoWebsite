@@ -30,4 +30,4 @@ A list hides the bottleneck; a board shows it. When the "In progress" column is 
 - A daily glance at the board replaces the stand-up: columns left to right, newest card first. The [Week calendar](/docs/time-blocking/#open-the-calendar) shows whether the In-progress cards fit the week.
 - Each person pins a view `#Launch & @me-ish`: assignees are not a filter term, but `Assigned to me` in the sidebar already lists exactly their cards. [The built-in views](/docs/views/#the-built-in-views)
 - Blocked work goes to Waiting with a comment saying on whom; a saved view `#Launch & search: waiting` collects it. [Find tasks with a filter](/docs/labels-and-filters/#find-tasks-with-a-filter)
-- The [product launch template](/templates/product-launch/) is a board with Backlog, This week, Launch day and Week after, ready to share. [Sections and boards](/docs/sections-and-boards/)
+- The [product launch template](/features/templates/product-launch/) is a board with Backlog, This week, Launch day and Week after, ready to share. [Sections and boards](/docs/sections-and-boards/)

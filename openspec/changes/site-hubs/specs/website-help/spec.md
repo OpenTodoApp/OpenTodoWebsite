@@ -113,8 +113,8 @@ Every paragraph that claims a feature SHALL link to its documentation page. A ho
 ### Requirement: Desktop links lead to the apps page
 When the pinned release has desktop downloads, the Use it card on the home page in every language SHALL name Windows and Mac among the devices. Its "Get the apps" link SHALL lead to `/get/apps/` in the page's language. The Use it part of `/get/` SHALL link "Windows and Mac" to `/get/apps/#computer`. Neither SHALL say that nothing needs installing, since the downloads are installed programs.
 
-#### Scenario: Home card
-- **WHEN** a visitor on `/it/` follows "Get the apps" in the Use it card
+#### Scenario: Home hero
+- **WHEN** a visitor on `/it/` follows "Get the apps" in the Use it card, which took over the hero's store badges
 - **THEN** `/it/get/apps/` opens
 
 #### Scenario: Desktop from Get OpenTodo

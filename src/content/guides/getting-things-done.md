@@ -37,8 +37,8 @@ Pin them to the sidebar; their counts update live, even offline. The [filter lan
 
 ## Review weekly
 
-GTD falls apart without the weekly review. Follow the [weekly review guide](/guides/weekly-review/) and use its template.
+GTD falls apart without the weekly review. Follow the [weekly review guide](/learn/library/methods/weekly-review/) and use its template.
 
 ## Get started
 
-[Import](/docs/import/) the [GTD setup template](/templates/gtd-setup/). It creates the labels, a project with next actions, waiting-for and someday sections, and a repeating task to check every project for a next action.
+[Import](/docs/import/) the [GTD setup template](/features/templates/gtd-setup/). It creates the labels, a project with next actions, waiting-for and someday sections, and a repeating task to check every project for a next action.

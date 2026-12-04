@@ -28,7 +28,7 @@ Spend fifteen minutes together each week on the [board](/docs/sections-and-board
 
 ## Templates to start from
 
-The [Product launch template](/templates/product-launch/) is a ready-made team [board](/docs/sections-and-boards/), and the [First 90 days template](/templates/new-job/) helps a new teammate get going.
+The [Product launch template](/features/templates/product-launch/) is a ready-made team [board](/docs/sections-and-boards/), and the [First 90 days template](/features/templates/new-job/) helps a new teammate get going.
 
 ## Connect your tools
 

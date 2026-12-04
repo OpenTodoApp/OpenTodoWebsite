@@ -42,7 +42,7 @@ The header of each day adds up the estimates of its open tasks against your day 
 - No mouse? Select a task in any list and press <kbd>s</kbd>: the Day view opens with it ready, the arrows move it by 15 minutes or a day, and <kbd>Enter</kbd> places it. [With the keyboard](/docs/place-tasks-on-the-calendar/#with-the-keyboard)
 - **Plan from a list**, in the calendar's More actions menu, opens a side list of a project, a label or a saved view to drag from, such as the *Do now* view of lesson 3. [Place a task on the calendar](/docs/place-tasks-on-the-calendar/#place-a-task-on-the-calendar)
 - Dropping a block back on the Unscheduled lane keeps its date and removes the time. [Place a task on the calendar](/docs/place-tasks-on-the-calendar/#place-a-task-on-the-calendar)
-- The guides [Time blocking with estimates](/guides/time-blocking/) and [The Pomodoro technique](/guides/pomodoro/) go further into both methods. [Focus](/docs/focus/#the-three-timers)
+- The guides [Time blocking with estimates](/learn/library/methods/time-blocking/) and [The Pomodoro technique](/learn/library/methods/pomodoro/) go further into both methods. [Focus](/docs/focus/#the-three-timers)
 
 ## Next level
 

@@ -13,7 +13,7 @@ const s = strings(lang).endCta;
 const to = hrefIn(lang);
 const KINDS: Record<Kind, { title: string; label: string; href: string; icon: string; data?: string }> = {
   demo: { ...s.demo, href: SITE.demo, icon: 'arrow-right', data: 'data-demo' },
-  start: { ...s.start, href: to(NAV.start), icon: 'arrow-right' },
+  start: { ...s.start, href: to(NAV.get), icon: 'arrow-right' },
   'self-host': { ...s.selfHost, href: '/docs/self-hosting/docker/', icon: 'server' },
   import: { ...s.import, href: '/docs/import/', icon: 'folder-input' },
   source: { ...s.source, href: SITE.appRepo, icon: 'code' },

@@ -26,8 +26,8 @@ One person sets things up once; everyone else just gets a good app. This page ha
 
 Each person keeps their own lists private. For shared life, create [shared projects](/docs/sharing/):
 
-- **Household chores**, with tasks that [repeat](/docs/recurrence/) and are assigned to people. Start from the [Household chores template](/templates/household-chores/).
-- **Groceries and meals**, where whoever is in the shop sees the list live. Try the [Meal planning template](/templates/meal-planning/).
-- **Big projects** like a move, [shared](/docs/sharing/) with everyone involved, as in the [Moving house template](/templates/moving-house/).
+- **Household chores**, with tasks that [repeat](/docs/recurrence/) and are assigned to people. Start from the [Household chores template](/features/templates/household-chores/).
+- **Groceries and meals**, where whoever is in the shop sees the list live. Try the [Meal planning template](/features/templates/meal-planning/).
+- **Big projects** like a move, [shared](/docs/sharing/) with everyone involved, as in the [Moving house template](/features/templates/moving-house/).
 
 [Roles](/docs/sharing/) keep it tidy: a viewer can only look, an editor can change tasks, an admin can also manage members.

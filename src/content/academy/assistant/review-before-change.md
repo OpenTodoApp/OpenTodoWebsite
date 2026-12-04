@@ -50,4 +50,4 @@ While a proposal is open, your next message amends it instead of starting over (
 ## Next level
 
 <!-- no-claim -->
-Not every question needs a change: lesson 4, [Ask your list](/academy/assistant/ask-your-list/), asks the assistant what you promised and when.
+Not every question needs a change: lesson 4, [Ask your list](/learn/assistant/ask-your-list/), asks the assistant what you promised and when.

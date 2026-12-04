@@ -14,7 +14,7 @@ related: [invite-someone-with-a-link, turn-a-project-into-a-board]
 ## What you need
 
 <!-- no-claim -->
-- The other person's account on the same server. If they have none yet, use [an invite link](/how-to/invite-someone-with-a-link/) instead; it creates the account and shares the project in one go. [Share a project](/docs/sharing/#share-a-project)
+- The other person's account on the same server. If they have none yet, use [an invite link](/learn/library/how-tos/invite-someone-with-a-link/) instead; it creates the account and shares the project in one go. [Share a project](/docs/sharing/#share-a-project)
 
 ## Steps
 

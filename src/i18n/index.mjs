@@ -21,17 +21,16 @@ export const OTHER_LANGS = Object.keys(LANGS).filter((l) => l !== DEFAULT_LANG);
 // src/lib/install.ts; scripts/test/i18n.test.mjs fails when they drift apart.
 export const GERMAN_PAGES = [
   '/features/', '/features/plan/', '/features/capture/', '/features/projects/', '/features/devices/', '/features/integrations/', '/features/admin/',
-  '/start/',
-  '/install/', '/install/iphone-ipad/', '/install/android/', '/install/windows/', '/install/mac/', '/install/linux/', '/install/chromeos/',
-  '/self-host/',
-  '/switch/', '/switch/todoist/', '/switch/microsoft-todo/', '/switch/things/',
+  '/get/', '/get/iphone-ipad/', '/get/android/', '/get/windows/', '/get/mac/', '/get/linux/', '/get/chromeos/',
+  '/get/run/self-host/',
+  '/learn/library/switch/', '/learn/library/switch/todoist/', '/learn/library/switch/microsoft-todo/', '/learn/library/switch/things/',
 ];
 
 /** The translated pages, by English path, and the languages besides English each exists in. */
 // The home page and the phone apps page (phone-apps-page) exist in every language.
 export const TRANSLATED_PAGES = {
   '/': OTHER_LANGS,
-  '/apps/': OTHER_LANGS,
+  '/get/apps/': OTHER_LANGS,
   ...Object.fromEntries(GERMAN_PAGES.map((p) => [p, ['de']])),
 };
 

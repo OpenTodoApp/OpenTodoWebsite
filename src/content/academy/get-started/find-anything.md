@@ -33,13 +33,13 @@ You wrote it down weeks ago: the engineer's number, the train to Leeds, the thin
 2. Type the word you remember. It does not have to be in the title: `engineer` finds *Book the boiler service*, because the word is in its notes. Case and accents do not matter, and the start of a word is enough. [What it finds](/docs/search/#what-it-finds)
 3. Move with <kbd>↑</kbd> and <kbd>↓</kbd> and press <kbd>Enter</kbd>. The task opens, with its project named above it, ready to change. [What it finds](/docs/search/#what-it-finds)
 4. Looking for the same kind of task every week? Type a filter query into the same box, such as `@call & due <= 7 days`, and choose **Open as a new view**. [Filter queries inline](/docs/search/#filter-queries-inline)
-5. Choose **Save as view** and give it a name, such as *Calls this week*. The how-to [Save a filter as a view](/how-to/save-a-filter-as-a-view/) shows how to group, sort and change it later. The view is pinned to Favourites in the sidebar, with a live count, on all your devices. [Save your own views](/docs/saved-views/#save-your-own-views)
+5. Choose **Save as view** and give it a name, such as *Calls this week*. The how-to [Save a filter as a view](/learn/library/how-tos/save-a-filter-as-a-view/) shows how to group, sort and change it later. The view is pinned to Favourites in the sidebar, with a live count, on all your devices. [Save your own views](/docs/saved-views/#save-your-own-views)
 
 ## Finished, or deleted
 
 A task you ticked off leaves its list, but it is not gone. **Completed** in the sidebar (<kbd>g</kbd> then <kbd>c</kbd>) lists what you finished, newest first, and has its own search box. Search finds completed tasks too, marked as done. [Built-in views](/docs/built-in-views/#what-each-view-shows)
 
-A deleted task never shows up in search. It waits in the **Trash** for 30 days, and comes back to its project with one click: [Restore something you deleted](/how-to/restore-from-the-trash/) has the steps. If it is in neither place, [A task seems to be missing](/how-to/find-a-missing-task/) lists where else to look. [Restore something from the Trash](/docs/trash-and-history/#restore-something-from-the-trash)
+A deleted task never shows up in search. It waits in the **Trash** for 30 days, and comes back to its project with one click: [Restore something you deleted](/learn/library/how-tos/restore-from-the-trash/) has the steps. If it is in neither place, [A task seems to be missing](/learn/library/how-tos/find-a-missing-task/) lists where else to look. [Restore something from the Trash](/docs/trash-and-history/#restore-something-from-the-trash)
 
 ## Good to know
 

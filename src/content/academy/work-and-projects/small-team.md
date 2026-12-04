@@ -23,13 +23,13 @@ A chat thread is good for talking and bad for keeping track. The task that was a
 ## What you need
 
 <!-- no-claim -->
-- A project for the work, like *Client website*. Lesson 2, [A project you can see at a glance](/academy/work-and-projects/project-at-a-glance/), sets one up.
+- A project for the work, like *Client website*. Lesson 2, [A project you can see at a glance](/learn/work-and-projects/project-at-a-glance/), sets one up.
 - Your colleagues with an account on the same server, or a few minutes to bring them in.
 
 ## Steps
 
-1. Bring the team onto the server. Someone who runs it follows [Invite people to your server](/how-to/invite-people-to-your-server/); if you own or administer the server, an invite link from the project's **Share** dialog can also create the account and share the project in one go. [Who can bring new people](/docs/sharing/#who-can-bring-new-people)
-2. Share the project and pick a role for each person: the steps are in the how-to [Share a project](/how-to/share-a-project/). [Share a project](/docs/sharing/#share-a-project)
+1. Bring the team onto the server. Someone who runs it follows [Invite people to your server](/learn/library/how-tos/invite-people-to-your-server/); if you own or administer the server, an invite link from the project's **Share** dialog can also create the account and share the project in one go. [Who can bring new people](/docs/sharing/#who-can-bring-new-people)
+2. Share the project and pick a role for each person: the steps are in the how-to [Share a project](/learn/library/how-tos/share-a-project/). [Share a project](/docs/sharing/#share-a-project)
 3. Choose roles on purpose. Most of the team are **editors**: they add, edit, complete and assign tasks. A client who only follows along is a **viewer** and can still comment. Make one colleague **admin** if they should manage members too. [Choose a role](/docs/roles-and-assignments/#choose-a-role)
 4. Give every task one owner. Select it, press <kbd>Shift</kbd>+<kbd>A</kbd>, type a name and press <kbd>Enter</kbd>, or choose someone under **Assignee** in the open task. Their avatar shows on the row and they get a notification. [Assign tasks](/docs/roles-and-assignments/#assign-tasks)
 5. Ask your question on the task, not in the chat. Open it, write under **Comments**, type `@` to mention someone, and post with <kbd>Ctrl</kbd>+<kbd>Enter</kbd>. The person you mention is notified, and **Reply** keeps a conversation together. [Comment on a task](/docs/comments-and-activity/#comment-on-a-task)
@@ -49,4 +49,4 @@ A chat thread is good for talking and bad for keeping track. The task that was a
 ## Next level
 
 <!-- no-claim -->
-Once the team works from one project, close each week together: lesson 6, [Look back once a week](/academy/work-and-projects/weekly-review/).
+Once the team works from one project, close each week together: lesson 6, [Look back once a week](/learn/work-and-projects/weekly-review/).

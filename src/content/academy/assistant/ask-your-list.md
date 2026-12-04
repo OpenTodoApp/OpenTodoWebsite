@@ -19,7 +19,7 @@ Some questions about your list have no filter. You said you would do a few thing
 
 ## What you need
 
-- A server where the owner has turned the assistant on, and your consent given once in the panel. Lesson 1, [What the assistant can and cannot do](/academy/assistant/assistant-setup/), covers both. [Before your first message](/docs/assistant-privacy/#before-your-first-message)
+- A server where the owner has turned the assistant on, and your consent given once in the panel. Lesson 1, [What the assistant can and cannot do](/learn/assistant/assistant-setup/), covers both. [Before your first message](/docs/assistant-privacy/#before-your-first-message)
 - A few tasks to ask about. In the example, Sam has tasks for a friend, Alex, in a Friends project, some open and some already done.
 
 ## Steps
@@ -47,4 +47,4 @@ It also helps to name the person and the thing in the title, as in *Return Alex'
 ## Next level
 
 <!-- no-claim -->
-If you already talk to an AI tool all day, it can read the same list: lesson 5, [Your own AI tool, with your list](/academy/assistant/claude-and-mcp/), connects it.
+If you already talk to an AI tool all day, it can read the same list: lesson 5, [Your own AI tool, with your list](/learn/assistant/claude-and-mcp/), connects it.

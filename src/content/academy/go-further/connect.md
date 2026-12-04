@@ -36,7 +36,7 @@ Your tasks are not the only thing you look at in a day. There is a calendar, per
 
 ## Which one to pick
 
-- **Home Assistant** shows your lists as to-do lists, counts what is due and fires an event when a task changes; the idea [A task when the washing machine finishes](/academy/ideas/washing-machine-done/) uses it. [Home Assistant](/docs/home-assistant/)
+- **Home Assistant** shows your lists as to-do lists, counts what is due and fires an event when a task changes; the idea [A task when the washing machine finishes](/learn/ideas/washing-machine-done/) uses it. [Home Assistant](/docs/home-assistant/)
 - **n8n** creates and completes tasks from hundreds of other services, and starts a workflow when a task changes. [n8n](/docs/n8n/)
 - **Calendar sync** writes dated tasks into your calendar as events, and moving an event there moves the task. [Calendar sync](/docs/calendar-sync/)
 - **The `ot` command** adds and completes tasks from a terminal or a script. It is a separate program for the machine you type on, not part of the server. [Install](/docs/cli/#install)

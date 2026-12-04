@@ -27,10 +27,10 @@ const day = d.checkedOn.toLocaleDateString(s.dateLocale, { day: 'numeric', month
 const v = { app: d.app };
 const [checkedBefore, checkedAfter] = s.checked.split('{date}').map((t) => fill(t, { app: d.app, version: versionTag }));
 ---
-<Base title={fill(s.title, v)} description={fill(s.description, { app: d.app, summary: d.summary })} ogType="article" crumbs={[{ name: s.crumb, href: to('/switch/') }, { name: d.app, href: to(`/switch/${id}/`) }]} lang={lang}>
+<Base title={fill(s.title, v)} description={fill(s.description, { app: d.app, summary: d.summary })} ogType="article" crumbs={[{ name: s.crumb, href: to('/learn/library/switch/') }, { name: d.app, href: to(`/learn/library/switch/${id}/`) }]} lang={lang}>
   <section class="page-head">
     <div class="wrap narrow">
-      <p class="breadcrumb"><a href={to('/switch/')}>{s.crumb}</a></p>
+      <p class="breadcrumb"><a href={to('/learn/library/switch/')}>{s.crumb}</a></p>
       <h1 style="font-size: clamp(2rem, 1.4rem + 2.6vw, 3.2rem)">{d.title}</h1>
       <p class="lede">{d.summary}</p>
       <p class="updated"><Icon name="calendar-check" size={16} /> {checkedBefore}<time datetime={d.checkedOn.toISOString().slice(0, 10)}>{day}</time>{checkedAfter}</p>

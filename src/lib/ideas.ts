@@ -8,9 +8,9 @@ import { manifest } from './bundle';
 import { lessonHref } from './academy';
 
 export type Idea = CollectionEntry<'ideas'>;
-export const ideaHref = (slug: string) => `/academy/ideas/${slug}/`;
+export const ideaHref = (slug: string) => `/learn/ideas/${slug}/`;
 export const topicSlug = (t: string) => t.toLowerCase();
-export const topicHref = (t: string) => `/academy/ideas/topic/${topicSlug(t)}/`;
+export const topicHref = (t: string) => `/learn/ideas/topic/${topicSlug(t)}/`;
 export const IDEA_TOPIC_LINES: Record<string, string> = {
   Home: 'Chores, upkeep and the things a house needs.',
   Family: 'Lists the people you live with can share.',
@@ -52,5 +52,5 @@ export async function startFrom(idea: Idea) {
   const coll = s.kind === 'template' ? 'templates' : 'howto';
   const e = await getEntry(coll, s.slug);
   if (!e) throw new Error(`idea "${idea.id}" starts from ${s.kind} "${s.slug}", which does not exist`);
-  return { label: s.kind === 'template' ? 'Template' : 'How-to', href: s.kind === 'template' ? `/templates/${s.slug}/` : `/how-to/${s.slug}/`, title: e.data.title };
+  return { label: s.kind === 'template' ? 'Template' : 'How-to', href: s.kind === 'template' ? `/features/templates/${s.slug}/` : `/learn/library/how-tos/${s.slug}/`, title: e.data.title };
 }

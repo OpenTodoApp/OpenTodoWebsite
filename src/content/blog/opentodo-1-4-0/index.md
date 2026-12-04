@@ -45,7 +45,7 @@ The layout is the same every time and kept on the device, so a new note appears 
 The assistant now answers with the app's own views: tasks as rows you can tick off, a planned day, a board column, a map. You can edit a proposal before you apply it, it remembers short facts you tell it, it is one click away in the menus where you work, routines' AI steps show the same blocks, and Claude, ChatGPT and VS Code can show your tasks the way OpenTodo draws them through MCP Apps. A question that only reads costs about a third less. See [Answers that show your tasks](/docs/assistant-answers/) and [Blocks in the assistant's answer](/docs/mcp/#blocks-in-the-assistants-answer-mcp-apps).
 
 <!-- no-claim -->
-That deserves more than a paragraph: [Changes you approve](/academy/assistant/review-before-change/), a lesson in the Academy, has the full tour.
+That deserves more than a paragraph: [Changes you approve](/learn/assistant/review-before-change/), a lesson in the Academy, has the full tour.
 
 ## Also new
 

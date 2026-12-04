@@ -23,8 +23,8 @@ A chore that one person always does stops being shared, and a chore that "whoeve
 ## What you need
 
 <!-- no-claim -->
-- A project for the house, shared with at least one other person. Lesson 1, [One list for the whole household](/academy/home-and-family/shared-household-list/), sets one up.
-- A chore that comes back on a schedule, like *Empty the dishwasher every day*. Lesson 2, [Chores that come back on their own](/academy/home-and-family/recurring-chores/), shows how.
+- A project for the house, shared with at least one other person. Lesson 1, [One list for the whole household](/learn/home-and-family/shared-household-list/), sets one up.
+- A chore that comes back on a schedule, like *Empty the dishwasher every day*. Lesson 2, [Chores that come back on their own](/learn/home-and-family/recurring-chores/), shows how.
 
 ## Steps
 

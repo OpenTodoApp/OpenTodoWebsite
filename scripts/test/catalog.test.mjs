@@ -10,14 +10,14 @@ const dist = path.resolve('dist');
 const built = fs.existsSync(path.join(dist, 'search.json'));
 
 test('Features and the Academy use the same catalog layout and search box', { skip: !built && 'no dist/ (run npm run build first)' }, () => {
-  for (const page of ['features/index.html', 'features/plan/index.html', 'academy/library/index.html', 'academy/library/how-tos/index.html', 'academy/library/topic/task-management/index.html']) {
+  for (const page of ['features/index.html', 'features/plan/index.html', 'learn/library/index.html', 'learn/library/how-tos/index.html', 'learn/library/topic/task-management/index.html']) {
     const root = load(path.join(dist, page));
     assert.ok(root.querySelector('.catalog-rail'), `${page}: rail`);
     assert.ok(root.querySelector('#catalog-q'), `${page}: search`);
     assert.ok(root.querySelector('.catalog-rows li a'), `${page}: rows`);
   }
   // The Academy home has the same search over its own map and library, without a rail (academy D1).
-  const home = load(path.join(dist, 'academy/index.html'));
+  const home = load(path.join(dist, 'learn/index.html'));
   assert.ok(home.querySelector('#catalog-q') && home.querySelector('[data-catalog-main] #fix'), 'academy home: search and sections');
   const overview = load(path.join(dist, 'features/index.html'));
   assert.ok(overview.querySelector('#plan a.catalog-more[href="/features/plan/"]'), 'overview links each group');

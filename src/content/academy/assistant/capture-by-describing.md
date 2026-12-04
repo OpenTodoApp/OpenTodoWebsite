@@ -19,7 +19,7 @@ Some mornings the list is not a list yet. It is a sentence you keep repeating to
 
 ## What you need
 
-- The assistant turned on by your server's owner, and your consent given once. Lesson 1, [What the assistant can and cannot do](/academy/assistant/assistant-setup/), shows both. [Before your first message](/docs/assistant-privacy/#before-your-first-message)
+- The assistant turned on by your server's owner, and your consent given once. Lesson 1, [What the assistant can and cannot do](/learn/assistant/assistant-setup/), shows both. [Before your first message](/docs/assistant-privacy/#before-your-first-message)
 - Something on your mind with more than one thing to do in it.
 
 ## Steps
@@ -46,4 +46,4 @@ A whiteboard or a handwritten list works too: **Add photo** attaches up to 4 pho
 ## Next level
 
 <!-- no-claim -->
-Before you apply, shape what it proposed: lesson 3, [Changes you approve](/academy/assistant/review-before-change/), unchecks, edits and undoes a proposal.
+Before you apply, shape what it proposed: lesson 3, [Changes you approve](/learn/assistant/review-before-change/), unchecks, edits and undoes a proposal.

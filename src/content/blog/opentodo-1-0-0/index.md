@@ -47,7 +47,7 @@ To be honest about those numbers: they are CI measurements, in desktop Chromium 
 
 Replace the image or the binary and restart. There is no migration and no new required variable since 0.24.0. Coming from an older release, back up first, read the upgrade notes of the releases you skip, and upgrade the server before your devices. See [Updating](/docs/self-hosting/docker/#updating).
 
-If you would rather not run a server yourself, OpenTodo also runs on a managed pod: see [Hosting](/hosting/) and [Running on PikaPods](/docs/self-hosting/pikapods/).
+If you would rather not run a server yourself, OpenTodo also runs on a managed pod: see [Hosting](/get/run/) and [Running on PikaPods](/docs/self-hosting/pikapods/).
 
 ## Thank you
 

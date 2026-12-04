@@ -36,7 +36,7 @@ A day list grows faster than a day. By mid-morning there are nine things on it, 
 4. Work through the five, and tick each one off. The waiting group keeps its order, and its first task comes in when you finish one. [Who gets a slot](/docs/today-limit/#who-gets-a-slot)
 5. Something waiting can't wait? Choose **Take a slot** on its row or in its Actions menu (on a phone, a long press). The last task that came in by the usual order goes back to waiting, and **Give back the slot** undoes it. [Take a slot](/docs/today-limit/#take-a-slot)
 
-To give the five a time on the calendar and see whether the day fits, follow [Plan your day with Today and the calendar](/how-to/plan-your-day/). [Plan your day with Today](/docs/today-and-upcoming/#plan-your-day-with-today)
+To give the five a time on the calendar and see whether the day fits, follow [Plan your day with Today and the calendar](/learn/library/how-tos/plan-your-day/). [Plan your day with Today](/docs/today-and-upcoming/#plan-your-day-with-today)
 
 ## Who gets a slot
 

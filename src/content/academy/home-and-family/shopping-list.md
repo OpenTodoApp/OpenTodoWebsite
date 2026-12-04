@@ -23,7 +23,7 @@ Most of a shopping list is the same every week: milk, bread, eggs, the oats nobo
 ## What you need
 
 <!-- no-claim -->
-- A project for the shopping, say *Groceries*. If you share a server with the people you live with, lesson 1, [One list for the whole household](/academy/home-and-family/shared-household-list/), shares it with them.
+- A project for the shopping, say *Groceries*. If you share a server with the people you live with, lesson 1, [One list for the whole household](/learn/home-and-family/shared-household-list/), shares it with them.
 - The things you buy most weeks, to type in once.
 
 ## Steps
@@ -48,4 +48,4 @@ Rename an aisle section to match your shop ("Fridge"), move it or give it anothe
 ## Next level
 
 <!-- no-claim -->
-Rather tick things off with a pen in the shop? Print the list in aisle order: [A shopping list on paper](/academy/ideas/printed-shopping-list/).
+Rather tick things off with a pen in the shop? Print the list in aisle order: [A shopping list on paper](/learn/ideas/printed-shopping-list/).

@@ -23,7 +23,7 @@ const others = all.filter((o) => o.slug !== p.slug);
 <Base title={fill(s.title, { name: p.name })} description={fill(s.description, { name: p.name })} ogType="article" lang={lang}>
   <section class="page-head">
     <div class="wrap narrow">
-      <p class="breadcrumb"><a href={to('/install/')}>{s.crumb}</a></p>
+      <p class="breadcrumb"><a href={to('/get/')}>{s.crumb}</a></p>
       <h1>{fill(s.title, { name: p.name })}</h1>
       <p class="lede">{fill(s.lede, { browser: p.browser })} <a href={INSTALL_DOC}>{s.ledeLink}</a></p>
     </div>
@@ -47,7 +47,7 @@ const others = all.filter((o) => o.slug !== p.slug);
       <p>{p.reminders.text} <a href={p.reminders.doc}>{s.remindersLink}</a></p>
 
       <h2>{s.shareH2}</h2>
-      <p>{p.share.text} <a href={p.share.doc}>{s.shareLink}</a> · <a href="/capture/">{s.shareMore}</a></p>
+      <p>{p.share.text} <a href={p.share.doc}>{s.shareLink}</a> · <a href="/features/capture/">{s.shareMore}</a></p>
 
       <h2>{s.offlineH2}</h2>
       <p>{s.offline} <a href="/docs/install-app/#keep-using-it-offline">{s.offlineLink}</a></p>
@@ -61,7 +61,7 @@ const others = all.filter((o) => o.slug !== p.slug);
       <h2 id="other-title" style="font-size: 1.5rem">{s.othersH2}</h2>
       <ul class="grid grid-3 plain">
         {others.map((o) => (
-          <li><a class="card" href={to(`/install/${o.slug}/`)}><span class="card-icon"><Icon name={o.icon} size={22} /></span><h3>{o.name}</h3><p>{o.short}</p></a></li>
+          <li><a class="card" href={to(`/get/${o.slug}/`)}><span class="card-icon"><Icon name={o.icon} size={22} /></span><h3>{o.name}</h3><p>{o.short}</p></a></li>
         ))}
       </ul>
     </div>

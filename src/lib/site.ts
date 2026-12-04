@@ -14,9 +14,9 @@ export const SITE = {
   x: 'https://x.com/opentodoapp',
   // Managed hosting (hosting-choice): a plain link; PikaPods shares part of its revenue with the project.
   pikapods: 'https://www.pikapods.com/apps/opentodo',
-  // The iPhone and iPad app (phone-apps-page): only /apps/ links the stores; other badges lead there.
+  // The iPhone and iPad app (phone-apps-page): only /get/apps/ links the stores; other badges lead there.
   appStore: 'https://apps.apple.com/us/app/opentodo/id6832200428',
-  // The Android app on Google Play (google-play-badge): linked from /apps/ like the App Store.
+  // The Android app on Google Play (google-play-badge): linked from /get/apps/ like the App Store.
   googlePlay: 'https://play.google.com/store/apps/details?id=app.opentodo',
   // Search engine ownership tokens (website-seo-depth D5): the maintainer pastes the value from
   // Google Search Console or Bing Webmaster Tools here; empty means no tag.
@@ -24,12 +24,12 @@ export const SITE = {
   analytics: { src: 'https://analytics.pixari.dev/script.js', websiteId: 'c7bcfbcc-b1cc-4168-b49b-8a4bb5e47f92' },
 };
 
-// Where the header and footer send people (website-shell-v2 D2). Each later change of the
-// redesign repoints one target here: /features/, /academy/ and /start/.
+// The header's destinations are the hubs (scripts/lib/hubs.mjs, site-hubs D1). NAV keeps the two
+// targets other components link by name.
 export const NAV = {
   features: '/features/',
-  academy: '/academy/',
-  start: '/start/',
+  learn: '/learn/',
+  get: '/get/',
 };
 
 /** A release's notes on GitHub (website-retire-whats-new): the full list of changes of every version. */

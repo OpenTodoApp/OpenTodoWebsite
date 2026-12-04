@@ -71,7 +71,7 @@ OpenTodo reads the ZIP as it is; do not unpack it. [Switch from Vikunja](/docs/s
 
 ## Your first week
 
-- Share the projects you shared in Vikunja, editors for everyone, and assign the tasks again. [Share a project](/how-to/share-a-project/) [Assign tasks](/docs/sharing/#assign-tasks)
+- Share the projects you shared in Vikunja, editors for everyone, and assign the tasks again. [Share a project](/learn/library/how-tos/share-a-project/) [Assign tasks](/docs/sharing/#assign-tasks)
 - Switch a project between its list and its board with <kbd>v</kbd>; the buckets you imported are its columns. [Switch to a board](/docs/sections-and-boards/#switch-to-a-board)
 - Blocked by arrived as dependencies: a task waiting on another is not offered as available until that one is done. [Wait for another task](/docs/notes-and-subtasks/#wait-for-another-task)
 - The Gantt chart: a project's tasks as bars on a timeline, with deadlines and today. [Timeline](/docs/project-timeline/)

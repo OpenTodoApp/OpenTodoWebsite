@@ -29,4 +29,4 @@ All your projects, sections, tasks and subtasks, labels, reminders and saved vie
 ## Good to know
 
 - Loading the file into another server recreates everything with its original ids, so it round-trips exactly; comments are the one thing not imported, because they belong to their authors. [Own export](/docs/import/#own-export-opentodo)
-- The person who runs your server can also set up automatic backups of the whole server. [Turn on backups](/how-to/turn-on-backups/) [Backups](/docs/backups/)
+- The person who runs your server can also set up automatic backups of the whole server. [Turn on backups](/learn/library/how-tos/turn-on-backups/) [Backups](/docs/backups/)

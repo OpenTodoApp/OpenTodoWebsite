@@ -23,12 +23,12 @@ The car insurance, the haircut, the reply you owe someone, the light bulbs. Each
 ## What you need
 
 <!-- no-claim -->
-- An account on an OpenTodo server, or the demo. No account yet? [Start here](/start/).
+- An account on an OpenTodo server, or the demo. No account yet? [Start here](/get/).
 - Five minutes and whatever is on your mind.
 
 ## Steps
 
-1. Sign in with your invitation, or open the demo, as in [Sign in and add your first task](/how-to/sign-in-and-add-your-first-task/). [Open OpenTodo](/docs/getting-started/#open-opentodo)
+1. Sign in with your invitation, or open the demo, as in [Sign in and add your first task](/learn/library/how-tos/sign-in-and-add-your-first-task/). [Open OpenTodo](/docs/getting-started/#open-opentodo)
 2. Go to the **Inbox**. On your very first visit a start guide opens over it. You can add your first task in its own box, or close it with **Skip all**, the × or <kbd>Esc</kbd>; it does not come back on its own. [Your first visit](/docs/your-first-task/#your-first-visit)
 3. Click **Add a task to your Inbox…**, type the first thing on your mind and press <kbd>Enter</kbd>. The box stays open, so type the next one straight away, and the next, until nothing is left. Do not sort or date them now. [Add your first task](/docs/your-first-task/#add-your-first-task)
 4. Watch for words that sound like dates. In *Reply to Alex about Saturday*, quick add reads Saturday as the due date and shows it as a chip under the box. If you only meant the word, click the × on its chip and it stays in the title. [Give it a date](/docs/your-first-task/#give-it-a-date)
@@ -48,4 +48,4 @@ The Inbox holds tasks that are not in a project yet, so nothing has to have a pl
 
 ## Next level
 
-Next time, put the date and the project in the same line you type: [Say it in one line](/academy/get-started/quick-add/).
+Next time, put the date and the project in the same line you type: [Say it in one line](/learn/get-started/quick-add/).

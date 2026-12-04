@@ -25,6 +25,6 @@ test('three steps repeated from a how-to are named; two are fine', () => {
 
 test('the published Academy paths agree with their lesson files', () => {
   for (const p of academyPaths()) {
-    if (p.live) for (const l of p.lessons) assert.ok(!academyHidden().has(`/academy/${p.path}/${l}/`));
+    if (p.live) for (const l of p.lessons) assert.ok(!academyHidden().has(`/learn/${p.path}/${l}/`));
   }
 });

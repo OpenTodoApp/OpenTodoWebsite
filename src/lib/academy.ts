@@ -1,5 +1,6 @@
 // The Academy (academy D1, D3, D6, D8): its paths in map order, their lessons, which of them are
 // live, and each lesson's recorded media read from the recorder's manifest.
+import { entryHref } from '../../scripts/lib/moves.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import type { ImageMetadata } from 'astro';
@@ -14,12 +15,13 @@ export interface ManifestFile { name: string; sha256?: string; kind: 'screenshot
 export interface Manifest { release: string; recordedOn: string; files: ManifestFile[] }
 
 export const STAGE_TITLES: Record<number, string> = { 1: 'Start here', 2: 'Pick the one that fits, or do both', 3: 'Go further', 4: 'Work with an assistant' };
-export const pathHref = (slug: string) => `/academy/${slug}/`;
-export const lessonHref = (id: string) => `/academy/${id}/`;
+export const pathHref = (slug: string) => `/learn/${slug}/`;
+export const lessonHref = (id: string) => `/learn/${id}/`;
 export const lessonTitle = (seoTitle: string) => `${seoTitle}${ACADEMY_SUFFIX}`;
 
-const REUSE_ROUTES: Record<string, string> = { howto: 'how-to', guide: 'guides', template: 'templates', toolkit: 'toolkit', idea: 'academy/ideas' };
-export const reuseHref = (kind: string, slug: string) => `/${REUSE_ROUTES[kind]}/${slug}/`;
+// Where a reused piece lives (site-hubs D3), by the kind a lesson names in `reuses`.
+const REUSE_COLLECTION: Record<string, string> = { howto: 'howto', guide: 'guides', template: 'templates', toolkit: 'toolkit' };
+export const reuseHref = (kind: string, slug: string) => (kind === 'idea' ? `/learn/ideas/${slug}/` : entryHref(REUSE_COLLECTION[kind], slug));
 const REUSE_COLLECTIONS: Record<string, 'howto' | 'guides' | 'templates' | 'toolkit'> = { howto: 'howto', guide: 'guides', template: 'templates', toolkit: 'toolkit' };
 
 let cache: Promise<{ paths: AcademyPath[]; lessons: Map<string, Lesson> }> | undefined;

@@ -35,4 +35,4 @@ related: [reminders-on-your-phone, make-a-task-repeat]
 
 ## If it does not work
 
-- Nothing arrives on your phone while the app is closed: follow [reminders on your phone](/how-to/reminders-on-your-phone/), which walks through the delivery check. [Notifications](/docs/notifications/#check-that-it-works)
+- Nothing arrives on your phone while the app is closed: follow [reminders on your phone](/learn/library/how-tos/reminders-on-your-phone/), which walks through the delivery check. [Notifications](/docs/notifications/#check-that-it-works)

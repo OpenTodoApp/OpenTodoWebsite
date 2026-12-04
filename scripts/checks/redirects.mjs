@@ -18,7 +18,7 @@ export function parseRedirects(conf) {
       const samples = (line.match(/# e\.g\. (.+)$/)?.[1] ?? '').split(/\s+/).filter(Boolean);
       for (const s of samples) {
         const m = s.match(new RegExp(re[1]));
-        if (m) out.push({ from: s, to: re[2].replace(/\$(\d)/g, (_, n) => m[Number(n)]), line: i + 1 });
+        if (m) out.push({ from: s, to: re[2].replace(/\$(\d)/g, (_, n) => m[Number(n)] ?? ''), line: i + 1 });
         else out.push({ from: s, to: null, line: i + 1 });
       }
     }
