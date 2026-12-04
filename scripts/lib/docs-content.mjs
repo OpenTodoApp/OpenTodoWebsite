@@ -70,7 +70,16 @@ export function docsHref(slug, developer) {
  * developer page becomes /developers/docs/<slug>/ (fragment kept). Nothing else changes.
  */
 export function rewriteBody(html, developer) {
-  return html.replace(/href="\/docs\/([^"#?]+?)\/?((?:#[^"]*)?)"/g, (m, slug, frag) => (developer.has(slug) ? `href="${DEV_BASE}${slug}/${frag}"` : m));
+  return labelChecklists(html).replace(/href="\/docs\/([^"#?]+?)\/?((?:#[^"]*)?)"/g, (m, slug, frag) => (developer.has(slug) ? `href="${DEV_BASE}${slug}/${frag}"` : m));
+}
+
+/**
+ * A Markdown checklist's boxes are disabled inputs without a label, which fails WCAG 1.3.1 and
+ * 4.1.2 (axe "label"): each gets one that says its state, "Done" or "Not done". Nothing else changes.
+ */
+export function labelChecklists(html) {
+  return html.replace(/<input\b(?![^>]*\baria-label=)([^>]*\btype="checkbox"[^>]*)>/g, (m, attrs) =>
+    /\bdisabled\b/.test(attrs) ? `<input${attrs} aria-label="${/\bchecked\b/.test(attrs) ? 'Done' : 'Not done'}">` : m);
 }
 
 /**
