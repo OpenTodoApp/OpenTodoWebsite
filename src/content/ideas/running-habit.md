@@ -20,5 +20,5 @@ lastReviewed: 2026-12-04
 ## Good to know
 
 - The streak counts weeks in a row that reached three runs, so a rainy Tuesday costs nothing. [Times per week or month](/docs/habit-targets/#times-per-week-or-month)
-- A habit done in parts, like ten push-ups three times a day? Give it an amount, and in **Edit** set **Remind me** with **Another time**: each reminder's **Done** adds one part. [Habits](/docs/habits/#make-a-habit)
+- A habit done in parts, like ten push-ups three times a day? Give it an amount, and in **Edit** set **Remind me** with **Another time**: each reminder's **Done** adds one part. [Habits](/docs/habits/#start-a-habit)
 - Forgot to check in on Saturday? Choose the day in the month on the habit's page and mark it Done. [Fix a past day](/docs/habit-days/#fix-a-past-day)
