@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { readDocsContent, treeFor, docsHref, rewriteBody, movedDocs } from '../lib/docs-content.mjs';
+import { readDocsContent, treeFor, docsHref, rewriteBody, movedDocs, labelChecklists } from '../lib/docs-content.mjs';
 import { nginxDocsMoves } from '../lib/moves.mjs';
 import { parseRedirects } from '../checks/redirects.mjs';
 
@@ -75,4 +75,11 @@ test('one redirect rule moves every developer page, and its samples land on the 
   const redirects = parseRedirects(lines.join('\n'));
   assert.deepEqual(redirects.map((r) => [r.from, r.to]).sort(), movedDocs(c).map((m) => [m.from, m.to]).sort());
   assert.deepEqual(nginxDocsMoves(null), []);
+});
+
+test('a checklist box says its state, so screen readers and axe find a label', () => {
+  assert.equal(labelChecklists('<li><input disabled="" type="checkbox"> Back up</li>'), '<li><input disabled="" type="checkbox" aria-label="Not done"> Back up</li>');
+  assert.equal(labelChecklists('<li><input checked="" disabled="" type="checkbox"> Done</li>'), '<li><input checked="" disabled="" type="checkbox" aria-label="Done"> Done</li>');
+  assert.equal(labelChecklists('<input type="checkbox" aria-label="x" disabled>'), '<input type="checkbox" aria-label="x" disabled>');
+  assert.equal(labelChecklists('<input type="search">'), '<input type="search">');
 });
