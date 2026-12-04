@@ -15,7 +15,7 @@ shots:
     caption: The Inbox with four things to sort, each with where it came from and how long it has waited.
   - name: process
     caption: Processing the Inbox, one task at a time, with a key for each decision.
-lastReviewed: 2026-12-02
+lastReviewed: 2026-12-04
 ---
 <!-- no-claim -->
 Work does not arrive in one place. A client writes, a colleague asks for something in a meeting, an idea turns up on the way home. If each of them needs a decision before it is written down, most are not written down. In this lesson everything goes into one Inbox first, and you sort it later, quickly, in one sitting.
@@ -40,6 +40,7 @@ Work does not arrive in one place. A client writes, a colleague asks for somethi
 - Not ready to decide? <kbd>J</kbd> or <kbd>Space</kbd> skips a task for now, and <kbd>K</kbd> goes back to the previous one. [Decide each task](/docs/process-the-inbox/#decide-each-task)
 - With a project you share with someone, <kbd>A</kbd> delegates: it moves the task there and assigns it in one step. [Decide each task](/docs/process-the-inbox/#decide-each-task)
 - Tasks captured on another device while you process join the end of the queue, and it all works offline. [The queue](/docs/process-the-inbox/#the-queue)
+- Short on time? Give the Inbox sections, *Work* and *Home* say, with **+ Add section** under its list, and process one at a time. [Ideas for sections](/docs/sections-and-boards/#ideas-for-sections)
 - On a phone, the decisions are a bar at the bottom: swipe a card right to complete it, left to schedule it. [On a phone](/docs/process-the-inbox/#on-a-phone)
 
 ## Next level
