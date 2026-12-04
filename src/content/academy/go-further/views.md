@@ -15,7 +15,7 @@ shots:
     caption: The project's Fields dialog, with Channel as a choice and an empty row for the next field.
   - name: columns
     caption: The Columns layout gives the field a column of its own, next to the detailed rows.
-lastReviewed: 2026-12-02
+lastReviewed: 2026-12-04
 ---
 <!-- no-claim -->
 A shopping list needs nothing more than a title and a tick box. A launch is different: on Monday you want to know what is due today and what matters most, and for the announcements, which channel each one is for. Sections are right while you plan the launch, and wrong for the week you run it. In this lesson you reshape one project for that week, without moving a single task.
@@ -44,6 +44,7 @@ On a wide screen, **Columns** above the tasks gives each field a column of its o
 - Grouping, order and row layout are kept for each project and label and sync to your devices. In a shared project they are yours alone. [Kept for each project and label](/docs/group-and-order/#kept-for-each-project-and-label)
 - Order by offers Number and Date fields, so a *Cost* or *Go-live* field can sort a list; a Choice field like Channel cannot. [Order by](/docs/group-and-order/#order-by)
 - Dragging a task while another order is shown switches the page back to **Manual order**, and keeps the grouping. [Drag while another order is shown](/docs/group-and-order/#drag-while-another-order-is-shown)
+- Too much on a detailed row? **Show on rows**, lower in the same panel, turns off any property for that page only, the estimate or the labels say. [Choose what rows show](/docs/row-layouts/#choose-what-rows-show)
 - **Settings › Appearance › Theme and density › Task rows** sets the layout for every list without its own choice. [For every list](/docs/row-layouts/#for-every-list)
 
 ## Next level
