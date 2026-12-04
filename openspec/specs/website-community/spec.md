@@ -28,7 +28,7 @@ The About page's "Who makes it" section SHALL name the Discord server as the pla
 - **THEN** one list item links to the Discord server for questions and one links to the issue tracker for bug reports, security reports are still directed to email, and the Discord button is shown
 
 #### Scenario: Help page
-- **WHEN** a visitor reads "Something is wrong" on `/academy/` (the old `/help/` and `/learn/` redirect there) without JavaScript
+- **WHEN** a visitor reads "Something is wrong" on `/learn/` (the old `/help/` and `/academy/` redirect there) without JavaScript
 - **THEN** its introduction links to the Discord server and to the issue tracker, in that order, and the Discord button follows it
 
 ### Requirement: Discord button
@@ -37,21 +37,6 @@ The site SHALL draw one Discord button used everywhere it invites people to the 
 #### Scenario: Recognisable and accessible
 - **WHEN** a visitor tabs to a Discord button in dark mode at 360 px wide
 - **THEN** it shows the blurple background with the logo and "Join us on Discord", a visible focus ring, and the accessibility check of the page passes
-
-### Requirement: Community invitation on the home page and at the end of content pages
-The home page in every language SHALL have a community section, placed after the self-hosting section and before the blog and the closing call to action, that invites visitors to join the Discord server in a friendly, first-person-plural voice (what they will find there: questions answered, set-ups shared, ideas heard by the maintainer) and shows the Discord button. The Support page and the Learn page's troubleshooting section SHALL show the Discord button; the closing call to action of content pages SHALL NOT, since every footer links Discord. Both SHALL read at 360 px wide without JavaScript, and their text SHALL make no claim about the app that needs a docs link.
-
-#### Scenario: English home page
-- **WHEN** a visitor scrolls the home page past "How it works"
-- **THEN** a section titled "Come and say hello." invites them to the Discord server and shows the Discord button
-
-#### Scenario: German home page
-- **WHEN** a visitor opens the German home page
-- **THEN** the same section appears with German text and a German button label
-
-#### Scenario: End of a guide
-- **WHEN** a visitor reaches the end of a guide
-- **THEN** the closing call to action shows one action and no Discord or coffee button, and the footer links Discord
 
 ### Requirement: X account link
 Every page, in every language, SHALL link to the OpenTodo account on X from the footer's Community list, as a text item named "X" after the Discord item. The About page's "Who makes it" section SHALL name the account as the place to follow releases and work in progress in short form, as a link. Both SHALL be plain anchors that load nothing from X until followed: no script, image, frame or request to an X address appears in any built page. The address SHALL be defined once in the site-wide constants (not in the app bundle, since it is a fact about the project, not about a release) so that a changed handle is one edit that updates every page. The links SHALL read at 360 px wide and without JavaScript, reachable by keyboard with a visible focus state, in light and dark.
@@ -112,3 +97,14 @@ Wherever the site offers both Buy Me a Coffee and GitHub Sponsors, Buy Me a Coff
 #### Scenario: Footer and blog posts
 - **WHEN** a visitor reaches the footer of any page, or the end of a blog post
 - **THEN** the Buy me a coffee link comes before the GitHub Sponsors link
+
+### Requirement: Discord button on support and help
+The Support page and the Learn home's "Something is wrong" section SHALL show the Discord button, with one sentence in a first-person-plural voice on what people find there. The home page and the closing call to action of content pages SHALL NOT show it, since every footer links Discord. The text SHALL make no claim about the app that needs a docs link. It SHALL read at 360 px wide without JavaScript.
+
+#### Scenario: Asking from Learn
+- **WHEN** a visitor reads "Something is wrong" on `/learn/` at 360 px wide without JavaScript
+- **THEN** the Discord button is shown and opens the invite
+
+#### Scenario: Home page
+- **WHEN** a visitor opens `/`
+- **THEN** no Discord button or community section is shown above the footer

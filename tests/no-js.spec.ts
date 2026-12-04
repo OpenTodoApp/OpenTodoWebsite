@@ -4,9 +4,9 @@ import fs from 'node:fs';
 import { sitePages } from './pages';
 import de from '../src/i18n/path/de.mjs';
 
-// The five hubs (site-hubs "Five-destination navigation"); Blog joins once a post is published (website-blog spec).
+// The hubs (site-hubs "Five-destination navigation", hosting-in-header); Blog joins once a post is published (website-blog spec).
 // Try the demo stays in the header bar, outside the menu.
-const MENU = ['Features', 'Learn', 'Get OpenTodo', ...(fs.existsSync('dist/blog/index.html') ? ['Blog'] : []), 'Docs'];
+const MENU = ['Features', 'Learn', 'Get OpenTodo', 'Hosting', ...(fs.existsSync('dist/blog/index.html') ? ['Blog'] : []), 'Docs'];
 
 test.use({ javaScriptEnabled: false, viewport: { width: 360, height: 800 } });
 

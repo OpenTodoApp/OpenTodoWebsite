@@ -4,7 +4,7 @@
 
 - [x] 0.1 Archive the in-flight changes this change builds on: `hosting-instapods`, `desktop-downloads`, `ms-todo-home-notice`, `survey-strip` (complete), then `academy`, `google-play-badge`, `api-reference` once their last tasks are done. Verify: `openspec list` no longer lists them, and `openspec validate --all --strict` passes.
 - [x] 0.2 Re-run `openspec validate site-hubs --strict`. For each MODIFIED block whose archived text differs from the version this change copied, carry the difference in. Verify: validate reports the change valid with no "Archive would refuse" notes.
-- [ ] 0.3 Confirm `themes-gallery` is archived, or at least its footer and Features links are merged. Verify: `/themes/` is built and the footer's Product group links it.
+- [x] 0.3 Confirm `themes-gallery` is archived, or at least its footer and Features links are merged. Verify: `/themes/` is built and the footer's Product group links it.
 
 ## 1. Hubs table, header and footer
 

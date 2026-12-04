@@ -127,14 +127,19 @@ pre code { background: none; border: 0; padding: 0; font-size: 0.875rem; }
 .nav-menu .menu-panel { position: absolute; left: 0; right: 0; top: 100%; background: var(--bg); border-bottom: 1px solid var(--line); box-shadow: var(--pop-shadow); padding: 0.5rem var(--gutter) 1rem; }
 .nav-menu .nav-link { display: flex; min-height: 48px; font-size: 1.0625rem; color: var(--strong); padding-inline: 0.25rem; }
 .nav-menu .nav-link[aria-current="page"] { background: none; color: var(--accent-text); }
-/* Five destinations and Try the demo fit on one line from 768 px (site-hubs "Five-destination navigation"). */
+/* The destinations and Try the demo fit on one line from 768 px, in English and German (site-hubs, hosting-in-header). */
 @media (min-width: 768px) {
   .nav-desktop { display: block; }
   .nav-menu { display: none; }
 }
-@media (min-width: 768px) and (max-width: 899px) {
-  .nav-desktop { margin-left: 0.25rem; }
-  .nav-desktop .nav-link { padding-inline: 0.45rem; }
+@media (min-width: 768px) and (max-width: 1023px) {
+  .header-inner { gap: 0.5rem; }
+  /* The mark alone; the name stays for screen readers. */
+  .site-header .brand span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .nav-desktop { margin-left: 0; }
+  .nav-desktop ul { gap: 0; }
+  .nav-desktop .nav-link { padding-inline: 0.4rem; font-size: 0.875rem; }
+  .header-demo { padding-inline: 0.6rem; }
 }
 /* The Microsoft To Do notice: one line in the home page's Use it card (site-hubs). */
 .ms-todo-line { margin: 0.5rem 0 0; font-size: 0.9375rem; }
@@ -907,7 +912,6 @@ a.article-step:hover { background: var(--sel); color: var(--strong); }
 @media (max-width: 639px) { .lp-ctas .btn { flex: 1 1 100%; } }
 
 /* ------------------------------------------------------------ support page */
-@media (min-width: 768px) and (max-width: 899px) { .nav-desktop .nav-link { padding-inline: 0.5rem; } }
 
 /* /support/ (website-support-page D1): a warm hero with the note and the buttons, the
    promises as cards, the costs as one honest card, a callout, a light grid, a sign-off. */

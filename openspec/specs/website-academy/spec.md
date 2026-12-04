@@ -6,7 +6,7 @@ Teaches OpenTodo one need at a time, in the real app: paths of short lessons wit
 ## Requirements
 
 ### Requirement: Academy home
-The site SHALL have an English page at `/academy/` titled "OpenTodo Academy", opened by the header's Academy link, showing in this order:
+The site SHALL have an English page at `/learn/` titled "Learn OpenTodo", opened by the header's Learn link, showing in this order:
 - the catalog search;
 - the map of the stages, each published path with its stage number, title, one line, lesson count and minutes, and stage 2 showing its two paths together;
 - six ideas and a link to all ideas;
@@ -17,14 +17,14 @@ The map SHALL be built from the paths' front matter, so it follows what is publi
 
 #### Scenario: A path being written
 - **WHEN** "Go further" lists six lessons and four are published
-- **THEN** `/academy/` shows every complete path but not "Go further", and the sitemap has no `/academy/go-further/`
+- **THEN** `/learn/` shows every complete path but not "Go further", and the sitemap has no `/learn/go-further/`
 
 #### Scenario: Phone without JavaScript
-- **WHEN** a visitor opens `/academy/` at 360 px wide with JavaScript disabled
+- **WHEN** a visitor opens `/learn/` at 360 px wide with JavaScript disabled
 - **THEN** the stages, ideas, library types and "Something is wrong" are shown one column wide, every link works, no search box is shown, and the page does not scroll sideways
 
 ### Requirement: Path pages
-Each published path SHALL have a page at `/academy/<path>/` with:
+Each published path SHALL have a page at `/learn/<path>/` with:
 - its stage;
 - who it is for;
 - four or five points under "What you'll learn";
@@ -37,8 +37,8 @@ Each published path SHALL have a page at `/academy/<path>/` with:
 A path SHALL list five or six lessons, except the assistant path, which MAY list five. A path whose lesson list names a lesson that does not exist SHALL fail the build. The page SHALL read at 360 px wide without JavaScript.
 
 #### Scenario: Skipping the basics
-- **WHEN** a visitor who already uses OpenTodo opens `/academy/get-started/`
-- **THEN** "Already doing this?" links `/academy/home-and-family/` and `/academy/work-and-projects/`
+- **WHEN** a visitor who already uses OpenTodo opens `/learn/get-started/`
+- **THEN** "Already doing this?" links `/learn/home-and-family/` and `/learn/work-and-projects/`
 
 #### Scenario: A missing lesson
 - **WHEN** `paths/home-and-family.md` lists `whose-turn` and no such lesson exists
@@ -49,7 +49,7 @@ A path SHALL list five or six lessons, except the assistant path, which MAY list
 - **THEN** the path page and the map show a total two minutes higher with no other edit
 
 ### Requirement: Lesson pages
-Each lesson SHALL have a page at `/academy/<path>/<lesson>/` with, in order:
+Each lesson SHALL have a page at `/learn/<path>/<lesson>/` with, in order:
 1. the breadcrumb and its position in the path;
 2. the outcome as its heading;
 3. the need as a "Try this if…" line;
@@ -77,7 +77,7 @@ The facts column SHALL give the sections, the minutes, the review date, the rele
 - **THEN** the clip plays with its English captions, the transcript opens, the steps and screenshots read in one column, and the next-lesson link works
 
 ### Requirement: Ideas
-The site SHALL have ideas, each a page at `/academy/ideas/<idea>/` with:
+The site SHALL have ideas, each a page at `/learn/ideas/<idea>/` with:
 - a title;
 - a "Try this if…" line;
 - a light and dark screenshot pair of the result;
@@ -86,11 +86,11 @@ The site SHALL have ideas, each a page at `/academy/ideas/<idea>/` with:
 - what to start from (a template, lesson or how-to) where one exists;
 - its topic.
 
-An idea SHALL be at most 250 words. Ideas SHALL be listed at `/academy/ideas/`, grouped by topic, with each topic a static page at `/academy/ideas/topic/<topic>/`. An idea that relies on a feature whose first release in the features data is the pinned release SHALL be labelled "New in <version>". An unknown topic SHALL fail the build. The pages SHALL read at 360 px wide without JavaScript.
+An idea SHALL be at most 250 words. Ideas SHALL be listed at `/learn/ideas/`, grouped by topic, with each topic a static page at `/learn/ideas/topic/<topic>/`. An idea that relies on a feature whose first release in the features data is the pinned release SHALL be labelled "New in <version>". An unknown topic SHALL fail the build. The pages SHALL read at 360 px wide without JavaScript.
 
 #### Scenario: Filter without JavaScript
-- **WHEN** a visitor at 360 px wide without JavaScript chooses the topic Work on `/academy/ideas/`
-- **THEN** `/academy/ideas/topic/work/` opens and lists only the Work ideas, with Work marked as current
+- **WHEN** a visitor at 360 px wide without JavaScript chooses the topic Work on `/learn/ideas/`
+- **THEN** `/learn/ideas/topic/work/` opens and lists only the Work ideas, with Work marked as current
 
 #### Scenario: New in this release
 - **WHEN** the pin moves to a release that first ships the feature an idea relies on
@@ -101,10 +101,10 @@ An idea SHALL be at most 250 words. Ideas SHALL be listed at `/academy/ideas/`, 
 - **THEN** the content check fails, names the idea, and says to make it a lesson or shorten it
 
 ### Requirement: Path as a template file
-Each published path SHALL be downloadable at `/academy/<path>.json` as a template file of the pinned release's export format. The file SHALL hold one project titled "Academy: <path title>" and one task per lesson, in order, each with the lesson's need and full address in its description, and no dates or labels. It SHALL be built from the same data as the path page and imported into a server of the pinned release by the template check. The site SHALL keep no record of a visitor's progress.
+Each published path SHALL be downloadable at `/learn/<path>.json` as a template file of the pinned release's export format. The file SHALL hold one project titled "Academy: <path title>" and one task per lesson, in order, each with the lesson's need and full address in its description, and no dates or labels. It SHALL be built from the same data as the path page and imported into a server of the pinned release by the template check. The site SHALL keep no record of a visitor's progress.
 
 #### Scenario: Opening a path in the app
-- **WHEN** a visitor downloads `/academy/get-started.json` and opens it in OpenTodo with Upload a file…
+- **WHEN** a visitor downloads `/learn/get-started.json` and opens it in OpenTodo with Upload a file…
 - **THEN** a project "Academy: Get started" is created with six tasks in lesson order, each linking its lesson
 
 #### Scenario: A release that no longer accepts the file
@@ -189,4 +189,4 @@ Every lesson and idea SHALL follow the voice guide and SHALL link every statemen
 
 #### Scenario: A merged post
 - **WHEN** a visitor opens `/blog/chores-that-come-back/`
-- **THEN** one permanent redirect takes them to `/academy/home-and-family/recurring-chores/`, whose Article states the post's original publish date
+- **THEN** one permanent redirect takes them to `/learn/home-and-family/recurring-chores/`, whose Article states the post's original publish date

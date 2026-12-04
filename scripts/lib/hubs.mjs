@@ -1,4 +1,4 @@
-// The five hubs of the site (site-hubs D1): the header's destinations, the address prefixes each
+// The hubs of the site (site-hubs D1): the header's destinations, the address prefixes each
 // one owns, and so which header item a page marks current and where its breadcrumb starts. One
 // table, read by the header (src/lib/site.ts), the breadcrumbs and the structure checks.
 
@@ -9,6 +9,8 @@ export const HUBS = [
   { id: 'features', label: 'Features', href: '/features/', prefixes: ['/features/', '/themes/'] },
   { id: 'learn', label: 'Learn', href: '/learn/', prefixes: ['/learn/'] },
   { id: 'get', label: 'Get OpenTodo', href: '/get/', prefixes: ['/get/'] },
+  // Where to run OpenTodo (hosting-in-header): inside Get OpenTodo's addresses, current by the longer prefix.
+  { id: 'hosting', label: 'Hosting', href: '/get/run/', prefixes: ['/get/run/'] },
   { id: 'blog', label: 'Blog', href: '/blog/', prefixes: ['/blog/', '/changelog/'] },
   { id: 'docs', label: 'Docs', href: '/docs/', prefixes: ['/docs/', '/developers/'] },
 ];
@@ -23,8 +25,13 @@ export function englishPath(pathname) {
   return p;
 }
 
-/** The hub that owns `pathname`, or null (the home page, About, Support and the other project pages). */
+/**
+ * The hub that owns `pathname`, or null (the home page, About, Support and the other project pages).
+ * When two hubs own it (Hosting inside Get OpenTodo), the longer prefix wins.
+ */
 export function currentHub(pathname) {
   const p = englishPath(pathname);
-  return HUBS.find((h) => h.prefixes.some((pre) => p.startsWith(pre))) ?? null;
+  let best = null, len = -1;
+  for (const h of HUBS) for (const pre of h.prefixes) if (p.startsWith(pre) && pre.length > len) { best = h; len = pre.length; }
+  return best;
 }

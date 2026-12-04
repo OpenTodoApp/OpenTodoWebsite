@@ -27,6 +27,7 @@ export default {
     'Templates': 'Vorlagen',
     'Learn': 'Lernen',
     'Get OpenTodo': 'OpenTodo holen',
+    'Hosting': 'Hosting',
     'Developers': 'Entwickler',
     'API reference': 'API-Referenz',
     'Changelog': 'Änderungen',
