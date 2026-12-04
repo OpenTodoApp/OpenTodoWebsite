@@ -1,0 +1,88 @@
+---
+// One layout for every Docs page (docs-in-site-layout D2): the site's Base (header, footer,
+// analytics), the Docs tree as a sidebar from 1024 px and as the "Docs menu" disclosure below it,
+// a breadcrumb with the pinned version, the content, "On this page" (a rail from 1280 px, a closed
+// disclosure above the content below it) and previous/next. Plain HTML; only the search needs JavaScript.
+import Base from '../../layouts/Base.astro';
+import DocsTree from './DocsTree.astro';
+import DocsSearch from './DocsSearch.astro';
+import { tree, sideHome, type Side } from '../../lib/docs';
+import { versionTag } from '../../lib/bundle';
+
+interface Link { title: string; href: string }
+interface Props {
+  side: Side;
+  title: string;
+  description: string;
+  /** The breadcrumb after the home page: the hub first ("Docs" or "Developers"). */
+  crumbs: { name: string; href: string }[];
+  current: string;
+  currentEntry?: string;
+  headings?: { id: string; text: string; depth: number }[];
+  prev?: Link;
+  next?: Link;
+  edit?: string;
+  updated?: string | null;
+  schemaType?: 'WebPage' | 'CollectionPage';
+}
+const { side, title, description, crumbs, current, currentEntry, headings = [], prev, next, edit, updated, schemaType } = Astro.props;
+const entries = tree(side);
+const home = { href: sideHome(side), label: side === 'users' ? 'Docs home' : 'Developer docs' };
+// "On this page": h2 with their h3, when there are at least two.
+const toc: { id: string; text: string; children: { id: string; text: string }[] }[] = [];
+for (const h of headings) {
+  if (h.depth === 2) toc.push({ id: h.id, text: h.text, children: [] });
+  else if (h.depth === 3 && toc.length) toc[toc.length - 1].children.push({ id: h.id, text: h.text });
+}
+const showToc = toc.length >= 2;
+---
+<Base title={title === 'Docs' ? 'OpenTodo docs' : `${title} · OpenTodo docs`} description={description} crumbs={crumbs} ogType="article" schemaType={schemaType}>
+  <div class="wrap docs-layout">
+    <nav class="docs-side" aria-label="Documentation">
+      <DocsSearch id="docs-q-side" />
+      <DocsTree entries={entries} current={current} currentEntry={currentEntry} home={home} />
+    </nav>
+    <div class="docs-main">
+      <details class="docs-menu">
+        <summary>Docs menu</summary>
+        <nav aria-label="Documentation (menu)">
+          <DocsSearch id="docs-q-menu" />
+          <DocsTree entries={entries} current={current} currentEntry={currentEntry} home={home} />
+        </nav>
+      </details>
+      <p class="docs-meta">
+        <span class="breadcrumb">{crumbs.map((c, i) => (i < crumbs.length - 1 ? <><a href={c.href}>{c.name}</a> / </> : <span aria-current="page">{c.name}</span>))}</span>
+        <span class="docs-version" title="The release these docs describe">{versionTag}</span>
+      </p>
+      {showToc && (
+        <details class="docs-toc-inline">
+          <summary>On this page</summary>
+          <ul>{toc.map((h) => <li><a href={`#${h.id}`}>{h.text}</a>{h.children.length > 0 && <ul>{h.children.map((c) => <li><a href={`#${c.id}`}>{c.text}</a></li>)}</ul>}</li>)}</ul>
+        </details>
+      )}
+      <article class="docs-content">
+        <slot />
+      </article>
+      {(edit || updated) && (
+        <p class="docs-edit">
+          {updated && <span>Updated <time datetime={updated}>{new Date(`${updated}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })}</time></span>}
+          {edit && <a href={edit} rel="noopener">Edit this page on GitHub</a>}
+        </p>
+      )}
+      {(prev || next) && (
+        <nav class="docs-pager" aria-label="Previous and next page">
+          {prev ? <a class="prev" rel="prev" href={prev.href}><span>Previous</span>{prev.title}</a> : <span></span>}
+          {next ? <a class="next" rel="next" href={next.href}><span>Next</span>{next.title}</a> : <span></span>}
+        </nav>
+      )}
+    </div>
+    {showToc && (
+      <aside class="docs-toc">
+        <nav aria-label="On this page">
+          <p class="docs-toc-title">On this page</p>
+          <ul>{toc.map((h) => <li><a href={`#${h.id}`}>{h.text}</a>{h.children.length > 0 && <ul>{h.children.map((c) => <li><a href={`#${c.id}`}>{c.text}</a></li>)}</ul>}</li>)}</ul>
+        </nav>
+      </aside>
+    )}
+  </div>
+</Base>

@@ -30,7 +30,7 @@ const pages = [];
 const walk = (d) => {
   for (const e of fs.readdirSync(d, { withFileTypes: true })) {
     const p = path.join(d, e.name);
-    if (e.isDirectory()) { if (path.relative(dist, p) !== 'docs' && path.relative(dist, p) !== 'og') walk(p); }
+    if (e.isDirectory()) { if (path.relative(dist, p) !== 'og') walk(p); }
     else if (e.name === 'index.html') pages.push(p);
   }
 };
@@ -44,7 +44,7 @@ for (const file of pages) {
   // Only pages that point at their own card need one (a post with a cover keeps the cover).
   const og = root.querySelector('meta[property="og:image"]')?.getAttribute('content') ?? '';
   if (!og.includes('/og/')) continue;
-  const title = (root.querySelector('title')?.text ?? 'OpenTodo').replace(/\s*·\s*OpenTodo$/, '').replace(/^OpenTodo\s*·\s*/, '').trim();
+  const title = (root.querySelector('title')?.text ?? 'OpenTodo').replace(/\s*·\s*OpenTodo( docs)?$/, '').replace(/^OpenTodo\s*·\s*/, '').trim();
   const description = root.querySelector('meta[name="description"]')?.getAttribute('content') ?? '';
   const out = ogFileFor(dist, pathname);
   fs.mkdirSync(path.dirname(out), { recursive: true });

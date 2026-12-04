@@ -135,7 +135,7 @@ Updates, Habits, Notes, Routines and Statistics were gone through the same way. 
 
 **Day** in the calendar is still the time grid it was. What changed there is small: hold a block near an edge to change its length. See [The calendar](/docs/phone-screens/#the-calendar).
 
-The screens are checked by an automated run in a browser at phone widths. That is not the same as many hands on many phones, and I do not know yet how they hold up across them. See [Tests and checks](/docs/contributing/tests-and-checks/).
+The screens are checked by an automated run in a browser at phone widths. That is not the same as many hands on many phones, and I do not know yet how they hold up across them. See [Tests and checks](/developers/docs/contributing/tests-and-checks/).
 
 ## Getting it, and telling me
 

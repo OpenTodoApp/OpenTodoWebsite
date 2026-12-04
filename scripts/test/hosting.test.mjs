@@ -41,6 +41,8 @@ test('Support names hosting on PikaPods as a way to help', { skip }, () => {
 test('no page calls PikaPods recommended or the easiest', { skip }, () => {
   const checked = [];
   for (const file of htmlFiles(dist)) {
+    // The Docs are the app's words from the bundle (docs-in-site-layout), not the site's.
+    if (/^(developers\/)?docs\//.test(path.relative(dist, file).split(path.sep).join('/'))) continue;
     const body = load(file).querySelector('main');
     if (!body || !text(body).includes('PikaPods')) continue;
     assert.doesNotMatch(text(body), /recommended|easiest/i, path.relative(dist, file));

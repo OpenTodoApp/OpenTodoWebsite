@@ -1,0 +1,90 @@
+{
+ "schema": 1,
+ "release": "v9.9.9",
+ "index": {
+  "title": "Documentation",
+  "summary": "Fixture docs."
+ },
+ "entries": [
+  {
+   "key": "use",
+   "title": "Use OpenTodo",
+   "line": "Tasks and backups.",
+   "href": "/docs/use/",
+   "featured": [
+    "backups"
+   ],
+   "groups": [
+    {
+     "title": "Guides",
+     "audience": "users",
+     "items": [
+      {
+       "slug": "getting-started",
+       "title": "Getting started",
+       "summary": "Getting started in one line.",
+       "children": [
+        {
+         "slug": "your-first-task",
+         "title": "Your first task",
+         "summary": "Your first task in one line.",
+         "children": []
+        }
+       ]
+      },
+      {
+       "slug": "backups",
+       "title": "Backups",
+       "summary": "Backups in one line.",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "integrate",
+   "title": "Integrate",
+   "line": "The API.",
+   "href": "/docs/integrate/",
+   "featured": [
+    "api"
+   ],
+   "groups": [
+    {
+     "title": "Integrations",
+     "audience": "users",
+     "items": [
+      {
+       "slug": "api",
+       "title": "HTTP API",
+       "summary": "HTTP API in one line.",
+       "children": []
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "internals",
+   "title": "Under the hood",
+   "line": "How it is built.",
+   "href": "/docs/internals/",
+   "featured": [],
+   "groups": [
+    {
+     "title": "Contributing",
+     "audience": "contributors",
+     "items": [
+      {
+       "slug": "contributing/first-contribution",
+       "title": "Your first contribution",
+       "summary": "Your first contribution in one line.",
+       "children": []
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -60,11 +60,11 @@ That deserves more than a paragraph: [Changes you approve](/learn/assistant/revi
 <!-- no-claim -->
 ![Home renovation grouped by priority under the names Must, Should and Won't. Get three quotes for the kitchen sits under Must with a progress ring and 1/3 for its subtasks, and the project's title shows 18%.](./priorities.png)
 
-The server is also ready for the sign-in of a native OpenTodo app that is coming: it signs in through your phone's own sign-in sheet, with passwords, two-factor, passkeys and single sign-on, and shows up with your sessions in Settings. See [App sign-in](/docs/api/#app-sign-in).
+The server is also ready for the sign-in of a native OpenTodo app that is coming: it signs in through your phone's own sign-in sheet, with passwords, two-factor, passkeys and single sign-on, and shows up with your sessions in Settings. See [App sign-in](/developers/docs/api/#app-sign-in).
 
 ## Fixes worth naming
 
-- **Completing a task in a long list is fast again.** In a 2,000-task list it had become about four times slower; it is back under its budget. See [Performance budgets](/docs/performance/#budgets).
+- **Completing a task in a long list is fast again.** In a 2,000-task list it had become about four times slower; it is back under its budget. See [Performance budgets](/developers/docs/performance/#budgets).
 - **Nothing moves the list under your finger.** The "n selected" bar floats over the bottom of the screen, and notices are toasts in the corner. See [Bulk actions](/docs/bulk-actions/).
 - **The iPhone app's widget and reminders work.** The App Store and TestFlight builds kept the web app from reaching the phone; reminders, the Today widget, the share sheet and Face ID unlock now work. See [The iOS app](/docs/ios-app/).
 

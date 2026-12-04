@@ -8,16 +8,17 @@ import EndCta from '../../components/EndCta.astro';
 import LinkRows, { type LinkRow } from '../../components/LinkRows.astro';
 import { SITE } from '../../lib/site';
 import { api } from '../../lib/openapi';
+import { docs, tree } from '../../lib/docs';
 
 const works: LinkRow[] = [
-  { icon: 'layers', title: 'Architecture', href: '/docs/architecture/', line: 'How data flows from a tap on the screen to every device: server packages, tables, client modules and the build.' },
-  { icon: 'refresh-cw', title: 'Sync protocol', href: '/docs/sync/', line: 'Operations, the schema, the winner rule, the exchange, sharing scopes, live updates, purge and history.' },
+  { icon: 'layers', title: 'Architecture', href: '/developers/docs/architecture/', line: 'How data flows from a tap on the screen to every device: server packages, tables, client modules and the build.' },
+  { icon: 'refresh-cw', title: 'Sync protocol', href: '/developers/docs/sync/', line: 'Operations, the schema, the winner rule, the exchange, sharing scopes, live updates, purge and history.' },
   { icon: 'wifi-off', title: 'Offline and sync', href: '/docs/offline-and-sync/', line: 'Working without a connection, and what happens when two devices change the same task.' },
-  { icon: 'git-branch', title: 'Shared contracts', href: '/docs/contracts/', line: 'The logic that exists in both Go and TypeScript, and the shared fixtures that keep each pair in step.' },
+  { icon: 'git-branch', title: 'Shared contracts', href: '/developers/docs/contracts/', line: 'The logic that exists in both Go and TypeScript, and the shared fixtures that keep each pair in step.' },
 ];
 const build: LinkRow[] = [
   { icon: 'code', title: 'Build your own client', href: '/developers/build/', line: 'The ways in, how a client signs in, the guide, and the clients to learn from.' },
-  { icon: 'braces', title: 'HTTP API', href: '/docs/api/', line: 'Authentication, every route, entity fields, error codes and examples.' },
+  { icon: 'braces', title: 'HTTP API', href: '/developers/docs/api/', line: 'Authentication, every route, entity fields, error codes and examples.' },
   // The reference exists only when the pinned release carries its OpenAPI description (api-reference).
   ...(api ? [{ icon: 'book-open', title: 'API reference', href: '/developers/api/', line: 'Every route and field, generated from the OpenAPI description of this release.' }] : []),
   { icon: 'terminal', title: 'The ot command line', href: '/docs/cli/', line: 'JSON output, exit codes and dry runs, for scripts and AI agents.' },
@@ -35,8 +36,8 @@ const integrations: LinkRow[] = [
   { icon: 'folder-input', title: 'Importers', href: '/docs/import/', line: 'Your own export, CSV and other apps’ exports. <a href="/learn/library/switch/">Moving from another app</a>', note: AVAILABLE },
 ];
 const promises: LinkRow[] = [
-  { icon: 'anchor', title: 'Stability and compatibility', href: '/docs/stability/', line: 'What every 1.x release keeps: the v1 API, the sync protocol, the export format, the MCP tools and the ot command.' },
-  { icon: 'gauge', title: 'Performance budgets', href: '/docs/performance/', line: 'How fast OpenTodo is held to be with 10,000 tasks, how it is checked, and the latest results.' },
+  { icon: 'anchor', title: 'Stability and compatibility', href: '/developers/docs/stability/', line: 'What every 1.x release keeps: the v1 API, the sync protocol, the export format, the MCP tools and the ot command.' },
+  { icon: 'gauge', title: 'Performance budgets', href: '/developers/docs/performance/', line: 'How fast OpenTodo is held to be with 10,000 tasks, how it is checked, and the latest results.' },
   { icon: 'flag', title: 'Roadmap', href: `${SITE.appRepo}/blob/main/ROADMAP.md`, line: 'What comes next after 1.0, and what shipped on the way.' },
   { icon: 'history', title: 'Changelog', href: '/changelog/', line: 'Every release, with its upgrade notes.' },
   { icon: 'activity', title: 'Demo status', href: '/status/', line: 'The public demo, and whether it is up.' },
@@ -51,6 +52,12 @@ const releases: LinkRow[] = [
   { icon: 'code', title: 'Source on GitHub', href: SITE.appRepo, line: 'The server, the apps, the docs and their tests, under the AGPL-3.0.' },
   { icon: 'book-open', title: 'Open specifications', href: `${SITE.appRepo}/tree/main/openspec/specs`, line: 'Every feature’s behaviour, written as testable scenarios before it was built.' },
 ];
+// Contribute and internals (docs-in-site-layout): the Docs pages for contributors, built under
+// /developers/docs/ when the pinned bundle carries the Docs as content.
+const contribute: LinkRow[] = docs ? [
+  { icon: 'book-open', title: 'Developer docs', href: '/developers/docs/', line: 'Every page for people who build on OpenTodo or work on it: the HTTP API guide, internals and contributing.' },
+  ...tree('developers').flatMap((e) => e.groups).filter((g) => g.title === 'Contributing').flatMap((g) => g.items).map((it) => ({ icon: 'git-pull-request', title: it.title, href: it.href, line: it.summary })),
+] : [];
 ---
 <Base title="Build on OpenTodo" description="How OpenTodo works, how to build on it, its plugins and integrations, what it promises, how it is secured and how to verify a release.">
   <section class="page-head tech-head">
@@ -71,6 +78,7 @@ ot add "Renew passport" --priority 1 --due tomorrow</code></pre>
     <LinkRows id="integrations" title="Plugins and integrations" items={integrations} />
     <LinkRows id="promises" title="What it promises" items={promises} />
     <LinkRows id="security" title="Security" items={trust} />
+    {contribute.length > 0 && <LinkRows id="contribute" title="Contribute and internals" items={contribute} />}
     <LinkRows id="releases" title="Releases and source" items={releases} />
   </div>
   <EndCta kind="source" />

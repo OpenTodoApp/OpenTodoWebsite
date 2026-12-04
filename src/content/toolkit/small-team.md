@@ -32,4 +32,4 @@ The [Product launch template](/features/templates/product-launch/) is a ready-ma
 
 ## Connect your tools
 
-[Webhooks](/docs/webhooks/) send task events to a chat relay or automation tool, and the [API](/docs/api/) lets scripts create tasks, for example from a monitoring alert.
+[Webhooks](/docs/webhooks/) send task events to a chat relay or automation tool, and the [API](/developers/docs/api/) lets scripts create tasks, for example from a monitoring alert.

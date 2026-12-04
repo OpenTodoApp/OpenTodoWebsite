@@ -19,10 +19,16 @@ process.env.THEMES_DIR = themesDir();
 /** @type {Record<string, string>} */
 const MIME = { '.html': 'text/html; charset=utf-8', '.css': 'text/css', '.js': 'text/javascript', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.webp': 'image/webp', '.jpg': 'image/jpeg', '.woff2': 'font/woff2', '.md': 'text/markdown; charset=utf-8' };
 
+/** Whether the bundle carries the Docs as content (docs-in-site-layout): the site then builds /docs/ itself. */
+const docsAsContent = fs.existsSync(path.join(bundle.dir, 'docs-content', 'nav.json'));
+/** Files of the bundle's docs/ the site still serves when it builds the pages: images and linked files, never the shipped chrome. */
+const docsAsset = (/** @type {string} */ rel) => !rel.endsWith('.html') && !['docs.css', 'docs.js', 'search.json'].includes(rel);
+
 /**
- * The bundle's docs site is served under /docs/ exactly as shipped (spec
- * "Documentation served as shipped"): copied byte for byte into dist/docs/ after
- * the build, and served from the bundle folder by the dev server.
+ * The bundle's docs site. Without docs-content/ it is served under /docs/ exactly as shipped
+ * (spec "Documentation served as shipped"): copied byte for byte into dist/docs/ after the build,
+ * and served from the bundle folder by the dev server. With docs-content/ the site builds the
+ * pages (src/pages/docs/) and copies only the images and other linked files.
  */
 /** @returns {import('astro').AstroIntegration} */
 function bundleDocs() {
@@ -37,15 +43,46 @@ function bundleDocs() {
           let file = path.join(docs, url.slice('/docs'.length));
           if (!file.startsWith(docs)) return next();
           if (fs.existsSync(file) && fs.statSync(file).isDirectory()) file = path.join(file, 'index.html');
-          if (!fs.existsSync(file)) return next();
+          if (!fs.existsSync(file) || (docsAsContent && !docsAsset(path.relative(docs, file)))) return next();
           res.setHeader('Content-Type', MIME[path.extname(file)] ?? 'application/octet-stream');
           fs.createReadStream(file).pipe(res);
         });
       },
       'astro:build:done': ({ dir }) => {
         const out = path.join(new URL(dir).pathname, 'docs');
-        if (fs.existsSync(out)) throw new Error('dist/docs/ already exists: no page may live under /docs/, it belongs to the bundle');
+        if (docsAsContent) {
+          fs.cpSync(docs, out, { recursive: true, filter: (src) => fs.statSync(src).isDirectory() || docsAsset(path.relative(docs, src)) });
+          return;
+        }
+        if (fs.existsSync(out)) throw new Error('dist/docs/ already exists: no page may live under /docs/ while the bundle ships the Docs as pages');
         fs.cpSync(docs, out, { recursive: true });
+      },
+    },
+  };
+}
+
+/**
+ * Links to Docs pages that moved to /developers/docs/ (docs-in-site-layout D4) point at their new
+ * address in every built page: the changelog, the API reference and the Docs bodies name the old
+ * /docs/ address, which now redirects. Only when the bundle carries docs-content/.
+ */
+function docsMovedLinks() {
+  return {
+    name: 'opentodo:docs-moved-links',
+    hooks: {
+      'astro:build:done': async (/** @type {{ dir: URL }} */ { dir }) => {
+        if (!docsAsContent) return;
+        const { readDocsContent, rewriteBody } = await import('./scripts/lib/docs-content.mjs');
+        const content = readDocsContent(bundle.dir);
+        if (!content) return;
+        const root = new URL(dir).pathname;
+        /** @type {(d: string) => string[]} */
+        const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(d, e.name)) : e.name.endsWith('.html') ? [path.join(d, e.name)] : []));
+        for (const file of walk(root)) {
+          const html = fs.readFileSync(file, 'utf8');
+          const out = rewriteBody(html, content.developer);
+          if (out !== html) fs.writeFileSync(file, out);
+        }
       },
     },
   };
@@ -160,7 +197,7 @@ function docsUrls() {
       else if (e.name === 'index.html') out.push(`https://open-todo.app/docs/${rel}`);
     }
   };
-  if (fs.existsSync(docs)) walk(docs, '');
+  if (!docsAsContent && fs.existsSync(docs)) walk(docs, '');
   return out.sort();
 }
 
@@ -174,6 +211,7 @@ export default defineConfig({
   integrations: [
     bundleDocs(),
     bundleBrand(),
+    docsMovedLinks(),
     hreflangLinks(),
     // Preview builds are noindex, so they get no sitemap entries beyond the structure.
     sitemap({

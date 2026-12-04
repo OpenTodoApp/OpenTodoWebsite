@@ -12,16 +12,16 @@ A few days ago someone told me that before more features, they wanted to know th
 
 ## What we defend, and how you can check
 
-OpenTodo now publishes a [threat model](/docs/security/threat-model/). It names what a server holds, where the trust boundaries are, and thirteen kinds of attacker, from an anonymous visitor to a misled AI agent, a malicious server for an encrypted account and another tenant in host mode. For each one it says what is defended, by which mechanism, which tests would fail if that broke, and what is not defended.
+OpenTodo now publishes a [threat model](/developers/docs/security/threat-model/). It names what a server holds, where the trust boundaries are, and thirteen kinds of attacker, from an anonymous visitor to a misled AI agent, a malicious server for an encrypted account and another tenant in host mode. For each one it says what is defended, by which mechanism, which tests would fail if that broke, and what is not defended.
 
-[How we verify security](/docs/security/how-we-verify/) is the retrospective people asked for: how sync, encryption, route policies, token scopes, outbound requests and importers are checked, which tests, fuzzing and static analysis sit behind each claim, every past security fix, and the gaps that are still open.
+[How we verify security](/developers/docs/security/how-we-verify/) is the retrospective people asked for: how sync, encryption, route policies, token scopes, outbound requests and importers are checked, which tests, fuzzing and static analysis sit behind each claim, every past security fix, and the gaps that are still open.
 
-[Security limits](/docs/security/limits/) says in one place what OpenTodo does not protect: what the person who runs your server can see with and without end-to-end encryption, what is stored unencrypted, what backups contain, and how far host mode and the demo keep people apart. I would rather you read this page before you trust the app than find it out later.
+[Security limits](/developers/docs/security/limits/) says in one place what OpenTodo does not protect: what the person who runs your server can see with and without end-to-end encryption, what is stored unencrypted, what backups contain, and how far host mode and the demo keep people apart. I would rather you read this page before you trust the app than find it out later.
 
 <!-- no-claim -->
 The [security policy](https://github.com/OpenTodoApp/OpenTodo/blob/main/SECURITY.md#what-to-expect) now makes promises with numbers: an answer to a report within 3 business days, an assessment within 10, fix targets by severity (7 days for Critical, 30 for High, 90 for Medium), coordinated disclosure within 90 days with an advisory and a CVE, and a safe harbour for research on a server you run yourself. Every server also answers `/.well-known/security.txt` with the same channels.
 
-To be plain about one thing: no outside security review has happened yet. The [scope for an independent review](/docs/security/review-scope/) is written and ready for one. Until it happens, nothing on this site claims one. The [Security page](/security/) gathers all of this.
+To be plain about one thing: no outside security review has happened yet. The [scope for an independent review](/developers/docs/security/review-scope/) is written and ready for one. Until it happens, nothing on this site claims one. The [Security page](/security/) gathers all of this.
 
 ## The hardening they called for
 
@@ -48,7 +48,7 @@ The app, reminders, emails, the browser extension and the phone apps can now use
 <!-- no-claim -->
 OpenTodo has a new mark: an open tray with a tick dropping into it. It is in the app, the installed icon, the browser extension, the Android launcher (with a themed version on Android 13 and later) and on this site.
 
-The [docs](/docs/) now open on search and six entry points: Get started, Use OpenTodo, Self-host, Integrate, Reference and Under the hood. New for 1.0 are a [self-hosting handbook](/docs/self-hosting/README/) that goes from an empty host to a monitored server with a restore drill, a [configuration reference](/docs/self-hosting/configuration/) with every variable, a [contributor guide](/docs/contributing/first-contribution/) and a [roadmap](/docs/roadmap/) built from the repository.
+The [docs](/docs/) now open on search and six entry points: Get started, Use OpenTodo, Self-host, Integrate, Reference and Under the hood. New for 1.0 are a [self-hosting handbook](/docs/self-hosting/README/) that goes from an empty host to a monitored server with a restore drill, a [configuration reference](/docs/self-hosting/configuration/) with every variable, a [contributor guide](/developers/docs/contributing/first-contribution/) and a [roadmap](/docs/roadmap/) built from the repository.
 
 ## Fixed because you asked
 

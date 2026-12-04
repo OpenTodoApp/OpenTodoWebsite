@@ -19,7 +19,7 @@ The [export format](/docs/import/) is described in the documentation, field by f
 
 ## An open API
 
-If you would rather pull your data out programmatically, the [REST API](/docs/api/) reads everything the app can see, with tokens you control.
+If you would rather pull your data out programmatically, the [REST API](/developers/docs/api/) reads everything the app can see, with tokens you control.
 
 ## And the source code
 

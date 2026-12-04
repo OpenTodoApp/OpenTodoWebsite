@@ -11,7 +11,7 @@ OpenTodo 0.6.0 is out. Until now the app was good at telling you what comes next
 
 ## The app in your language
 
-The interface now comes in English, German, French, Spanish, Italian and Portuguese, the same six languages quick add already understood. You pick one under **Settings → General → Language**, or leave it on the browser's language. The choice syncs to every device, and switching works offline. The [language guide](/docs/language/) has the details, and [translating OpenTodo](/docs/translating/) explains how to add another one.
+The interface now comes in English, German, French, Spanish, Italian and Portuguese, the same six languages quick add already understood. You pick one under **Settings → General → Language**, or leave it on the browser's language. The choice syncs to every device, and switching works offline. The [language guide](/docs/language/) has the details, and [translating OpenTodo](/developers/docs/translating/) explains how to add another one.
 
 ## What did I do last week?
 

@@ -73,3 +73,19 @@ export function nginxMoves() {
   }
   return out;
 }
+
+/**
+ * The redirect for Docs pages that moved to /developers/docs/ (docs-in-site-layout D4): one rule
+ * naming every such slug, read from the bundle's docs-content/, so it exists only while the
+ * pinned bundle carries the Docs as content. Empty for a bundle without it.
+ * @param {{ developer: Set<string> } | null} content readDocsContent() of the bundle
+ */
+export function nginxDocsMoves(content) {
+  if (!content || content.developer.size === 0) return [];
+  const slugs = [...content.developer].sort();
+  const alt = slugs.map((s) => s.replace(/[.+?^${}()|[\]\\]/g, '\\$&')).join('|');
+  return [
+    '    # Docs for developers (docs-in-site-layout D4): built under /developers/docs/ from the bundle\'s docs-content/.',
+    `    location ~ ^/docs/(${alt})/?$ { return 301 /developers/docs/$1/; } # e.g. ${slugs.map((s) => `/docs/${s}/`).join(' ')}`,
+  ];
+}

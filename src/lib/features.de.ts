@@ -87,7 +87,7 @@ export const FEATURES_DE: Record<string, { name: string; line: string }> = {
   '/docs/custom-accent/': { name: 'Deine eigene Akzentfarbe', line: 'Jede Farbe, angepasst, bis sie hell und dunkel gut lesbar ist.' },
   '/docs/keyboard/': { name: 'Tastatur zuerst', line: 'Tastenkürzel für alles, angezeigt, wo du sie brauchst.' },
   '/docs/task-history/': { name: 'Verlauf und Rückgängig', line: 'Jede Änderung bleibt erhalten; stelle einen Wert oder eine Version wieder her.' },
-  '/docs/performance/': { name: 'Schnell bei großen Konten', line: 'An schriftliche Vorgaben für ein Konto mit 10.000 Aufgaben gebunden, auch auf dem Smartphone.' },
+  '/developers/docs/performance/': { name: 'Schnell bei großen Konten', line: 'An schriftliche Vorgaben für ein Konto mit 10.000 Aufgaben gebunden, auch auf dem Smartphone.' },
   '/docs/cli/': { name: 'Kommandozeilen-Client', line: 'ot für Skripte, mit JSON-Ausgabe und Probeläufen.' },
   '/docs/vault/': { name: 'Markdown-Vault', line: 'Zwei-Wege-Sync mit einem Ordner, den Obsidian Tasks lesen kann.' },
   '/docs/obsidian/': { name: 'Obsidian-Plugin', line: 'Schick eine Zeile aus einer Notiz als Aufgabe und synchronisiere einen Ordner, auch auf dem Smartphone.' },
@@ -99,8 +99,8 @@ export const FEATURES_DE: Record<string, { name: string; line: string }> = {
   '/docs/issue-import/': { name: 'Issues aus GitHub und GitLab', line: 'Zugewiesene Issues werden zu Aufgaben und schließen sich mit ihnen.' },
   '/docs/webhooks/': { name: 'Webhooks', line: 'Signierte Ereignisse für Home Assistant, n8n und Telegram.' },
   '/docs/notification-channels/': { name: 'ntfy, Pushover und Gotify', line: 'Erinnerungen dort, wo du ohnehin hinschaust.' },
-  '/docs/api/': { name: 'HTTP-API', line: 'Jede Route dokumentiert, mit Tokens mit festem Umfang.' },
-  '/docs/stability/': { name: 'Ein Stabilitätsversprechen', line: 'Seit 1.0 wachsen API, Sync, Export, MCP-Werkzeuge und CLI nur noch.' },
+  '/developers/docs/api/': { name: 'HTTP-API', line: 'Jede Route dokumentiert, mit Tokens mit festem Umfang.' },
+  '/developers/docs/stability/': { name: 'Ein Stabilitätsversprechen', line: 'Seit 1.0 wachsen API, Sync, Export, MCP-Werkzeuge und CLI nur noch.' },
   '/docs/mcp/': { name: 'MCP-Server', line: 'Deine KI-Werkzeuge lesen und ändern Aufgaben mit einem Agenten-Token.' },
   '/docs/claude/': { name: 'Claude-Code-Plugin', line: 'Skills, die Claude beibringen, deine Aufgaben sicher zu planen.' },
 
@@ -111,7 +111,7 @@ export const FEATURES_DE: Record<string, { name: string; line: string }> = {
   '/docs/backups/': { name: 'Geplante Sicherungen', line: 'In einen Ordner, nach S3 oder WebDAV, verschlüsselt, mit Aufbewahrung.' },
   '/docs/settings-server/': { name: 'Audit-Protokoll', line: 'Anmeldungen, Tokens und Einstellungen; nie Aufgabeninhalte.' },
   '/docs/self-hosting/branding/': { name: 'Dein Name und Logo', line: 'Gestalte den Server für dein Zuhause oder deine Firma.' },
-  '/docs/architecture/': { name: 'Keine Telemetrie', line: 'Der Server kontaktiert nur, was du einrichtest.' },
+  '/developers/docs/architecture/': { name: 'Keine Telemetrie', line: 'Der Server kontaktiert nur, was du einrichtest.' },
 };
 
 // The integrations whose names are words, not product names (the home page's "Verbindet sich mit"

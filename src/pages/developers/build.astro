@@ -15,13 +15,13 @@ const guide = docExists('/docs/build-a-client/') ? '/docs/build-a-client/' : `${
 const released = guide.startsWith('/');
 
 const ways: LinkRow[] = [
-  { icon: 'braces', title: 'REST API', href: '/docs/api/', line: 'Tasks, projects, notes, labels and everything else over <code>/api/v1</code>, with JSON in and out. Enough for a script, a bot or a client that works online.' },
-  { icon: 'refresh-cw', title: 'Sync protocol', href: '/docs/sync/', line: 'The operation log the official apps use: send changes made offline, or keep a full copy and merge everyone’s changes.' },
+  { icon: 'braces', title: 'REST API', href: '/developers/docs/api/', line: 'Tasks, projects, notes, labels and everything else over <code>/api/v1</code>, with JSON in and out. Enough for a script, a bot or a client that works online.' },
+  { icon: 'refresh-cw', title: 'Sync protocol', href: '/developers/docs/sync/', line: 'The operation log the official apps use: send changes made offline, or keep a full copy and merge everyone’s changes.' },
   { icon: 'webhook', title: 'Webhooks and MCP', href: '/docs/webhooks/', line: 'Signed events when tasks and projects change, and <a href="/docs/mcp/">MCP</a> for AI assistants.' },
 ];
 
 const start: LinkRow[] = [
-  { icon: 'key-round', title: 'Sign in with an API token', href: '/docs/api/#authentication', line: 'The person creates a token on their server and gives it to your client. There is no sign-in flow for other apps.' },
+  { icon: 'key-round', title: 'Sign in with an API token', href: '/developers/docs/api/#authentication', line: 'The person creates a token on their server and gives it to your client. There is no sign-in flow for other apps.' },
   { icon: 'book-open', title: 'Build your own OpenTodo client', href: guide, line: 'The guide: which way in to choose, tokens, device ids, the outbox and rate limits.', ...(released ? {} : { note: 'On GitHub, not in a release yet' }) },
   { icon: 'code', title: 'OpenAPI description', href: `${main}/docs/openapi.json`, line: 'Every route and field, for generating types. From the next release, every server also serves it at <code>/api/v1/openapi.json</code>.', note: 'On GitHub, not in a release yet' },
 ];

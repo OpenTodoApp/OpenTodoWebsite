@@ -14,7 +14,7 @@ OpenTodo 1.13.3 is out today, 2 December 2026. It is the first 1.13 release: 1.1
 
 Every page now has the same frame: the header and the content sit closer to the edges, and lists no longer start lower than other pages. The button that folds the sidebar moved out of every page header onto the sidebar's edge, a small round button that shows while you point at the sidebar; <kbd>[</kbd> works as before. See [Fold the sidebar to icons](/docs/sidebar-counts-and-order/#fold-the-sidebar-to-icons).
 
-Task rows line up with their group headers: the completion circle stands at the list's edge, under the group's arrow, and subtasks step in by one circle. A group's count is a small pill beside its name, so a date and a number no longer read as one. Pickers and menus open next to their buttons, with a shadow that also shows in dark mode. See [Rows and chips](/docs/interface-guide/#rows-and-chips).
+Task rows line up with their group headers: the completion circle stands at the list's edge, under the group's arrow, and subtasks step in by one circle. A group's count is a small pill beside its name, so a date and a number no longer read as one. Pickers and menus open next to their buttons, with a shadow that also shows in dark mode. See [Rows and chips](/developers/docs/interface-guide/#rows-and-chips).
 
 ## Quick filters, and Custom…
 

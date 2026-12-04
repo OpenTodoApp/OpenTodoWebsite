@@ -49,9 +49,10 @@ export function lint(source, { docExists, pageExists = () => true, file = '<inpu
   const problems = [];
   for (const b of blocks(source)) {
     const links = [...b.text.matchAll(LINK_RE)].map((m) => m[1] ?? m[2]);
-    const docs = links.filter((h) => h.startsWith('/docs/'));
+    const isDoc = (h) => h.startsWith('/docs/') || h.startsWith('/developers/docs/');
+    const docs = links.filter(isDoc);
     for (const h of docs) if (!docExists(h)) problems.push(`${file}:${b.line}: ${h} is not a page of the pinned bundle's docs`);
-    for (const h of links.filter((x) => x.startsWith('/') && !x.startsWith('/docs/'))) {
+    for (const h of links.filter((x) => x.startsWith('/') && !isDoc(x))) {
       if (!pageExists(h)) problems.push(`${file}:${b.line}: ${h} is not a page of this site`);
     }
     const word = WORD_RE.exec(b.text.replace(LINK_RE, ' ').replace(/`[^`]*`/g, ' '));

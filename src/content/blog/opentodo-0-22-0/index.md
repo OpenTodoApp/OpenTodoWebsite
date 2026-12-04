@@ -12,7 +12,7 @@ OpenTodo 0.22.0 is about two things: staying quick when you have years of tasks,
 
 ## Fast with big accounts
 
-Some people arrive with thousands of open tasks and tens of thousands done, and the app should not slow down for them. This release was measured against a 10,000-task test account, and the numbers it is now held to are written down. See [Performance budgets](/docs/performance/).
+Some people arrive with thousands of open tasks and tens of thousands done, and the app should not slow down for them. This release was measured against a 10,000-task test account, and the numbers it is now held to are written down. See [Performance budgets](/developers/docs/performance/).
 
 <!-- no-claim -->
 What that means in practice:
@@ -20,15 +20,15 @@ What that means in practice:
 - **Completing a task in a 2,000-task project** used to take about 4 seconds on a computer and 15 on a phone before the tick showed. Now it shows in the same frame as the click.
 - **Opening that project** takes about 0.1 second instead of 2.
 - **A new device's first copy of a 10,000-task account** took over two minutes. It now takes about 12 seconds on a laptop.
-- **The first screen** no longer downloads Settings, the Calendar or Import up front, so the first load fell from 745 KB to 648 KB. Those screens still open offline. See [Performance budgets](/docs/performance/#latest-results).
+- **The first screen** no longer downloads Settings, the Calendar or Import up front, so the first load fell from 745 KB to 648 KB. Those screens still open offline. See [Performance budgets](/developers/docs/performance/#latest-results).
 
-Rows below the screen are drawn a moment after the top ones but stay in the page, so find in page, drag and drop and screen readers still reach all of them. If you use the HTTP API, `GET /api/v1/tasks?project_id=<id>` now really lists one project's tasks; before, the parameter was ignored. See [One project's items](/docs/api/#one-projects-items).
+Rows below the screen are drawn a moment after the top ones but stay in the page, so find in page, drag and drop and screen readers still reach all of them. If you use the HTTP API, `GET /api/v1/tasks?project_id=<id>` now really lists one project's tasks; before, the parameter was ignored. See [One project's items](/developers/docs/api/#one-projects-items).
 
 ## Note history that stays small
 
-Every time you save a note, OpenTodo keeps the version so devices can merge your edits. Over a year that adds up. On a test account with 500 notes saved 300 times each, the clean-up of old versions never finished; it now finishes in a few minutes of background work, in short steps of about 20 ms so it never holds up a sync, and the database went from 2.6 GB to 240 MB. See [Mergeable documents](/docs/sync/#mergeable-documents).
+Every time you save a note, OpenTodo keeps the version so devices can merge your edits. Over a year that adds up. On a test account with 500 notes saved 300 times each, the clean-up of old versions never finished; it now finishes in a few minutes of background work, in short steps of about 20 ms so it never holds up a sync, and the database went from 2.6 GB to 240 MB. See [Mergeable documents](/developers/docs/sync/#mergeable-documents).
 
-A device signing in for the first time now asks only for the latest copy of each note instead of every saved version: on that same account it downloads 43 MB instead of 2 GB. Older apps keep working and download the whole history as before. See [First copy](/docs/sync/#first-copy).
+A device signing in for the first time now asks only for the latest copy of each note instead of every saved version: on that same account it downloads 43 MB instead of 2 GB. Older apps keep working and download the whole history as before. See [First copy](/developers/docs/sync/#first-copy).
 
 ## Moving in from more apps
 
@@ -51,7 +51,7 @@ Project lists, label pages and saved views can now be ordered by a Number or Dat
 
 ## A promise for 1.0
 
-OpenTodo is getting close to 1.0, and people who build on it should know what they can rely on. [Stability and compatibility](/docs/stability/) now says it in writing: within 1.x, the `/api/v1/` routes, the sync protocol, the export format, the MCP tools and the `ot` command line only grow. A route that will be replaced is deprecated for at least a year first. Any release from 0.1.0 on upgrades directly to the latest.
+OpenTodo is getting close to 1.0, and people who build on it should know what they can rely on. [Stability and compatibility](/developers/docs/stability/) now says it in writing: within 1.x, the `/api/v1/` routes, the sync protocol, the export format, the MCP tools and the `ot` command line only grow. A route that will be replaced is deprecated for at least a year first. Any release from 0.1.0 on upgrades directly to the latest.
 
 <!-- no-claim -->
 This is checked on every change, not just promised: the tests upgrade a data directory written by every released version, replay the recorded calls of the web app, `ot` and the browser extension against the current server, and import every released version's export.

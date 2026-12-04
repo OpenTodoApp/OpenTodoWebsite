@@ -11,7 +11,7 @@ OpenTodo 0.11.0 is out, and it looks different. I called the redesign Precision:
 
 ## One line per task
 
-Every task on a wide list is one line now: the title on the left, and its date, project, labels, estimate and assignee in aligned columns on the right, so you can scan down a list instead of reading it. Pages fill one quiet surface, colour is kept for what needs you (late in red, a full day in amber), and the sidebar sits on the plain background. The [interface guide](/docs/interface-guide/) walks through the new layout.
+Every task on a wide list is one line now: the title on the left, and its date, project, labels, estimate and assignee in aligned columns on the right, so you can scan down a list instead of reading it. Pages fill one quiet surface, colour is kept for what needs you (late in red, a full day in amber), and the sidebar sits on the plain background. The [interface guide](/developers/docs/interface-guide/) walks through the new layout.
 
 ## Today tells you what stands out
 

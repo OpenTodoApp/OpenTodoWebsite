@@ -124,11 +124,17 @@ function crumbPath(item) {
  * @param {{ specFile?: string | string[], pairsFile?: string, docsShipped?: boolean }} [opts]
  * @returns {string[]} problems, each "page: rule: what to fix"
  */
+/** Whether the bundle the build used carries docs-content/ (BUNDLE_DIR or the pinned .bundle/). */
+function bundleHasDocsContent() {
+  const dir = process.env.BUNDLE_DIR ? path.resolve(process.env.BUNDLE_DIR) : path.join(ROOT, '.bundle');
+  return fs.existsSync(path.join(dir, 'docs-content/nav.json'));
+}
+
 export function checkStructure(distDir, opts = {}) {
   const {
     specFile = DEFAULT_SPECS,
     pairsFile = path.join(ROOT, 'structure-pairs.json'),
-    docsShipped = !fs.existsSync(path.join(ROOT, '.bundle/docs-content')),
+    docsShipped = !bundleHasDocsContent(),
   } = opts;
   const dir = path.resolve(distDir);
   const problems = [];

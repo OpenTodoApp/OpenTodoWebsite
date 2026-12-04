@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "slug": "your-first-task",
+ "href": "/docs/your-first-task/",
+ "title": "Your first task",
+ "summary": "Your first task in one line.",
+ "audience": "user",
+ "entry": "use",
+ "group": "Guides",
+ "html": "<h1 id=\"your-first-task\">Your first task</h1><p>Read <a href=\"/docs/contributing/first-contribution/\">contributing</a>.</p>",
+ "headings": [
+  {
+   "id": "intro",
+   "text": "Intro",
+   "depth": 2
+  },
+  {
+   "id": "more",
+   "text": "More",
+   "depth": 2
+  }
+ ],
+ "edit": "https://github.com/OpenTodoApp/OpenTodo/edit/main/docs/your-first-task.md",
+ "updated": "2026-12-01"
+}

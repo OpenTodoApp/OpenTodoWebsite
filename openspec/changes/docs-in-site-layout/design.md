@@ -21,27 +21,31 @@
 
 ## Decisions
 
-### D1. The bundle contract (app-side change, additive to layout v1)
+### D1. The bundle contract (app change `docs-content-bundle`, OpenTodoApp/OpenTodo#2484, additive to layout v1)
 
 ```
 docs-content/
-  nav.json            { schema: 1, groups: [{ title, audience: "users" | "contributors", pages: [{ slug, title }] }] }
-  pages/<slug>.json   { schema: 1, slug, title, description, html, headings: [{ id, text, level }], updated }
+  nav.json            { schema: 1, release, index: { title, summary }, entries: [
+                          { key, title, line, href, featured: [slug],
+                            groups: [{ title, audience: "users" | "contributors",
+                                       items: [{ slug, title, summary, children: [...] }] }] }] }
+  pages/<slug>.json   { schema: 1, slug, href, title, summary, audience, entry, group, html,
+                        headings: [{ id, text, depth }], edit, updated }
 ```
 
-`html` is the rendered body that `site.mjs` already produces, without the chrome. Its links stay `/docs/...` absolute. The site rewrites contributor slugs to `/developers/docs/...` from `nav.json`, the only rewrite it does.
+`html` is the rendered body that `site.mjs` already produces, without the chrome; it starts with the page's `<h1>`. Its links stay `/docs/...` absolute and its images point at `/docs/images/`, which the bundle's `docs/` still holds; the site copies those files and nothing else of `docs/`. The site rewrites links to developer pages to `/developers/docs/...`, the only rewrite it does, after the build over every page (changelog and API reference included).
 
-The app proposes this as its own OpenSpec change. Until a release has it, this change is inert. Audiences for v1.13.3's groups: Internals and Contributing are for contributors; everything else is for users.
+Audiences: Internals and Contributing are for contributors; everything else is for users. The site also files the HTTP API guide (`api`) under Developers.
 *Alternative:* the website strips the chrome from the shipped HTML. That is fragile, and it breaks silently when the app's template changes.
 
 ### D2. One route renders all Docs pages
 `src/pages/docs/[...slug].astro` and `src/pages/developers/docs/[...slug].astro` use a `DocsLayout` built on `Base.astro`: sidebar, content, the On this page rail, breadcrumb and version. The copy step in `astro.config.mjs` runs only when `docs-content/` is absent, and its guard against site pages under `/docs/` stays in that branch.
 
 ### D3. Phone menu without JavaScript
-The Docs menu is a `<details>` holding the same tree component as the sidebar. With JavaScript, the search box inside it uses the site's `/search.json` (kind "Docs"), so `docs.js` and the Docs `search.json` are no longer served. The catalog search already indexes Docs pages.
+The Docs menu is a `<details>` holding the same tree component as the sidebar, shown below 1024 px where the sidebar is not. With JavaScript, the search box inside it uses the site's `/search.json` (kind "Docs"), so `docs.js` and the Docs `search.json` are no longer served. The catalog search already indexes Docs pages.
 
 ### D4. Redirects
-Contributor slugs and `/docs/api/` are added to `site-hubs`' `src/lib/moves.mjs`. They are conditional on `docs-content/` and `api/openapi.json` being present, so no redirect ever points at an unbuilt page.
+`node scripts/moves.mjs nginx` writes one rule naming every developer slug (`/docs/<slug>/` → `/developers/docs/<slug>/`) from the pinned bundle's `docs-content/`, and `node scripts/moves.mjs links` points the site's own links at the new addresses. A bundle without `docs-content/` writes no rule, so no redirect points at an unbuilt page. `/docs/api/` moves with the others to `/developers/docs/api/`: the guide (authentication, errors, examples) complements the generated reference rather than repeating it.
 
 ## Risks / Trade-offs
 
