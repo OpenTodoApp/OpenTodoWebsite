@@ -33,6 +33,7 @@ export default {
       boardAlt: 'Um projeto partilhado como quadro, com as colunas Backlog, This week e Review.',
       boardCaption: 'Um projeto partilhado como quadro.',
     },
+    themes: { title: "Do seu jeito.", text: "Escolha um tema da biblioteca ou crie o seu em Configurações › Aparência.", link: "Ver os temas" },
     yours: {
       h2: 'Teu, de vez.',
       intro: 'Sem conta OpenTodo e sem nuvem OpenTodo. Um só servidor para todas as pessoas com quem <a href="/docs/sharing/">partilhas listas</a>, e podes <a href="/docs/import-export/">sair com tudo</a> quando quiseres.',

@@ -129,7 +129,7 @@ export default {
     overview: 'Overview',
     also: 'Also',
     learn: 'Learn',
-    underTheHood: 'Under the hood',
+    underTheHood: 'Developers',
     connectsTo: 'Connects to',
     importsFrom: 'Imports from',
     importFormats: 'Import formats',

@@ -33,6 +33,7 @@ export default {
       boardAlt: 'Un projet partagé en tableau, avec les colonnes Backlog, This week et Review.',
       boardCaption: 'Un projet partagé en tableau.',
     },
+    themes: { title: "À votre image.", text: "Choisissez un thème dans la bibliothèque, ou créez le vôtre dans Réglages › Apparence.", link: "Voir les thèmes" },
     yours: {
       h2: 'À vous, pour de bon.',
       intro: 'Pas de compte OpenTodo ni de cloud OpenTodo. Un seul serveur pour toutes les personnes avec qui vous <a href="/docs/sharing/">partagez des listes</a>, et vous pouvez <a href="/docs/import-export/">partir avec tout</a> quand vous le souhaitez.',

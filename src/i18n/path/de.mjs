@@ -129,7 +129,7 @@ export default {
     overview: 'Überblick',
     also: 'Außerdem',
     learn: 'Lernen (auf Englisch)',
-    underTheHood: 'Unter der Haube (auf Englisch)',
+    underTheHood: 'Entwickler (auf Englisch)',
     connectsTo: 'Verbindet sich mit',
     importsFrom: 'Importiert aus',
     importFormats: 'Importformate',

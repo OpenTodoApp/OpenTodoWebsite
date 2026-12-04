@@ -12,6 +12,8 @@ import PostRow from '../blog/PostRow.astro';
 import { NAV, SITE } from '../../lib/site';
 import { manifest } from '../../lib/bundle';
 import MsTodoLink from '../MsTodoLink.astro';
+import { themes as libraryThemes } from '../../lib/themes';
+import { tokenStyle } from '../../../scripts/lib/themes.mjs';
 // How many languages quick add reads, from the pinned release (dutch-site): the count changes with a release.
 const quickAdd = manifest.facts.quickAddLanguages?.length;
 if (!quickAdd) throw new Error('home: the pinned bundle does not list quickAddLanguages');
@@ -87,6 +89,12 @@ const enLink = translated ? 'en' : undefined;
         </li>
       ))}
     </ul>
+    <a class="lp-themes" href={localHref('/themes/', lang)}>
+      <span class="lp-swatches" aria-hidden="true">
+        {libraryThemes.slice(0, 3).map((t) => { const side = (t.sides.light ?? t.sides.dark)!; return <span class="lp-swatch" style={tokenStyle(side.tokens)}><i></i><i></i></span>; })}
+      </span>
+      <span class="lp-themes-text"><strong>{s.themes.title}</strong> <span class="lp-themes-desc">{s.themes.text}</span> <span class="lp-themes-link">{s.themes.link}<Icon name="arrow-right" size={16} /></span></span>
+    </a>
   </div>
 </section>
 

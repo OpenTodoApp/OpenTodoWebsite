@@ -33,6 +33,7 @@ export default {
       boardAlt: 'Ein geteiltes Projekt als Board mit den Spalten Backlog, This week und Review.',
       boardCaption: 'Ein geteiltes Projekt als Board.',
     },
+    themes: { title: "Mach es zu deinem.", text: "Wähle ein Theme aus der Bibliothek oder gestalte dein eigenes unter Einstellungen › Darstellung.", link: "Themes ansehen" },
     yours: {
       h2: 'Deins, auf Dauer.',
       intro: 'Kein OpenTodo-Konto und keine OpenTodo-Cloud. Ein Server für alle, mit denen du <a href="/docs/sharing/">Listen teilst</a>, und du kannst jederzeit <a href="/docs/import-export/">mit allem gehen</a>.',

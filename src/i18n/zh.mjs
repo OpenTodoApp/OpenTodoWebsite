@@ -34,6 +34,7 @@ export default {
       boardAlt: '一个以看板形式展示的共享项目，包含“待办事项”、“本周”和“回顾”列。',
       boardCaption: '以看板形式展示的共享项目。',
     },
+    themes: { title: "按你的喜好。", text: "从主题库中挑选主题，或在“设置 › 外观”中自己制作。", link: "浏览主题" },
     yours: {
       h2: '永远属于你。',
       intro: '没有 OpenTodo 账号，也没有 OpenTodo 云。一台服务器即可满足你和所有<a href="/docs/sharing/">共享列表</a>的人的需求，而且你可以随时<a href="/docs/import-export/">带上所有数据离开</a>。',

@@ -33,6 +33,7 @@ export default {
       boardAlt: 'A shared project as a board with Backlog, This week and Review columns.',
       boardCaption: 'A shared project as a board.',
     },
+    themes: { title: "Make it yours.", text: "Pick a theme from the library, or make your own in Settings › Appearance.", link: "Browse themes" },
     yours: {
       h2: 'Yours, for good.',
       intro: 'No OpenTodo account and no OpenTodo cloud. One server for everyone you <a href="/docs/sharing/">share lists with</a>, and you can <a href="/docs/import-export/">leave with everything</a> whenever you like.',

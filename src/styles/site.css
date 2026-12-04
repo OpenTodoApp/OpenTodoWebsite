@@ -1273,10 +1273,10 @@ h2.as-h3 { font-size: 1.0625rem; letter-spacing: -0.01em; font-weight: 600; }
 .lp-sec#get-it .lp-news { margin-top: 2.5rem; }
 /* Phones: tighter rhythm, so the five parts stay within five screens in every language (site-hubs "Home page length"). */
 @media (max-width: 767px) {
-  .lp-sec { padding-block: 2.25rem; }
-  .lp-trio { gap: 1.25rem; }
+  .lp-sec { padding-block: 1.5rem; }
+  .lp-trio { gap: 1rem; }
   .lp-ways li { padding: 1.1rem; }
-  .lp-sec#get-it .lp-news { margin-top: 1.75rem; }
+  .lp-sec#get-it .lp-news { margin-top: 1.25rem; }
   .lp-news .post-rows > li:nth-child(n + 3) { display: none; }
 }
 
@@ -1369,4 +1369,21 @@ h2.as-h3 { font-size: 1.0625rem; letter-spacing: -0.01em; font-weight: 600; }
   .docs-layout { grid-template-columns: 15rem minmax(0, 1fr) 13rem; }
   .docs-toc { display: block; position: sticky; top: 1rem; align-self: start; max-height: calc(100vh - 2rem); overflow: auto; font-size: 0.875rem; }
   .docs-toc-inline { display: none; }
+}
+
+/* Make it yours (home, pillars part): the theme library one click from the home page. */
+.lp-themes { display: flex; align-items: center; gap: 1rem; margin-top: 2rem; padding: 0.875rem 1rem; border: 1px solid var(--line); border-radius: var(--radius); color: var(--text); text-decoration: none; max-width: 52rem; }
+.lp-themes:hover { border-color: var(--strong); }
+.lp-themes strong { color: var(--strong); }
+.lp-themes-link { display: inline-flex; align-items: center; gap: 0.3rem; color: var(--accent-text); font-weight: 600; white-space: nowrap; }
+.lp-swatches { display: flex; flex: none; }
+.lp-swatch { display: grid; grid-template-rows: 1fr 0.45fr; width: 2.25rem; height: 2.25rem; border-radius: 0.6rem; overflow: hidden; background: var(--ot-canvas); border: 2px solid var(--bg); box-shadow: 0 0 0 1px var(--line); }
+.lp-swatch + .lp-swatch { margin-left: -0.6rem; }
+.lp-swatch i:first-child { margin: 0.35rem 0.35rem 0; border-radius: 0.25rem 0.25rem 0 0; background: var(--ot-surface); }
+.lp-swatch i:last-child { background: var(--ot-accent); }
+@media (max-width: 639px) {
+  .lp-themes { margin-top: 0.75rem; padding: 0.625rem 0.875rem; }
+  .lp-themes-desc { display: none; }
+  .lp-themes-text { display: flex; flex-wrap: wrap; gap: 0.15rem 0.6rem; }
+  .lp-swatch { width: 1.875rem; height: 1.875rem; }
 }
