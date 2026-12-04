@@ -1,19 +1,19 @@
 {
-  "release": "1.14.0",
-  "recordedOn": "2026-12-03",
+  "release": "1.15.0",
+  "recordedOn": "2026-12-04",
   "files": [
     {
       "name": "babysitter-light.webp",
       "kind": "screenshot",
-      "bytes": 41124,
-      "sha256": "1f871a998f28f35631028459f0d5720be1d44e11adcf40bbf26335ac090133ef",
+      "bytes": 50306,
+      "sha256": "876063c45f244a3ffad3dbea4ee99f19b6df2e0203be3e608be429d8d608d67e",
       "alt": "The public page of Friday with Mia and Leo, opened without an account. A banner says the list is public and read-only. Under The evening: tea at 17:30, bath at 18:30, stories and lights out at 19:30 on 7 March. Under Good to know: Mia is allergic to nuts (P1), Leo’s inhaler is in the kitchen drawer (P2), the Wi-Fi password is on the fridge, and we are back by 23:00. The footer says notes, labels and names are not shown."
     },
     {
       "name": "babysitter-dark.webp",
       "kind": "screenshot",
-      "bytes": 39960,
-      "sha256": "d9e21a1f9360f6e39c01d891a80522c86a665f92ffcdfbc36babfdf00766e8fb",
+      "bytes": 48752,
+      "sha256": "9d5827690e8899e904b2d7e11ad914476d1e07ba0623de7e778c3a2043272748",
       "alt": "The public page of Friday with Mia and Leo, opened without an account. A banner says the list is public and read-only. Under The evening: tea at 17:30, bath at 18:30, stories and lights out at 19:30 on 7 March. Under Good to know: Mia is allergic to nuts (P1), Leo’s inhaler is in the kitchen drawer (P2), the Wi-Fi password is on the fridge, and we are back by 23:00. The footer says notes, labels and names are not shown."
     }
   ]

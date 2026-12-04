@@ -63,9 +63,12 @@ export function assertDeployable(bundle, env = process.env) {
   }
 }
 
-/** True when `href` (a /docs/... path, optionally with #anchor) names a page of the docs in `dir`. */
+/**
+ * True when `href` (a /docs/... path, optionally with #anchor) names a page of the docs in `dir`.
+ * A /developers/docs/... path names the same page, built there from docs-content/ (docs-in-site-layout).
+ */
 export function docExistsIn(dir, href) {
-  const clean = String(href).split('#')[0].split('?')[0];
+  const clean = String(href).split('#')[0].split('?')[0].replace(/^\/developers\/docs\//, '/docs/');
   if (!clean.startsWith('/docs/') && clean !== '/docs') return false;
   const rel = clean.slice('/docs'.length).replace(/^\/+/, '');
   const target = path.join(dir, 'docs', rel);

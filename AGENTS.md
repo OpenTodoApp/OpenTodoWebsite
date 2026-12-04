@@ -12,7 +12,8 @@ The public website of [OpenTodo](https://github.com/OpenTodoApp/OpenTodo), live 
 
 ## Layout
 - `scripts/lib/hubs.mjs`: the five hubs and the address prefixes each owns. The header, the current item and the structure checks read it. A new page goes under a hub; a new top-level section is a spec change.
-- `scripts/lib/moves.mjs`: every page that moved, old prefix to new. `node scripts/moves.mjs nginx` writes the redirects in `nginx.conf`, `node scripts/moves.mjs links` rewrites links under `src/`. When you move a page, add it there and run both.
+- `scripts/lib/docs-content.mjs`: the Docs as content from the bundle's `docs-content/` (`src/pages/docs/`, `src/pages/developers/docs/`, `src/components/docs/`). User help is at `/docs/`, contributor pages and the HTTP API guide at `/developers/docs/`. Without `docs-content/` the bundle's `docs/` is served as shipped. The fixture for tests is `scripts/test/fixtures/docs-bundle/`.
+- `scripts/lib/moves.mjs`: every page that moved, old prefix to new. `node scripts/moves.mjs nginx` writes the redirects in `nginx.conf` (with the Docs pages that moved to `/developers/docs/`, read from the pinned bundle), `node scripts/moves.mjs links` rewrites links under `src/`. When you move a page, add it there and run both.
 - `src/layouts/Base.astro`: header, navigation (a `<details>` menu below 768 px), footer, at most one notice (`scripts/lib/notices.mjs`), preview banner, analytics.
 - `src/components/`: `Icon`, `ScreenshotFrame`, `EndCta`, and the islands `HeroDemo`, `FeatureTour`, `SyncPlayground`, `InstallTabs` (each ships its script only to pages that use it, and reads without JavaScript).
 - `src/content/`: collections (`compare`, `templates`, `guides`, `toolkit`, `blog`, plus `authors.json`); schemas and freshness rules in `src/content/schemas.mjs`.

@@ -56,7 +56,7 @@ An item with something of its own is never merged away: notes, subtasks, comment
 
 The matching happens on your device, so a reusable list works [offline](/docs/offline-and-sync/), in the car park with one bar of signal. On an account with [end-to-end encryption](/docs/e2ee/) the server cannot read item names, so the matching stays on your devices, and a duplicate that arrives through the API is merged by the next device that sees it.
 
-The [API](/docs/api/), the `ot` [command line](/docs/cli/) and AI assistants connected over [MCP](/docs/mcp/) reuse items in the same way, so "add milk to groceries" from a terminal or an assistant reopens the same Milk.
+The [API](/developers/docs/api/), the `ot` [command line](/docs/cli/) and AI assistants connected over [MCP](/docs/mcp/) reuse items in the same way, so "add milk to groceries" from a terminal or an assistant reopens the same Milk.
 
 ## Try it
 

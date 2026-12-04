@@ -15,7 +15,7 @@ import { fill } from '../../i18n/dict.mjs';
 interface Props { lang?: 'en' | 'de' }
 const { lang = 'en' } = Astro.props;
 const s = strings(lang).selfHost;
-// Every deploy target the pinned bundle has a guide for (site-hubs: moved here from /start/).
+// Every deploy target the pinned bundle has a guide for (site-hubs: moved here from /get/).
 const st = strings(lang).start;
 const targets = deployTargets(lang);
 const x = s.facts;
@@ -82,7 +82,7 @@ const cardIcons = ['hard-drive', 'database', 'file-down'];
       <div class="section-head">
         <h2 id="sync-title">{s.syncH2}</h2>
         <p class="lede">{s.syncLede}</p>
-        <p><a class="link-arrow" href="/docs/sync/">{s.syncLink} <Icon name="arrow-right" size={16} /></a></p>
+        <p><a class="link-arrow" href="/developers/docs/sync/">{s.syncLink} <Icon name="arrow-right" size={16} /></a></p>
       </div>
       <SyncPlayground lang={lang} />
     </div>

@@ -13,9 +13,9 @@ OpenTodo 0.10.0 is out. I started this app for myself, and most of this release 
 
 Every list now uses one task row. When a day has timed tasks, the times stand in a column before the titles, so it reads like a schedule; the line under a title is one run of muted text, and only labels keep a little colour. Hovering a row on a wide screen shows Schedule, Priority and More. See [what a row shows](/docs/work-from-the-list/#what-a-row-shows).
 
-On a phone, two rows sit above your tasks: the top bar and quick add. Swipe a task right to complete it, left to schedule it, and hold it to select it. A task opens as a sheet over its list, and you drag it down to close it. The [interface guide](/docs/interface-guide/#on-a-phone) has the details.
+On a phone, two rows sit above your tasks: the top bar and quick add. Swipe a task right to complete it, left to schedule it, and hold it to select it. A task opens as a sheet over its list, and you drag it down to close it. The [interface guide](/developers/docs/interface-guide/#on-a-phone) has the details.
 
-One small fix came straight from a Reddit thread: opening a task no longer moves the list. Pages now start at the left edge, so the panel opens into the space beside the list and everything else stays where it is. See [the page template](/docs/interface-guide/#the-page-template).
+One small fix came straight from a Reddit thread: opening a task no longer moves the list. Pages now start at the left edge, so the panel opens into the space beside the list and everything else stays where it is. See [the page template](/developers/docs/interface-guide/#the-page-template).
 
 ## Work and home, apart
 

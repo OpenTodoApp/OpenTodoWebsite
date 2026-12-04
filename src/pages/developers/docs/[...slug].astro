@@ -1,0 +1,46 @@
+---
+// /developers/docs/ (docs-in-site-layout "User help and contributor material apart"): the Docs pages
+// the bundle marks for contributors, and the HTTP API guide, in the same Docs layout under the
+// Developers breadcrumb. Their /docs/ addresses redirect here (nginx.conf, scripts/moves.mjs).
+import DocsLayout from '../../../components/docs/DocsLayout.astro';
+import { docs, tree, hrefOf, bodyOf } from '../../../lib/docs';
+
+export function getStaticPaths() {
+  if (!docs) return [];
+  return [{ params: { slug: undefined } }, ...docs.order.developers.map((slug) => ({ params: { slug } }))];
+}
+
+const d = docs!;
+const slug = Astro.params.slug;
+const page = slug ? d.pages.get(slug)! : undefined;
+const entries = tree('developers');
+const order = d.order.developers;
+const i = page ? order.indexOf(page.slug) : -1;
+const link = (s?: string) => (s ? { title: d.pages.get(s)!.title, href: hrefOf(s) } : undefined);
+const crumbs = [{ name: 'Developers', href: '/developers/' }, { name: 'Developer docs', href: '/developers/docs/' }, ...(page ? [{ name: page.title, href: hrefOf(page.slug) }] : [])];
+---
+{page ? (
+  <DocsLayout side="developers" title={page.title} description={page.summary} crumbs={crumbs} current={hrefOf(page.slug)} currentEntry={page.entry}
+    headings={page.headings} prev={link(order[i - 1])} next={link(order[i + 1])} edit={page.edit} updated={page.updated}>
+    <Fragment set:html={bodyOf(page)} />
+  </DocsLayout>
+) : (
+  <DocsLayout side="developers" title="Developer docs" description="The HTTP API guide, how OpenTodo is built, synced, secured and tested, and how to contribute." crumbs={crumbs} current="/developers/docs/" schemaType="CollectionPage">
+    <h1>Developer docs</h1>
+    <p class="docs-lede">The HTTP API guide, how OpenTodo is built, synced, secured and tested, and how to contribute. The <a href="/developers/api/">API reference</a> lists every route.</p>
+    {entries.flatMap((e) => e.groups).map((g) => (
+      <section>
+        <h2 id={g.title.toLowerCase().replace(/[^a-z]+/g, '-')}>{g.title}</h2>
+        <ul class="docs-rows">
+          {g.items.map((it) => (
+            <li>
+              <a class="docs-row-title" href={it.href}>{it.title}</a>
+              <p>{it.summary}</p>
+              {it.children.length > 0 && <ul class="docs-row-kids">{it.children.map((c) => <li><a href={c.href}>{c.title}</a></li>)}</ul>}
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </DocsLayout>
+)}

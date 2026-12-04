@@ -14,7 +14,8 @@ const clients = JSON.parse(fs.readFileSync('src/data/community-clients.json', 'u
 test('/developers/build/ shows the ways in, where to start and the clients to learn from', { skip }, () => {
   const main = load(path.join(dist, 'developers/build/index.html')).querySelector('main');
   assert.equal(text(main.querySelector('h1')), 'Build your own client');
-  for (const href of ['/docs/api/', '/docs/sync/', '/docs/webhooks/', '/docs/mcp/']) assert.ok(main.querySelector(`#ways a[href="${href}"]`), `ways in: ${href}`);
+  // The API guide and the sync protocol are developer pages, under /developers/docs/ once the bundle carries docs-content/.
+  for (const href of ['/docs/api/', '/docs/sync/', '/docs/webhooks/', '/docs/mcp/']) assert.ok(main.querySelector(`#ways a[href="${href}"], #ways a[href="${href.replace('/docs/', '/developers/docs/')}"]`), `ways in: ${href}`);
   const start = text(main.querySelector('#start'));
   assert.match(start, /API token/);
   assert.match(start, /no sign-in flow for other apps/);

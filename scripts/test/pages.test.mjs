@@ -18,6 +18,8 @@ function fakeSite(templates, pages) {
     fs.mkdirSync(path.join(root, 'dist', url), { recursive: true });
     fs.writeFileSync(path.join(root, 'dist', url, 'index.html'), html);
   }
+  // Docs copied from the bundle carry their own stylesheet (docs-in-site-layout); /docs/x/ here is one.
+  if (Object.keys(pages).some((u) => u.startsWith('/docs/'))) fs.writeFileSync(path.join(root, 'dist', 'docs', 'docs.css'), '');
   return { dist: path.join(root, 'dist'), src: path.join(root, 'src/pages') };
 }
 
@@ -74,4 +76,10 @@ test('BROWSER_PAGES picks all, the sample or a list of built pages', () => {
   fs.writeFileSync(list, '/blog/short/\n/gone/\n\n');
   assert.deepEqual(browserPages({ BROWSER_PAGES: 'list', BROWSER_PAGES_FILE: list }, dist, src), ['/blog/short/']);
   assert.throws(() => browserPages({ BROWSER_PAGES: 'some' }, dist, src), /all, sample or list/);
+});
+
+test('Docs the site builds itself (no shipped docs.css) are pages like any other', () => {
+  const { dist } = fakeSite(TEMPLATES, { '/': 'home', '/docs/x/': 'docs' });
+  fs.rmSync(path.join(dist, 'docs', 'docs.css'));
+  assert.ok(sitePages(dist).includes('/docs/x/'));
 });

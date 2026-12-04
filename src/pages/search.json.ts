@@ -4,6 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { bundle } from '../lib/bundle';
+import { docs, hrefOf, sideOf } from '../lib/docs';
 import { featureGroups } from '../lib/features';
 import { LEARN_TYPES, learnEntries } from '../lib/learn';
 import { MANAGED_HOSTS } from '../lib/hosting';
@@ -13,6 +14,8 @@ import { ideaHref, ideas } from '../lib/ideas';
 const decode = (s: string) => s.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 
 function docsPages(): { t: string; s: string; u: string; k: string }[] {
+  // Docs as content (docs-in-site-layout): every page at the address the site builds it.
+  if (docs) return [...docs.pages.values()].map((p) => ({ t: p.title, s: p.summary, u: hrefOf(p.slug), k: sideOf(p.slug) === 'users' ? 'Docs' : 'Developers docs' }));
   const index = JSON.parse(fs.readFileSync(path.join(bundle.dir, 'docs', 'search.json'), 'utf8')) as { pages: { t: string; u: string }[] };
   return index.pages.map((p) => {
     const file = path.join(bundle.dir, p.u.replace(/^\//, ''), 'index.html');

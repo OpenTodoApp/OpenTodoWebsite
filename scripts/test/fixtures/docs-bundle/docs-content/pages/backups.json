@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "slug": "backups",
+ "href": "/docs/backups/",
+ "title": "Backups",
+ "summary": "Backups in one line.",
+ "audience": "admin",
+ "entry": "use",
+ "group": "Guides",
+ "html": "<h1 id=\"backups\">Backups</h1><div class=\"table-wrap\"><table><thead><tr><th>Key</th></tr></thead><tbody><tr><td><kbd>B</kbd></td></tr></tbody></table></div>",
+ "headings": [
+  {
+   "id": "intro",
+   "text": "Intro",
+   "depth": 2
+  },
+  {
+   "id": "more",
+   "text": "More",
+   "depth": 2
+  }
+ ],
+ "edit": "https://github.com/OpenTodoApp/OpenTodo/edit/main/docs/backups.md",
+ "updated": "2026-12-01"
+}

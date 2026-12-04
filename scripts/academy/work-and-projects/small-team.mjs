@@ -61,7 +61,7 @@ export async function scenes({ page, shot, clip, base }) {
     });
     await step('Press Shift+A and type a name', async () => {
       await p.keyboard.press('Shift+A');
-      await p.getByText('Type to filter').waitFor();
+      await p.getByRole('listbox', { name: 'Assignee' }).waitFor();
       await p.keyboard.type('Alex', { delay: 120 });
     });
     await step('Enter assigns it, and Alex gets a notification', async () => {

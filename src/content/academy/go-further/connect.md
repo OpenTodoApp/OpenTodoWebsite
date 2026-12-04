@@ -5,7 +5,7 @@ query: to-do list integrations
 seoTitle: "To-do list integrations: tokens, feeds, webhooks"
 description: Give Home Assistant, n8n or a script a token, put your tasks in your calendar app, and tell another system the moment a task is done.
 minutes: 10
-sources: [/docs/integrate/, /docs/webhooks/, /docs/home-assistant/, /docs/n8n/, /docs/calendar-feeds/, /docs/calendar-sync/, /docs/cli/, /docs/api/]
+sources: [/docs/integrate/, /docs/webhooks/, /docs/home-assistant/, /docs/n8n/, /docs/calendar-feeds/, /docs/calendar-sync/, /docs/cli/, /developers/docs/api/]
 reuses: { idea: [washing-machine-done] }
 clips:
   - name: webhook
@@ -50,4 +50,4 @@ Your tasks are not the only thing you look at in a day. There is a calendar, per
 
 ## Next level
 
-Write your own connection: every route of the HTTP API, with authentication, the fields of a task and examples, is in the API reference. [HTTP API](/docs/api/)
+Write your own connection: every route of the HTTP API, with authentication, the fields of a task and examples, is in the API reference. [HTTP API](/developers/docs/api/)

@@ -1,0 +1,38 @@
+---
+// Docs search (docs-in-site-layout D3): the site's own index (/search.json), Docs pages only,
+// filtered in the browser; nothing leaves the site. Hidden without JavaScript.
+interface Props { id: string }
+const { id } = Astro.props;
+---
+<form class="docs-search" role="search" action="/docs/" data-docs-search hidden>
+  <label class="visually-hidden" for={id}>Search the docs</label>
+  <input id={id} type="search" name="q" placeholder="Search the docs" autocomplete="off" spellcheck="false" aria-controls={`${id}-results`} />
+  <ul class="docs-search-results" id={`${id}-results`} hidden></ul>
+  <p class="visually-hidden" aria-live="polite" data-docs-search-status></p>
+</form>
+<script>
+  type Entry = { t: string; s: string; u: string; k: string };
+  let index: Promise<Entry[]> | null = null;
+  const load = () => (index ??= fetch('/search.json').then((r) => r.json()).then((all: Entry[]) => all.filter((e) => e.k === 'Docs' || e.k === 'Developers docs')));
+  const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+  for (const form of document.querySelectorAll<HTMLFormElement>('[data-docs-search]')) {
+    form.hidden = false;
+    const input = form.querySelector('input')!;
+    const list = form.querySelector('ul')!;
+    const status = form.querySelector('[data-docs-search-status]')!;
+    form.addEventListener('submit', (e) => e.preventDefault());
+    input.addEventListener('focus', () => void load(), { once: true });
+    input.addEventListener('input', async () => {
+      const words = input.value.toLowerCase().split(/\s+/).filter(Boolean);
+      if (!words.length) { list.hidden = true; list.innerHTML = ''; status.textContent = ''; return; }
+      const hits = (await load())
+        .map((e) => ({ e, title: e.t.toLowerCase(), all: `${e.t} ${e.s}`.toLowerCase() }))
+        .filter((x) => words.every((w) => x.all.includes(w)))
+        .sort((a, b) => Number(words.every((w) => b.title.includes(w))) - Number(words.every((w) => a.title.includes(w))))
+        .slice(0, 12);
+      list.innerHTML = hits.map(({ e }) => `<li><a href="${esc(e.u)}">${esc(e.t)}</a><span>${esc(e.s)}</span></li>`).join('');
+      list.hidden = hits.length === 0;
+      status.textContent = hits.length ? `${hits.length} results` : 'No results';
+    });
+  }
+</script>

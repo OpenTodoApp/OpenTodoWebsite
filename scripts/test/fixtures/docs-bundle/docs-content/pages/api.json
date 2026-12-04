@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "slug": "api",
+ "href": "/docs/api/",
+ "title": "HTTP API",
+ "summary": "HTTP API in one line.",
+ "audience": "developer",
+ "entry": "integrate",
+ "group": "Integrations",
+ "html": "<h1 id=\"http-api\">HTTP API</h1><h2 id=\"auth\">Auth</h2>",
+ "headings": [
+  {
+   "id": "intro",
+   "text": "Intro",
+   "depth": 2
+  },
+  {
+   "id": "more",
+   "text": "More",
+   "depth": 2
+  }
+ ],
+ "edit": "https://github.com/OpenTodoApp/OpenTodo/edit/main/docs/api.md",
+ "updated": "2026-12-01"
+}

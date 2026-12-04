@@ -17,6 +17,7 @@ const list = themes.filter(KINDS.find((k) => k.kind === kind)!.has);
     <div class="wrap">
       <p class="breadcrumb"><a href="/themes/">Themes</a></p>
       <h1>{label} themes</h1>
+      <p class="lede">{list.length === 1 ? 'One theme' : `${list.length} themes`} from the community library. Open one to preview it in light and dark, copy its link, or add it to your own OpenTodo from <a href="/docs/themes/">Settings → Appearance</a>.</p>
       <ThemeFilters kind={kind} />
     </div>
   </section>

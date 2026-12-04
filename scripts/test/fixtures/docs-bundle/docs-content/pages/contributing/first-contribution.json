@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "slug": "contributing/first-contribution",
+ "href": "/docs/contributing/first-contribution/",
+ "title": "Your first contribution",
+ "summary": "Your first contribution in one line.",
+ "audience": "developer",
+ "entry": "internals",
+ "group": "Contributing",
+ "html": "<h1 id=\"first\">Your first contribution</h1>",
+ "headings": [
+  {
+   "id": "intro",
+   "text": "Intro",
+   "depth": 2
+  },
+  {
+   "id": "more",
+   "text": "More",
+   "depth": 2
+  }
+ ],
+ "edit": "https://github.com/OpenTodoApp/OpenTodo/edit/main/docs/contributing/first-contribution.md",
+ "updated": "2026-12-01"
+}

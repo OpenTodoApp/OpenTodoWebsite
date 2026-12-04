@@ -12,25 +12,25 @@ OpenTodo 1.0.0 is out. If you are looking for the new features, there are none: 
 
 ## What 1.0 promises
 
-Within 1.x, nothing you rely on is removed or changed incompatibly; things are only added. That covers the HTTP API under `/api/v1/`, its error codes, the sync protocol and every synced field, the export format, the MCP tools that AI assistants call, and the `ot` command-line client with its flags and `--json` output. Scripts, phone apps and assistants you connect today keep working with later 1.x servers. See [Stability and compatibility](/docs/stability/#the-v1-surface).
+Within 1.x, nothing you rely on is removed or changed incompatibly; things are only added. That covers the HTTP API under `/api/v1/`, its error codes, the sync protocol and every synced field, the export format, the MCP tools that AI assistants call, and the `ot` command-line client with its flags and `--json` output. Scripts, phone apps and assistants you connect today keep working with later 1.x servers. See [Stability and compatibility](/developers/docs/stability/#the-v1-surface).
 
-Any release from 0.1.0 on upgrades directly to 1.0.0, with no version in between, and devices continue from where they were without downloading everything again. This is tested on every change: CI opens a data directory written by every released minor version and checks that the projects, tasks, members, attachments, tokens and passwords all come through. See [Upgrades](/docs/stability/#upgrades).
+Any release from 0.1.0 on upgrades directly to 1.0.0, with no version in between, and devices continue from where they were without downloading everything again. This is tested on every change: CI opens a data directory written by every released minor version and checks that the projects, tasks, members, attachments, tokens and passwords all come through. See [Upgrades](/developers/docs/stability/#upgrades).
 
 ## The trust work behind it
 
 <!-- no-claim -->
 I did not want to make that promise on top of foundations nobody could check. The last releases were about making them checkable.
 
-OpenTodo publishes a [threat model](/docs/security/threat-model/) with thirteen kinds of attacker, [how we verify security](/docs/security/how-we-verify/) with the tests behind each claim and the gaps still open, and the [security limits](/docs/security/limits/): what it does not protect, said in one place.
+OpenTodo publishes a [threat model](/developers/docs/security/threat-model/) with thirteen kinds of attacker, [how we verify security](/developers/docs/security/how-we-verify/) with the tests behind each claim and the gaps still open, and the [security limits](/developers/docs/security/limits/): what it does not protect, said in one place.
 
 Writing them turned up places to harden, and 0.23 and 0.24 shipped the fixes:
 
 - **The audit log is tamper-evident.** Each event carries a hash of itself and of the one before, so an event changed or removed outside OpenTodo shows up as a broken link. See [Checking the log for tampering](/docs/self-hosting/docker/#checking-the-log-for-tampering).
 - **A device that answers AI connectors for an encrypted account shows what it reads**, and can ask before anything leaves it. See [Cloud connectors through your device](/docs/mcp/#cloud-connectors-through-your-device).
 - **ChatGPT, Claude and Gemini connect with OAuth**, with short-lived tokens you can cut off by deleting the client. See [OAuth clients](/docs/mcp-oauth/).
-- **Another site can no longer sign you out.** A page on a sibling subdomain could end your session; the route matrix, which checks every route against what it promises, found it. See [How we verify security](/docs/security/how-we-verify/#the-route-policy-wrapper).
+- **Another site can no longer sign you out.** A page on a sibling subdomain could end your session; the route matrix, which checks every route against what it promises, found it. See [How we verify security](/developers/docs/security/how-we-verify/#the-route-policy-wrapper).
 
-Before every release, including this one, the code changed since the last release also goes through an [AI security review](/docs/security/how-we-verify/#ai-security-review-before-each-release). It is an extra layer, not an independent review. No outside security review has happened yet; the [review scope](/docs/security/review-scope/) is ready and one is still sought on [#588](https://github.com/OpenTodoApp/OpenTodo/issues/588). Until it happens, nothing here claims one.
+Before every release, including this one, the code changed since the last release also goes through an [AI security review](/developers/docs/security/how-we-verify/#ai-security-review-before-each-release). It is an extra layer, not an independent review. No outside security review has happened yet; the [review scope](/developers/docs/security/review-scope/) is ready and one is still sought on [#588](https://github.com/OpenTodoApp/OpenTodo/issues/588). Until it happens, nothing here claims one.
 
 ## Accessibility
 
@@ -38,7 +38,7 @@ OpenTodo has an [accessibility statement](/docs/accessibility/#conformance-statu
 
 ## Performance
 
-There are now [performance budgets](/docs/performance/#budgets) for an account with 10,000 tasks, checked every night in CI. Getting them to pass made long lists much faster. Completing a task in a 2,000-task project on the phone profile went from over 200 ms to about 100 ms. Note search stays quick right after a first sync, and a sync no longer waits while the database tidies its log.
+There are now [performance budgets](/developers/docs/performance/#budgets) for an account with 10,000 tasks, checked every night in CI. Getting them to pass made long lists much faster. Completing a task in a 2,000-task project on the phone profile went from over 200 ms to about 100 ms. Note search stays quick right after a first sync, and a sync no longer waits while the database tidies its log.
 
 <!-- no-claim -->
 To be honest about those numbers: they are CI measurements, in desktop Chromium and in a phone profile with a four times slower CPU, not on real phones or a Raspberry Pi. Measuring real devices is planned after 1.0 on [#990](https://github.com/OpenTodoApp/OpenTodo/issues/990).

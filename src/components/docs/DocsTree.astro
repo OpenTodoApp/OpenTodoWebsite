@@ -1,0 +1,31 @@
+---
+// The Docs tree (docs-in-site-layout "Docs page layout"): entries as disclosures, the current one
+// open, each group's pages with their deeper pages under the current topic. The same markup is the
+// sidebar from 1024 px and the phone Docs menu, so both work without JavaScript.
+import type { TreeEntry } from '../../lib/docs';
+
+interface Props { entries: TreeEntry[]; current?: string; currentEntry?: string; home: { href: string; label: string } }
+const { entries, current, currentEntry, home } = Astro.props;
+const cur = (href: string) => (href === current ? 'page' : undefined) as 'page' | undefined;
+---
+<a class="docs-tree-home" href={home.href} aria-current={cur(home.href)}>{home.label}</a>
+{entries.map((e) => (
+  <details class="docs-tree-entry" open={e.key === currentEntry || entries.length === 1 || undefined}>
+    <summary>{e.title}</summary>
+    {e.groups.map((g) => (
+      <>
+        {e.groups.length > 1 && <p class="docs-tree-group">{g.title}</p>}
+        <ul>
+          {g.items.map((it) => (
+            <li>
+              <a href={it.href} aria-current={cur(it.href)}>{it.title}</a>
+              {it.children.length > 0 && (it.href === current || it.children.some((c) => c.href === current)) && (
+                <ul>{it.children.map((c) => <li><a href={c.href} aria-current={cur(c.href)}>{c.title}</a></li>)}</ul>
+              )}
+            </li>
+          ))}
+        </ul>
+      </>
+    ))}
+  </details>
+))}

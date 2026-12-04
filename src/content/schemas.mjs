@@ -25,10 +25,11 @@ const freshDate = (field, days, today) =>
     if (age < -1) ctx.addIssue({ code: 'custom', message: `"${field}" ${isoDay(d)} is in the future` });
   });
 
-/** A /docs/ path that must exist in the pinned bundle. */
+/** A /docs/ path (or /developers/docs/, for pages built there from docs-content/) that must exist in the pinned bundle. */
+const isDocPath = (p) => p.startsWith('/docs/') || p.startsWith('/developers/docs/');
 const docPath = (docExists) =>
-  z.string().refine((p) => p.startsWith('/docs/'), { message: 'must be a site path starting with /docs/' })
-    .refine((p) => !p.startsWith('/docs/') || docExists(p), { error: (iss) => `${iss.input} is not a page of the pinned bundle's docs` });
+  z.string().refine(isDocPath, { message: 'must be a site path starting with /docs/ or /developers/docs/' })
+    .refine((p) => !isDocPath(p) || docExists(p), { error: (iss) => `${iss.input} is not a page of the pinned bundle's docs` });
 
 
 /**
@@ -276,7 +277,7 @@ export function ideaSchema({ docExists, today = () => new Date() }) {
     recipe: z.object({ kind: z.enum(['quick-add', 'filter']), line: z.string().min(1), shows: z.string().min(1) }).optional(),
     startFrom: z.object({ kind: z.enum(['template', 'lesson', 'howto']), slug: z.string().regex(/^[a-z0-9/-]+$/) }).optional(),
     // The docs page of the feature the idea relies on; with the features data's `since` it gives "New in <version>".
-    feature: z.string().startsWith('/docs/').optional(),
+    feature: z.string().refine(isDocPath, { message: 'must start with /docs/ or /developers/docs/' }).optional(),
     shot: z.object({ name: z.string().regex(/^[a-z0-9-]+$/), caption: z.string().min(1) }),
     order: z.number().default(0),
     lastReviewed: freshDate('lastReviewed', ACADEMY_MAX_AGE_DAYS, today),

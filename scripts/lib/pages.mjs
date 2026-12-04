@@ -6,8 +6,9 @@
 //   a list   the pages a content-only pull request changed, from comparing each
 //            page's HTML with the last build of main
 //
-// The docs under /docs/ are copied from the bundle byte for byte and checked by the
-// app, so no mode visits them.
+// The docs under /docs/ copied from the bundle byte for byte (a bundle without docs-content/)
+// are checked by the app, so no mode visits them. Docs the site builds itself are pages like any
+// other (docs-in-site-layout).
 import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -15,10 +16,12 @@ import path from 'node:path';
 /** Every page of the site in `dir` as a URL path, sorted. */
 export function sitePages(dir = 'dist') {
   const out = [];
+  // Shipped Docs carry their own stylesheet; the site's never do.
+  const shippedDocs = fs.existsSync(path.join(dir, 'docs', 'docs.css'));
   const walk = (d) => {
     for (const e of fs.readdirSync(d, { withFileTypes: true })) {
       const p = path.join(d, e.name);
-      if (e.isDirectory()) { if (path.relative(dir, p) !== 'docs') walk(p); }
+      if (e.isDirectory()) { if (!(shippedDocs && path.relative(dir, p) === 'docs')) walk(p); }
       else if (e.name === 'index.html') out.push(urlOf(dir, d));
     }
   };

@@ -87,7 +87,7 @@ const GROUPS: FeatureGroup[] = [
     { name: 'Your own accent colour', line: 'Any colour, adjusted until it reads well in light and dark.', doc: '/docs/custom-accent/', since: '0.19.0' },
     { name: 'Keyboard first', line: 'Shortcuts for everything, shown where you need them.', doc: '/docs/keyboard/' },
     { name: 'History and undo', line: 'Every change kept; restore a value or a version.', doc: '/docs/task-history/' },
-    { name: 'Fast with big accounts', line: 'Held to written budgets for a 10,000-task account, on a phone too.', doc: '/docs/performance/', since: '0.22.0' },
+    { name: 'Fast with big accounts', line: 'Held to written budgets for a 10,000-task account, on a phone too.', doc: '/developers/docs/performance/', since: '0.22.0' },
     { name: 'Command-line client', line: 'ot for scripts, with JSON output and dry runs.', doc: '/docs/cli/' },
     { name: 'Markdown vault', line: 'Two-way sync with a folder Obsidian Tasks can read.', doc: '/docs/vault/', since: '0.10.0' },
     { name: 'Obsidian plugin', line: 'Send a line from a note as a task, and sync a folder, on a phone too.', doc: '/docs/obsidian/', since: '0.20.0' },
@@ -99,8 +99,8 @@ const GROUPS: FeatureGroup[] = [
     { name: 'GitHub and GitLab issues', line: 'Assigned issues become tasks and close with them.', doc: '/docs/issue-import/' },
     { name: 'Webhooks', line: 'Signed events for Home Assistant, n8n and Telegram.', doc: '/docs/webhooks/' },
     { name: 'ntfy, Pushover and Gotify', line: 'Reminders delivered where you already look.', doc: '/docs/notification-channels/', since: '0.11.0' },
-    { name: 'HTTP API', line: 'Every route documented, with scoped tokens.', doc: '/docs/api/' },
-    { name: 'A stability promise', line: 'Since 1.0 the API, sync, export, MCP tools and CLI only grow.', doc: '/docs/stability/', since: '0.22.0' },
+    { name: 'HTTP API', line: 'Every route documented, with scoped tokens.', doc: '/developers/docs/api/' },
+    { name: 'A stability promise', line: 'Since 1.0 the API, sync, export, MCP tools and CLI only grow.', doc: '/developers/docs/stability/', since: '0.22.0' },
     { name: 'MCP server', line: 'Your AI tools read and change tasks under an agent token.', doc: '/docs/mcp/' },
     { name: 'Claude Code plugin', line: 'Skills that teach Claude to plan your tasks safely.', doc: '/docs/claude/', since: '0.11.0' },
   ] },
@@ -111,7 +111,7 @@ const GROUPS: FeatureGroup[] = [
     { name: 'Scheduled backups', line: 'To a folder, S3 or WebDAV, encrypted, with retention.', doc: '/docs/backups/' },
     { name: 'Audit log', line: 'Sign-ins, tokens and settings; never task content.', doc: '/docs/settings-server/' },
     { name: 'Your name and logo', line: 'Brand the server for your home or company.', doc: '/docs/self-hosting/branding/', since: '0.10.0' },
-    { name: 'No telemetry', line: 'The server only contacts what you configure.', doc: '/docs/architecture/' },
+    { name: 'No telemetry', line: 'The server only contacts what you configure.', doc: '/developers/docs/architecture/' },
   ] },
 ];
 

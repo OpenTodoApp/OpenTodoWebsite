@@ -17,10 +17,10 @@ export async function seed(api) {
 const rows = (r, key) => (Array.isArray(r) ? r : r[key] ?? r.items ?? []);
 
 export async function scenes({ page, shot, clip, base, api, day }) {
-  // Turn on Sort into aisles where a reader does: Project menu, List….
+  // Turn on Sort into aisles where a reader does: Project menu, Reusable list….
   await page.goto(`${base}/project/${groceries}`);
   await page.getByRole('button', { name: 'Project menu' }).click();
-  await page.getByRole('menuitem', { name: /^List/ }).click();
+  await page.getByRole('menuitem', { name: /^Reusable list/ }).click();
   await page.getByRole('switch', { name: /Sort into aisles/ }).click();
   await page.getByRole('button', { name: 'Add sections' }).waitFor();
   await page.mouse.move(700, 600);

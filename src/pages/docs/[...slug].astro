@@ -1,0 +1,74 @@
+---
+// /docs/ (docs-in-site-layout): the Docs of the pinned bundle in the site's layout, built from
+// docs-content/ when the bundle carries it: the Docs home, one page per entry point and one page
+// per user help page. Pages for developers are built under /developers/docs/. Nothing is built
+// here while the bundle has no docs-content/: astro.config.mjs then copies the shipped Docs.
+import DocsLayout from '../../components/docs/DocsLayout.astro';
+import Icon from '../../components/Icon.astro';
+import { docs, tree, hrefOf, bodyOf, sideOf } from '../../lib/docs';
+
+export function getStaticPaths() {
+  if (!docs) return [];
+  const entries = tree('users');
+  return [
+    { params: { slug: undefined } },
+    ...entries.map((e) => ({ params: { slug: e.key } })),
+    ...docs.order.users.map((slug) => ({ params: { slug } })),
+  ];
+}
+
+const d = docs!;
+const slug = Astro.params.slug;
+const entries = tree('users');
+const entry = entries.find((e) => e.key === slug);
+const page = slug && !entry ? d.pages.get(slug)! : undefined;
+const pageEntry = page ? entries.find((e) => e.key === page.entry) : entry;
+const count = (e: (typeof entries)[number]) => e.groups.reduce((n, g) => n + g.items.reduce((m, it) => m + 1 + it.children.length, 0), 0);
+const titleOf = (s: string) => d.pages.get(s)!.title;
+const order = d.order.users;
+const i = page ? order.indexOf(page.slug) : -1;
+const link = (s?: string) => (s ? { title: titleOf(s), href: hrefOf(s) } : undefined);
+const crumbs = [{ name: 'Docs', href: '/docs/' }, ...(pageEntry ? [{ name: pageEntry.title, href: pageEntry.href }] : []), ...(page ? [{ name: page.title, href: hrefOf(page.slug) }] : [])];
+const current = page ? hrefOf(page.slug) : entry ? entry.href : '/docs/';
+---
+{page ? (
+  <DocsLayout side={sideOf(page.slug)} title={page.title} description={page.summary} crumbs={crumbs} current={current} currentEntry={page.entry}
+    headings={page.headings} prev={link(order[i - 1])} next={link(order[i + 1])} edit={page.edit} updated={page.updated}>
+    <Fragment set:html={bodyOf(page)} />
+  </DocsLayout>
+) : entry ? (
+  <DocsLayout side="users" title={entry.title} description={`${entry.line} Every page, with what it covers.`} crumbs={crumbs} current={current} currentEntry={entry.key} schemaType="CollectionPage">
+    <h1>{entry.title}</h1>
+    <p class="docs-lede">{entry.line} {count(entry)} pages.</p>
+    {entry.groups.map((g) => (
+      <section>
+        {entry.groups.length > 1 && <h2 id={g.title.toLowerCase().replace(/[^a-z]+/g, '-')}>{g.title}</h2>}
+        <ul class="docs-rows">
+          {g.items.map((it) => (
+            <li>
+              <a class="docs-row-title" href={it.href}>{it.title}</a>
+              <p>{it.summary}</p>
+              {it.children.length > 0 && <ul class="docs-row-kids">{it.children.map((c) => <li><a href={c.href}>{c.title}</a></li>)}</ul>}
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </DocsLayout>
+) : (
+  <DocsLayout side="users" title="Docs" description={d.index.summary || 'Guides for using OpenTodo, running your own server and connecting it to other tools.'} crumbs={crumbs} current={current} schemaType="CollectionPage">
+    <h1>Docs</h1>
+    {d.index.summary && <p class="docs-lede">{d.index.summary}</p>}
+    <div class="docs-entries">
+      {entries.map((e) => (
+        <section class="docs-entry" aria-labelledby={`e-${e.key}`}>
+          <h2 id={`e-${e.key}`}><a href={e.href}>{e.title}</a></h2>
+          <p>{e.line}</p>
+          <ul>{e.featured.map((s) => <li><a href={hrefOf(s)}>{titleOf(s)}</a></li>)}</ul>
+          <a class="docs-entry-all" href={e.href}>All {count(e)} pages<Icon name="arrow-right" size={16} /></a>
+        </section>
+      ))}
+    </div>
+    <p class="docs-lede">Building on OpenTodo or contributing to it? The <a href="/developers/docs/">developer docs</a> hold the HTTP API guide, the architecture and how to contribute.</p>
+  </DocsLayout>
+)}

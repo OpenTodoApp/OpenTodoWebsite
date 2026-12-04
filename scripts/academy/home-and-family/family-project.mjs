@@ -57,7 +57,9 @@ export async function scenes({ page, shot, clip, base, api }) {
       await p.getByText('Order boxes and tape').first().waitFor();
     });
     await step('Choose Board: each section becomes a column', async () => {
-      await p.getByText('Board', { exact: true }).click();
+      await p.getByRole('button', { name: /^Display options/ }).click();
+      await p.getByRole('radio', { name: 'Board' }).click();
+      await p.keyboard.press('Escape');
       await p.getByText('Add a task', { exact: true }).first().waitFor();
     });
     await step('Boxes needed sooner? Drag them to Six weeks before', async () => {
@@ -78,7 +80,9 @@ export async function scenes({ page, shot, clip, base, api }) {
   await page.goto(`${base}/project/${moving.id}`);
   await page.getByText('Order boxes and tape').first().waitFor();
   await page.getByRole('button', { name: 'Hide sidebar' }).click();
-  await page.getByText('Board', { exact: true }).click();
+  await page.getByRole('button', { name: /^Display options/ }).click();
+  await page.getByRole('radio', { name: 'Board' }).click();
+  await page.keyboard.press('Escape');
   await page.getByText('Add a task', { exact: true }).first().waitFor();
   await page.mouse.move(640, 760);
   await page.waitForTimeout(800);

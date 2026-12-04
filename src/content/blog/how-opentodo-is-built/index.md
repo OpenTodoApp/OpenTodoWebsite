@@ -15,7 +15,7 @@ Every feature starts as a change in [OpenSpec](https://github.com/Fission-AI/Ope
 
 <!-- no-claim -->
 - a **proposal**: why the change is needed and what it covers, including what it doesn't
-- **specs**: the behaviour, as requirements with scenarios you can test, like "when two devices edit different fields of the same task, both edits survive" (the rule behind [how sync works](/docs/sync/))
+- **specs**: the behaviour, as requirements with scenarios you can test, like "when two devices edit different fields of the same task, both edits survive" (the rule behind [how sync works](/developers/docs/sync/))
 - a **design**: how it will be built, and the alternatives that were rejected
 - **tasks**: small steps, each with the check that proves it's done
 
@@ -34,4 +34,4 @@ Nothing reaches the main branch without passing CI: Go and web tests, spec valid
 
 ## Why bother
 
-The result is an app whose behaviour is written down. If you want to know exactly how [sync](/docs/sync/) resolves two edits to the same task, or how the [architecture](/docs/architecture/) fits together, there's a document for it, and it matches what the code does. For a project you're trusting with your task list, that seemed worth the effort.
+The result is an app whose behaviour is written down. If you want to know exactly how [sync](/developers/docs/sync/) resolves two edits to the same task, or how the [architecture](/developers/docs/architecture/) fits together, there's a document for it, and it matches what the code does. For a project you're trusting with your task list, that seemed worth the effort.
