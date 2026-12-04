@@ -15,7 +15,7 @@ shots:
     caption: The delivery log after a task was completed in Today, with the receiver's answer under the task.completed delivery.
   - name: new-token
     caption: A new API token named after the tool that will use it, with Full access, the kind Home Assistant and n8n ask for.
-lastReviewed: 2026-12-02
+lastReviewed: 2026-12-04
 ---
 <!-- no-claim -->
 Your tasks are not the only thing you look at in a day. There is a calendar, perhaps a smart home, perhaps a chat where the team talks. You do not want to copy tasks between them by hand, and you do not want every tool to ask for your password. In this lesson you find the one page where OpenTodo connects to the rest, give a tool its own key, and watch a finished task reach another system.
@@ -38,7 +38,7 @@ Your tasks are not the only thing you look at in a day. There is a calendar, per
 
 - **Home Assistant** shows your lists as to-do lists, counts what is due and fires an event when a task changes; the idea [A task when the washing machine finishes](/learn/ideas/washing-machine-done/) uses it. [Home Assistant](/docs/home-assistant/)
 - **n8n** creates and completes tasks from hundreds of other services, and starts a workflow when a task changes. [n8n](/docs/n8n/)
-- **Calendar sync** writes dated tasks into your calendar as events, and moving an event there moves the task. [Calendar sync](/docs/calendar-sync/)
+- **Calendar sync** writes dated tasks into your calendar as events, and moving an event there moves the task. The calendars it shows in Day and Week can each have a colour of your choice. [Calendar sync](/docs/calendar-sync/#calendar-colours)
 - **The `ot` command** adds and completes tasks from a terminal or a script. It is a separate program for the machine you type on, not part of the server. [Install](/docs/cli/#install)
 
 ## Good to know
