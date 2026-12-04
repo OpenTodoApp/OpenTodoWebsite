@@ -29,7 +29,7 @@ A task arrives while you are doing something else: someone mentions a call, a bi
 
 ## Steps
 
-1. Press <kbd>q</kbd> in any list, or click the add box at the top of it. [Quick add syntax](/docs/quick-add/)
+1. Press <kbd>q</kbd> in any list, or click the add box at the top of it. <kbd>Shift</kbd>+<kbd>Q</kbd> opens the same popup from any screen. [Quick add syntax](/docs/quick-add/)
 2. Type the task with everything it needs: `Call Sarah next Wednesday at 3pm #work @call +30m`. As you type, each part OpenTodo understood becomes a chip under the box, and the preview shows the title it will save, *Call Sarah*. [Preview chips](/docs/quick-add/#preview-chips)
 3. Press <kbd>Enter</kbd>. What the line says wins over the view you are in: the task goes to Work on that Wednesday at 15:00, even though you typed it in Today. [Views and defaults](/docs/quick-add/#views-and-defaults)
 4. Type the next one. The box stays open, so a whole list goes in one line at a time. [Add your first task](/docs/your-first-task/#add-your-first-task)
