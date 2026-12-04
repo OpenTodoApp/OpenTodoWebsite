@@ -5,11 +5,11 @@ query: time tracking per client
 seoTitle: Track time per client, per project
 description: Give each client a project, track time on its tasks, and Statistics shows the hours per client for any week or month, ready to export.
 topic: Work
-sources: [/docs/time-tracking/, /docs/statistics/, /docs/projects/]
+sources: [/docs/time-tracking/, /docs/statistics/, /docs/projects/, /docs/billing/]
 shot:
   name: time
   caption: Last week in Statistics, with the tracked time per client project.
-lastReviewed: 2026-12-02
+lastReviewed: 2026-12-04
 ---
 ## Set it up
 
@@ -20,4 +20,5 @@ lastReviewed: 2026-12-02
 ## Good to know
 
 - Export time entries next to the period downloads a CSV with the date, task, project and minutes of each entry, for an invoice or a timesheet. [Export](/docs/time-tracking/#export)
+- Turn on **Billing** in How you work and mark the client's project **Billable tasks**: each task gets a **Billing text** for the invoice, with your reusable snippets one click away, and the filter `billable` lists the work to invoice. [Billing](/docs/billing/#mark-tasks-billable)
 - The chart shows the top five projects, then "other"; the CSV has them all. [Statistics](/docs/statistics/#statistics)
