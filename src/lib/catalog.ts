@@ -10,7 +10,7 @@ export const featuresRail = (lang: 'en' | 'de' = 'en'): RailSection[] => {
   const to = hrefIn(lang);
   return [
     { items: [{ label: s.overview, href: to('/features/') }, ...featureGroups(lang).map((g) => ({ label: g.title, href: to(`/features/${g.key}/`), count: g.items.length }))] },
-    { title: s.also, items: [{ label: s.learn, href: ACADEMY }, { label: s.underTheHood, href: '/developers/' }] },
+    { title: s.also, items: [{ label: 'Themes', href: '/themes/' }, { label: lang === 'de' ? 'Vorlagen' : 'Templates', href: '/features/templates/' }, { label: s.learn, href: ACADEMY }, { label: s.underTheHood, href: '/developers/' }] },
   ];
 };
 

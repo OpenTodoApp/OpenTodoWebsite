@@ -33,6 +33,7 @@ export default {
       boardAlt: 'Un progetto condiviso come bacheca, con le colonne Backlog, This week e Review.',
       boardCaption: 'Un progetto condiviso come bacheca.',
     },
+    themes: { title: "Fallo tuo.", text: "Scegli un tema dalla libreria, o crea il tuo in Impostazioni › Aspetto.", link: "Sfoglia i temi" },
     yours: {
       h2: 'Tuo, per sempre.',
       intro: 'Nessun account OpenTodo e nessun cloud OpenTodo. Un solo server per tutte le persone con cui <a href="/docs/sharing/">condividi le liste</a>, e puoi <a href="/docs/import-export/">andartene con tutto</a> quando vuoi.',

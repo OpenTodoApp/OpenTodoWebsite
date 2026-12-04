@@ -34,6 +34,7 @@ export default {
       boardAlt: 'Een gedeeld project als bord met de kolommen Backlog, This week en Review.',
       boardCaption: 'Een gedeeld project als bord.',
     },
+    themes: { title: "Maak het van jou.", text: "Kies een thema uit de bibliotheek, of maak je eigen thema in Instellingen › Weergave.", link: "Thema's bekijken" },
     yours: {
       h2: 'Van jou, voorgoed.',
       intro: 'Geen OpenTodo-account en geen OpenTodo-cloud. Eén server voor iedereen met wie je <a href="/docs/sharing/">lijsten deelt</a>, en je kunt <a href="/docs/import-export/">met alles vertrekken</a> wanneer je wilt.',

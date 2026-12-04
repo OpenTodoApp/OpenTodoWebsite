@@ -33,6 +33,7 @@ export default {
       boardAlt: 'Un proyecto compartido como tablero, con las columnas Backlog, This week y Review.',
       boardCaption: 'Un proyecto compartido como tablero.',
     },
+    themes: { title: "Hazlo tuyo.", text: "Elige un tema de la biblioteca o crea el tuyo en Ajustes › Apariencia.", link: "Ver los temas" },
     yours: {
       h2: 'Tuyo, para siempre.',
       intro: 'Sin cuenta de OpenTodo y sin nube de OpenTodo. Un solo servidor para todas las personas con las que <a href="/docs/sharing/">compartes listas</a>, y puedes <a href="/docs/import-export/">irte con todo</a> cuando quieras.',

@@ -1,0 +1,29 @@
+---
+// "Make it yours" (theme-library, hosting-in-header follow-up): the theme library and the
+// templates at the top of the Features page, so themes are found without the footer.
+import ThemeGrid from './ThemeGrid.astro';
+import Icon from '../Icon.astro';
+import { themes } from '../../lib/themes';
+
+interface Props { lang?: 'en' | 'de' }
+const { lang = 'en' } = Astro.props;
+const s = lang === 'de'
+  ? { title: 'Mach es zu deinem', text: 'Themes aus der Bibliothek der Community: mit einem Klick in deinem OpenTodo, in Hell und Dunkel. Oder gestalte dein eigenes unter Einstellungen › Darstellung.', all: 'Alle Themes', templates: 'Vorlagen für Projekte' }
+  : { title: 'Make it yours', text: 'Themes from the community library open in your OpenTodo in one click, in light and dark. Or make your own in Settings › Appearance.', all: 'All themes', templates: 'Templates for projects' };
+---
+<section class="make-yours" id="make-it-yours" aria-labelledby="make-yours-title">
+  <h2 id="make-yours-title">{s.title}</h2>
+  <p>{s.text} <a href="/docs/themes/" hreflang={lang === 'de' ? 'en' : undefined}>Docs</a></p>
+  <ThemeGrid themes={themes.slice(0, 3)} />
+  <p class="make-yours-links">
+    <a class="btn btn-secondary" href="/themes/" hreflang={lang === 'de' ? 'en' : undefined}>{s.all}<Icon name="arrow-right" size={16} /></a>
+    <a href="/features/templates/" hreflang={lang === 'de' ? 'en' : undefined}>{s.templates}</a>
+  </p>
+</section>
+<style>
+  .make-yours { margin: 0 0 2.5rem; padding-bottom: 2rem; border-bottom: 1px solid var(--line); }
+  .make-yours h2 { margin: 0 0 0.5rem; }
+  .make-yours > p:first-of-type { color: var(--muted); max-width: 40rem; }
+  .make-yours-links { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.5rem; margin: 1.25rem 0 0; }
+  .make-yours-links .btn { display: inline-flex; gap: 0.4rem; }
+</style>
