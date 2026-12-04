@@ -63,7 +63,8 @@ jobs:
   site:
     needs: changes
     runs-on: ubuntu-24.04 # Playwright 1.56 has no Chromium for ubuntu-26.04 (ubuntu-latest since 2026-11)
-    timeout-minutes: 30
+    # The run of every page (main, nightly) visits the Docs too since the site builds them (docs-in-site-layout).
+    timeout-minutes: 55
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
