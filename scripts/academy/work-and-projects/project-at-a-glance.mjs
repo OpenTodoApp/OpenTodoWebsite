@@ -33,7 +33,9 @@ async function open(p, base) {
 export async function scenes({ page, shot, clip, base }) {
   await clip('launch-board', async ({ page: p, step }) => {
     await open(p, base);
-    await p.getByRole('button', { name: 'List', exact: true }).click();
+    await p.getByRole('button', { name: /^Display options/ }).click();
+    await p.getByRole('radio', { name: 'List' }).click();
+    await p.keyboard.press('Escape');
     await p.waitForTimeout(500);
     await step('The launch in sections, one for each phase', async () => {
       await p.mouse.move(700, 600);
@@ -52,7 +54,7 @@ export async function scenes({ page, shot, clip, base }) {
       await p.keyboard.press('Escape');
       await p.waitForTimeout(300);
       await p.keyboard.press('Control+k');
-      await p.getByText('for commands').waitFor();
+      await p.getByRole('combobox', { name: 'Search tasks, projects and commands' }).waitFor();
       await p.keyboard.type('flow', { delay: 90 });
       await p.getByText(/Set project flow/).first().waitFor();
       await p.keyboard.press('Enter');
@@ -70,7 +72,9 @@ export async function scenes({ page, shot, clip, base }) {
   });
 
   await open(page, base);
-  await page.getByRole('button', { name: 'Board', exact: true }).click();
+  await page.getByRole('button', { name: /^Display options/ }).click();
+  await page.getByRole('radio', { name: 'Board' }).click();
+  await page.keyboard.press('Escape');
   await page.getByText('After Plan').first().waitFor();
   await page.mouse.move(640, 790);
   await page.waitForTimeout(800);
@@ -79,7 +83,9 @@ export async function scenes({ page, shot, clip, base }) {
     clip: { x: 54, y: 0, width: 1226, height: 400 },
   });
 
-  await page.getByRole('button', { name: 'List', exact: true }).click();
+  await page.getByRole('button', { name: /^Display options/ }).click();
+  await page.getByRole('radio', { name: 'List' }).click();
+  await page.keyboard.press('Escape');
   await page.getByText('After Write the one-page brief').first().waitFor();
   await page.mouse.move(640, 790);
   await page.waitForTimeout(1200);

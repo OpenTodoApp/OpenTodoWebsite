@@ -23,6 +23,7 @@ export async function seed(api, { day }) {
 
 export async function scenes({ page, shot, base }) {
   await page.goto(`${base}/stats`);
+  await page.getByRole('button', { name: /^Period/ }).click();
   await page.getByText('Last week', { exact: true }).click();
   const panel = page.getByRole('heading', { name: 'Where does my time go?' });
   // The bar, not the hidden table behind "Show as table", which now follows the chart.

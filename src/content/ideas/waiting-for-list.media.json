@@ -1,19 +1,19 @@
 {
-  "release": "1.14.0",
-  "recordedOn": "2026-12-03",
+  "release": "1.15.0",
+  "recordedOn": "2026-12-04",
   "files": [
     {
       "name": "waiting-light.webp",
       "kind": "screenshot",
-      "bytes": 35758,
-      "sha256": "fa2b9a62ee00e4d0672e1a3ca3d53b20c0ddbc16ee71e69c47a94ecda0c8dc61",
+      "bytes": 41328,
+      "sha256": "a8340b89e378bdef682634d3181ac582f94b75bf1c98123af12366b29374802b",
       "alt": "The saved view Waiting for, with the condition Label is waiting: five tasks grouped under Work and Home, such as Priya: signed contract, each with the waiting label and the day to chase it up."
     },
     {
       "name": "waiting-dark.webp",
       "kind": "screenshot",
-      "bytes": 33680,
-      "sha256": "d61dfb44c54954fe134d529ac1d512bf1a870d511096604e092e271a3e43ed9a",
+      "bytes": 39682,
+      "sha256": "e199e201e8b2272d5d6641dd8828ac3fb53a0ad365270a06ca3776ad2383dc39",
       "alt": "The saved view Waiting for, with the condition Label is waiting: five tasks grouped under Work and Home, such as Priya: signed contract, each with the waiting label and the day to chase it up."
     }
   ]

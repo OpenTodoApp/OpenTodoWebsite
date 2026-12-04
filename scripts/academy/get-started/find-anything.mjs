@@ -30,7 +30,7 @@ export async function scenes({ page, shot, clip, base }) {
   await page.getByPlaceholder(/Add a task/).waitFor();
   await page.waitForTimeout(600);
   await page.keyboard.press('Control+k');
-  await page.getByText(/for commands/).first().waitFor();
+  await page.getByRole('combobox', { name: 'Search tasks, projects and commands' }).waitFor();
   await page.keyboard.type('engineer', { delay: 30 });
   await page.getByText('Book the boiler service').first().waitFor();
   await page.waitForTimeout(600);
@@ -49,7 +49,7 @@ export async function scenes({ page, shot, clip, base }) {
     await p.waitForTimeout(600);
     await step('Press Ctrl+K anywhere to search', async () => {
       await p.keyboard.press('Control+k');
-      await p.getByText(/for commands/).first().waitFor();
+      await p.getByRole('combobox', { name: 'Search tasks, projects and commands' }).waitFor();
     });
     await step('Type a word you remember, even one from the notes', async () => {
       await p.keyboard.type('engineer', { delay: 90 });
@@ -61,7 +61,7 @@ export async function scenes({ page, shot, clip, base }) {
     });
     await step('A filter query works in the same box', async () => {
       await p.keyboard.press('Control+k');
-      await p.getByText(/for commands/).first().waitFor();
+      await p.getByRole('combobox', { name: 'Search tasks, projects and commands' }).waitFor();
       await p.keyboard.type('@call & due <= 7 days', { delay: 55 });
       await p.getByText(/Open as a new view/).first().waitFor();
     });

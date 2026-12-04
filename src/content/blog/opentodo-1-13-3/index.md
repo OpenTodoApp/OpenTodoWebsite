@@ -40,7 +40,7 @@ The Loop home's Place move says why each project is listed: what it holds, when 
 
 Some projects never have a next step, such as a family list or a reference project. Uncheck **Needs a next action** in the project's menu and it is no longer flagged as without a next action or stalled, in the app, the weekly review and the weekly email. See [Projects that never have a next step](/docs/method/place/#projects-that-never-have-a-next-step).
 
-Next shows a line saying what it holds, and lists the projects without a next action after the list, each with a field to add one. See [The Next view](/docs/method/do/#the-next-view).
+Next shows a line saying what it holds, and lists the projects without a next action after the list, each with a field to add one. See [The Next view](/docs/method/do/).
 
 ## Statistics: the tasks behind the numbers
 

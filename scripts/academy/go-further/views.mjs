@@ -68,7 +68,10 @@ export async function scenes({ page, shot, clip, base }) {
   await page.keyboard.press('Escape');
 
   // The Columns layout: one column per field.
-  await page.getByRole('button', { name: 'Columns' }).click();
+  // 1.15: the Columns switch is inside Display options.
+  await page.getByRole('button', { name: /^Display options/ }).click();
+  await page.getByRole('dialog', { name: 'Display options' }).getByText('Columns', { exact: true }).click();
+  await page.keyboard.press('Escape');
   await page.waitForTimeout(1200);
   await page.mouse.move(700, 170);
   await shot('columns', {

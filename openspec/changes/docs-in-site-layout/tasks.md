@@ -19,5 +19,5 @@
 
 ## 4. Release
 
-- [ ] 4.1 When an app release carries `docs-content/`, pin it. Verify: `npm run build`, `npm run check:dist` and `npm run test:browser:full` pass. The analytics request from a Docs page carries no fragment, and `dist/docs/` holds no file from the bundle's `docs/` folder.
+- [x] 4.1 When an app release carries `docs-content/`, pin it. Verify: `npm run build`, `npm run check:dist` and `npm run test:browser:full` pass. The analytics request from a Docs page carries no fragment, and `dist/docs/` holds no file from the bundle's `docs/` folder.
 - [x] 4.2 Update `AGENTS.md` and `README.md` (Docs are rendered by the site from `docs-content/`). Verify: both describe the fallback and the fixture path, and the paths named exist.

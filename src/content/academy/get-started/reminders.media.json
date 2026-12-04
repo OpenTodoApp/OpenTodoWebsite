@@ -1,86 +1,86 @@
 {
-  "release": "1.14.0",
-  "recordedOn": "2026-12-03",
+  "release": "1.15.0",
+  "recordedOn": "2026-12-04",
   "files": [
     {
       "name": "reminder-fires.mp4",
       "kind": "clip",
-      "bytes": 247685,
-      "sha256": "f37f48d040ce939bccb98a0f8b036d5f0996c1334833f121fabbdab00a42017e",
-      "duration": 14.8,
+      "bytes": 188110,
+      "sha256": "b9051c33929f8e3404fd46cf2a524ada2d4f50f24d27345d3f79cff9e2bbba70",
+      "duration": 14.2,
       "cues": [
         {
           "start": 0.4,
-          "end": 2.94,
+          "end": 2.93,
           "text": "The dentist is at 10:00. Open the task"
         },
         {
-          "start": 2.94,
-          "end": 5.54,
-          "text": "Next to Reminder, select Add a reminder"
+          "start": 2.93,
+          "end": 4.6,
+          "text": "Select Add, then Reminder"
         },
         {
-          "start": 5.54,
-          "end": 7.04,
+          "start": 4.6,
+          "end": 6.1,
           "text": "Pick 30 minutes before"
         },
         {
-          "start": 7.04,
-          "end": 10.77,
+          "start": 6.1,
+          "end": 9.83,
           "text": "It is 09:30, so the reminder shows in the corner at once"
         },
         {
-          "start": 10.77,
-          "end": 14.84,
+          "start": 9.83,
+          "end": 14.16,
           "text": "Snooze it for 10 minutes, or Dismiss it"
         }
       ],
-      "transcript": "The dentist is at 10:00. Open the task. Next to Reminder, select Add a reminder. Pick 30 minutes before. It is 09:30, so the reminder shows in the corner at once. Snooze it for 10 minutes, or Dismiss it."
+      "transcript": "The dentist is at 10:00. Open the task. Select Add, then Reminder. Pick 30 minutes before. It is 09:30, so the reminder shows in the corner at once. Snooze it for 10 minutes, or Dismiss it."
     },
     {
       "name": "reminder-fires-poster.jpg",
       "kind": "poster",
-      "bytes": 41523,
-      "sha256": "3031912074d14eeeaeec030f7c3816ce93bfa7b8337411142da125c616ba847d"
+      "bytes": 37451,
+      "sha256": "1c9af734fa78af1f595e56ce792dd8c04ed4f11ef09ac19250269cb12014cbc6"
     },
     {
       "name": "reminder-fires.en.vtt",
       "kind": "captions",
-      "bytes": 371,
-      "sha256": "f3e8620ac006ffe89148733d4270e2398155efa36cb0cb40becae62d170df563"
+      "bytes": 357,
+      "sha256": "e15610d274fd997c7c049a16d596d7c4037bd755fbba559145cb92bb0833a831"
     },
     {
       "name": "reminder-fires.webm",
       "kind": "webm",
-      "bytes": 226604,
-      "sha256": "158c7e037e112609fbd25d8c95e45076c4ae315dc45930053b240328dd2a3828"
+      "bytes": 187415,
+      "sha256": "99682b947a9a5c29e8c1b9d60f075014521c092898766186543effe81b844b3a"
     },
     {
       "name": "remind-me-light.webp",
       "kind": "screenshot",
-      "bytes": 28994,
-      "sha256": "e2a8243b752fa2a1deb18adf02d8941496f04ae2b1d5a61fc37a3354dd62a609",
+      "bytes": 33562,
+      "sha256": "1ff5706befc0d968c9323e28b067e82d76bdd8ebd3ee7e9f9fc2d41bd93008ae",
       "alt": "Quick add in Today with the line \"Pay the gas bill friday remind me 1 day before\"; under it a chip reading Friday, a chip reading 1 day before, and the preview says the title will be Pay the gas bill."
     },
     {
       "name": "remind-me-dark.webp",
       "kind": "screenshot",
-      "bytes": 27946,
-      "sha256": "c14f08eeff5ebf1eceed6558829e1b82dbdfa38a37fca70200860afee0bc8752",
+      "bytes": 31940,
+      "sha256": "066e477a4a0e54efe5fad9baf4f78cd4342a1ced6f119d2d8ab2f0b425921ece",
       "alt": "Quick add in Today with the line \"Pay the gas bill friday remind me 1 day before\"; under it a chip reading Friday, a chip reading 1 day before, and the preview says the title will be Pay the gas bill."
     },
     {
       "name": "in-app-light.webp",
       "kind": "screenshot",
-      "bytes": 47904,
-      "sha256": "d61de392e4e66465f9603e9e264033d4e8ef01c6a0912612292a3eb47546da84",
+      "bytes": 55480,
+      "sha256": "1f8dcbe4b79801acb00e4d7fe14e635501ca3dd9bb7152b2f5a1602badfeb61c",
       "alt": "The Today list with Dentist check-up at 10:00; in the bottom right corner the reminder for Dentist check-up, back at 9:40 after a snooze, with the buttons Snooze 10 min, 1 hour, Tomorrow 09:00 and Dismiss."
     },
     {
       "name": "in-app-dark.webp",
       "kind": "screenshot",
-      "bytes": 46042,
-      "sha256": "e94b518ef5404fcd430dcdddb39fce79167212e8f5db1e544babf3034b659116",
+      "bytes": 53176,
+      "sha256": "77621ab80e068ce249fba3221c6c81521147aedd033bc4fce5fe646ab315c45e",
       "alt": "The Today list with Dentist check-up at 10:00; in the bottom right corner the reminder for Dentist check-up, back at 9:40 after a snooze, with the buttons Snooze 10 min, 1 hour, Tomorrow 09:00 and Dismiss."
     }
   ]

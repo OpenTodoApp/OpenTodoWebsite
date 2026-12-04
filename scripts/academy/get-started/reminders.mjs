@@ -19,7 +19,8 @@ async function openTask(p, title) {
   await p.getByText(title).first().hover();
   await p.getByRole('button', { name: 'Edit' }).first().click();
   await p.getByRole('button', { name: 'Open details' }).click();
-  await p.getByRole('button', { name: /^Reminder:/ }).waitFor();
+  // 1.15 lists only the facts a task has; the rest are behind Add.
+  await p.getByRole('button', { name: 'Add a property' }).waitFor();
 }
 
 export async function scenes({ page, shot, clip, base }) {
@@ -30,8 +31,9 @@ export async function scenes({ page, shot, clip, base }) {
     await step('The dentist is at 10:00. Open the task', async () => {
       await openTask(p, 'Dentist check-up');
     });
-    await step('Next to Reminder, select Add a reminder', async () => {
-      await p.getByRole('button', { name: 'Reminder: Add a reminder' }).click();
+    await step('Select Add, then Reminder', async () => {
+      await p.getByRole('button', { name: 'Add a property' }).click();
+      await p.getByRole('menuitem', { name: 'Reminder', exact: true }).click();
       await p.getByRole('button', { name: /Add reminder/ }).first().click();
       await p.getByText('30 minutes before').first().waitFor();
     });

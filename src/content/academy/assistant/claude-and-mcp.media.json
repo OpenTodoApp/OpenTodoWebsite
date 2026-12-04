@@ -1,13 +1,13 @@
 {
-  "release": "1.14.0",
-  "recordedOn": "2026-12-03",
+  "release": "1.15.0",
+  "recordedOn": "2026-12-04",
   "files": [
     {
       "name": "connect-token.mp4",
       "kind": "clip",
-      "bytes": 506979,
-      "sha256": "f4bba3036dfcdacc53d6e80ea321cfef447ab4a942d4917da4ff2ba73ff166bd",
-      "duration": 17.8,
+      "bytes": 432611,
+      "sha256": "334a3ac7f3da38b76f30d78f4761c86ad9ad4f74687c02ac44dc38f3b01bcde4",
+      "duration": 17.9,
       "cues": [
         {
           "start": 0.4,
@@ -31,7 +31,7 @@
         },
         {
           "start": 12.14,
-          "end": 17.76,
+          "end": 17.88,
           "text": "Step 3 has the entry to paste into your assistant, token included"
         }
       ],
@@ -40,47 +40,47 @@
     {
       "name": "connect-token-poster.jpg",
       "kind": "poster",
-      "bytes": 58739,
-      "sha256": "97045208ddb78846c58c4731c22991534fac13689af54ffc6e9eda12e3632607"
+      "bytes": 61356,
+      "sha256": "dbc01175c8c2a78b9452be50d736e826dc6449c7a4ac7f423ccb66db9111bc72"
     },
     {
       "name": "connect-token.en.vtt",
       "kind": "captions",
       "bytes": 420,
-      "sha256": "bdcf9e3587edcfb2f36b7aeb88444f9e269a76540e78eef4891011bdc6390c30"
+      "sha256": "2767781104118da0ebdffa98bcda4175a498766630badf2dfc96026abca2c638"
     },
     {
       "name": "connect-token.webm",
       "kind": "webm",
-      "bytes": 427630,
-      "sha256": "e193f0da64893de05f9450a26d7a7777bfa4bbee19534b3283068f513afb07e6"
+      "bytes": 455695,
+      "sha256": "063e09b935b4de476c1b0c8830f4c322ee1beee467d4334bece459c26ceb90e9"
     },
     {
       "name": "changes-allowed-light.webp",
       "kind": "screenshot",
-      "bytes": 60610,
-      "sha256": "050304e59a85b00ea61ec3704fe16a4b035c3e591da3b0a69116f6776f8a09b8",
+      "bytes": 61016,
+      "sha256": "c39f9dfced65e735802b317ef58b912103def4ae6e22237778c6fa2b5cd319ff",
       "alt": "Settings, AI assistants (MCP): Allow AI assistants and Assistants may make changes are on for this server, Changes to my tasks is on for this account; under 1 Endpoint the server's /mcp address with Copy URL; under 2 Token the two choices Read only and Can make changes, and Create token."
     },
     {
       "name": "changes-allowed-dark.webp",
       "kind": "screenshot",
-      "bytes": 57678,
-      "sha256": "bd957f64b4cfaa30a6e52733eb8b704966574ebb17974fda0dbf33015e41714f",
+      "bytes": 58074,
+      "sha256": "cbd88a276fa22ae5ecc7e7d197a524cee538e172114c1a7d1588dc4bddb74ab0",
       "alt": "Settings, AI assistants (MCP): Allow AI assistants and Assistants may make changes are on for this server, Changes to my tasks is on for this account; under 1 Endpoint the server's /mcp address with Copy URL; under 2 Token the two choices Read only and Can make changes, and Create token."
     },
     {
       "name": "history-light.webp",
       "kind": "screenshot",
-      "bytes": 72832,
-      "sha256": "fb12f91e9adabfdf42818b869587c3cc80fcefdc27cdbfb25e2fc8ccf00f55fb",
+      "bytes": 55268,
+      "sha256": "2dc417ffc3713842a96b2af0756b076fdf61dbb8a00d9c2b72935a5ef2b1182c",
       "alt": "The task Water the tomatoes, now due Friday, with its History tab open: the newest version, Rescheduled, made by You through AI assistant (Test script), opened to show Due date 3 Mar struck through, then 7 Mar, with Restore this value and Restore this version; below it the version Created, through the API."
     },
     {
       "name": "history-dark.webp",
       "kind": "screenshot",
-      "bytes": 69340,
-      "sha256": "92c05bcd8be1fab364312b91e8276391f23c0a66ad3c5eca8ea335191c2a1c91",
+      "bytes": 53196,
+      "sha256": "480406809824c65162029e5d1dc9e7037c1629533d7be509f6f5dd37638f60cb",
       "alt": "The task Water the tomatoes, now due Friday, with its History tab open: the newest version, Rescheduled, made by You through AI assistant (Test script), opened to show Due date 3 Mar struck through, then 7 Mar, with Restore this value and Restore this version; below it the version Created, through the API."
     }
   ]

@@ -79,7 +79,10 @@ export async function scenes({ page, shot, clip, base }) {
       await p.waitForTimeout(600);
     });
     await step('Finish review records the time', async () => {
-      await p.getByRole('button', { name: 'Finish review' }).first().click();
+      // 1.15: Finish review is the last step's action.
+      const finish = p.getByRole('button', { name: 'Finish review' }).first();
+      for (let i = 0; i < 6 && !(await finish.isVisible()); i++) { await p.keyboard.press(']'); await p.waitForTimeout(500); }
+      await finish.click();
       await p.getByText('Review done. See you next week.').waitFor();
       await p.mouse.move(900, 400);
     });

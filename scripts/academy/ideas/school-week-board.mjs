@@ -40,7 +40,9 @@ export async function scenes({ page, shot, base }) {
   await page.goto(`${base}/project/${board}`);
   await page.getByText('Leo: library books').waitFor();
   await page.getByRole('button', { name: 'Hide sidebar' }).click();
-  await page.getByText('Board', { exact: true }).click();
+  await page.getByRole('button', { name: /^Display options/ }).click();
+  await page.getByRole('radio', { name: 'Board' }).click();
+  await page.keyboard.press('Escape');
   await page.getByText('Thursday', { exact: true }).first().waitFor();
   await page.mouse.move(640, 700);
   await page.waitForTimeout(800);

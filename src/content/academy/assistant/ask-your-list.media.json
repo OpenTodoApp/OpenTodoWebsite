@@ -1,13 +1,13 @@
 {
-  "release": "1.14.0",
-  "recordedOn": "2026-12-03",
+  "release": "1.15.0",
+  "recordedOn": "2026-12-04",
   "files": [
     {
       "name": "ask-alex.mp4",
       "kind": "clip",
-      "bytes": 231014,
-      "sha256": "1d92b0be4cd9d7a04c6d8c30adea71d16f815cf8cf84d0d454962f8db3af1450",
-      "duration": 15.2,
+      "bytes": 264619,
+      "sha256": "7f431da163cc723a35bd064e2a137966401c8f2bff051a7bad96faaac5e3d352",
+      "duration": 15.4,
       "cues": [
         {
           "start": 0.4,
@@ -21,12 +21,12 @@
         },
         {
           "start": 6.27,
-          "end": 9.98,
+          "end": 9.97,
           "text": "It searches your tasks and answers (waiting cut)"
         },
         {
-          "start": 9.98,
-          "end": 15.16,
+          "start": 9.97,
+          "end": 15.44,
           "text": "Looked at 3 tasks shows exactly what it read"
         }
       ],
@@ -35,33 +35,33 @@
     {
       "name": "ask-alex-poster.jpg",
       "kind": "poster",
-      "bytes": 38243,
-      "sha256": "bef3d07829380fabf2ee40ace4c99774f71e7769a86a3e9480df6dae7310cf89"
+      "bytes": 44439,
+      "sha256": "79b6e61ed21af1120a506a9915c4acc252f140564a431f9f42275fd962f8dd64"
     },
     {
       "name": "ask-alex.en.vtt",
       "kind": "captions",
       "bytes": 323,
-      "sha256": "7a3a103281127f157007fe641201db038348aec8a60e92f3102bda51d9c81240"
+      "sha256": "bab07527a4af875e5ecf43170045f714c268e5d8e7ebf88b6615d0e2e860a217"
     },
     {
       "name": "ask-alex.webm",
       "kind": "webm",
-      "bytes": 198134,
-      "sha256": "ec87a15658a35a6b247f59d9b58e1778f91403944930d9516002f2485acc36b6"
+      "bytes": 252665,
+      "sha256": "38569e9e9fba7143d2dd10ea4fa4587d445685e5992794f46567680ecdea5f4e"
     },
     {
       "name": "answer-light.webp",
       "kind": "screenshot",
-      "bytes": 80838,
-      "sha256": "2b56c8eae741ecf258538a671716a79537e4589a311036b1feda5302717cdfe7",
+      "bytes": 103132,
+      "sha256": "bf85c4fde4de9acb0e72ce7274f8b4a43d86a9c5b471a93c5dea9c06621b5f66",
       "alt": "Today with the assistant open on the right. Under the question \"Find my tasks about Alex\", the answer: Looked at 3 tasks, opened to list Return Alex's cake tin, Book a table for Alex's birthday and Help Alex move the sofa; then the answer lists the same three tasks with their due dates; at the bottom the tokens used and the share of the monthly limit, and under the message box Model server with the model's name."
     },
     {
       "name": "answer-dark.webp",
       "kind": "screenshot",
-      "bytes": 75390,
-      "sha256": "b352e9046d4e1d2a21fed3141eb289bc0a93160e844a41d9e322d58cc205fd2f",
+      "bytes": 96594,
+      "sha256": "80d7c8d07eb815da848e5cf36d1a85b1f8419ffa3b56bb8f27ff97fa5326de50",
       "alt": "Today with the assistant open on the right. Under the question \"Find my tasks about Alex\", the answer: Looked at 3 tasks, opened to list Return Alex's cake tin, Book a table for Alex's birthday and Help Alex move the sofa; then the answer lists the same three tasks with their due dates; at the bottom the tokens used and the share of the monthly limit, and under the message box Model server with the model's name."
     }
   ]

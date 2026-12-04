@@ -1,25 +1,25 @@
 WEBVTT
 
 1
-00:00:00.400 --> 00:00:02.403
+00:00:00.400 --> 00:00:02.400
 As the owner, select Configure
 
 2
-00:00:02.403 --> 00:00:04.872
+00:00:02.400 --> 00:00:04.866
 Turn on the assistant for this server
 
 3
-00:00:04.872 --> 00:00:06.940
+00:00:04.866 --> 00:00:06.933
 Provider: a compatible endpoint
 
 4
-00:00:06.940 --> 00:00:09.674
+00:00:06.933 --> 00:00:09.668
 Allow it; enter the model and its address
 
 5
-00:00:09.674 --> 00:00:11.541
+00:00:09.668 --> 00:00:11.536
 Tick Allow private endpoints
 
 6
-00:00:11.541 --> 00:00:14.600
+00:00:11.536 --> 00:00:14.680
 Save: on for everyone

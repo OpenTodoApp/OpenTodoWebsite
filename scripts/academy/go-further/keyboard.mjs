@@ -29,7 +29,7 @@ export async function scenes({ page, shot, clip, base }) {
   await page.keyboard.press('j');
   await page.waitForTimeout(300);
   await page.keyboard.press('Control+k');
-  await page.getByText(/for commands/).first().waitFor();
+  await page.getByRole('combobox', { name: 'Search tasks, projects and commands' }).waitFor();
   await page.keyboard.type('>', { delay: 50 });
   await page.getByText('Commands').first().waitFor();
   await page.waitForTimeout(600);
@@ -68,7 +68,7 @@ export async function scenes({ page, shot, clip, base }) {
     });
     await step('Ctrl+K, then > runs a command by name', async () => {
       await p.keyboard.press('Control+k');
-      await p.getByText(/for commands/).first().waitFor();
+      await p.getByRole('combobox', { name: 'Search tasks, projects and commands' }).waitFor();
       await p.keyboard.type('>upcoming', { delay: 90 });
       await p.getByText('Go to Upcoming').first().waitFor();
     });
