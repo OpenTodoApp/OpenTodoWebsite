@@ -23,7 +23,7 @@ const { slug } = Astro.params;
 const a = api!;
 const group = slug && slug !== 'schemas' ? a.groups.find((g) => g.slug === slug) : undefined;
 const isSchemas = slug === 'schemas';
-const title = group ? `${group.name}: API reference` : isSchemas ? 'Schemas: API reference' : 'API reference';
+const title = group ? `${group.name} API` : isSchemas ? 'Schemas: API reference' : 'API reference';
 const description = group
   ? `The ${group.name} routes of the OpenTodo REST API ${a.version}: methods, paths, authentication, request and response fields.`
   : isSchemas ? `The shared schemas of the OpenTodo REST API ${a.version}: tasks, projects, labels, notes and their fields.`
@@ -46,7 +46,7 @@ const railItems = [...a.groups.map((g) => ({ name: g.name, href: `/developers/ap
   <section class="page-head tech-head">
     <div class="wrap">
       <p class="breadcrumb"><a href="/developers/">Developers</a> / {group || isSchemas ? <><a href="/developers/api/">API reference</a> / {group ? group.name : 'Schemas'}</> : 'API reference'}</p>
-      <h1>{group ? group.name : isSchemas ? 'Schemas' : 'API reference'}</h1>
+      <h1>{group ? `${group.name} API` : isSchemas ? 'Schemas' : 'API reference'}</h1>
       {!group && !isSchemas && (
         <p class="lede">Every route of the REST API under <code>/api/v1/</code>, generated from its <a href={`${SITE.appRepo}/releases/tag/v${a.version}`}>OpenAPI description</a>. Your server serves the same file at <code>/api/v1/openapi.json</code>. The <a href="/docs/api/">HTTP API guide</a> explains authentication, errors and examples.</p>
       )}

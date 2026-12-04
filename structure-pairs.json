@@ -1,0 +1,30 @@
+[
+  {
+    "pages": [
+      "/blog/",
+      "/blog/page/2/"
+    ],
+    "reason": "Pagination: page 2 of the blog index keeps the index's heading."
+  },
+  {
+    "pages": [
+      "/docs/review-and-statistics/",
+      "/features/templates/weekly-review/"
+    ],
+    "reason": "The docs page explains the app's weekly review; the template is a ready-made list for doing one. Each links the other."
+  },
+  {
+    "pages": [
+      "/docs/start/",
+      "/learn/get-started/"
+    ],
+    "reason": "The docs' first page is the reference; the Learn path is the guided course with video. Each links the other."
+  },
+  {
+    "pages": [
+      "/docs/themes/",
+      "/themes/"
+    ],
+    "reason": "The docs explain how themes work in the app; /themes/ is the gallery of themes to add. Each links the other."
+  }
+]

@@ -87,6 +87,6 @@ export default {
     computerOwner: 'Senza <code>OPENTODO_ADDR=127.0.0.1:8080</code>, anche gli altri dispositivi della stessa rete possono aprirlo, anche su un Wi-Fi condiviso o pubblico, e il primo account creato ne diventa il proprietario: crea subito il tuo.',
     computerLocal: 'Su Windows, per tenerlo solo su questo computer, avvialo invece da PowerShell:<pre tabindex="0"><code>cd $env:USERPROFILE\\OpenTodo\n$env:OPENTODO_ADDR="127.0.0.1:8080"\n.\\opentodo-windows-amd64.exe</code></pre>Su Windows con Arm il file è <code>opentodo-windows-arm64.exe</code>. La riga <code>msg="opentodo listening"</code> mostra allora <code>addr=127.0.0.1:8080</code>. <a href="/docs/self-hosting/configuration/#server-and-network">Server e rete</a>',
     computerAll: 'Tutti i download e i checksum',
-    more: 'Plugin, integrazioni e modi per ospitarlo: <a href="/get/run/self-host/">Ecosistema</a>',
+    more: 'Plugin e integrazioni: <a href="/developers/#integrations">Sviluppatori</a> (in inglese)',
   },
 };
