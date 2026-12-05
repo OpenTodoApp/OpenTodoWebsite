@@ -28,6 +28,7 @@ export default {
     'Templates': 'Templates',
     'Learn': 'Learn',
     'Get OpenTodo': 'Get OpenTodo',
+    'Community apps': 'Community apps',
     'Developers': 'Developers',
     'API reference': 'API reference',
     'Changelog': 'Changelog',
