@@ -1,0 +1,143 @@
+---
+// /get/community/ (community-showcase): apps and tools that people outside the project built
+// for OpenTodo, by category, each with its screenshots, author, platforms, licence and links.
+// The list is src/lib/community.ts; the pictures are copied from each project's repository, so
+// nothing is loaded from GitHub. Plain HTML: the galleries scroll sideways without JavaScript.
+import { Picture } from 'astro:assets';
+import Base from '../../layouts/Base.astro';
+import Icon from '../../components/Icon.astro';
+import EndCta from '../../components/EndCta.astro';
+import { SITE } from '../../lib/site';
+import { PROJECTS, SUBMIT_URL, byCategory } from '../../lib/community';
+
+const categories = byCategory();
+const date = (iso: string) => new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+---
+<Base title="Made by the community" description={`Apps and tools for OpenTodo built by the people who use it: ${PROJECTS.map((p) => p.name).join(', ')} and more, with screenshots, authors and where to get them.`}>
+  <section class="page-head community-head" aria-labelledby="community-title">
+    <div class="wrap">
+      <p class="eyebrow"><Icon name="users-round" size={16} /> Community</p>
+      <h1 id="community-title">Made by the community</h1>
+      <p class="lede">OpenTodo is open, and so is its API. People who use it every day have started building their own apps on top of it. Here they are, so you can find them.</p>
+      <nav class="community-jump" aria-label="Categories">
+        <ul class="plain">
+          {categories.map((c) => <li><a class="chip" href={`#${c.id}`}><Icon name={c.icon} size={16} />{c.title}<span class="community-count">{c.projects.length}</span></a></li>)}
+          <li><a class="chip" href="#yours"><Icon name="plus" size={16} />Add yours</a></li>
+        </ul>
+      </nav>
+      <p class="community-note" role="note"><Icon name="circle-help" size={16} /><span>These projects are made and maintained by their authors, not by the OpenTodo project. We read each one before listing it, but you are connecting it to your own server: read its page before you give it your address or a token.</span></p>
+    </div>
+  </section>
+
+  {categories.map((c, ci) => (
+    <section class:list={['section', 'community-cat', { 'section-alt': ci % 2 === 1 }]} id={c.id} aria-labelledby={`${c.id}-title`}>
+      <div class="wrap">
+        <header class="community-cat-head">
+          <span class="card-icon"><Icon name={c.icon} size={18} /></span>
+          <div>
+            <h2 id={`${c.id}-title`}>{c.title}</h2>
+            <p class="lede">{c.lede}</p>
+          </div>
+        </header>
+        {c.projects.map((p) => (
+          <article class="project" id={p.slug} aria-labelledby={`${p.slug}-name`}>
+            <div class="project-info">
+              <div class="project-title">
+                <Picture src={p.icon} formats={['avif', 'webp']} widths={[64, 128]} sizes="64px" alt="" class="project-icon" />
+                <div>
+                  <h3 id={`${p.slug}-name`}>{p.name}</h3>
+                  <p class="project-tagline">{p.tagline}</p>
+                </div>
+              </div>
+              <ul class="project-facts plain">
+                <li><Icon name="user-round" size={16} /><span>by <a href={p.author.url}>{p.author.name}</a></span></li>
+                <li><Icon name="monitor-smartphone" size={16} /><span>{p.platforms.join(', ')}</span></li>
+                <li><Icon name="scale" size={16} /><span>{p.licence}, open source</span></li>
+              </ul>
+              <p>{p.description}</p>
+              <ul class="project-highlights">
+                {p.highlights.map((h) => <li><Icon name="check" size={16} /><span>{h}</span></li>)}
+              </ul>
+              {p.note && <p class="project-caveat"><Icon name="circle-alert" size={16} /><span>{p.note}</span></p>}
+              <p class="project-links">
+                {p.links.map((l) => <a class:list={['btn', l.primary ? 'btn-primary' : 'btn-secondary']} href={l.href}>{l.primary && <Icon name="download" size={16} />}{l.label}</a>)}
+                <a class="btn btn-secondary" href={p.repo}><Icon name="code" size={16} />Source code</a>
+              </p>
+              <p class="meta">Checked on {date(p.checkedOn)} · Screenshots from the project’s repository</p>
+            </div>
+            <div class="project-shots" role="region" aria-label={`${p.name} screenshots`} tabindex="0">
+              <ul class="plain">
+                {p.shots.map((s) => (
+                  <li class:list={{ phone: s.phone }}>
+                    <figure>
+                      <Picture src={s.img} formats={['avif', 'webp']} widths={s.phone ? [240, 360, 480] : [480, 720, 960, 1280]} sizes={s.phone ? '(min-width: 900px) 13rem, 45vw' : '(min-width: 900px) 34rem, 85vw'} alt={s.alt} loading="lazy" />
+                      <figcaption>{s.caption}</figcaption>
+                    </figure>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+  ))}
+
+  <section class="section community-yours" id="yours" aria-labelledby="yours-title">
+    <div class="wrap narrow center">
+      <span class="card-icon"><Icon name="sparkles" size={18} /></span>
+      <h2 id="yours-title">Built something for OpenTodo?</h2>
+      <p class="lede center">An app, a widget, an integration, a script you use every day: tell us about it and we will add it here, with your name on it.</p>
+      <p class="community-yours-links">
+        <a class="btn btn-primary" href={SUBMIT_URL}><Icon name="plus" size={16} />Propose your project</a>
+        <a class="btn btn-secondary" href={SITE.discord}><Icon name="messages-square" size={16} />Show it on Discord</a>
+      </p>
+      <p class="meta">Everything you need to start is in <a href="/developers/build/">Build your own client</a> and the <a href="/developers/">developer pages</a>. Themes have their own <a href="/themes/">library</a>.</p>
+    </div>
+  </section>
+  <EndCta />
+</Base>
+
+<style>
+  .eyebrow { display: inline-flex; align-items: center; gap: 0.4rem; margin: 0 0 0.75rem; color: var(--accent-text); font-weight: 600; font-size: 0.9375rem; }
+  .community-jump ul { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1.5rem 0 0; padding: 0; list-style: none; }
+  .community-jump .chip { gap: 0.4rem; min-height: 36px; text-decoration: none; }
+  .community-count { display: inline-grid; place-items: center; min-width: 1.4rem; height: 1.4rem; padding: 0 0.35rem; border-radius: 999px; background: var(--surface); color: var(--muted); font-size: 0.75rem; font-weight: 600; }
+  .community-note { display: flex; gap: 0.6rem; align-items: flex-start; max-width: 46rem; margin: 1.5rem 0 0; padding: 0.85rem 1rem; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--surface); color: var(--muted); font-size: 0.9375rem; }
+  .community-note :global(.icon), .project-caveat :global(.icon) { flex: none; margin-top: 0.2em; }
+
+  .community-cat-head { display: flex; gap: 1rem; align-items: flex-start; margin-bottom: 2rem; }
+  .community-cat-head h2 { margin: 0 0 0.25rem; }
+  .community-cat-head .lede { margin: 0; }
+  .community-cat-head .card-icon { margin: 0.35rem 0 0; flex: none; }
+
+  .project { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.75rem; padding: 1.5rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow); scroll-margin-top: 5rem; }
+  .project + .project { margin-top: 1.5rem; }
+  @media (min-width: 960px) { .project { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); padding: 2rem; align-items: start; } }
+  .project-title { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; }
+  .project-title :global(.project-icon) { flex: none; width: 64px; height: 64px; border-radius: 16px; box-shadow: var(--shadow); }
+  .project-title h3 { margin: 0; font-size: clamp(1.35rem, 1.2rem + 0.6vw, 1.7rem); letter-spacing: -0.02em; }
+  .project-tagline { margin: 0.15rem 0 0; color: var(--muted); }
+  .project-facts { display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; margin: 0 0 1rem; padding: 0; list-style: none; font-size: 0.9375rem; color: var(--muted); }
+  .project-facts li { display: inline-flex; align-items: center; gap: 0.4rem; }
+  .project-facts a { font-weight: 600; }
+  .project-highlights { margin: 0 0 1rem; padding: 0; list-style: none; }
+  .project-highlights li { display: flex; gap: 0.55rem; align-items: flex-start; padding: 0.2rem 0; }
+  .project-highlights :global(.icon) { flex: none; margin-top: 0.25em; color: var(--accent-text); }
+  .project-caveat { display: flex; gap: 0.55rem; padding: 0.7rem 0.9rem; border-radius: var(--radius-sm); background: var(--ot-warning-soft); color: var(--ot-warning-soft-text); font-size: 0.9375rem; }
+  .project-links { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1.25rem 0 0.75rem; }
+
+  .project-shots { overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; border-radius: var(--radius-sm); padding-bottom: 0.5rem; }
+  .project-shots:focus-visible { outline: 2px solid var(--ot-focus); outline-offset: 2px; }
+  .project-shots ul { display: flex; gap: 1rem; margin: 0; padding: 0; list-style: none; width: max-content; }
+  .project-shots li { scroll-snap-align: start; width: min(34rem, 85vw); }
+  .project-shots li.phone { width: min(13rem, 45vw); }
+  .project-shots figure { margin: 0; }
+  .project-shots :global(img) { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--sunken); }
+  .project-shots li.phone :global(img) { border-radius: 18px; }
+  .project-shots figcaption { margin-top: 0.45rem; font-size: 0.875rem; color: var(--muted); }
+
+  .community-yours { text-align: center; }
+  .community-yours .card-icon { margin-inline: auto; }
+  .community-yours-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem; margin: 1.5rem 0 1rem; }
+</style>

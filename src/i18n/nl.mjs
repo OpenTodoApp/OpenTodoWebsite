@@ -51,6 +51,7 @@ export default {
       intro: 'OpenTodo heeft geen eigen cloud, dus je hoeft je hier nergens voor aan te melden. Je kunt later wisselen; je gegevens gaan mee.',
       use: { title: 'Gebruik het', text: 'Op je telefoon en computer: App Store, Google Play, Windows, Mac of de browser. Draait iemand een server voor je? Open de uitnodigingslink die je kreeg.', cta: 'Apps downloaden' },
       run: { title: 'Draai het zelf', text: 'Je eigen server met Docker, op een Raspberry Pi of een NAS, de eerste keer in ongeveer twintig minuten, of een host die het voor je draait.', cta: 'Een server draaien' },
+      community: { title: 'Gemaakt door de community', text: 'Apps die mensen die OpenTodo gebruiken ervoor hebben gebouwd.', cta: 'Bekijk ze allemaal', by: 'door' },
     },
     end: {
       news: 'Nieuws, releases en hoe het gemaakt wordt',

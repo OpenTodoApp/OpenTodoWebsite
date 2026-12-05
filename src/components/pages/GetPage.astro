@@ -9,6 +9,8 @@ import EndCta from '../EndCta.astro';
 import Icon from '../Icon.astro';
 import LangNote from '../LangNote.astro';
 import RunChoice from '../RunChoice.astro';
+import CommunityCard from '../community/CommunityCard.astro';
+import { PROJECTS } from '../../lib/community';
 import { canImport, manifest, versionTag } from '../../lib/bundle';
 import { platforms } from '../../lib/platforms';
 import { SITE } from '../../lib/site';
@@ -55,6 +57,17 @@ const switches = (await getCollection('switch', (e) => e.data.lang === 'en'))
     </div>
   </section>
 
+  <section class="section start-block section-alt" id="community" aria-labelledby="community-title">
+    <div class="wrap">
+      <h2 id="community-title">{s.communityH2}</h2>
+      <p class="lede">{s.communityLede}</p>
+      <ul class="grid get-community plain">
+        {PROJECTS.map((p) => <li><CommunityCard project={p} by={s.communityBy} lang={lang} /></li>)}
+      </ul>
+      <p><a class="btn btn-secondary" href="/get/community/" hreflang={lang !== 'en' ? 'en' : undefined}>{s.communityAll}<Icon name="arrow-right" size={16} /></a></p>
+    </div>
+  </section>
+
   <RunChoice lang={lang} />
 
   <section class="section start-block" id="switch" aria-labelledby="switch-title">
@@ -69,3 +82,6 @@ const switches = (await getCollection('switch', (e) => e.data.lang === 'en'))
   </section>
   <EndCta lang={lang} />
 </Base>
+<style>
+  .get-community { grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); margin: 1.5rem 0; padding: 0; list-style: none; }
+</style>

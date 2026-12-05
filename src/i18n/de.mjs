@@ -50,6 +50,7 @@ export default {
       intro: 'OpenTodo hat keine eigene Cloud, hier gibt es also nichts, wofür du dich anmelden müsstest. Du kannst später wechseln; deine Daten kommen mit.',
       use: { title: 'Nutzen', text: 'Auf Handy und Computer: App Store, Google Play, Windows, Mac oder der Browser. Jemand betreibt einen Server für dich? Öffne den Einladungslink, den du bekommen hast.', cta: 'Apps holen' },
       run: { title: 'Betreiben', text: 'Dein eigener Server mit Docker, auf einem Raspberry Pi oder einem NAS, beim ersten Mal in etwa zwanzig Minuten, oder ein Anbieter, der ihn für dich betreibt.', cta: 'Server betreiben' },
+      community: { title: 'Von der Community gemacht', text: 'Apps, die Menschen für OpenTodo gebaut haben, die es selbst nutzen.', cta: 'Alle ansehen', by: 'von' },
     },
     end: {
       news: 'Neuigkeiten, Releases und wie es entsteht',

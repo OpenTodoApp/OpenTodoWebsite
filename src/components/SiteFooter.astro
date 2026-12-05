@@ -19,7 +19,7 @@ const blog = (await publishedPosts()).length > 0;
 const year = new Date().getFullYear();
 // Four groups (site-hubs "Shared layout and navigation"); a link whose page is not built is left out.
 const groups: [string, [string, string][]][] = [
-  ['Product', [['Features', '/features/'], ['Themes', '/themes/'], ['Templates', '/features/templates/'], ['Get OpenTodo', '/get/'], ['Changelog', '/changelog/']]],
+  ['Product', [['Features', '/features/'], ['Themes', '/themes/'], ['Templates', '/features/templates/'], ['Get OpenTodo', '/get/'], ['Community apps', '/get/community/'], ['Changelog', '/changelog/']]],
   ['Learn', [['Learn', '/learn/'], ['Moving from another app', '/learn/library/switch/'], ['Docs', '/docs/'], ...(blog ? [['Blog', '/blog/'] as [string, string]] : [])]],
   ['Developers', [['Developers', '/developers/'], ...(api ? [['API reference', '/developers/api/'] as [string, string]] : []), ['Build your own client', '/developers/build/'], ['Demo status', '/status/']]],
   ['Project', [['About', '/about/'], ['Support OpenTodo', '/support/'], ['Security', '/security/'], ['Accessibility', '/accessibility/'], ['Privacy', '/privacy/'], ['Press kit', '/press-kit/']]],

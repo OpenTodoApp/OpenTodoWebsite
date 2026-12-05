@@ -50,6 +50,7 @@ export default {
       intro: 'OpenTodo has no cloud of its own, so there is nothing to sign up for here. Move between them later; your data comes with you.',
       use: { title: 'Use it', text: 'On your phone and computer: the App Store, Google Play, Windows, Mac or the browser. Someone runs a server for you? Open the invitation link they sent.', cta: 'Get the apps' },
       run: { title: 'Run it', text: 'Your own server on Docker, a Raspberry Pi or a NAS, in about twenty minutes the first time, or a host that runs it for you.', cta: 'Run a server' },
+      community: { title: 'Made by the community', text: 'Apps that people who use OpenTodo built for it.', cta: 'See them all', by: 'by' },
     },
     end: {
       news: 'News, releases and how it\'s built',
