@@ -638,6 +638,7 @@ p, li, dd, figcaption, blockquote { text-wrap: pretty; }
 .post-cover-panel { display: grid; place-items: center; color: var(--accent-soft-text); background: linear-gradient(135deg, var(--accent-soft), var(--sunken)); }
 .post-cover-panel.cat-releases { color: var(--ot-info-soft-text); background: linear-gradient(135deg, var(--ot-info-soft), var(--sunken)); }
 .post-cover-panel.cat-development { color: var(--ot-hue-violet-text); background: linear-gradient(135deg, var(--ot-hue-violet-soft), var(--sunken)); }
+.post-cover-panel.cat-community { color: var(--ot-hue-pink-text); background: linear-gradient(135deg, var(--ot-hue-pink-soft), var(--sunken)); }
 .post-cover-panel.cat-ownership { color: var(--ot-warning-soft-text); background: linear-gradient(135deg, var(--ot-warning-soft), var(--sunken)); }
 .post-card-featured { margin-bottom: 1.5rem; }
 @media (min-width: 900px) {

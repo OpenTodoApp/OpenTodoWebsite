@@ -34,7 +34,7 @@ The public website of [OpenTodo](https://github.com/OpenTodoApp/OpenTodo), live 
 
 ## Blog posts
 - One folder per post: `src/content/blog/<slug>/index.md` with its images beside it; the folder name is the URL. Front matter and an example are in the README ("Writing a blog post"); the schema is `blogSchema` in `src/content/schemas.mjs`.
-- Categories: `news`, `releases`, `development`, `ownership`. A `releases` post must name a `release` in the pinned bundle's changelog, so publish it in the pull request that bumps `bundle.json`.
+- Categories: `news`, `releases`, `development`, `ownership`, `community` (Community stories: stories readers email to info@open-todo.app; the category page always invites more). A `releases` post must name a `release` in the pinned bundle's changelog, so publish it in the pull request that bumps `bundle.json`.
 - Work not in the pinned release is only written about with `inDevelopment: true` (the page shows a notice); set `shippedIn` once it ships.
 - Agents publish posts directly (no `draft`); `publishedAt` must not be after the build day in UTC, or the post stays hidden until then.
 

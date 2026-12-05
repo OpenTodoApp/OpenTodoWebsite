@@ -160,8 +160,8 @@ export function templateSchema({ docExists, today = () => new Date() }) {
   });
 }
 
-/** @type {['news', 'releases', 'development', 'ownership']} */
-export const BLOG_CATEGORIES = ['news', 'releases', 'development', 'ownership'];
+/** @type {['news', 'releases', 'development', 'ownership', 'community']} */
+export const BLOG_CATEGORIES = ['news', 'releases', 'development', 'ownership', 'community'];
 /** Slugs that collide with blog routes (website-blog design D1). */
 export const RESERVED_BLOG_SLUGS = ['page', 'category', 'series', 'feed.xml'];
 const VERSION = /^\d+\.\d+\.\d+$/;
