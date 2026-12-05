@@ -12,6 +12,8 @@ export const SITE = {
   discord: 'https://discord.gg/mmSsuCRduD',
   // The project's account on X (website-x-link): a plain link, nothing is loaded from X.
   x: 'https://x.com/opentodoapp',
+  // Community stories (blog-community-stories): readers send their story to this address.
+  storiesEmail: 'info@open-todo.app',
   // Managed hosting (hosting-choice): a plain link; PikaPods shares part of its revenue with the project.
   pikapods: 'https://www.pikapods.com/apps/opentodo',
   // The iPhone and iPad app (phone-apps-page): only /get/apps/ links the stores; other badges lead there.

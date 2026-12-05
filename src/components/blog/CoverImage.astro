@@ -8,7 +8,7 @@ import type { Category } from '../../lib/blog';
 
 interface Props { cover?: ImageMetadata; alt?: string; category: Category; sizes: string; eager?: boolean; class?: string }
 const { cover, alt = '', category, sizes, eager = false, class: className } = Astro.props;
-const ICONS: Record<Category, string> = { news: 'newspaper', releases: 'package', development: 'git-branch', ownership: 'key-round' };
+const ICONS: Record<Category, string> = { news: 'newspaper', releases: 'package', development: 'git-branch', ownership: 'key-round', community: 'users-round' };
 
 let sources: { type: string; srcset: string }[] = [];
 let fallback: { src: string } | undefined;

@@ -1,0 +1,114 @@
+---
+// The invitation to write a community story (blog-community-stories): always on the Community
+// stories page, above its posts, and in a short form on the blog index and at the end of every
+// community story. Readers send their story by email; nothing is loaded from elsewhere and it
+// reads without JavaScript.
+import Icon from '../Icon.astro';
+import { SITE } from '../../lib/site';
+
+interface Props { variant?: 'full' | 'short'; empty?: boolean }
+const { variant = 'full', empty = false } = Astro.props;
+
+const subject = 'My OpenTodo story';
+const body = [
+  'Hi OpenTodo,',
+  '',
+  'Here is my story.',
+  '',
+  'Title:',
+  'Name to sign it with (your name or a nickname):',
+  'A link to you (optional):',
+  '',
+  '---',
+  '',
+  '(Write it here, in your own words. Screenshots and photos are welcome as attachments.)',
+].join('\n');
+const mailto = `mailto:${SITE.storiesEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+const ideas = [
+  { icon: 'folder-input', title: 'The switch', text: 'What you left behind, why, and what you miss or don’t.' },
+  { icon: 'server', title: 'Your setup', text: 'A Raspberry Pi in a cupboard, a NAS, a VPS: how you run it.' },
+  { icon: 'calendar-check', title: 'A day with it', text: 'Your views, filters, rituals, the shortcut you can’t live without.' },
+  { icon: 'users-round', title: 'Together', text: 'A family shopping list, a club, a small team sharing projects.' },
+];
+---
+{variant === 'short' ? (
+  <aside class="story-short" aria-labelledby="story-short-title">
+    <span class="story-short-icon"><Icon name="notebook-pen" size={20} /></span>
+    <div>
+      <h2 id="story-short-title">Tell us your OpenTodo story</h2>
+      <p>How you use it, how you set it up, why you switched. Email it to <a href={mailto}>{SITE.storiesEmail}</a> and we’d love to publish it in <a href="/blog/category/community/">Community stories</a>, with your name on it.</p>
+    </div>
+  </aside>
+) : (
+  <section class="story-invite" id="share-your-story" aria-labelledby="story-invite-title">
+    {empty && (
+      <div class="story-empty" aria-hidden="true">
+        <span class="story-ghost"><span></span><span></span></span>
+        <span class="story-ghost"><span></span><span></span></span>
+      </div>
+    )}
+    <div class="story-invite-head">
+      <p class="story-eyebrow"><Icon name="notebook-pen" size={16} /> Share your story</p>
+      <h2 id="story-invite-title">{empty ? 'The first story could be yours' : 'Your story belongs here too'}</h2>
+      <p class="story-lede">OpenTodo is shaped by the people who use it. Tell us how it fits into your life, and we’d love to publish it here, with your name on it. No need to be a writer: a few honest paragraphs are perfect.</p>
+    </div>
+
+    <h3 class="story-sub">Not sure what to write about?</h3>
+    <ul class="story-ideas plain">
+      {ideas.map((i) => (
+        <li>
+          <span class="story-idea-icon"><Icon name={i.icon} size={18} /></span>
+          <strong>{i.title}</strong>
+          <span>{i.text}</span>
+        </li>
+      ))}
+    </ul>
+
+    <h3 class="story-sub">How it works</h3>
+    <ol class="story-steps">
+      <li><strong>Write it</strong> the way you’d tell a friend, in plain text or Markdown. Add screenshots or photos if you like.</li>
+      <li><strong>Email it</strong> to <a href={mailto}>{SITE.storiesEmail}</a> with the name you’d like to sign it with.</li>
+      <li><strong>We read every story</strong> and get back to you before anything is published.</li>
+    </ol>
+
+    <p class="story-actions">
+      <a class="btn btn-primary" href={mailto}><Icon name="mail" size={16} />Send your story</a>
+      <span class="story-address">or write to <strong>{SITE.storiesEmail}</strong></span>
+    </p>
+  </section>
+)}
+
+<style>
+  .story-invite { position: relative; margin: 0 0 2.5rem; padding: clamp(1.5rem, 1rem + 2vw, 2.5rem); border: 1px solid var(--line); border-radius: var(--radius); background: linear-gradient(160deg, var(--ot-hue-pink-soft), var(--surface) 55%); box-shadow: var(--shadow); overflow: hidden; }
+  .story-empty { display: grid; gap: 0.6rem; margin: 0 0 1.75rem; }
+  .story-ghost { display: flex; flex-direction: column; gap: 0.45rem; padding: 0.9rem 1rem; border: 1.5px dashed var(--line); border-radius: var(--radius-sm); background: color-mix(in oklab, var(--surface) 70%, transparent); }
+  .story-ghost span { display: block; height: 0.6rem; border-radius: 999px; background: var(--sunken); }
+  .story-ghost span:first-child { width: 55%; height: 0.8rem; }
+  .story-ghost span:last-child { width: 85%; }
+  .story-ghost + .story-ghost span:first-child { width: 40%; }
+  .story-ghost + .story-ghost span:last-child { width: 70%; }
+
+  .story-eyebrow { display: inline-flex; align-items: center; gap: 0.4rem; margin: 0 0 0.5rem; color: var(--ot-hue-pink-text); font-weight: 600; font-size: 0.9375rem; }
+  .story-invite h2 { margin: 0 0 0.6rem; font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.1rem); letter-spacing: -0.02em; }
+  .story-lede { margin: 0 0 1.75rem; max-width: 40rem; color: var(--text); font-size: 1.0625rem; }
+  .story-sub { margin: 0 0 0.75rem; font-size: 1rem; color: var(--strong); }
+
+  .story-ideas { display: grid; gap: 0.75rem; grid-template-columns: minmax(0, 1fr); margin: 0 0 1.75rem; padding: 0; list-style: none; }
+  @media (min-width: 520px) { .story-ideas { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (min-width: 900px) { .story-ideas { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+  .story-ideas li { display: flex; flex-direction: column; gap: 0.3rem; padding: 1rem; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--surface); }
+  .story-ideas li > span:last-child { color: var(--muted); font-size: 0.9375rem; }
+  .story-idea-icon { display: inline-grid; place-items: center; width: 32px; height: 32px; margin-bottom: 0.25rem; border-radius: var(--radius-sm); background: var(--ot-hue-pink-soft); color: var(--ot-hue-pink-text); }
+
+  .story-steps { margin: 0 0 1.5rem; padding-left: 1.25rem; max-width: 42rem; }
+  .story-steps li { padding: 0.2rem 0; }
+  .story-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1rem; margin: 0; }
+  .story-address { color: var(--muted); font-size: 0.9375rem; overflow-wrap: anywhere; }
+  .story-address strong { color: var(--strong); user-select: all; }
+
+  .story-short { display: flex; gap: 1rem; align-items: flex-start; margin: 2rem 0; padding: 1.25rem 1.5rem; border: 1px solid var(--line); border-radius: var(--radius); background: linear-gradient(135deg, var(--ot-hue-pink-soft), var(--surface) 70%); }
+  .story-short h2 { margin: 0 0 0.3rem; font-size: 1.125rem; }
+  .story-short p { margin: 0; color: var(--text); }
+  .story-short-icon { flex: none; display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: var(--radius-sm); background: var(--surface); color: var(--ot-hue-pink-text); }
+</style>

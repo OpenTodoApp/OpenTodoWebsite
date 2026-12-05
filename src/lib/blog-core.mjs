@@ -35,7 +35,7 @@ export const postUrl = (post) => `/blog/${post.id}/`;
 /** One RSS item for a post. */
 export const feedItem = (post) => ({ title: post.data.title, description: post.data.summary, link: postUrl(post), pubDate: post.data.publishedAt });
 
-export const CATEGORY_LABELS = { news: 'News', releases: 'Releases', development: 'Development', ownership: 'Ownership' };
+export const CATEGORY_LABELS = { news: 'News', releases: 'Releases', development: 'Development', ownership: 'Ownership', community: 'Community stories' };
 
 // Series (website-blog-series D1, D2): a post's `series` names a key of
 // src/content/series.json and its `part` orders it within the series.

@@ -6,4 +6,5 @@ export const CATEGORY_INTRO: Record<Category, string> = {
   releases: 'What each release brings, and why.',
   development: 'How OpenTodo is built: specs, design decisions and work in progress.',
   ownership: 'Essays on owning your tasks and your data.',
+  community: 'How people use OpenTodo, told by them: their setups, their switch, their days.',
 };

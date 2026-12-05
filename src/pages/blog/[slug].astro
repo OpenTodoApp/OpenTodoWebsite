@@ -4,6 +4,7 @@ import { getImage } from 'astro:assets';
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import EndCta from '../../components/EndCta.astro';
+import StoryInvite from '../../components/blog/StoryInvite.astro';
 import Icon from '../../components/Icon.astro';
 import CoverImage from '../../components/blog/CoverImage.astro';
 import DevNotice from '../../components/blog/DevNotice.astro';
@@ -73,6 +74,7 @@ const og = d.cover ? (await getImage({ src: d.cover, width: 1200, height: 630, f
           <strong>{author.name}</strong>
           <p>{author.bio} <a href={author.url}>More about {author.name.split(' ')[0]}</a></p>
         </footer>
+        {d.category === 'community' && <StoryInvite variant="short" />}
         {(prevLink || nextLink) && (
           <nav class="post-nav" aria-label={inSeries ? `More of ${series?.title}` : 'More posts'}>
             {prevLink ? <a class="prev" href={`/blog/${prevLink.id}/`} rel="prev"><span>{inSeries ? `Part ${prevLink.data.part}` : 'Previous post'}</span><strong>{prevLink.data.title}</strong></a> : <span />}
