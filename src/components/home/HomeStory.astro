@@ -12,6 +12,8 @@ import PostRow from '../blog/PostRow.astro';
 import { NAV, SITE } from '../../lib/site';
 import { manifest } from '../../lib/bundle';
 import MsTodoLink from '../MsTodoLink.astro';
+import CommunityCard from '../community/CommunityCard.astro';
+import { PROJECTS } from '../../lib/community';
 import { themes as libraryThemes } from '../../lib/themes';
 import { tokenStyle } from '../../../scripts/lib/themes.mjs';
 // How many languages quick add reads, from the pinned release (dutch-site): the count changes with a release.
@@ -127,11 +129,21 @@ const enLink = translated ? 'en' : undefined;
         <a class="btn btn-secondary" href="/get/run/" hreflang={enLink}>{s.ways.run.cta}</a>
       </li>
     </ul>
+    <div class="lp-community" id="community-apps">
+      <div class="lp-community-head">
+        <h3><Icon name="users-round" size={18} />{s.ways.community.title}</h3>
+        <p>{s.ways.community.text}</p>
+        <a class="lp-community-all" href="/get/community/" hreflang={enLink}>{s.ways.community.cta}<Icon name="arrow-right" size={16} /></a>
+      </div>
+      <ul class="lp-community-list plain">
+        {PROJECTS.map((p) => <li><CommunityCard project={p} by={s.ways.community.by} headingLevel={4} lang={lang} /></li>)}
+      </ul>
+    </div>
     {latestPosts.length > 0 && (
       <div class="lp-news" lang={enLang}>
         <h3>{s.end.news}</h3>
         <ol class="post-rows">{latestPosts.map((p) => <PostRow post={p} headingLevel={3} />)}</ol>
-        <p class="meta"><a href="/blog/">{s.end.allPosts}</a> · <a href={SITE.appRepo} data-star>{s.end.star}</a> · <a href="/support/" data-support>{s.end.support}</a></p>
+        <p class="meta"><a href="/blog/">{s.end.allPosts}</a> · <a href={SITE.appRepo} data-star>{s.end.star}</a> · <a href="/support/" data-support>{s.end.support}</a><span class="lp-community-mini"> · <a href="/get/community/" hreflang={enLink}>{s.ways.community.title}</a></span></p>
       </div>
     )}
   </div>

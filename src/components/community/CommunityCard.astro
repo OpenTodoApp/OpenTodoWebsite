@@ -1,0 +1,34 @@
+---
+// A community project as a card (community-showcase): its cover screenshot, icon, name, author
+// and platforms, linking to its entry on /get/community/. Used by the home page and Get OpenTodo.
+import { Picture } from 'astro:assets';
+import type { Project } from '../../lib/community';
+
+interface Props { project: Project; by?: string; headingLevel?: 3 | 4; lang?: string }
+const { project: p, by = 'by', headingLevel = 3, lang } = Astro.props;
+const H = (headingLevel === 4 ? "h4" : "h3") as "h3" | "h4";
+---
+<a class="cc-card" href={`/get/community/#${p.slug}`} hreflang={lang && lang !== 'en' ? 'en' : undefined}>
+  <span class="cc-cover">
+    <Picture src={p.cover.img} formats={['avif', 'webp']} widths={[400, 640, 960]} sizes="(min-width: 900px) 30rem, 92vw" alt="" loading="lazy" />
+  </span>
+  <span class="cc-body">
+    <Picture src={p.icon} formats={['avif', 'webp']} widths={[48, 96]} sizes="48px" alt="" class="cc-icon" loading="lazy" />
+    <span class="cc-text">
+      <H class="cc-name" lang="en">{p.name}</H>
+      <span class="cc-meta"><span>{by} <span lang="en">{p.author.name}</span></span> · <span lang="en">{p.platforms.join(', ')}</span></span>
+    </span>
+  </span>
+</a>
+<style>
+  .cc-card { display: flex; flex-direction: column; height: 100%; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); color: var(--text); text-decoration: none; overflow: hidden; box-shadow: var(--shadow); transition: border-color 120ms, transform 120ms; }
+  .cc-card:hover { border-color: var(--ot-border-input); transform: translateY(-2px); }
+  .cc-cover { display: block; aspect-ratio: 16 / 9; background: var(--sunken); border-bottom: 1px solid var(--line); overflow: hidden; }
+  .cc-cover :global(img) { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top center; }
+  .cc-body { display: flex; align-items: center; gap: 0.75rem; padding: 0.9rem 1rem; }
+  .cc-body :global(.cc-icon) { flex: none; width: 40px; height: 40px; border-radius: 10px; }
+  .cc-text { display: flex; flex-direction: column; min-width: 0; }
+  .cc-name { margin: 0; font-size: 1.05rem; color: var(--strong); }
+  .cc-meta { font-size: 0.875rem; color: var(--muted); }
+  @media (prefers-reduced-motion: reduce) { .cc-card, .cc-card:hover { transition: none; transform: none; } }
+</style>

@@ -50,6 +50,7 @@ export default {
       intro: 'OpenTodo non ha un cloud suo, quindi qui non c\'è niente a cui iscriversi. Più avanti puoi cambiare; i tuoi dati vengono con te.',
       use: { title: 'Usalo', text: 'Su telefono e computer: App Store, Google Play, Windows, Mac o il browser. Qualcuno gestisce un server per te? Apri il link di invito che ti ha mandato.', cta: 'Scarica le app' },
       run: { title: 'Gestiscilo', text: 'Il tuo server con Docker, su un Raspberry Pi o un NAS, in circa venti minuti la prima volta, oppure un servizio che lo gestisce per te.', cta: 'Gestisci un server' },
+      community: { title: 'Fatto dalla community', text: 'App create per OpenTodo da chi lo usa ogni giorno.', cta: 'Vedile tutte', by: 'di' },
     },
     end: {
       news: 'Novità, versioni e come è fatto',

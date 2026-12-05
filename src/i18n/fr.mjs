@@ -50,6 +50,7 @@ export default {
       intro: 'OpenTodo n’a pas de cloud à lui : il n’y a donc rien à quoi s’inscrire ici. Vous pourrez changer plus tard ; vos données vous suivent.',
       use: { title: 'L’utiliser', text: 'Sur votre téléphone et votre ordinateur : App Store, Google Play, Windows, Mac ou le navigateur. Quelqu’un héberge un serveur pour vous ? Ouvrez le lien d’invitation reçu.', cta: 'Obtenir les apps' },
       run: { title: 'L’héberger', text: 'Votre propre serveur avec Docker, sur un Raspberry Pi ou un NAS, en une vingtaine de minutes la première fois, ou un hébergeur qui s’en charge pour vous.', cta: 'Héberger un serveur' },
+      community: { title: 'Fait par la communauté', text: 'Des apps créées pour OpenTodo par celles et ceux qui l’utilisent.', cta: 'Tout voir', by: 'par' },
     },
     end: {
       news: 'Nouvelles, versions et coulisses',

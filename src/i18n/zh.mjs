@@ -51,6 +51,7 @@ export default {
       intro: 'OpenTodo 没有自己的云服务，因此在这里不需要注册任何内容。以后你可以随时切换；你的数据会一直跟着你。',
       use: { title: '直接使用', text: '在手机和电脑上：App Store、Google Play、Windows、Mac 或浏览器。有人为你运行服务器？打开对方发给你的邀请链接即可。', cta: '获取应用' },
       run: { title: '自行运行', text: '用 Docker 在树莓派或 NAS 上运行你自己的服务器，第一次大约二十分钟；也可以交给托管服务商。', cta: '运行服务器' },
+      community: { title: '社区作品', text: '由 OpenTodo 用户为它打造的应用。', cta: '查看全部', by: '作者' },
     },
     end: {
       news: '新闻、发布说明以及它是如何构建的',

@@ -50,6 +50,7 @@ export default {
       intro: 'O OpenTodo não tem uma nuvem própria, por isso não há aqui nada em que te registares. Mais tarde podes mudar; os teus dados vão contigo.',
       use: { title: 'Usa-o', text: 'No telemóvel e no computador: App Store, Google Play, Windows, Mac ou o browser. Alguém tem um servidor para ti? Abre a ligação de convite que te enviou.', cta: 'Obter as apps' },
       run: { title: 'Aloja-o', text: 'O teu próprio servidor com Docker, num Raspberry Pi ou num NAS, em cerca de vinte minutos da primeira vez, ou um fornecedor que o aloja por ti.', cta: 'Alojar um servidor' },
+      community: { title: 'Feito pela comunidade', text: 'Apps criadas para o OpenTodo por quem o usa.', cta: 'Ver todas', by: 'de' },
     },
     end: {
       news: 'Novidades, versões e como é feito',
