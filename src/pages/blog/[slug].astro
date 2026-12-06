@@ -34,7 +34,7 @@ const og = d.cover ? (await getImage({ src: d.cover, width: 1200, height: 630, f
 ---
 <Base title={d.title} description={d.summary} ogType="article" image={og} crumbs={[{ name: 'Blog', href: '/blog/' }, { name: CATEGORY_LABELS[d.category], href: categoryUrl(d.category) }, { name: d.title, href: `/blog/${post.id}/` }]}>
   <link slot="head" rel="alternate" type="application/rss+xml" title="OpenTodo blog" href="/blog/feed.xml" />
-  <JsonLd slot="head" data={{ '@type': 'BlogPosting', headline: d.title, description: d.summary, datePublished: isoDate(d.publishedAt), ...(d.updatedAt && { dateModified: isoDate(d.updatedAt) }), inLanguage: 'en', author: { '@type': 'Person', name: author.name, url: author.url }, publisher: { '@type': 'Organization', name: 'OpenTodo', url: SITE.url }, mainEntityOfPage: `${SITE.url}/blog/${post.id}/`, ...(og && { image: new URL(og, SITE.url).href }), articleSection: CATEGORY_LABELS[d.category] }} />
+  <JsonLd slot="head" data={{ '@type': 'BlogPosting', headline: d.title, description: d.summary, datePublished: isoDate(d.publishedAt), ...(d.updatedAt && { dateModified: isoDate(d.updatedAt) }), inLanguage: 'en', author: { '@type': 'Person', name: author.name, ...(author.url && { url: author.url }) }, publisher: { '@type': 'Organization', name: 'OpenTodo', url: SITE.url }, mainEntityOfPage: `${SITE.url}/blog/${post.id}/`, ...(og && { image: new URL(og, SITE.url).href }), articleSection: CATEGORY_LABELS[d.category] }} />
   <article>
     <header class="post-head">
       <div class="wrap">
@@ -72,7 +72,7 @@ const og = d.cover ? (await getImage({ src: d.cover, width: 1200, height: 630, f
         <div class="post-prose prose"><Content /></div>
         <footer class="post-author">
           <strong>{author.name}</strong>
-          <p>{author.bio} <a href={author.url}>More about {author.name.split(' ')[0]}</a></p>
+          <p>{author.bio}{author.url && <> <a href={author.url}>More about {author.name.split(' ')[0]}</a></>}</p>
         </footer>
         {d.category === 'community' && <StoryInvite variant="short" />}
         {(prevLink || nextLink) && (

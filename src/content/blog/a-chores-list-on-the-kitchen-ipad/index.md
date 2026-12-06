@@ -1,0 +1,15 @@
+---
+title: A chores list on the kitchen iPad
+summary: A family of five, two jobs without a fixed end time, three kids in sports and a chores list nobody kept. Jason put OpenTodo on the old iPad in the kitchen, and two routines now reset the list every night.
+publishedAt: 2026-12-06
+author: jason
+category: community
+---
+<!-- no-claim -->
+We're a family of 5. The kids are busy in multiple sports and the parents both work full-time jobs where there's not really a predictable or consistent end time. This means we're often blitzing home to scoop up some or all of them and race out the door to the next thing. Over time, little things stack up and we get behind: laundry stacks up, dishes stack up, everything stacks up and everybody becomes miserable. We tried multiple ways to enforce a chores list in an effort to claw back some sanity, but nothing really took hold.
+
+I had been running OpenTodo in my workflow with both work and personal task lists and got to thinking maybe I could use it to see if it could work. I set up a [workspace](/docs/workspaces/) called "Household" along with a project named "Chores List". I [shared Household](/docs/workspaces/#members-and-groups) with a generic user named Family. In our kitchen we have a very old iPad that still runs fine: it's just always there in its stand, available for use. We use it to look up recipes, lunch menus for the youngsters' schools, quick online searches, the weather, and so on. See where I'm going with this? I put OpenTodo on that iPad, went to the Household / Chores List project, and set it to open by default with the fancy [Display mode](/docs/display-mode/). It's a super clean view of OpenTodo that's really easy to use. Now the kids get home, tap the iPad screen, and they know what each of them needs to do. They know that the more they get done, the more time we collectively have for fun things, whether that's as a family or simply being more available to run them to friends' houses, sports practices and so on.
+
+This was great, but I didn't want to maintain daily lists with the same items every day. That's kind of a drag, right? That's when I found the [Routines](/docs/routines/) section of OpenTodo and got curious. Needless to say, I now have a routine that clears all tasks in the Chores List in the middle of the night, and a few minutes later a second routine re-adds all the chores so the list is ready for the following day. I don't even have to touch the darn thing: it's pretty much automated now.
+
+Overall, it seems to have really helped. The kids responded well, and they have a sense of validation, maybe even a bit of pride, knowing that they're doing things that directly contribute and help us out. One could argue that there are many other ways to handle this (even other task list apps), but this app was different for us: it had all the core fundamentals plus enough extras to make it the missing piece. The workspace, the Display mode view, the routines: it all came together in a way other apps didn't, and it actually made a massive headache of ours go away. Thank you for your efforts and for making this project happen!
