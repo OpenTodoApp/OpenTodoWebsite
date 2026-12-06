@@ -27,7 +27,7 @@ export const SERIES = seriesData as Record<string, Series>;
 export const seriesParts = (id: string, posts: Post[]) => parts(id, posts) as Post[];
 export const seriesNeighbours = (post: Post, posts: Post[]) => neighbours(post, posts) as { previous?: Post; next?: Post };
 
-export const authorOf = (post: Post) => (authors as Record<string, { name: string; bio: string; url: string }>)[post.data.author];
+export const authorOf = (post: Post) => (authors as Record<string, { name: string; bio: string; url?: string }>)[post.data.author];
 
 export const categoryUrl = (c: Category) => `/blog/category/${c}/`;
 

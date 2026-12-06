@@ -25,7 +25,7 @@ const shots = templateShots(entry.id);
 const s = templateSummary(entry);
 const guide = d.guide ? await getEntry('guides', d.guide) : undefined;
 if (d.guide && !guide) throw new Error(`Template ${entry.id} names guide "${d.guide}", which does not exist`);
-const author = (authors as Record<string, { name: string; bio: string; url: string }>)[d.author];
+const author = (authors as Record<string, { name: string; bio: string; url?: string }>)[d.author];
 if (!author) throw new Error(`Template ${entry.id} names author "${d.author}", which is not in src/content/authors.json`);
 const all = (await getCollection('templates')).filter((e) => e.id !== entry.id);
 // Similar: same audience or category, then anything sharing a tag.

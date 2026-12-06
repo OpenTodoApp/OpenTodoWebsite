@@ -39,7 +39,8 @@ export const collections = {
   ideas: defineCollection({ loader: md('ideas'), schema: ideaSchema({ docExists }) }),
   authors: defineCollection({
     loader: file('src/content/authors.json'),
-    schema: z.object({ name: z.string().min(1), bio: z.string().min(1), url: z.url() }),
+    // url is optional: a community author may give only a name (blog-community-stories).
+    schema: z.object({ name: z.string().min(1), bio: z.string().min(1), url: z.url().optional() }),
   }),
   blog: defineCollection({
     loader: blogLoader,
