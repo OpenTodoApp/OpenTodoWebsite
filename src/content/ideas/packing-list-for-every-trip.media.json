@@ -1,19 +1,19 @@
 {
-  "release": "1.15.0",
-  "recordedOn": "2026-12-04",
+  "release": "1.17.2",
+  "recordedOn": "2026-12-07",
   "files": [
     {
       "name": "packing-light.webp",
       "kind": "screenshot",
-      "bytes": 33152,
-      "sha256": "f718321410855afee9c0a38d4b4ce43a61dd17f31c6cf60858e76fa01226af03",
+      "bytes": 32158,
+      "sha256": "371ce3359be6eb42051c6fb30f9291b40311d2fd2d191cfff77f4a67db72b795",
       "alt": "The Packing project, a reusable list, half packed: Clothes, Wash bag and Documents and chargers still list Swimming things, Rain jacket, Sun cream, Plasters, Travel insurance card and Plug adapter; the Completed group at the end holds the packed items, Phone charger, Passport, Toothbrush, T-shirts and Socks, crossed out."
     },
     {
       "name": "packing-dark.webp",
       "kind": "screenshot",
-      "bytes": 31968,
-      "sha256": "6deb61e5ad1e6de0598c765ad35f399e606a4d753661ad938453c10da5d69590",
+      "bytes": 30790,
+      "sha256": "e5a7753663cfa666d9104c1c04ed1e5cd5ef8964c26294b475775294e28292b1",
       "alt": "The Packing project, a reusable list, half packed: Clothes, Wash bag and Documents and chargers still list Swimming things, Rain jacket, Sun cream, Plasters, Travel insurance card and Plug adapter; the Completed group at the end holds the packed items, Phone charger, Passport, Toothbrush, T-shirts and Socks, crossed out."
     }
   ]
