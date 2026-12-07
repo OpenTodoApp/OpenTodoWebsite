@@ -1,19 +1,19 @@
 {
-  "release": "1.15.0",
-  "recordedOn": "2026-12-04",
+  "release": "1.17.2",
+  "recordedOn": "2026-12-07",
   "files": [
     {
       "name": "plants-light.webp",
       "kind": "screenshot",
-      "bytes": 37048,
-      "sha256": "b82874df8493caf483a2d118077a7e690b64a7a03c0925da4a92fbbdbfd5dc46",
+      "bytes": 31192,
+      "sha256": "3923d512c8624c223019f375f3e7dbbbe510b230010706cefc2bdcca42426520",
       "alt": "The Plants project in OpenTodo with six repeating tasks, from Water the fern due today to Feed the lemon tree on the 21st, each with the repeat symbol and its next date."
     },
     {
       "name": "plants-dark.webp",
       "kind": "screenshot",
-      "bytes": 35024,
-      "sha256": "bd3b9d44fcebab54361ddd641309e763035167bdb2f098b5137e232eb9a88824",
+      "bytes": 29650,
+      "sha256": "20c542171e53704f8d0df40835552446896bc4ab2317a8cd3a415834e016f54b",
       "alt": "The Plants project in OpenTodo with six repeating tasks, from Water the fern due today to Feed the lemon tree on the 21st, each with the repeat symbol and its next date."
     }
   ]
