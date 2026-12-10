@@ -1,24 +1,27 @@
 WEBVTT
 
 1
-00:00:00.400 --> 00:00:03.867
-In Settings → Integrations, open AI
-assistants (MCP)
+00:00:00.400 --> 00:00:02.401
+In Settings → AI, open AI apps
 
 2
-00:00:03.867 --> 00:00:06.868
-The server owner turns on Allow AI
-assistants
+00:00:02.401 --> 00:00:05.403
+The server owner turns on AI apps may
+connect
 
 3
-00:00:06.868 --> 00:00:09.401
-Keep Read only and select Create token
+00:00:05.403 --> 00:00:06.904
+Select Connect an app
 
 4
-00:00:09.401 --> 00:00:12.135
-Copy the token now: it is shown only once
+00:00:06.904 --> 00:00:09.438
+Keep Read only and select Create token
 
 5
-00:00:12.135 --> 00:00:17.720
-Step 3 has the entry to paste into your
-assistant, token included
+00:00:09.438 --> 00:00:12.171
+Copy the token now: it is shown only once
+
+6
+00:00:12.171 --> 00:00:17.040
+Then paste the entry into your app, token
+included

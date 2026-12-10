@@ -13,13 +13,13 @@ Enter opens the task; Esc closes it
 C completes the selected task
 
 4
-00:00:07.202 --> 00:00:09.668
+00:00:07.202 --> 00:00:09.669
 Ctrl+K, then > runs a command by name
 
 5
-00:00:09.668 --> 00:00:12.469
+00:00:09.669 --> 00:00:12.469
 Each command shows its keys; Enter runs it
 
 6
-00:00:12.469 --> 00:00:17.320
+00:00:12.469 --> 00:00:17.520
 ? lists every shortcut, with a search box

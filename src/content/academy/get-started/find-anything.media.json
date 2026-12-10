@@ -1,41 +1,41 @@
 {
-  "release": "1.17.2",
-  "recordedOn": "2026-12-07",
+  "release": "1.18.0",
+  "recordedOn": "2026-12-10",
   "files": [
     {
       "name": "search-light.webp",
       "kind": "screenshot",
-      "bytes": 31824,
-      "sha256": "e4e047cbea837fe7da6faefe116514d8ea6f8c7fce8669ff0b60288dd8d42855",
+      "bytes": 55452,
+      "sha256": "fe204519779de19e27a021524b0a03016cc9d5d5a72850232a68c16c4353e919",
       "alt": "The search box over Today with \"engineer\" typed; the one task found is Book the boiler service, with the matching word highlighted in its notes, followed by Search Help and Add \"engineer\" as a task."
     },
     {
       "name": "search-dark.webp",
       "kind": "screenshot",
-      "bytes": 29784,
-      "sha256": "b757fa09185fcfb3b8a81ec1da11d3e0a5387ecab280e3a622adfddba24e8af0",
+      "bytes": 52804,
+      "sha256": "db9c99d1a41d66dcf2d0613bfab54236b65325cf4dc751d3d9e6088c1ff91496",
       "alt": "The search box over Today with \"engineer\" typed; the one task found is Book the boiler service, with the matching word highlighted in its notes, followed by Search Help and Add \"engineer\" as a task."
     },
     {
       "name": "trash-light.webp",
       "kind": "screenshot",
-      "bytes": 8308,
-      "sha256": "ace38fe21348027ecc13c281657b6c198838ed917d41183a7e157a8f004d4b34",
+      "bytes": 10042,
+      "sha256": "50984d9f524de7ecf56dac7fbb95cc920d2fda3423c88b3fb64aa5f3122d5b29",
       "alt": "The Trash, deleted permanently after 30 days: Order new bike lights from Travel, deleted on 2 March at 18:40 with 30 days left, with Restore and Delete permanently beside it."
     },
     {
       "name": "trash-dark.webp",
       "kind": "screenshot",
-      "bytes": 7988,
-      "sha256": "802ad4ba364794ee8edfea9cfa681238dbf914f4ab9c42a3ef28e4d57791689e",
+      "bytes": 9506,
+      "sha256": "12f904f17fdc9d96a6b86a0be95e5f6cf50ba82e6ff8f7d1c613b2bec0f65f89",
       "alt": "The Trash, deleted permanently after 30 days: Order new bike lights from Travel, deleted on 2 March at 18:40 with 30 days left, with Restore and Delete permanently beside it."
     },
     {
       "name": "search-and-save.mp4",
       "kind": "clip",
-      "bytes": 330416,
-      "sha256": "46ca74ac414c79c50405829bc309b0d5b55e82b062d6d4c8a199cf3f2a217639",
-      "duration": 16.3,
+      "bytes": 430448,
+      "sha256": "489d0957a168fa42094613a3a83fee5102c00f470f03b1f05d7092d357b0c20c",
+      "duration": 16.6,
       "cues": [
         {
           "start": 0.4,
@@ -54,17 +54,17 @@
         },
         {
           "start": 7.23,
-          "end": 9.64,
+          "end": 9.63,
           "text": "A filter query works in the same box"
         },
         {
-          "start": 9.64,
+          "start": 9.63,
           "end": 11.14,
           "text": "Open it as a new view"
         },
         {
           "start": 11.14,
-          "end": 16.28,
+          "end": 16.64,
           "text": "Save it with a name: it is pinned in the sidebar"
         }
       ],
@@ -73,20 +73,20 @@
     {
       "name": "search-and-save-poster.jpg",
       "kind": "poster",
-      "bytes": 33204,
-      "sha256": "b3643b12c33ac723b67d31bd49f32898b3c638a4a39356de3e56092fd8c71ed6"
+      "bytes": 32092,
+      "sha256": "32b7c155a11ec4f7d90834bae849f70f74246a8abcbb7e8cbaaa4673dd3b30fa"
     },
     {
       "name": "search-and-save.en.vtt",
       "kind": "captions",
       "bytes": 416,
-      "sha256": "fdc33908451e74508d3a7035f772897e6fbe5670a0eb6e3b8a980c9fd9266aaf"
+      "sha256": "b9efbfc37d08f75de7cbeb7566dcde98d7dc350e97ed04b59a76c8b9ee3c7173"
     },
     {
       "name": "search-and-save.webm",
       "kind": "webm",
-      "bytes": 363214,
-      "sha256": "441ed54d672da9677bbe0ec696018e6105cd111ea0ca5185ce1ca18c40eacabd"
+      "bytes": 472222,
+      "sha256": "ccf8352c6ed6646d0ecac062b8620b87e4a34e301c2ce87fe9aaef002aa88ef3"
     }
   ]
 }

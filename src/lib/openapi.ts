@@ -64,7 +64,25 @@ function authOf(op: Json): string {
   return 'Token or session';
 }
 
+// The HTTP API guide's section ids, so a group links to a section the pinned release's guide has
+// (a tag may name one the guide does not have yet; the link then opens the guide's top).
+function guideSections(): Set<string> {
+  try {
+    const page = JSON.parse(fs.readFileSync(path.join(bundle.dir, 'docs-content', 'pages', 'api.json'), 'utf8'));
+    return new Set((page.headings ?? []).map((h: Json) => h.id));
+  } catch {
+    return new Set();
+  }
+}
+
+function guideLink(url: string | undefined, sections: Set<string>): string | undefined {
+  if (!url) return url;
+  const [base, id] = url.split('#');
+  return id && !sections.has(id) ? base : url;
+}
+
 function build(d: Json): Api {
+  const sections = guideSections();
   const tagInfo = new Map<string, Json>((d.tags ?? []).map((t: Json) => [t.name, t]));
   const groups = new Map<string, Group>();
   for (const [p, item] of Object.entries<Json>(d.paths ?? {})) {
@@ -72,7 +90,7 @@ function build(d: Json): Api {
       const name: string = op.tags?.[0] ?? 'Other';
       if (!groups.has(name)) {
         const t = tagInfo.get(name) ?? {};
-        groups.set(name, { name, slug: slugify(name), description: t.description ?? '', docs: t.externalDocs?.url, operations: [] });
+        groups.set(name, { name, slug: slugify(name), description: t.description ?? '', docs: guideLink(t.externalDocs?.url, sections), operations: [] });
       }
       const json = (c: Json) => c?.content?.['application/json']?.schema;
       groups.get(name)!.operations.push({

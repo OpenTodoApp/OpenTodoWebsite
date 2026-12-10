@@ -18,7 +18,7 @@ lastReviewed: 2026-12-02
 ---
 ## Set it up
 
-1. Turn on Energy levels in Settings, under How you work. [How you work](/docs/settings-you/#how-you-work)
+1. Turn on Energy levels in Settings → Features. [Features](/docs/settings/#features)
 2. Mark small tasks as you add them: `~low` in quick add, with an estimate such as `+15m` so the row shows how long each takes. [Dates and times](/docs/quick-add/#dates-and-times)
 3. Type the query above on the New view page and save it as Low energy. [Saving views](/docs/filters/#saving-views)
 

@@ -41,7 +41,7 @@ export async function seed(api, { day }) {
 export async function scenes({ page, shot, base }) {
   await page.goto(`${base}/habits/${run.id}`);
   await page.getByText('Strength').first().waitFor();
-  await page.getByRole('button', { name: 'Done today' }).waitFor();
+  await page.getByRole('button', { name: 'Done today' }).first().waitFor();
   await page.waitForTimeout(800);
   await shot('run-habit', {
     alt: 'The Run habit in OpenTodo, 3 times a week: a streak of 5 weeks, 1 of 3 this week, March with Sunday and this Monday checked, runs on every weekday but Saturday, and five weeks of runs in the year grid.',

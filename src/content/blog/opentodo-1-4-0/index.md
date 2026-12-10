@@ -14,7 +14,7 @@ OpenTodo 1.4.0 is out, with 1.4.1 right behind it on the same day. It is the rel
 
 ## Notes have a side of their own
 
-A **Tasks | Notes** control under the workspace name switches the sidebar to your notes: All notes, your pinned notes and the ones you changed last. Opening a note shows that side, opening a task shows Tasks again, and <kbd>g</kbd> <kbd>e</kbd> still opens Notes. See [Tasks and Notes in the sidebar](/docs/notes/#tasks-and-notes-in-the-sidebar).
+A **Tasks | Notes** control under the workspace name switches the sidebar to your notes: All notes, your pinned notes and the ones you changed last. Opening a note shows that side, opening a task shows Tasks again, and <kbd>g</kbd> <kbd>e</kbd> still opens Notes. See [Tasks and Notes in the sidebar](/docs/notes/#spaces-in-the-sidebar).
 
 The Notes page is one line per note: its kind, title, project, labels and when it last changed. Pinned notes come first, the rest under Recent. A standalone note gets a project and labels below its text, and there are no folders: projects and labels organise notes. See [The list](/docs/notes/#the-list) and [Writing a note](/docs/notes/#writing-a-note).
 

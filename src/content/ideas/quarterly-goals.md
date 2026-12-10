@@ -15,7 +15,7 @@ lastReviewed: 2026-12-02
 ---
 ## Set it up
 
-1. Turn on Objectives in Settings → Account → Profile, under How you work. [Turn them on](/docs/objectives/#turn-them-on)
+1. Turn on Objectives in Settings → Features. [Turn them on](/docs/objectives/#turn-them-on)
 2. Open Calendar → Plan and add one line per goal under the quarter, and what this week should move under This week. Five per period is the limit. [In the Plan](/docs/objectives/#in-the-plan)
 3. Objectives hold no tasks, so give each goal a project of the same name and put its tasks on days in the Plan below. [Plan the next two weeks](/docs/calendar-views/#plan-the-next-two-weeks)
 
