@@ -1,35 +1,35 @@
 {
-  "release": "1.17.2",
-  "recordedOn": "2026-12-07",
+  "release": "1.18.0",
+  "recordedOn": "2026-12-10",
   "files": [
     {
       "name": "template-preview-light.webp",
       "kind": "screenshot",
-      "bytes": 83206,
-      "sha256": "6affea65813c685ac7a48e1c7b7689c0e720a712dc443fecc41b7369cf08b36f",
+      "bytes": 102236,
+      "sha256": "4ebe0bd5ff061370ffd715e3eb8da4cf1e19a75ad656954386765d084c02909b",
       "alt": "The From a template dialog on Moving house: a short description of the template, then How to use it and Make it yours side by side, and the line \"1 project, 4 sections, 15 tasks, 2 labels (2 new, 0 already yours)\"."
     },
     {
       "name": "template-preview-dark.webp",
       "kind": "screenshot",
-      "bytes": 81484,
-      "sha256": "62cc6cd92bccb0b85a09d8d4cf2523d45068ee8cfbf5c90295be8ce73723143b",
+      "bytes": 99326,
+      "sha256": "9f13c6480ab273580ec7285973c5cfb1f0a8b0e04323623c3288ba5d5aac26f0",
       "alt": "The From a template dialog on Moving house: a short description of the template, then How to use it and Make it yours side by side, and the line \"1 project, 4 sections, 15 tasks, 2 labels (2 new, 0 already yours)\"."
     },
     {
       "name": "moving-board.mp4",
       "kind": "clip",
-      "bytes": 376583,
-      "sha256": "cd08c50470e3901d81befda3a9070bd1e0c772facaf8f64b2583b9c06613a4df",
-      "duration": 16.8,
+      "bytes": 425198,
+      "sha256": "62c94a8b314a55a42949329798f6cc1ba74cb2b7df49356766f63d94c13a945e",
+      "duration": 17,
       "cues": [
         {
           "start": 0.4,
-          "end": 3.53,
+          "end": 3.54,
           "text": "Select + next to Projects, then From a template"
         },
         {
-          "start": 3.53,
+          "start": 3.54,
           "end": 5.74,
           "text": "Type moving and open Moving house"
         },
@@ -45,7 +45,7 @@
         },
         {
           "start": 11.34,
-          "end": 16.76,
+          "end": 17,
           "text": "Boxes needed sooner? Drag them to Six weeks before"
         }
       ],
@@ -54,33 +54,33 @@
     {
       "name": "moving-board-poster.jpg",
       "kind": "poster",
-      "bytes": 45215,
-      "sha256": "97f7d1597d8c63b98c645ea32c2c8df1e697835228bb09e3321c6ec472cfa4f0"
+      "bytes": 45424,
+      "sha256": "e396d6833d7cd9694b0995fc9ce75f56702bc5ddcaa293267a6fca6e90c8d09f"
     },
     {
       "name": "moving-board.en.vtt",
       "kind": "captions",
       "bytes": 391,
-      "sha256": "8570243cdf324efc8ad0716fdfc5abf3322504fc0fbcbf222a78919c7de4fc21"
+      "sha256": "fc60aaffec65cdb16ac01f7e6b89071a028a8111a12f09612e177e01946dabb0"
     },
     {
       "name": "moving-board.webm",
       "kind": "webm",
-      "bytes": 406282,
-      "sha256": "88d7eee258ea0db53c00e177807329df187ce3064b9895dfae06c697a693654d"
+      "bytes": 446449,
+      "sha256": "cc2a0898c2b0834f9bad35cdd04b42052ce6554b32e4ca5a48f721d373fe7aed"
     },
     {
       "name": "board-light.webp",
       "kind": "screenshot",
-      "bytes": 70986,
-      "sha256": "f4120de6ee83072d4a7e804b4681eada585aa1fee85406dd6ea8ac489282606c",
+      "bytes": 70386,
+      "sha256": "93e6bd5ac463aa4f2f2b53775ef591c751d9b92b4ad1cd66e8e38b011510ba5e",
       "alt": "The Moving house project as a board with four columns: Six weeks before (Give notice to the landlord, Book the removal company, Declutter one room per weekend, Order boxes and tape), Two weeks before (Redirect post; Tell the bank, doctor and employer), Moving day (Read the meters and take photos, Pack an open-first box) and After the move (Register at the new address, Update the address everywhere online). Cards show their dates and the labels admin or packing."
     },
     {
       "name": "board-dark.webp",
       "kind": "screenshot",
-      "bytes": 68482,
-      "sha256": "91042ac49932f0a45ef23126ac83cb37b2d9ed6d3728bb8ea28ec7f9670f4bc8",
+      "bytes": 70762,
+      "sha256": "731ad07d8346132e5383e89c02d0446bdbe5881ead53917dd05dab959b6e6a04",
       "alt": "The Moving house project as a board with four columns: Six weeks before (Give notice to the landlord, Book the removal company, Declutter one room per weekend, Order boxes and tape), Two weeks before (Redirect post; Tell the bank, doctor and employer), Moving day (Read the meters and take photos, Pack an open-first box) and After the move (Register at the new address, Update the address everywhere online). Cards show their dates and the labels admin or packing."
     }
   ]

@@ -1,27 +1,27 @@
 {
-  "release": "1.17.2",
-  "recordedOn": "2026-12-07",
+  "release": "1.18.0",
+  "recordedOn": "2026-12-10",
   "files": [
     {
       "name": "list-settings-light.webp",
       "kind": "screenshot",
-      "bytes": 34632,
-      "sha256": "70dd15b296c342191dd68e14af98f5491f05356f3dc882e80f489bed3caf5491",
+      "bytes": 35894,
+      "sha256": "85f0e59e16691f5402c833e1e3b1a2a29a8c55d121d551d5999e2a9745d7a873",
       "alt": "The List step of the Groceries project menu: Reusable list is on, Sort into aisles is on, and below it the question Add aisle sections? lists Produce, Bakery, Dairy and eggs, Meat and fish, Frozen, Pantry, Drinks, Household and Personal care, with Add sections and Not now."
     },
     {
       "name": "list-settings-dark.webp",
       "kind": "screenshot",
-      "bytes": 32862,
-      "sha256": "e1e3c6e7a066105222c729f89eb0866c88cd0a30f32618fe793d81582a6d0d87",
+      "bytes": 33656,
+      "sha256": "c3d6c6368b630330c328164bd26175920a3121c93366fe49a84c8880f08bc26c",
       "alt": "The List step of the Groceries project menu: Reusable list is on, Sort into aisles is on, and below it the question Add aisle sections? lists Produce, Bakery, Dairy and eggs, Meat and fish, Frozen, Pantry, Drinks, Household and Personal care, with Add sections and Not now."
     },
     {
       "name": "bring-it-back.mp4",
       "kind": "clip",
-      "bytes": 152362,
-      "sha256": "70583a90343df501ed44a2030d8a4167efa82edcf9069ba01f9d3bfa731651de",
-      "duration": 16.9,
+      "bytes": 155948,
+      "sha256": "47e9845e29cd70a038f0a6c9d14bd2dda3f933507c61e65cf323bf2b485978fe",
+      "duration": 17.3,
       "cues": [
         {
           "start": 0.4,
@@ -35,17 +35,17 @@
         },
         {
           "start": 5.47,
-          "end": 8.74,
+          "end": 8.73,
           "text": "Down, then Enter: Milk is back, in Dairy and eggs"
         },
         {
-          "start": 8.74,
-          "end": 11.81,
+          "start": 8.73,
+          "end": 11.8,
           "text": "Type Eggs in full: back too, not a second Eggs"
         },
         {
-          "start": 11.81,
-          "end": 16.92,
+          "start": 11.8,
+          "end": 17.28,
           "text": "Something new, Greek yoghurt, finds its own aisle"
         }
       ],
@@ -54,33 +54,33 @@
     {
       "name": "bring-it-back-poster.jpg",
       "kind": "poster",
-      "bytes": 31956,
-      "sha256": "bfd96d64a7dab709c8fac4f0ea11112e2f60f25d9f6df4960dc53f6480a51dde"
+      "bytes": 31051,
+      "sha256": "347cb8f3214438ef6847f2c18242a92da240f8af109c7c4c9ac4ef9da2439353"
     },
     {
       "name": "bring-it-back.en.vtt",
       "kind": "captions",
       "bytes": 401,
-      "sha256": "15a734705f6c90debd6d619e940b62aa42dd60e9f347c613adff6036d4b8a8cb"
+      "sha256": "d272d0828794f7ee89767d800ee1b97b585dcc83972cc3ba2ba9fc345eb88aa8"
     },
     {
       "name": "bring-it-back.webm",
       "kind": "webm",
-      "bytes": 166562,
-      "sha256": "cfb7059324ae61485f4d399f6cf61fe5cf7a03b0c70ea6c382bcbda8e739a4b0"
+      "bytes": 155184,
+      "sha256": "f744bcea08bdd0e87f1b5ebda97e08bbd0667731547fe9d5d4baed352bc37b3e"
     },
     {
       "name": "groceries-light.webp",
       "kind": "screenshot",
-      "bytes": 30818,
-      "sha256": "f629fd36f2f749bef9de471a6532fa133bd0e0ac8ea2fe29d5c038464da51083",
+      "bytes": 35724,
+      "sha256": "f49ea85790f08d116b76a8b1bbb8892cefdb5f814b6e797d7db082f192fbcb91",
       "alt": "The Groceries list in aisle order: Produce with Spinach, Bakery empty, Dairy and eggs with Milk, Eggs and Greek yoghurt, Pantry with Porridge oats, and the Completed group at the end with Sourdough bread, Butter and Bananas crossed out, ready for next week."
     },
     {
       "name": "groceries-dark.webp",
       "kind": "screenshot",
-      "bytes": 29482,
-      "sha256": "1100da8ba8931a773e42345280ca6f90b68f981876c78d1c4dc93d350e129725",
+      "bytes": 33912,
+      "sha256": "96a08cba0c2f77708326f39754458ff9fc578b4b0f8399f693c1c3bf757c1ef0",
       "alt": "The Groceries list in aisle order: Produce with Spinach, Bakery empty, Dairy and eggs with Milk, Eggs and Greek yoghurt, Pantry with Porridge oats, and the Completed group at the end with Sourdough bread, Butter and Bananas crossed out, ready for next week."
     }
   ]

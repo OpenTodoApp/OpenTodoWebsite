@@ -8,6 +8,13 @@
   },
   {
     "pages": [
+      "/blog/category/releases/",
+      "/blog/category/releases/page/2/"
+    ],
+    "reason": "Pagination: page 2 of the Releases category keeps the category's heading."
+  },
+  {
+    "pages": [
       "/docs/review-and-statistics/",
       "/features/templates/weekly-review/"
     ],

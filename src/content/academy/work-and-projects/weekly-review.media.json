@@ -1,27 +1,27 @@
 {
-  "release": "1.17.2",
-  "recordedOn": "2026-12-07",
+  "release": "1.18.0",
+  "recordedOn": "2026-12-10",
   "files": [
     {
       "name": "this-week-light.webp",
       "kind": "screenshot",
-      "bytes": 55764,
-      "sha256": "2d12651af61de25ab0c48b5681eec0fa38474fa216227ab31babe1e663606a39",
+      "bytes": 56026,
+      "sha256": "50bc80bc90292288a19e7237d82d1167940c8a7101568bde06ae80c2292c9763",
       "alt": "Statistics for This week on Friday: Done 6, up 6 on last week; On time 100 % of 6 tasks with a due date; a streak of 4 days; nothing tracked. Below, a chart of tasks completed per day this week, and completed tasks per project: Quarterly report 3, Client website 2, Team day out 1."
     },
     {
       "name": "this-week-dark.webp",
       "kind": "screenshot",
-      "bytes": 52456,
-      "sha256": "cec06382d42d60d3170a4d7fd572d82fde7770ca0d7735b6ed61800d316c5caf",
+      "bytes": 53002,
+      "sha256": "0642c3b146e9aec5f825fcfcff01cd4d5ba86837bf9be96810d3a3c8449e23e9",
       "alt": "Statistics for This week on Friday: Done 6, up 6 on last week; On time 100 % of 6 tasks with a due date; a streak of 4 days; nothing tracked. Below, a chart of tasks completed per day this week, and completed tasks per project: Quarterly report 3, Client website 2, Team day out 1."
     },
     {
       "name": "friday-review.mp4",
       "kind": "clip",
-      "bytes": 181720,
-      "sha256": "3a04ce6285b5a6a3c51974b65bbf727d93f1f0e727e9dc4f8894683a0f6ab233",
-      "duration": 17.4,
+      "bytes": 185951,
+      "sha256": "c95a382631cc934f6b5dfd3e3eb8e55a7cd21c2f921fda121f3a84585af1ec8e",
+      "duration": 17.6,
       "cues": [
         {
           "start": 0.4,
@@ -30,11 +30,11 @@
         },
         {
           "start": 3.4,
-          "end": 6.34,
+          "end": 6.33,
           "text": "Look back: six done this week, one left over"
         },
         {
-          "start": 6.34,
+          "start": 6.33,
           "end": 8.47,
           "text": "Press ] to move on, step by step"
         },
@@ -45,12 +45,12 @@
         },
         {
           "start": 11.27,
-          "end": 13.94,
+          "end": 13.93,
           "text": "Look ahead: what is due in the next days"
         },
         {
-          "start": 13.94,
-          "end": 17.4,
+          "start": 13.93,
+          "end": 17.64,
           "text": "Finish review records the time"
         }
       ],
@@ -59,20 +59,20 @@
     {
       "name": "friday-review-poster.jpg",
       "kind": "poster",
-      "bytes": 28601,
-      "sha256": "221e50d28b90a6ea3d2a9ef7d4a76684a945d81787d8c676bbd6d73248427304"
+      "bytes": 28900,
+      "sha256": "123521cdfa017ee2a56743e1f507437cd6eff102b40eceb7271b7f927310ef65"
     },
     {
       "name": "friday-review.en.vtt",
       "kind": "captions",
       "bytes": 444,
-      "sha256": "46593a9eeba8a59073d300860e1d2fdf0471d4719c6eef437b7d3fd25c389007"
+      "sha256": "4e30120925c938d939810d8eac6b2b1cd508431e41cf9c670a8e0358fb08ee05"
     },
     {
       "name": "friday-review.webm",
       "kind": "webm",
-      "bytes": 191748,
-      "sha256": "89281c567c576672335841ded39d66d8f1cffdc25f0d8e30fd10c49bc14a2f4d"
+      "bytes": 198164,
+      "sha256": "bf794cad14f5801dd45c56bfc6e2fb173b142252d9c5ba72dce902281f08bc12"
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
-  "release": "1.17.2",
-  "recordedOn": "2026-12-07",
+  "release": "1.18.0",
+  "recordedOn": "2026-12-10",
   "files": [
     {
       "name": "meeting-to-tasks.mp4",
       "kind": "clip",
-      "bytes": 213400,
-      "sha256": "db8fcf7127823d07041afb3c8fd4555550c11eab1f2b8e5cdb598c597fc30240",
-      "duration": 19.1,
+      "bytes": 212717,
+      "sha256": "2ec1a622242439636e00cbb78292be9ac94425f7cf0249ace9ce55600f0c76b1",
+      "duration": 19.4,
       "cues": [
         {
           "start": 0.4,
@@ -31,7 +31,7 @@
         },
         {
           "start": 13.93,
-          "end": 19.12,
+          "end": 19.44,
           "text": "Done: the notes on top, the tasks right under them"
         }
       ],
@@ -40,33 +40,33 @@
     {
       "name": "meeting-to-tasks-poster.jpg",
       "kind": "poster",
-      "bytes": 39973,
-      "sha256": "66a6b535bcc442448c5490ba7b473d5b7d5260c5a2233f37595e81e9d33e9e52"
+      "bytes": 40740,
+      "sha256": "623103f8dddad844bf6391b132bdbd4f50c051cdc6bff34c186830dbc62b28eb"
     },
     {
       "name": "meeting-to-tasks.en.vtt",
       "kind": "captions",
       "bytes": 430,
-      "sha256": "f37571c4aebaf64443e43d4ff58dc5e1468e5eee6b9095d2e95e504109fbdcd0"
+      "sha256": "468d93f9ca89f76b5e8ce5392b42a286fe7314de7de364bcfe06cc4ea67adce7"
     },
     {
       "name": "meeting-to-tasks.webm",
       "kind": "webm",
-      "bytes": 221904,
-      "sha256": "e4735ed9d35a1d675e94adac26a22f767c2af2262fb45ce04a8d0bd48bd22ed1"
+      "bytes": 216554,
+      "sha256": "7db0d51caaf36338e6174d33ce12978fe13f075d99e60123ecde74f67d6edc12"
     },
     {
       "name": "linked-back-light.webp",
       "kind": "screenshot",
-      "bytes": 20182,
-      "sha256": "0e5948528de6232f31920bcc3a7cdf702792f3c234f3bbb65d9e28dd983267b6",
+      "bytes": 24200,
+      "sha256": "d2d02fbc642510f607483137d9620ebcc1608fe6bacbab369653720009562ff5",
       "alt": "The task Send Priya the slides, in Spring launch, due Friday. Under its empty notes, Linked references 1 lists the Spring launch project, whose note links to the task."
     },
     {
       "name": "linked-back-dark.webp",
       "kind": "screenshot",
-      "bytes": 19474,
-      "sha256": "c4ed874eab513cec0644e6abf8977a2acc9b915ecea97af6dc7dbfbec63d53c4",
+      "bytes": 22980,
+      "sha256": "a4c3648880081450d40ff81a86514336d549fd400d7adef66efc35101bb40a2f",
       "alt": "The task Send Priya the slides, in Spring launch, due Friday. Under its empty notes, Linked references 1 lists the Spring launch project, whose note links to the task."
     }
   ]

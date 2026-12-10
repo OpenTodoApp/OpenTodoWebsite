@@ -1,13 +1,13 @@
 {
-  "release": "1.17.2",
-  "recordedOn": "2026-12-07",
+  "release": "1.18.0",
+  "recordedOn": "2026-12-10",
   "files": [
     {
       "name": "launch-board.mp4",
       "kind": "clip",
-      "bytes": 311560,
-      "sha256": "8686c0e9938413518764e87a0e39da886838cd07e6e7bf7c3fb7ef99f30588fd",
-      "duration": 19,
+      "bytes": 339094,
+      "sha256": "6d150468c49ea870642db1e190602b994a6fdfdfaeb1f764231a1bf348e7bb7e",
+      "duration": 19.2,
       "cues": [
         {
           "start": 0.4,
@@ -26,17 +26,17 @@
         },
         {
           "start": 8.47,
-          "end": 11,
+          "end": 11.1,
           "text": "Ctrl + K, Set project flow: Sequential"
         },
         {
-          "start": 11,
-          "end": 13.94,
+          "start": 11.1,
+          "end": 14.03,
           "text": "One step at a time: the rest wait their turn"
         },
         {
-          "start": 13.94,
-          "end": 19,
+          "start": 14.03,
+          "end": 19.24,
           "text": "Tick the first step: the next one is ready"
         }
       ],
@@ -45,47 +45,47 @@
     {
       "name": "launch-board-poster.jpg",
       "kind": "poster",
-      "bytes": 36411,
-      "sha256": "02ae544fca9feb23375afc61fa3c5a488affc40cfa1f90dd9d5c01280423e18c"
+      "bytes": 36625,
+      "sha256": "08dc1cc10d94ce5893f602ba6b85f54c9d2b83034fe053fca41a516cb7068d95"
     },
     {
       "name": "launch-board.en.vtt",
       "kind": "captions",
       "bytes": 458,
-      "sha256": "309a3e6d7d1be779e7ade7bf324a4330aa236478c60c58d2c0ba2062b6a88e85"
+      "sha256": "ec5c7ea82c5c5b8c380444a77f1ef00c0277c78508d834f3cc596b483b93319f"
     },
     {
       "name": "launch-board.webm",
       "kind": "webm",
-      "bytes": 300344,
-      "sha256": "5c5bf79742c6cc069a20e1600a6cd3a9b1dd8788f5853a1db472c44c4579bb1b"
+      "bytes": 331684,
+      "sha256": "f6322e60b6a69b94670cdd2d12578974deb7c979ceb7b7b8defceba7df7f8932"
     },
     {
       "name": "board-light.webp",
       "kind": "screenshot",
-      "bytes": 41864,
-      "sha256": "96b0a174783946195617d82711b3b9f33ce808c3ea356ea6775249b34e549821",
+      "bytes": 42672,
+      "sha256": "73e65c4f778ed08abb49d78a4e65aff9e0b63fade03095a5481c29fbc4b42e0b",
       "alt": "Spring launch as a board, sequential, with a column per phase: Plan holds Write the one-page brief and Book the room for the launch call; Build, Announce and After launch hold their tasks, each marked After Plan."
     },
     {
       "name": "board-dark.webp",
       "kind": "screenshot",
-      "bytes": 39544,
-      "sha256": "e3d56b4736ccf91069647ecdc9ca0bf4e14be1d4b77c50112b1158c14a7cdf3b",
+      "bytes": 41476,
+      "sha256": "66d32c44576bbf3a9ab0480e3edbe48e35d5b0e0029be5dd2a30e864a0391a0a",
       "alt": "Spring launch as a board, sequential, with a column per phase: Plan holds Write the one-page brief and Book the room for the launch call; Build, Announce and After launch hold their tasks, each marked After Plan."
     },
     {
       "name": "steps-light.webp",
       "kind": "screenshot",
-      "bytes": 31256,
-      "sha256": "8d3d1fd2a953be1ad404aebec35ad23b116c9eec173f0378adb883b3d9bd1d4b",
+      "bytes": 32926,
+      "sha256": "80005277ff4ec39018b6ab9e924eae92a2b3f2ea77e02492621cead2cce8b04a",
       "alt": "Spring launch as a list with the headings Plan and Build: Write the one-page brief is the current step; Book the room for the launch call reads After Write the one-page brief, and the Build tasks read After Plan."
     },
     {
       "name": "steps-dark.webp",
       "kind": "screenshot",
-      "bytes": 29660,
-      "sha256": "70a0bf1375b4e4354ed1b7becf82bf159b3f66e1c9c5cab1f37125a45d8901c0",
+      "bytes": 31182,
+      "sha256": "e41d532ffe2201142826c1a5a1c25a58e43d3f1811092daad5bc6ef7d8078071",
       "alt": "Spring launch as a list with the headings Plan and Build: Write the one-page brief is the current step; Book the room for the launch call reads After Write the one-page brief, and the Build tasks read After Plan."
     }
   ]

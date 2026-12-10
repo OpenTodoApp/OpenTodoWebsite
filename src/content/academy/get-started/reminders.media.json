@@ -1,13 +1,13 @@
 {
-  "release": "1.17.2",
-  "recordedOn": "2026-12-07",
+  "release": "1.18.0",
+  "recordedOn": "2026-12-10",
   "files": [
     {
       "name": "reminder-fires.mp4",
       "kind": "clip",
-      "bytes": 162307,
-      "sha256": "78d3b99530708d9abfc2aee90940c611eb3d352726bde3330054d77fe1606428",
-      "duration": 14,
+      "bytes": 194344,
+      "sha256": "81d38d74908a5d8c6b5770dcce693d08f7583278be35795a66bfac5a3a2d648f",
+      "duration": 14.2,
       "cues": [
         {
           "start": 0.4,
@@ -26,12 +26,12 @@
         },
         {
           "start": 6.1,
-          "end": 9.84,
+          "end": 9.83,
           "text": "It is 09:30, so the reminder shows in the corner at once"
         },
         {
-          "start": 9.84,
-          "end": 14,
+          "start": 9.83,
+          "end": 14.2,
           "text": "Snooze it for 10 minutes, or Dismiss it"
         }
       ],
@@ -40,47 +40,47 @@
     {
       "name": "reminder-fires-poster.jpg",
       "kind": "poster",
-      "bytes": 37244,
-      "sha256": "6c13ef73a72e927c26235ca7eaa456a6f9db19856de41eb036cd48c2b3a26149"
+      "bytes": 37266,
+      "sha256": "dc4db59cc7fdd14e9bf64144682f0ad2439970989a4829b32af3bd4629138660"
     },
     {
       "name": "reminder-fires.en.vtt",
       "kind": "captions",
       "bytes": 357,
-      "sha256": "205c3bd4414116ae9dd576f8b0cca9571a7048625087b67a763d08b859a99200"
+      "sha256": "0ecde1fabdf59f94c8db1a28db62c54fa66497bccd6a678a7efaa01657e4b312"
     },
     {
       "name": "reminder-fires.webm",
       "kind": "webm",
-      "bytes": 168444,
-      "sha256": "18de3c61ec75fd33ccfc29accedef1692664bb3fa976878b8578e2ff4c158098"
+      "bytes": 190091,
+      "sha256": "63c849e1e9f647e7166f7526ae400dc0240cd4638087629095d908f1788f23b8"
     },
     {
       "name": "remind-me-light.webp",
       "kind": "screenshot",
-      "bytes": 29642,
-      "sha256": "ee2c54984bea186bf4ae879f09113ca2c5c77587713ae7a3d9341c0102eddaea",
+      "bytes": 33612,
+      "sha256": "7140ead6c97521d0a829d7917047f8f9a2c17acac9f5a8265d4ac92a96c5da94",
       "alt": "Quick add in Today with the line \"Pay the gas bill friday remind me 1 day before\"; under it a chip reading Friday, a chip reading 1 day before, and the preview says the title will be Pay the gas bill."
     },
     {
       "name": "remind-me-dark.webp",
       "kind": "screenshot",
-      "bytes": 28482,
-      "sha256": "82595ffd5df8a164b89080b5e0b54ebc7b565b8a61943ed0d2b267447ccfabf3",
+      "bytes": 31844,
+      "sha256": "bd3c5a68f404b7f3fd45e09d5e05c1e3833c1997c97ba2dd752ab1bdbab56b85",
       "alt": "Quick add in Today with the line \"Pay the gas bill friday remind me 1 day before\"; under it a chip reading Friday, a chip reading 1 day before, and the preview says the title will be Pay the gas bill."
     },
     {
       "name": "in-app-light.webp",
       "kind": "screenshot",
-      "bytes": 50210,
-      "sha256": "96b958f9a461b8c1e581a3b6b485885f563fb7c5be510f54796a3f05261eeda1",
+      "bytes": 55164,
+      "sha256": "e385343920f01d82622a70fd69d48e0e6b89d48a8102a5ba8ad74c25d0aeaf39",
       "alt": "The Today list with Dentist check-up at 10:00; in the bottom right corner the reminder for Dentist check-up, back at 9:40 after a snooze, with the buttons Snooze 10 min, 1 hour, Tomorrow 09:00 and Dismiss."
     },
     {
       "name": "in-app-dark.webp",
       "kind": "screenshot",
-      "bytes": 48430,
-      "sha256": "4d364f90c6900009a8b76cf3bb620f34bb985d352300f36a901f1d9d5b95890f",
+      "bytes": 52958,
+      "sha256": "d35c85df72dc7092424b99ad21250c098b18ecf12bd664948f74251d3fa438d2",
       "alt": "The Today list with Dentist check-up at 10:00; in the bottom right corner the reminder for Dentist check-up, back at 9:40 after a snooze, with the buttons Snooze 10 min, 1 hour, Tomorrow 09:00 and Dismiss."
     }
   ]

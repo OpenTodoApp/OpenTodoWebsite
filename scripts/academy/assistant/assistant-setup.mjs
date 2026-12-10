@@ -1,5 +1,5 @@
 // Work with an assistant, lesson 1: "What the assistant can and cannot do". Sam owns the server
-// and turns the assistant on in Settings → Integrations → Assistant → Configure, with a small model
+// and turns the assistant on in Settings → AI → Assistant → Configure, with a small model
 // on the local network (a compatible endpoint, Ollama on the Docker host). The shots: the panel's
 // "Before you start" disclosure, which names the model and what may be sent before anything goes
 // out, and what Alex, a member, sees in their own assistant settings. Example data only.
@@ -23,7 +23,7 @@ export async function seed(api, { day }) {
 
 export async function scenes({ page, shot, clip, base }) {
   await clip('turn-on', async ({ page: p, step }) => {
-    await p.goto(`${base}/settings/integrations/assistant`);
+    await p.goto(`${base}/settings/ai/assistant`);
     await p.getByText('No one sees the assistant').waitFor();
     await p.waitForTimeout(600);
     await step('As the owner, select Configure', async () => {
@@ -49,7 +49,7 @@ export async function scenes({ page, shot, clip, base }) {
     });
     await step('Save: on for everyone', async () => {
       await d.getByRole('button', { name: 'Save assistant settings' }).click();
-      await p.getByText('On for everyone').waitFor();
+      await p.getByText(/^Everyone uses/).waitFor();
     });
   }, { poster: 5 });
 
@@ -67,9 +67,9 @@ export async function scenes({ page, shot, clip, base }) {
   const [name, value] = res.headers.getSetCookie().find((c) => c.startsWith('opentodo_session=')).split(';')[0].split('=');
   await page.context().clearCookies();
   await page.context().addCookies([{ name, value, domain: new URL(base).hostname, path: '/' }]);
-  await page.goto(`${base}/settings/integrations/assistant`);
+  await page.goto(`${base}/settings/ai/assistant`);
   await page.getByText('Not accepted yet').first().waitFor();
   await page.mouse.move(640, 790);
   await page.waitForTimeout(800);
-  await shot('member-settings', { alt: 'Settings, Integrations, Assistant as Alex, a member: On for everyone; under For you, the provider is the model server your server owner set up, marked Not accepted yet, the assistant asks before your first message. Below, this month\'s usage at 0 tokens of a 500,000-token limit, the switches Small changes without review and Suggest after adding, both off, and Clear conversations on this device, stored only on this device.', clip: { x: 500, y: 0, width: 780, height: 680 } });
+  await shot('member-settings', { alt: 'Settings, AI, Assistant as Alex, a member. Under For you: On for everyone; Your assistant, with the provider the model server your server owner set up (qwen2.5:3b-16k), marked Not accepted yet, as the assistant asks before your first message; Usage this month at 0 tokens of a 500,000-token limit. Under This device, the switches Small changes without review and Suggest after adding, both off.', clip: { x: 500, y: 0, width: 780, height: 680 } });
 }

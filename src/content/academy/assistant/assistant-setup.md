@@ -24,15 +24,15 @@ An assistant that quietly rearranges your week is worse than no assistant. Befor
 
 <!-- no-claim -->
 - An OpenTodo account on a server whose owner is willing to set up a model. On a household server that may be you.
-- Five minutes, and **Settings → Integrations → Assistant** open next to this page. [Assistant settings](/docs/assistant-settings/)
+- Five minutes, and **Settings → AI → Assistant** open next to this page. [Assistant settings](/docs/assistant-settings/)
 
 ## Steps
 
-1. Nothing happens until the owner says yes. The assistant is off on a new server: no one sees it and the server contacts no model provider. The owner opens **Settings → Integrations → Assistant** and selects **Configure**. [Set up the assistant](/docs/assistant-setup/)
+1. Nothing happens until the owner says yes. The assistant is off on a new server: no one sees it and the server contacts no model provider. The owner opens **Settings → AI → Assistant** and selects **Configure**. [Set up the assistant](/docs/assistant-setup/)
 2. The owner ticks **Turn on the assistant for this server** and picks the **Provider everyone uses**: Anthropic, OpenAI, Google Gemini or a **Compatible endpoint**, with a model that supports tool use. [Turn it on](/docs/assistant-setup/#turn-it-on)
 3. To keep everything at home, the owner chooses a compatible endpoint such as Ollama on a machine in the house, enters its base URL and ticks **Allow private endpoints**, then **Save assistant settings**. The clip does just that. [A local model](/docs/assistant-owner-options/#a-local-model)
 4. Now open the assistant with <kbd>Shift</kbd>+<kbd>I</kbd>. The panel first names the provider and model and lists what may be sent. Nothing is sent until you select **Accept and continue**, and if the provider changes later, it asks again. [Before your first message](/docs/assistant-privacy/#before-your-first-message)
-5. Check your own part in **Settings → Integrations → Assistant**: your consent, the provider your turns use, this month's usage, and where you withdraw consent. A member sees only this part, not the owner's. [Assistant settings](/docs/assistant-settings/)
+5. Check your own part in **Settings → AI → Assistant**: your consent, the provider your turns use, this month's usage, and where you withdraw consent. A member sees only this part, not the owner's. [Assistant settings](/docs/assistant-settings/)
 
 ## What is sent, and what is not
 

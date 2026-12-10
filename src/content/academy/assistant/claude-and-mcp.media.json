@@ -1,87 +1,92 @@
 {
-  "release": "1.17.2",
-  "recordedOn": "2026-12-07",
+  "release": "1.18.0",
+  "recordedOn": "2026-12-10",
   "files": [
     {
       "name": "connect-token.mp4",
       "kind": "clip",
-      "bytes": 321323,
-      "sha256": "c6efd4b747ba8a30763186be67b642a6ffbeefcba9198ab3206c471b69ce30fb",
-      "duration": 17.7,
+      "bytes": 374443,
+      "sha256": "ab3ba398c45f36cbfdbc234401a3e02c60fb9ecd575db0212df570a083fc337a",
+      "duration": 17,
       "cues": [
         {
           "start": 0.4,
-          "end": 3.87,
-          "text": "In Settings → Integrations, open AI assistants (MCP)"
+          "end": 2.4,
+          "text": "In Settings → AI, open AI apps"
         },
         {
-          "start": 3.87,
-          "end": 6.87,
-          "text": "The server owner turns on Allow AI assistants"
+          "start": 2.4,
+          "end": 5.4,
+          "text": "The server owner turns on AI apps may connect"
         },
         {
-          "start": 6.87,
-          "end": 9.4,
+          "start": 5.4,
+          "end": 6.9,
+          "text": "Select Connect an app"
+        },
+        {
+          "start": 6.9,
+          "end": 9.44,
           "text": "Keep Read only and select Create token"
         },
         {
-          "start": 9.4,
-          "end": 12.14,
+          "start": 9.44,
+          "end": 12.17,
           "text": "Copy the token now: it is shown only once"
         },
         {
-          "start": 12.14,
-          "end": 17.72,
-          "text": "Step 3 has the entry to paste into your assistant, token included"
+          "start": 12.17,
+          "end": 17.04,
+          "text": "Then paste the entry into your app, token included"
         }
       ],
-      "transcript": "In Settings → Integrations, open AI assistants (MCP). The server owner turns on Allow AI assistants. Keep Read only and select Create token. Copy the token now: it is shown only once. Step 3 has the entry to paste into your assistant, token included."
+      "transcript": "In Settings → AI, open AI apps. The server owner turns on AI apps may connect. Select Connect an app. Keep Read only and select Create token. Copy the token now: it is shown only once. Then paste the entry into your app, token included."
     },
     {
       "name": "connect-token-poster.jpg",
       "kind": "poster",
-      "bytes": 59404,
-      "sha256": "f329b236ae2bdf9331b786e412e093f9566fd27baa904b314496271e053346c1"
+      "bytes": 50542,
+      "sha256": "3f1ae9c3a17b1c2427323c6874080c6fa4d1d2515dd6913861689360b2651522"
     },
     {
       "name": "connect-token.en.vtt",
       "kind": "captions",
-      "bytes": 420,
-      "sha256": "b15b1501d1f911fc1734a8971988e87bb10cf99867f2b9dbe98d3c4b71c7206f"
+      "bytes": 438,
+      "sha256": "69116d03a8010dae64ab5a8901ab6e2c986bece7e4f742c00a85c17a98993b96"
     },
     {
       "name": "connect-token.webm",
       "kind": "webm",
-      "bytes": 354727,
-      "sha256": "35b0a1eaa21f60166475087dfec930ec360ede0bb1a64800d71211368ed80b39"
+      "bytes": 369482,
+      "sha256": "e96b3d729960fdf3af00c22a60505e5bda66a22cbebbc26e32284059cdcb23c6"
     },
     {
       "name": "changes-allowed-light.webp",
       "kind": "screenshot",
-      "bytes": 60556,
-      "sha256": "1e7e265f3e73c9b1fc1843feda8fd342c6657bf6b87ec97386a52da60e561e6b",
-      "alt": "Settings, AI assistants (MCP): Allow AI assistants and Assistants may make changes are on for this server, Changes to my tasks is on for this account; under 1 Endpoint the server's /mcp address with Copy URL; under 2 Token the two choices Read only and Can make changes, and Create token."
+      "bytes": 106914,
+      "sha256": "cb79371e4feafa428eb3b4a7dcce5b6c5bb60972082c7a5b64a965433fba240e",
+      "alt": "Settings, AI, AI apps: What AI may do reads Read and change your tasks, with the switch Let AI apps and agents change my tasks on, and Connect an app below it. Under For everyone on this server, the owner's switches AI apps may connect and AI may change tasks are both on."
     },
     {
       "name": "changes-allowed-dark.webp",
       "kind": "screenshot",
-      "bytes": 57674,
-      "sha256": "2ac3617b4696c7859fa6c43147809425b2d07224ebb11cb0ff0214f2a5e34426",
-      "alt": "Settings, AI assistants (MCP): Allow AI assistants and Assistants may make changes are on for this server, Changes to my tasks is on for this account; under 1 Endpoint the server's /mcp address with Copy URL; under 2 Token the two choices Read only and Can make changes, and Create token."
+      "bytes": 102040,
+      "sha256": "da088ba16fd69e7b317acab04b7fe3daf1e7455ef914eae33c7dbf384f7fb95d",
+      "alt": "Settings, AI, AI apps: What AI may do reads Read and change your tasks, with the switch Let AI apps and agents change my tasks on, and Connect an app below it. Under For everyone on this server, the owner's switches AI apps may connect and AI may change tasks are both on."
     },
     {
       "name": "history-light.webp",
       "kind": "screenshot",
-      "bytes": 51392,
-      "sha256": "a093f4c0292e88e6aa0c61dddf96492811e9eedfe000ff522421fc565f81239a",
-      "alt": "The task Water the tomatoes, now due Friday, with its History tab open: the newest version, Rescheduled, made by You through AI assistant (Test script), opened to show Due date 3 Mar struck through, then 7 Mar, with Restore this value and Restore this version; below it the version Created, through the API."
+      "bytes": 50990,
+      "sha256": "eefde1bc3a6d420dd5fdb06fc71a4f59f274bf5f7eff0ae97ce8e9e54a9289e8",
+      "alt": "The task Water the tomatoes, now due Friday, with Version history open from its ⋯ menu: the newest version, Rescheduled, made by You through AI assistant (Test script), opened to show Due date 3 Mar struck through, then 7 Mar, with Restore this value and Restore this version; below it the version Created, through the API."
     },
     {
       "name": "history-dark.webp",
       "kind": "screenshot",
-      "bytes": 49790,
-      "sha256": "7f96e084ff6dff6fd086ca8bb2b83b9567ef154c212281faef3204f3aa42af4c",
-      "alt": "The task Water the tomatoes, now due Friday, with its History tab open: the newest version, Rescheduled, made by You through AI assistant (Test script), opened to show Due date 3 Mar struck through, then 7 Mar, with Restore this value and Restore this version; below it the version Created, through the API."
+      "bytes": 44708,
+      "sha256": "3de3e1c251043231ece832b75e1234f55eea073c7fc2d2b8df6653ddb544d79f",
+      "alt": "The task Water the tomatoes, now due Friday, with Version history open from its ⋯ menu: the newest version, Rescheduled, made by You through AI assistant (Test script), opened to show Due date 3 Mar struck through, then 7 Mar, with Restore this value and Restore this version; below it the version Created, through the API."
     }
   ]
 }
