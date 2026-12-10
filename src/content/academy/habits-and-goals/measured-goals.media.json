@@ -1,0 +1,82 @@
+{
+  "release": "1.18.0",
+  "recordedOn": "2026-12-10",
+  "files": [
+    {
+      "name": "count-books.mp4",
+      "kind": "clip",
+      "bytes": 197440,
+      "sha256": "000be3fbfe035c9ffc7a8c0b8d8c785ec771452b32c2de70f6ca896cd3957896",
+      "duration": 11.3,
+      "cues": [
+        {
+          "start": 0.4,
+          "end": 3.2,
+          "text": "Select New goal, name it and give it dates"
+        },
+        {
+          "start": 3.2,
+          "end": 6.47,
+          "text": "Choose Total under Manual metric, then the target"
+        },
+        {
+          "start": 6.47,
+          "end": 8,
+          "text": "Create goal and open it"
+        },
+        {
+          "start": 8,
+          "end": 11.32,
+          "text": "Log each book as an entry"
+        }
+      ],
+      "transcript": "Select New goal, name it and give it dates. Choose Total under Manual metric, then the target. Create goal and open it. Log each book as an entry."
+    },
+    {
+      "name": "count-books-poster.jpg",
+      "kind": "poster",
+      "bytes": 34186,
+      "sha256": "0b5aed9f2076c9d6654c78468fd96bc95ec969fee14bc79279bdfe8bab86eded"
+    },
+    {
+      "name": "count-books.en.vtt",
+      "kind": "captions",
+      "bytes": 282,
+      "sha256": "3bba119b4c55ba8269000d437c9b33eed36783101da3c67f0c13349736199b81"
+    },
+    {
+      "name": "count-books.webm",
+      "kind": "webm",
+      "bytes": 195686,
+      "sha256": "6d49749005572115c6fd06b93cd12c5be9762b11a0adbfafd89f31a716214f17"
+    },
+    {
+      "name": "metric-light.webp",
+      "kind": "screenshot",
+      "bytes": 64596,
+      "sha256": "4059e0c2e0d7343dcb239d843237e11a0879442d39336659f7765f2cc3a28092",
+      "alt": "The goal Weigh 76 kg: Progress 45%, On pace with 33% expected, the chart of progress against pace, the metric from 80.4 to 76 kg under Breakdown, then Metric history with the fields to log a value and four weigh-ins from 84 kg down to 80.4 kg, one with the note After the holidays."
+    },
+    {
+      "name": "metric-dark.webp",
+      "kind": "screenshot",
+      "bytes": 62324,
+      "sha256": "b3c8e4beae556590b351e6b9e5408d595bf1276cae6e32271172e0eb88f68c67",
+      "alt": "The goal Weigh 76 kg: Progress 45%, On pace with 33% expected, the chart of progress against pace, the metric from 80.4 to 76 kg under Breakdown, then Metric history with the fields to log a value and four weigh-ins from 84 kg down to 80.4 kg, one with the note After the holidays."
+    },
+    {
+      "name": "sub-goals-light.webp",
+      "kind": "screenshot",
+      "bytes": 64356,
+      "sha256": "02913af49689ee8839a9070f15c47f12c85620bacc9485a9f434aae8b5a4ab5c",
+      "alt": "The goal A healthier year: Progress 60%, On pace, and under Breakdown and Sub-goals its two sub-goals, Walk 8,000 steps a day at 75% and Weigh 76 kg at 45%, each with weight 1."
+    },
+    {
+      "name": "sub-goals-dark.webp",
+      "kind": "screenshot",
+      "bytes": 62194,
+      "sha256": "2854382bc9992fceda3db4d0515e5d4aec1a835f00ce2c53d8d9cce1b800aa0e",
+      "alt": "The goal A healthier year: Progress 60%, On pace, and under Breakdown and Sub-goals its two sub-goals, Walk 8,000 steps a day at 75% and Weigh 76 kg at 45%, each with weight 1."
+    }
+  ]
+}

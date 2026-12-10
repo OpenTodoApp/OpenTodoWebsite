@@ -1,0 +1,77 @@
+{
+  "release": "1.18.0",
+  "recordedOn": "2026-12-10",
+  "files": [
+    {
+      "name": "fix-a-day.mp4",
+      "kind": "clip",
+      "bytes": 150651,
+      "sha256": "3670f0eed3d9c39adde7fdbe27c03c287849371c92281c09a4ddeed3f9b50b65",
+      "duration": 9.2,
+      "cues": [
+        {
+          "start": 0.02,
+          "end": 2.87,
+          "text": "Open the habit's page from its title"
+        },
+        {
+          "start": 2.87,
+          "end": 5.47,
+          "text": "In the month, select the day you forgot"
+        },
+        {
+          "start": 5.47,
+          "end": 9.16,
+          "text": "Choose Done: the day counts again"
+        }
+      ],
+      "transcript": "Open the habit's page from its title. In the month, select the day you forgot. Choose Done: the day counts again."
+    },
+    {
+      "name": "fix-a-day-poster.jpg",
+      "kind": "poster",
+      "bytes": 53742,
+      "sha256": "06998f0d743589ea8b065394f6033318ddb9bf9eb7ee474be91c96cd64bdb5c3"
+    },
+    {
+      "name": "fix-a-day.en.vtt",
+      "kind": "captions",
+      "bytes": 217,
+      "sha256": "1b69c3eafc49c88361676dd41be0f3ccd9010ad9b7406307c1d4cebe2037957e"
+    },
+    {
+      "name": "fix-a-day.webm",
+      "kind": "webm",
+      "bytes": 160617,
+      "sha256": "2535fd0f51a11c3a9a274cf3f38d4e7d1a7c3b7b1b0c9557714ac93046cb792e"
+    },
+    {
+      "name": "page-light.webp",
+      "kind": "screenshot",
+      "bytes": 84902,
+      "sha256": "a826c2ddd9227556b8581e7efb0d819eb07911dcf710c1e14ac0c7e8c93f231d",
+      "alt": "The page of the habit Read before bed, Every day after brushing my teeth: Check in, Tiny version and Skip; tiles for Streak 18 days, Best 18 days, Strength 83 and Last 30 days 28 of 29; the month of March with the days kept; By weekday; the last 53 weeks; and the habit's note."
+    },
+    {
+      "name": "page-dark.webp",
+      "kind": "screenshot",
+      "bytes": 71812,
+      "sha256": "4e8a22982dd40ec749500fd73c7f1e22e31d28491d33ed453cfbe1f91ba2e658",
+      "alt": "The page of the habit Read before bed, Every day after brushing my teeth: Check in, Tiny version and Skip; tiles for Streak 18 days, Best 18 days, Strength 83 and Last 30 days 28 of 29; the month of March with the days kept; By weekday; the last 53 weeks; and the habit's note."
+    },
+    {
+      "name": "day-menu-light.webp",
+      "kind": "screenshot",
+      "bytes": 86708,
+      "sha256": "69d80713a3cd9cbbaa5cd6ca42c1823e17355a6f755881ecb9a6e7665d694073",
+      "alt": "A past day in the month, opened: Done, ticked, then Tiny version, Skipped, Clear and Note…"
+    },
+    {
+      "name": "day-menu-dark.webp",
+      "kind": "screenshot",
+      "bytes": 73562,
+      "sha256": "d3132912f3827181e0db7b0fea0029fe88b220394b03ff252042c02a3659914b",
+      "alt": "A past day in the month, opened: Done, ticked, then Tiny version, Skipped, Clear and Note…"
+    }
+  ]
+}
