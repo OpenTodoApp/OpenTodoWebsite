@@ -1,0 +1,87 @@
+{
+  "release": "1.18.0",
+  "recordedOn": "2026-12-10",
+  "files": [
+    {
+      "name": "new-habit.mp4",
+      "kind": "clip",
+      "bytes": 201007,
+      "sha256": "c02c620c75745f0fe294f36f23f383b7bbfca809e3f6d1ca00ded1f3a6a5686f",
+      "duration": 13.5,
+      "cues": [
+        {
+          "start": 0.4,
+          "end": 2.93,
+          "text": "On the Habits screen, select New habit"
+        },
+        {
+          "start": 2.93,
+          "end": 5.34,
+          "text": "Name it; Every day is already chosen"
+        },
+        {
+          "start": 5.34,
+          "end": 7.6,
+          "text": "Add the tiny version for hard days"
+        },
+        {
+          "start": 7.6,
+          "end": 9.87,
+          "text": "Tie it to something you already do"
+        },
+        {
+          "start": 9.87,
+          "end": 13.48,
+          "text": "Choose Evening, then Create habit"
+        }
+      ],
+      "transcript": "On the Habits screen, select New habit. Name it; Every day is already chosen. Add the tiny version for hard days. Tie it to something you already do. Choose Evening, then Create habit."
+    },
+    {
+      "name": "new-habit-poster.jpg",
+      "kind": "poster",
+      "bytes": 38551,
+      "sha256": "bb6029fb3cc8c5bbc53ef2cd6818b141a3616a9a65e491178278a68a207565b2"
+    },
+    {
+      "name": "new-habit.en.vtt",
+      "kind": "captions",
+      "bytes": 352,
+      "sha256": "6a83d2577341909954998e0e1243c9deac8c5b5455f1a3dc8b2d0d6a47b4888b"
+    },
+    {
+      "name": "new-habit.webm",
+      "kind": "webm",
+      "bytes": 183918,
+      "sha256": "1639da88d87c9835112b574e4ec22e16554ee94b83ebc5d11c5a394a1b8f47b7"
+    },
+    {
+      "name": "week-light.webp",
+      "kind": "screenshot",
+      "bytes": 67892,
+      "sha256": "65321e868f91678a14edca3bed0728c600a7312f8942a04fabb99fd667f1afee",
+      "alt": "The Habits screen: tiles for Today, Last 7 days and the longest streak, then the week board with a row per habit, Stretch for five minutes, Walk at lunch and Read before bed, each with a mark per day and its streak."
+    },
+    {
+      "name": "week-dark.webp",
+      "kind": "screenshot",
+      "bytes": 65370,
+      "sha256": "4cde5dda4b0ebdf1e0f6adf5c01964901e6f0be4cd7adc73624524b05fd3ef79",
+      "alt": "The Habits screen: tiles for Today, Last 7 days and the longest streak, then the week board with a row per habit, Stretch for five minutes, Walk at lunch and Read before bed, each with a mark per day and its streak."
+    },
+    {
+      "name": "today-light.webp",
+      "kind": "screenshot",
+      "bytes": 52048,
+      "sha256": "8a963b0f0a5940e85f3bcf3d2ac097c576a6a3e37002c3a3c765b9ea16501519",
+      "alt": "Today, opening with a card per habit due today, each with its ring and title, above the task Pay the electricity bill."
+    },
+    {
+      "name": "today-dark.webp",
+      "kind": "screenshot",
+      "bytes": 49648,
+      "sha256": "0edb642d080b153279f3391e6cc2e39f65ac59159892851004b35d7a351cdb08",
+      "alt": "Today, opening with a card per habit due today, each with its ring and title, above the task Pay the electricity bill."
+    }
+  ]
+}

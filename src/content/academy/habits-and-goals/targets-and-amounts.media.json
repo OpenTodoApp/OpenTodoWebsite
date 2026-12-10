@@ -1,0 +1,82 @@
+{
+  "release": "1.18.0",
+  "recordedOn": "2026-12-10",
+  "files": [
+    {
+      "name": "amount.mp4",
+      "kind": "clip",
+      "bytes": 167488,
+      "sha256": "7d30ef0e75897ad8e5f57e93a74dcfa4b69aa1046a69985d2e5ca449024f297b",
+      "duration": 11.1,
+      "cues": [
+        {
+          "start": 0.4,
+          "end": 2.27,
+          "text": "Select New habit and name it"
+        },
+        {
+          "start": 2.27,
+          "end": 4.53,
+          "text": "Set an amount per day and its unit"
+        },
+        {
+          "start": 4.53,
+          "end": 6.03,
+          "text": "Create habit"
+        },
+        {
+          "start": 6.03,
+          "end": 11.12,
+          "text": "On Today, each press adds a glass"
+        }
+      ],
+      "transcript": "Select New habit and name it. Set an amount per day and its unit. Create habit. On Today, each press adds a glass."
+    },
+    {
+      "name": "amount-poster.jpg",
+      "kind": "poster",
+      "bytes": 25649,
+      "sha256": "9cd917455581eb8a030ea6cf8b8da6529108d17659f6ae9541833f8c542dc0a7"
+    },
+    {
+      "name": "amount.en.vtt",
+      "kind": "captions",
+      "bytes": 250,
+      "sha256": "56eb2f8e867847f5d3a323e48775fecadab82afba6f7450f498e48cff2d4156b"
+    },
+    {
+      "name": "amount.webm",
+      "kind": "webm",
+      "bytes": 161568,
+      "sha256": "fa06cdaf6005565e1ea4ad7198de98af02b0b781554232e3304d10271ba296c4"
+    },
+    {
+      "name": "board-light.webp",
+      "kind": "screenshot",
+      "bytes": 47046,
+      "sha256": "675dcb83115e1566f7f3ad90b2d37282e6a13b578e3011f8ae86b3e458351d41",
+      "alt": "The Habits screen: Drink water, 3 of 8 glasses, its mark for today a third filled; Gym, 0 of 3 this week, with three check-ins and rest days between them on the days before, and a streak of 3."
+    },
+    {
+      "name": "board-dark.webp",
+      "kind": "screenshot",
+      "bytes": 45390,
+      "sha256": "b7c8c5ad64bb5c58c8532cd57b083d53aa37dd4b8fa18e0e37983c743d443993",
+      "alt": "The Habits screen: Drink water, 3 of 8 glasses, its mark for today a third filled; Gym, 0 of 3 this week, with three check-ins and rest days between them on the days before, and a streak of 3."
+    },
+    {
+      "name": "today-light.webp",
+      "kind": "screenshot",
+      "bytes": 49244,
+      "sha256": "40df843a376e631eb7d0c65c3e318046cfce658f3f04ea9039fbf32fa41218db",
+      "alt": "Today with the habit cards Drink water, 3 of 8 glasses, and Gym, 0 of 3 this week, above the task Renew the gym card."
+    },
+    {
+      "name": "today-dark.webp",
+      "kind": "screenshot",
+      "bytes": 46838,
+      "sha256": "6b8473fbf2ba40e98ff15ad9e731c420d756ba4b7cc86b2c7403636d8b0d4042",
+      "alt": "Today with the habit cards Drink water, 3 of 8 glasses, and Gym, 0 of 3 this week, above the task Renew the gym card."
+    }
+  ]
+}
