@@ -1,1 +1,8 @@
-[]
+[
+  {
+    "name": "DoFlow",
+    "description": "Cross-platform Android and Windows task manager with a clean Microsoft To Do style UI for OpenTodo servers.",
+    "repository": "https://github.com/Mercu7io/DoFlow",
+    "platforms": ["Android", "Windows"]
+  }
+]
