@@ -746,6 +746,8 @@ a.btn-discord, a.btn-discord:hover, a.btn-discord:visited { color: #fff; text-de
 .hosting-order { color: var(--muted); font-size: 0.9375rem; margin: 0 0 1rem; }
 .hosting-options { display: grid; border-top: 1px solid var(--strong); }
 .hosting-option { display: flex; flex-direction: column; align-items: flex-start; padding: 1.5rem 0; border-bottom: 1px solid var(--line); min-width: 0; }
+.hosting-badge { display: inline-block; line-height: 0; border-radius: var(--radius-sm); }
+.hosting-badge img { display: block; max-width: 100%; height: auto; }
 .hosting-option h2 { font-size: 1.375rem; margin: 0 0 0.75rem; letter-spacing: -0.01em; }
 .hosting-option h3 { font-size: 1rem; margin: 1.5rem 0 0; }
 .hosting-option .steps { margin: 0.25rem 0 0; font-size: 0.9375rem; }

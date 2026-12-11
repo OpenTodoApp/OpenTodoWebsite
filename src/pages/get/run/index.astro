@@ -11,10 +11,10 @@ import { FACTS, MANAGED_HOSTS, OWN_SERVER, type Facts } from '../../../lib/hosti
 
 const slug = (name: string) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-');
 
-interface Option { id: string; name: string; facts: Facts; steps: string[]; button: { label: string; href: string }; guide?: string; extra?: string }
+interface Option { id: string; name: string; facts: Facts; steps: string[]; button: { label: string; href: string; badge?: { src: string; width: number; height: number } }; guide?: string; extra?: string }
 const options: Option[] = [
   ...MANAGED_HOSTS.map((h) => ({
-    id: slug(h.name), name: h.name, facts: h.facts, steps: h.steps, button: { label: h.button, href: h.url },
+    id: slug(h.name), name: h.name, facts: h.facts, steps: h.steps, button: { label: h.button, href: h.url, badge: h.badge },
     guide: docExists(h.guide) ? h.guide : undefined,
   })),
   {
@@ -52,7 +52,9 @@ const description = `${[...MANAGED_HOSTS.map((h) => h.name), 'your own server'].
             <dl class="hosting-facts">
               {FACTS.map((f) => (<><dt>{f}</dt><dd set:html={o.facts[f]} /></>))}
             </dl>
-            <a class="btn btn-primary" href={o.button.href}>{o.button.label}</a>
+            {o.button.badge
+              ? <a class="hosting-badge" href={o.button.href}><img src={o.button.badge.src} alt={o.button.label} width={o.button.badge.width} height={o.button.badge.height} /></a>
+              : <a class="btn btn-primary" href={o.button.href}>{o.button.label}</a>}
             <h3>Set it up</h3>
             <ol class="steps">{o.steps.map((s) => <li set:html={s} />)}</ol>
             {o.guide && <p class="hosting-meta"><a href={o.guide}>{o.name} guide</a></p>}

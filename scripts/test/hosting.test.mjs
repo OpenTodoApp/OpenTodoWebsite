@@ -14,6 +14,7 @@ const dist = path.resolve('dist');
 const built = fs.existsSync(path.join(dist, 'index.html'));
 const skip = !built && 'no dist/ (run npm run build first)';
 const PIKAPODS = 'https://www.pikapods.com/apps/opentodo';
+const INSTAPODS = 'https://app.instapods.com/signup?r=opentodo';
 const NOTE = 'PikaPods shares part of its revenue with the OpenTodo project. You get the same open-source OpenTodo, and you can export your data and move to your own server at any time.';
 const text = (el) => el.text.replace(/\s+/g, ' ').trim();
 
@@ -66,25 +67,29 @@ test('/get/run/ helps a person choose: the options side by side with the same fa
   assert.match(text(main.querySelector('.hosting-order')), /least first/);
   const options = main.querySelectorAll('.hosting-option');
   assert.deepEqual(options.map((o) => text(o.querySelector('h2'))), ['PikaPods', 'InstaPods', 'Your own server'], 'the order');
-  const buttons = options.map((o) => o.querySelectorAll('a.btn'));
+  const buttons = options.map((o) => o.querySelectorAll('a.btn, a.hosting-badge'));
   for (const [i, o] of options.entries()) {
     assert.deepEqual(o.querySelectorAll('dt').map(text), FACTS, `${text(o.querySelector('h2'))}: the same facts in the same order`);
     assert.equal(buttons[i].length, 1, 'one button each');
     assert.ok(o.querySelectorAll('ol.steps > li').length >= 3, 'its setup steps');
   }
-  assert.equal(new Set(buttons.map((b) => b[0].getAttribute('class'))).size, 1, 'buttons of the same weight');
-  assert.deepEqual(buttons.map((b) => b[0].getAttribute('href')), [PIKAPODS, 'https://instapods.com/apps/opentodo/', '/get/run/self-host/']);
+  assert.deepEqual(buttons.map((b) => b[0].getAttribute('class')), ['hosting-badge', 'hosting-badge', 'btn btn-primary'], 'each host its own deploy button, the own server the primary button');
+  assert.deepEqual(buttons.map((b) => b[0].getAttribute('href')), [PIKAPODS, INSTAPODS, '/get/run/self-host/']);
+  const badges = buttons.slice(0, 2).map((b) => b[0].querySelector('img'));
+  assert.deepEqual(badges.map((i) => i.getAttribute('src')), ['/badges/pikapods-run.svg', '/badges/instapods-deploy.svg'], 'deploy buttons served by the site');
+  assert.deepEqual(badges.map((i) => i.getAttribute('alt')), ['Run on PikaPods', 'Deploy on InstaPods']);
+  assert.equal(new Set(badges.map((i) => i.getAttribute('height'))).size, 1, 'deploy buttons of the same height');
   assert.ok(!/checked \d/.test(text(main)), 'no “checked on” line (the owner, 2026-12-03)');
   for (const href of ['/get/run/self-host/', '/get/']) assert.ok(main.querySelector(`#own a[href="${href}"]`), `own server links ${href}`);
   assert.ok(text(main.querySelector('#instapods')).includes('setup token'), 'InstaPods’ setup token step');
   assert.ok(!text(main).includes('Railway'), 'Railway is no longer listed');
 });
 
-test('/get/run/ says nothing about the arrangement, and shows no logo', { skip }, () => {
+test('/get/run/ says nothing about the arrangement, and shows no logo but the deploy buttons', { skip }, () => {
   const main = load(path.join(dist, 'get/run/index.html')).querySelector('main');
   assert.ok(!/receives a share|listed without one/.test(text(main)), 'no sentence about the arrangement (the owner, 2026-12-03)');
   assert.ok(!text(main).includes(NOTE), 'no PikaPods note here either');
-  assert.equal(main.querySelectorAll('img').length, 0, 'no logos');
+  assert.deepEqual(main.querySelectorAll('img').map((i) => i.getAttribute('src')), ['/badges/pikapods-run.svg', '/badges/instapods-deploy.svg'], 'no logos but the hosts’ deploy buttons, served by the site');
   assert.doesNotMatch(text(main), /\bbest\b|cheapest|recommended|easiest/i);
 });
 

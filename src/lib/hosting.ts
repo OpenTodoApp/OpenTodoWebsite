@@ -11,6 +11,8 @@ export interface Host {
   name: string;
   url: string;
   button: string;
+  /** The host's own deploy button, a copy served by the site (hosting-deploy-buttons). */
+  badge: { src: string; width: number; height: number };
   /** Who it suits, in a few words: the "which one is for me" line at the top of /get/run/./ */
   who: string;
   /** When the facts were read from the host's own pages. Read them again when they change; not shown. */
@@ -31,7 +33,8 @@ export const MANAGED_HOSTS: Host[] = [
     // Revenue share. Facts from https://www.pikapods.com/apps/opentodo.
     name: 'PikaPods',
     url: 'https://www.pikapods.com/apps/opentodo',
-    button: 'Run it on PikaPods',
+    button: 'Run on PikaPods',
+    badge: { src: '/badges/pikapods-run.svg', width: 165, height: 36 },
     who: 'The least to look after',
     checkedOn: '2026-11-16',
     facts: {
@@ -50,12 +53,13 @@ export const MANAGED_HOSTS: Host[] = [
     guide: '/docs/self-hosting/pikapods/',
   },
   {
-    // Added on the owner's word (2026-12-03). The link is InstaPods' plain OpenTodo page, with no
-    // affiliate code: InstaPods passes no share to the project. Facts from
-    // https://instapods.com/apps/opentodo/; the page says nothing about updates.
+    // Added on the owner's word (2026-12-03). Since 2026-12-11 the link is the project's InstaPods
+    // referral address, on the owner's word. Facts from https://instapods.com/apps/opentodo/; the
+    // page says nothing about updates.
     name: 'InstaPods',
-    url: 'https://instapods.com/apps/opentodo/',
-    button: 'Run it on InstaPods',
+    url: 'https://app.instapods.com/signup?r=opentodo',
+    button: 'Deploy on InstaPods',
+    badge: { src: '/badges/instapods-deploy.svg', width: 180, height: 36 },
     who: 'A small server of your own, with SSH if you want it',
     checkedOn: '2026-12-03',
     facts: {
