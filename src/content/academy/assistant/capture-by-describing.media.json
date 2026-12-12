@@ -1,13 +1,13 @@
 {
-  "release": "1.18.0",
-  "recordedOn": "2026-12-10",
+  "release": "1.19.0",
+  "recordedOn": "2026-12-12",
   "files": [
     {
       "name": "paragraph-to-tasks.mp4",
       "kind": "clip",
-      "bytes": 354402,
-      "sha256": "4699cb943ce8b397146191e9ff55900360cc73071cc55db2228147620902e233",
-      "duration": 15.9,
+      "bytes": 286757,
+      "sha256": "7d4c644d7a33c52ae824e79f3d156f05274e7f5cec7e15f9475da57c330f3e5a",
+      "duration": 14.6,
       "cues": [
         {
           "start": 0.4,
@@ -16,27 +16,27 @@
         },
         {
           "start": 1.9,
-          "end": 3.83,
+          "end": 3.84,
           "text": "Skills → Turn this into tasks"
         },
         {
-          "start": 3.83,
-          "end": 6.71,
+          "start": 3.84,
+          "end": 6.9,
           "text": "Write it the way it comes to you"
         },
         {
-          "start": 6.71,
-          "end": 9.47,
+          "start": 6.9,
+          "end": 9.66,
           "text": "It proposes the tasks (waiting cut)"
         },
         {
-          "start": 9.47,
-          "end": 11.47,
+          "start": 9.66,
+          "end": 11.66,
           "text": "Nothing exists until you apply"
         },
         {
-          "start": 11.47,
-          "end": 15.92,
+          "start": 11.66,
+          "end": 14.6,
           "text": "Apply, and the tasks are added"
         }
       ],
@@ -45,33 +45,33 @@
     {
       "name": "paragraph-to-tasks-poster.jpg",
       "kind": "poster",
-      "bytes": 48691,
-      "sha256": "367ed0fcaf9f01148831b39df4fea82d245e7ea178366b481a77aea1acb8637e"
+      "bytes": 45954,
+      "sha256": "5ef3f1ba50c0a12f276adcb417d8054e0acbfd59609cfdee8c08271660a3153e"
     },
     {
       "name": "paragraph-to-tasks.en.vtt",
       "kind": "captions",
       "bytes": 389,
-      "sha256": "372f984850cdf67059a035613a8bcc0488b2ac336362b6cbbad6db07088ad9ef"
+      "sha256": "1f00c49e6242ed22a8fcd60da34cb314473c30190ccd3bf145909ecaef4a7927"
     },
     {
       "name": "paragraph-to-tasks.webm",
       "kind": "webm",
-      "bytes": 316235,
-      "sha256": "4fddba53f127385e8d5ac88728a49d73caa9280e3999009dff559f942f329439"
+      "bytes": 266378,
+      "sha256": "824a772a2e95c2932873b0369d4e932d66c4cc1cd451ab5a1bc08a4c3180dd75"
     },
     {
       "name": "applied-tasks-light.webp",
       "kind": "screenshot",
-      "bytes": 23528,
-      "sha256": "32bfae8eebcd1ee16f8732a220071c3eff5a111239b5b252bb5e2f673e4b65f9",
+      "bytes": 20178,
+      "sha256": "b4843a5b64cb63ca602380a7f88f0cd75b7708401db0e4e2a7388b07abbfe57c",
       "alt": "The Inbox with the tasks the assistant proposed and Sam applied: call the vet about Biscuit, renew the car insurance, buy a birthday card for Alex, each marked Added by an AI assistant."
     },
     {
       "name": "applied-tasks-dark.webp",
       "kind": "screenshot",
-      "bytes": 22282,
-      "sha256": "c2e1d7f8e967402bfacaf88c4b179baa56792eae00f3eb496ffd284e842efd34",
+      "bytes": 19048,
+      "sha256": "c7f6f35c32c1b7086f36435ce6e48ff99357c544a01e85ff6d994ccb415a8a0a",
       "alt": "The Inbox with the tasks the assistant proposed and Sam applied: call the vet about Biscuit, renew the car insurance, buy a birthday card for Alex, each marked Added by an AI assistant."
     }
   ]

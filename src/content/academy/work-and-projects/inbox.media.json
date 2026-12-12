@@ -1,41 +1,41 @@
 {
-  "release": "1.18.0",
-  "recordedOn": "2026-12-10",
+  "release": "1.19.0",
+  "recordedOn": "2026-12-12",
   "files": [
     {
       "name": "inbox-light.webp",
       "kind": "screenshot",
-      "bytes": 33902,
-      "sha256": "599b325ad9b04e8a80529fccf26ac525defc1018724283dda2964d46944181b4",
+      "bytes": 27758,
+      "sha256": "15447bb324d4dc4a874dbff52a31fae1774bda329ee5fb4d92a9faeb70f62701",
       "alt": "The Inbox, \"4 to sort\", with a green Process button and its key P in the header. The first task, Venue for the team day: two dates to choose from, reads From email · 3 d ago under its title; the other three read Added and their age: Send Priya the slides from the planning meeting (3 d ago), Idea: a FAQ page for the new prices (2 d ago), Renew the conference ticket (1 h ago)."
     },
     {
       "name": "inbox-dark.webp",
       "kind": "screenshot",
-      "bytes": 32002,
-      "sha256": "a759ad2fad00ce02d58af5cec6c0a1f1cbc6a1a5fd9d152d12e44d51355e50c8",
+      "bytes": 26530,
+      "sha256": "0d4514ac70900382af24582b2acecf834fcfd40d4cc457d9f05f23c68a887065",
       "alt": "The Inbox, \"4 to sort\", with a green Process button and its key P in the header. The first task, Venue for the team day: two dates to choose from, reads From email · 3 d ago under its title; the other three read Added and their age: Send Priya the slides from the planning meeting (3 d ago), Idea: a FAQ page for the new prices (2 d ago), Renew the conference ticket (1 h ago)."
     },
     {
       "name": "process-light.webp",
       "kind": "screenshot",
-      "bytes": 52566,
-      "sha256": "bf25eb12e24e001d6601934ab39cb3be23502474b564083381dc09745b40ce9e",
+      "bytes": 43514,
+      "sha256": "d43bc7798d985f49e98743be871eed6d8c3a3e19f70453c2b8eee3287ac1f930",
       "alt": "Process the Inbox, 1 of 4: the email Venue for the team day with its message underneath. Below it the decisions, each with its key: Today T, Schedule S, Move M, Delegate A, Labels L, Someday Y, Complete C, Trash Del, then Skip J, Back K and Open Enter."
     },
     {
       "name": "process-dark.webp",
       "kind": "screenshot",
-      "bytes": 49644,
-      "sha256": "e0322c7680e9a594f56f11dcd865220805e46f6254a719e6b17b010daf31ab10",
+      "bytes": 41076,
+      "sha256": "2d459e9c37585862e071d29662918b42f45ba2e2db6cb1d4034ab40b1087b830",
       "alt": "Process the Inbox, 1 of 4: the email Venue for the team day with its message underneath. Below it the decisions, each with its key: Today T, Schedule S, Move M, Delegate A, Labels L, Someday Y, Complete C, Trash Del, then Skip J, Back K and Open Enter."
     },
     {
       "name": "process-the-inbox.mp4",
       "kind": "clip",
-      "bytes": 250424,
-      "sha256": "c1008a76d58365ccea577aa69a2149e4244d63dee5384f35f5acd3eea8f152d0",
-      "duration": 16.3,
+      "bytes": 243523,
+      "sha256": "718685993c982c744aae1913c66661f9803ee73bdaa8807461f7db4164bcc0a0",
+      "duration": 16,
       "cues": [
         {
           "start": 0.4,
@@ -54,17 +54,17 @@
         },
         {
           "start": 8.27,
-          "end": 10.13,
+          "end": 10.14,
           "text": "Y: the idea waits in Someday"
         },
         {
-          "start": 10.13,
-          "end": 12.01,
+          "start": 10.14,
+          "end": 11.97,
           "text": "S: the ticket is for Friday"
         },
         {
-          "start": 12.01,
-          "end": 16.32,
+          "start": 11.97,
+          "end": 16.04,
           "text": "Inbox zero: every task has a place"
         }
       ],
@@ -73,20 +73,20 @@
     {
       "name": "process-the-inbox-poster.jpg",
       "kind": "poster",
-      "bytes": 35615,
-      "sha256": "8a30bb00a089c9933d13cd9df2f217fad6ecb3397d6c638140385817d5645cdc"
+      "bytes": 34023,
+      "sha256": "b1f0ea412449e332baf6395c97df5b0472d55305adefd17d224bfd3319f42132"
     },
     {
       "name": "process-the-inbox.en.vtt",
       "kind": "captions",
       "bytes": 418,
-      "sha256": "db4055a2ad8b9f792ad8871ff329e05a8dbad552b545bdf3e5a6ecc22e66ba4d"
+      "sha256": "d9643cc8b63bb446fc98229808cf7e7f37e4d4a5d541bcef631c42a45e05251c"
     },
     {
       "name": "process-the-inbox.webm",
       "kind": "webm",
-      "bytes": 256798,
-      "sha256": "6c38d168360fbc26d0cc0cc527120ed11fc06733f3034c5ba3708489a1879a92"
+      "bytes": 252029,
+      "sha256": "f84f81589cf0213a5b865a0d48f7aa047ffd83088a25d3f81c565eed391f39ca"
     }
   ]
 }

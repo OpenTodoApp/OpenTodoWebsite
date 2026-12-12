@@ -1,13 +1,13 @@
 {
-  "release": "1.18.0",
-  "recordedOn": "2026-12-10",
+  "release": "1.19.0",
+  "recordedOn": "2026-12-12",
   "files": [
     {
       "name": "urgency-order.mp4",
       "kind": "clip",
-      "bytes": 197243,
-      "sha256": "f1de382d7cf1ca29ab10fe9ed9113714d94ddd54c0dbce6bb4ce626893818093",
-      "duration": 15.7,
+      "bytes": 192304,
+      "sha256": "7a2e0e9b45c6c111b3011e0d448a2f209697a7eaed0e4d8a81ab9419f7f024c5",
+      "duration": 15.5,
       "cues": [
         {
           "start": 0.4,
@@ -16,22 +16,22 @@
         },
         {
           "start": 3.73,
-          "end": 5.23,
+          "end": 5.24,
           "text": "Give it priority 1"
         },
         {
-          "start": 5.23,
-          "end": 8.23,
+          "start": 5.24,
+          "end": 8.24,
           "text": "In Display options, order the list by Urgency"
         },
         {
-          "start": 8.23,
+          "start": 8.24,
           "end": 11.3,
           "text": "What needs you first is on top, with its score"
         },
         {
           "start": 11.3,
-          "end": 15.72,
+          "end": 15.52,
           "text": "Why here? shows how the score adds up"
         }
       ],
@@ -40,47 +40,47 @@
     {
       "name": "urgency-order-poster.jpg",
       "kind": "poster",
-      "bytes": 35025,
-      "sha256": "77301002ee37e4f800dfc72c21bd6c0ce4644f877870fb584fadcb116e01a77e"
+      "bytes": 34831,
+      "sha256": "1ffbf88c16d2ef9f41931490cb20dfdfddd9a9c90f870cd16770ab5cbc00222a"
     },
     {
       "name": "urgency-order.en.vtt",
       "kind": "captions",
       "bytes": 373,
-      "sha256": "c1adbcb634b6dffd59750a3ba99ff08bed5f7e1d221457444439d8bd091de499"
+      "sha256": "91d937d551010ee7c0f79bfd52059fbbef3e8eabb47757bab46bd7c3b1b261cf"
     },
     {
       "name": "urgency-order.webm",
       "kind": "webm",
-      "bytes": 203086,
-      "sha256": "5007cada0c8da4181b41b9f90fd3c5cb7f5044ba7d5dac57b06b0e0f39133ae5"
+      "bytes": 217240,
+      "sha256": "94cef15999f4673caa817288508056ee41bcb210f871c5e66e385663dedaee0d"
     },
     {
       "name": "scores-light.webp",
       "kind": "screenshot",
-      "bytes": 47808,
-      "sha256": "0725179da65827ebf95be5772ca481a83e075516f1ce5908f8998d4d0b774f79",
+      "bytes": 40126,
+      "sha256": "61b1d8575ee014eeae5a19abd0a5a676831863208b3ddc874e7a629b30cd9b1d",
       "alt": "The Work project ordered by urgency: Finish the quarterly report on top with the score 13.9, then Reply to Priya about the contract, Prepare the slides for Thursday, Update the expenses sheet and the rest, each with its score at the end of the row; the Why here? popover lists Due in 2 d +7.89, Priority 1 +6.00 and Age 7 d +0.04, an urgency of 13.93."
     },
     {
       "name": "scores-dark.webp",
       "kind": "screenshot",
-      "bytes": 44826,
-      "sha256": "916360472d8bb8f88cdc31f00a0f7608aa8d0c4b43ef6705ecac3ea55edd7610",
+      "bytes": 37622,
+      "sha256": "70d6900a381dee124c775b4b118fe7144e06711935df9574589f51bf46b55dc8",
       "alt": "The Work project ordered by urgency: Finish the quarterly report on top with the score 13.9, then Reply to Priya about the contract, Prepare the slides for Thursday, Update the expenses sheet and the rest, each with its score at the end of the row; the Why here? popover lists Due in 2 d +7.89, Priority 1 +6.00 and Age 7 d +0.04, an urgency of 13.93."
     },
     {
       "name": "do-now-light.webp",
       "kind": "screenshot",
-      "bytes": 33434,
-      "sha256": "9e0e49f018dd592086e0f96fbb5e5998d60191e2f461368e4e52ab289551613c",
+      "bytes": 27968,
+      "sha256": "85ffc2fe865dafcbc55a617861857397d2c64d287c86fc7e1e7ddb2d12cd267b",
       "alt": "The saved view Do now, 3 tasks, with the conditions Any of 2 conditions, Due on or before 3 days from now and Open: Finish the quarterly report, Reply to Priya about the contract and Prepare the slides for Thursday, each with its urgency score, most urgent first."
     },
     {
       "name": "do-now-dark.webp",
       "kind": "screenshot",
-      "bytes": 31618,
-      "sha256": "a710734fd4ad9d4ed8c2c1f0e7f5460a6536cb4abba1ae9625cc44beedf0a974",
+      "bytes": 26916,
+      "sha256": "1dfcaa9608e92d444868a2b911523fb0c26cd785323c9debeaa33b03952e5d7b",
       "alt": "The saved view Do now, 3 tasks, with the conditions Any of 2 conditions, Due on or before 3 days from now and Open: Finish the quarterly report, Reply to Priya about the contract and Prepare the slides for Thursday, each with its urgency score, most urgent first."
     }
   ]

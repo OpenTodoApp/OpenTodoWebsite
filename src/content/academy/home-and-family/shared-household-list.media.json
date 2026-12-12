@@ -1,13 +1,13 @@
 {
-  "release": "1.18.0",
-  "recordedOn": "2026-12-10",
+  "release": "1.19.0",
+  "recordedOn": "2026-12-12",
   "files": [
     {
       "name": "share-home.mp4",
       "kind": "clip",
-      "bytes": 303880,
-      "sha256": "1812f320b388c3fb2670bf94c270ec5c6bbbb7b189fe2e53213a2e9e10363299",
-      "duration": 18,
+      "bytes": 266238,
+      "sha256": "3e50e8b54d8a04af1d6d2f719cafecf11d6bbe55ae5842a84fc638406c23ff3b",
+      "duration": 17.6,
       "cues": [
         {
           "start": 0.4,
@@ -31,12 +31,12 @@
         },
         {
           "start": 10.2,
-          "end": 12.73,
+          "end": 12.74,
           "text": "Alex opens the bell and selects Accept"
         },
         {
-          "start": 12.73,
-          "end": 18.04,
+          "start": 12.74,
+          "end": 17.56,
           "text": "Home is now on both lists, with the same tasks"
         }
       ],
@@ -45,47 +45,47 @@
     {
       "name": "share-home-poster.jpg",
       "kind": "poster",
-      "bytes": 26286,
-      "sha256": "856519ac7f2a8e2e5a32ffecef4818a5fbb5511fd968faec058784806712878e"
+      "bytes": 26096,
+      "sha256": "2c587d16caa0052484b23131593910dfe95133e4e654e1480659aa82bbcf4135"
     },
     {
       "name": "share-home.en.vtt",
       "kind": "captions",
       "bytes": 442,
-      "sha256": "a3fe2a920f9d77a9799d4221cfee0449d37f150e54322876acaa5a7f0cc2d30e"
+      "sha256": "68cf191910e940fd84b700dc449ce04de5dc9b428ed164d0c82b95ce2911b535"
     },
     {
       "name": "share-home.webm",
       "kind": "webm",
-      "bytes": 297821,
-      "sha256": "deecf10613cd1fe0b7fbe1c0664c3e5caf5e1bfe3049fdbbb91c0f2b3825b210"
+      "bytes": 268993,
+      "sha256": "f019ce0ddcd076e70b9da01bb76871b897e9d92f50ec2b36fa4e7be8ad69bf83"
     },
     {
       "name": "members-light.webp",
       "kind": "screenshot",
-      "bytes": 9828,
-      "sha256": "1a37f12634e246313c26123ada2818c4c22ebb74d72e050c6ef15a499a9a1573",
+      "bytes": 8150,
+      "sha256": "c136c8fedbc8498c27d3512e85e9f3e595a81e9e1dcd8015cc58b5c75ceab603",
       "alt": "The members of the shared Home project in the Share dialog: Sam (you), the owner, and Alex, an editor, with Remove and Make owner next to Alex's role."
     },
     {
       "name": "members-dark.webp",
       "kind": "screenshot",
-      "bytes": 9240,
-      "sha256": "7d8a98391096ece54a4c9d9b86322b2bed5cb05ca40ef392a447164ce66ec699",
+      "bytes": 7718,
+      "sha256": "87d9ff9434513549cdbed096d9cb5223aa8c834b9ddc8749f3aa8fa8698bafa0",
       "alt": "The members of the shared Home project in the Share dialog: Sam (you), the owner, and Alex, an editor, with Remove and Make owner next to Alex's role."
     },
     {
       "name": "shared-list-light.webp",
       "kind": "screenshot",
-      "bytes": 44718,
-      "sha256": "5dfc3554b8ad632ed8400cc270b3d9cf1e949d068fa4cfb512a9891e18328fcd",
+      "bytes": 36992,
+      "sha256": "34d79fbcdb5a94d59fd8ea596467f80a1330748a8fcb2b94a506844a314e2a7f",
       "alt": "The Home project with five household jobs, from Book the boiler service on Thursday to Take the old sofa to the tip; in the sidebar Home has the people icon of a shared project."
     },
     {
       "name": "shared-list-dark.webp",
       "kind": "screenshot",
-      "bytes": 42762,
-      "sha256": "4d22b3874d0bb153875c090b859cc220808d6e0ff366102b1b164e18260ff3a4",
+      "bytes": 35926,
+      "sha256": "43329f67c30a603504decd7205099d00d5da0d56d30dcbae2c81006458921d08",
       "alt": "The Home project with five household jobs, from Book the boiler service on Thursday to Take the old sofa to the tip; in the sidebar Home has the people icon of a shared project."
     }
   ]
