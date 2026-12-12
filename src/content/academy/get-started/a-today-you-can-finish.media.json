@@ -1,5 +1,5 @@
 {
-  "release": "1.19.0",
+  "release": "1.19.1",
   "recordedOn": "2026-12-12",
   "files": [
     {
@@ -19,22 +19,22 @@
     {
       "name": "today-light.webp",
       "kind": "screenshot",
-      "bytes": 55450,
-      "sha256": "a9464e9f85d59c1dd22ea945059736f22d4d26fbfe1db54fa85b8f93225ba5bd",
+      "bytes": 55374,
+      "sha256": "780ff938e5333e26ec4cd925a86b6d39b6f643b2f82230d6937220b9c48d6267",
       "alt": "Today, Monday 3 March, reading \"5 of 5 · 0 done\" under the title. Five tasks have a slot: Send the invoice to Jordan at 14:00, Reply to the landlord, Pay the electricity bill, Buy a birthday card and Book the dentist. Below them the folded group reads \"Waiting for a slot 4 — next: Send the school form, 16:00\", with that task and Take a slot under it, and then a folded Done today group with 0."
     },
     {
       "name": "today-dark.webp",
       "kind": "screenshot",
-      "bytes": 53576,
-      "sha256": "29818eb3b3e6914b6ee91b35529939399728c3beec33b0b9275f3e875eca7cab",
+      "bytes": 53600,
+      "sha256": "6630d732fa0c2a5554eadf1250069e226fa1fefee7f5e319c2dfa91d4e3adfc1",
       "alt": "Today, Monday 3 March, reading \"5 of 5 · 0 done\" under the title. Five tasks have a slot: Send the invoice to Jordan at 14:00, Reply to the landlord, Pay the electricity bill, Buy a birthday card and Book the dentist. Below them the folded group reads \"Waiting for a slot 4 — next: Send the school form, 16:00\", with that task and Take a slot under it, and then a folded Done today group with 0."
     },
     {
       "name": "finish-one.mp4",
       "kind": "clip",
-      "bytes": 159736,
-      "sha256": "2c868aab11015d5758eec9ed107519fbf30f982b08925360994c39f9ddbbb160",
+      "bytes": 170545,
+      "sha256": "e4ea7d2f024e65c6c58a4429976aac3e180242c402a2e337dbb11b56cd00dfc6",
       "duration": 18.4,
       "cues": [
         {
@@ -63,20 +63,20 @@
     {
       "name": "finish-one-poster.jpg",
       "kind": "poster",
-      "bytes": 38181,
-      "sha256": "a967cfab9349454737b081900e5d82a2e90ab1d1829c892609ac66546431b816"
+      "bytes": 38895,
+      "sha256": "b87b37c37ec10a043eafa109fd63f7679fd60ce5bac071972289a20d33d9e98c"
     },
     {
       "name": "finish-one.en.vtt",
       "kind": "captions",
       "bytes": 391,
-      "sha256": "816a1712148e200adc675dface2c442c7f038d83033391e4b5ba9301e0411d80"
+      "sha256": "7b053a3161f1e3a2f3b4e3ad6f068449637d86c457f7a281fba2e65fb32a3906"
     },
     {
       "name": "finish-one.webm",
       "kind": "webm",
-      "bytes": 178640,
-      "sha256": "aaa7e899ac9a2335072a164f120a1ce7016cced9160c4cd6ddf8e1edef17609e"
+      "bytes": 174223,
+      "sha256": "73b1eb1114632d7defb96718d7e062bf558151bc36a01fae687ebf1ce681a9e4"
     }
   ]
 }

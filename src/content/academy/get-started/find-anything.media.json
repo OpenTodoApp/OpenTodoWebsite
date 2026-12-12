@@ -1,5 +1,5 @@
 {
-  "release": "1.19.0",
+  "release": "1.19.1",
   "recordedOn": "2026-12-12",
   "files": [
     {
@@ -33,8 +33,8 @@
     {
       "name": "search-and-save.mp4",
       "kind": "clip",
-      "bytes": 401079,
-      "sha256": "62ed4883549ebce3f0a08046c33029725a3cafad26cd0cb69dd2b3f295255d5f",
+      "bytes": 399091,
+      "sha256": "51888426f5390bba7ab58dc9223a4ed27106ba6f70bc2f81f3bda6e08fe4daf2",
       "duration": 16.2,
       "cues": [
         {
@@ -49,22 +49,22 @@
         },
         {
           "start": 5.73,
-          "end": 7.24,
+          "end": 7.23,
           "text": "Enter opens the task"
         },
         {
-          "start": 7.24,
-          "end": 9.64,
+          "start": 7.23,
+          "end": 9.63,
           "text": "A filter query works in the same box"
         },
         {
-          "start": 9.64,
+          "start": 9.63,
           "end": 11.14,
           "text": "Open it as a new view"
         },
         {
           "start": 11.14,
-          "end": 16.24,
+          "end": 16.2,
           "text": "Save it with a name: it is pinned in the sidebar"
         }
       ],
@@ -73,20 +73,20 @@
     {
       "name": "search-and-save-poster.jpg",
       "kind": "poster",
-      "bytes": 33236,
-      "sha256": "06890a63f4c3cfaa8045c8c31f3a70a024499c39f08b06393ac961d50d6c3dd8"
+      "bytes": 33630,
+      "sha256": "51bfba95aa94149d111c05197d1cef34d6af8f248a9c2801fb0e9cc9bf6ca2d1"
     },
     {
       "name": "search-and-save.en.vtt",
       "kind": "captions",
       "bytes": 416,
-      "sha256": "33d35d6ca8c57b9e19cdb6b8e5d5f9c9f3a3e6e8be159a33bd0a48ac048a4fb8"
+      "sha256": "02ad029feeaca1ecf64d1958b325b2148637683f8049a60942c10c5b836397f5"
     },
     {
       "name": "search-and-save.webm",
       "kind": "webm",
-      "bytes": 448815,
-      "sha256": "a73c5a666847a6caca36ab04007bafa7555f5b905f2cfe769141c1eecf5131d4"
+      "bytes": 436750,
+      "sha256": "b9007cfa52c4617d3a3236381d98be78ac4deac30fc1971855ae14eac7378215"
     }
   ]
 }

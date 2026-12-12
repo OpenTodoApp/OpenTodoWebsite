@@ -1,14 +1,19 @@
 ---
-title: "OpenTodo 1.19: notes that turn into work, and a security release"
-summary: "The Stream for quick notes, live Markdown, Make task that keeps the note, task lines that tick, Resurface and Shelve, New note from anywhere, plus the fixes of December's security audit and Native screens on iPhone and Android tablets."
+title: "OpenTodo 1.19: a security release, and notes that turn into work"
+summary: "The fixes of December's security audit, then notes: the Stream for quick notes, live Markdown, Make task that keeps the note, task lines that tick, Resurface and Shelve, New note from anywhere, and Native screens on iPhone and Android tablets."
 publishedAt: 2026-12-12
 author: raffaele
 category: releases
-release: 1.19.0
+release: 1.19.1
 tags: [task-management, ownership]
 ---
 <!-- no-claim -->
-OpenTodo 1.19.0 is out today, 12 December 2026, two days after 1.18.0. Most of it is about notes: I wanted a place where a thought can land in a second and turn into work later without being copied around. It is also a security release, so please upgrade. Here is what changed.
+OpenTodo 1.19.1 is out today, 12 December 2026, two days after 1.18.0. It is first of all a security release, so please upgrade. It also brings a new way to work with notes: I wanted a place where a thought can land in a second and turn into work later without being copied around. (1.19.0 was tagged but never published: a last check failed, and 1.19.1 carries the fix.)
+
+## A security release
+
+<!-- no-claim -->
+In December the server, the web app, the phone apps and the image went through a security audit, and 1.19.1 carries every fix. The ones that matter most: nothing can write in a deactivated account's name any more, including its routines; "Keep away from AI assistants" now holds for routines too; removing someone from a workspace ends their access to its sub-projects; attachments are shown in the browser only as one plain media type; and a stored token is sent only to the address it was entered for. The full list is in the [release notes](/changelog/#v1-19-1).
 
 ## The Stream
 
@@ -36,15 +41,10 @@ Notes are easy to write and easy to forget. **Resurface** brings a few older not
 - **The assistant and your notes.** With a note open, the palette offers **Propose labels**, and on selected text **Shorten**, **Rephrase** and **Extend selection**, always as a change to review. **Nearby** lists notes that share a note's less common words, worked out on your device. See [Nearby and the assistant](/docs/note-connections/#nearby-and-the-assistant).
 - **A year of notes** in Statistics: a heatmap of the notes you wrote each day, with no streaks and no scores. See [Statistics](/docs/statistics/).
 
-## A security release
-
-<!-- no-claim -->
-In December the server, the web app, the phone apps and the image went through a security audit, and 1.19.0 carries every fix. The ones that matter most: nothing can write in a deactivated account's name any more, including its routines; "Keep away from AI assistants" now holds for routines too; removing someone from a workspace ends their access to its sub-projects; attachments are shown in the browser only as one plain media type; and a stored token is sent only to the address it was entered for. The full list is in the [release notes](/changelog/#v1-19-0).
-
 ## On your phone
 
 Native screens (beta) now draw Today, Inbox, Upcoming, projects and quick add on iPhone, and on Android tablets the app shows its own sidebar, opens a task in a pane beside its list and shows quick add as a dialog. Turn them on in **Settings → Appearance → Theme → Native screens**. See [Native screens on iPhone](/docs/ios-app/#native-screens-beta) and [Native screens on Android](/docs/android-app/#native-screens-beta).
 
 ## Upgrading
 
-Back up first, then replace the image or the binary and restart. There is no migration and no new setting. See [Updating](/docs/self-hosting/docker/#updating). Native screens on iPhone and Android tablets need the new apps; everything else comes with the server. The full list of changes is in the [release notes](/changelog/#v1-19-0) and on [GitHub](https://github.com/OpenTodoApp/OpenTodo/releases/tag/v1.19.0).
+Back up first, then replace the image or the binary and restart. There is no migration and no new setting. See [Updating](/docs/self-hosting/docker/#updating). Native screens on iPhone and Android tablets need the new apps; everything else comes with the server. The full list of changes is in the [release notes](/changelog/#v1-19-1) and on [GitHub](https://github.com/OpenTodoApp/OpenTodo/releases/tag/v1.19.1).
