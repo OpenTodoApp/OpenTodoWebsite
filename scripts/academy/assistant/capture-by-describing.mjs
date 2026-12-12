@@ -44,6 +44,10 @@ async function send(p) {
   // The proposal card follows the answer's text ("Preparing changes…").
   await apply.waitFor({ timeout: 30000 }).catch(() => {});
   if (!(await apply.isVisible())) throw new Error(`the model answered without a proposal:\n${(await p.locator('body').innerText()).slice(-800)}`);
+  // Since 1.20 a proposal with dates opens on its calendar; the list reads better in the clip.
+  const proposal = p.getByText('Proposed changes').last().locator('xpath=ancestor::*[.//button[starts-with(normalize-space(.), "Apply")]][1]');
+  const list = proposal.getByRole('tab', { name: 'List' }).or(proposal.getByRole('radio', { name: 'List' })).or(proposal.getByRole('button', { name: 'List', exact: true }));
+  if (await list.first().isVisible().catch(() => false)) { await list.first().click(); await p.waitForTimeout(300); }
   // Only a proposal with the three tasks and nothing else shows what the skill is for; a small model
   // sometimes drops one or invents a project, and then the recording is tried again.
   const card = await p.getByText('Proposed changes').last().locator('xpath=ancestor::*[.//button[starts-with(normalize-space(.), "Apply")]][1]').innerText();

@@ -1,5 +1,5 @@
 {
-  "release": "1.19.0",
+  "release": "1.20.0",
   "recordedOn": "2026-12-12",
   "files": [
     {
@@ -19,23 +19,23 @@
     {
       "name": "dashboard-light.webp",
       "kind": "screenshot",
-      "bytes": 57824,
-      "sha256": "ee94338a4ac32e084bd7b9bc4dc5027a049afc339f5697aca4a175d2f47aed18",
+      "bytes": 57922,
+      "sha256": "bca8f18e4a6fc73608f6c00605eed6dde7904e08171785904bb5389bdbbc611e",
       "alt": "The dashboard Morning, 3 of 6 panels, with three saved views side by side: Due this week with six tasks from Home and Work, Errands with Buy light bulbs and Pick up the dry cleaning, and Waiting for with Council: date for the new bins and Priya: signed contract."
     },
     {
       "name": "dashboard-dark.webp",
       "kind": "screenshot",
-      "bytes": 55888,
-      "sha256": "42c4d35b07370675f92df59ae4899dfb2b736ad0b06cff2cfb1109058402443d",
+      "bytes": 55856,
+      "sha256": "03f89f624bbe299b19c428fbcde4bce04dd84b7291775cfa163e74268397f216",
       "alt": "The dashboard Morning, 3 of 6 panels, with three saved views side by side: Due this week with six tasks from Home and Work, Errands with Buy light bulbs and Pick up the dry cleaning, and Waiting for with Council: date for the new bins and Priya: signed contract."
     },
     {
       "name": "build-a-filter.mp4",
       "kind": "clip",
-      "bytes": 243585,
-      "sha256": "b2f21ffd562cd25d505bafc83328fd0f73fef9641db492ac2925e4787d2b1d4f",
-      "duration": 16.9,
+      "bytes": 242666,
+      "sha256": "5e1c0eac6f824b309bb17787b653b1c4ff3cf1978227934e304e36f33f96aaa4",
+      "duration": 16.8,
       "cues": [
         {
           "start": 0.4,
@@ -64,7 +64,7 @@
         },
         {
           "start": 12.2,
-          "end": 16.92,
+          "end": 16.8,
           "text": "Name it: the view is pinned in the sidebar"
         }
       ],
@@ -73,20 +73,20 @@
     {
       "name": "build-a-filter-poster.jpg",
       "kind": "poster",
-      "bytes": 45076,
-      "sha256": "9e70ed2c0dd2b6065d681d2f61da02899e3d9d50415c51cb836ee96500d18a94"
+      "bytes": 45570,
+      "sha256": "1c76399a562a281759b5533c4b5a4ceecdfeca065a77d0883b39095099199fac"
     },
     {
       "name": "build-a-filter.en.vtt",
       "kind": "captions",
       "bytes": 430,
-      "sha256": "adf8505c178b518cfeaa7b326e94052481cbb91d7d39a79b4c79dee51fcec5d4"
+      "sha256": "73ad33b42432da4a071265110011a014c78f9857de24533957f88ba44cf71501"
     },
     {
       "name": "build-a-filter.webm",
       "kind": "webm",
-      "bytes": 270084,
-      "sha256": "6d8e89dd2c20f678bdd92c0c4ce959c6565f102ca486b930e910c0b239a758ef"
+      "bytes": 252964,
+      "sha256": "50ce9cc9961369d95dd435b614fd228fc5b475d899faa2ec2b4740456e8118e1"
     }
   ]
 }

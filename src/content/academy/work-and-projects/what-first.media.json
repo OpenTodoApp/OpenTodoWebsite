@@ -1,12 +1,12 @@
 {
-  "release": "1.19.0",
+  "release": "1.20.0",
   "recordedOn": "2026-12-12",
   "files": [
     {
       "name": "urgency-order.mp4",
       "kind": "clip",
-      "bytes": 192304,
-      "sha256": "7a2e0e9b45c6c111b3011e0d448a2f209697a7eaed0e4d8a81ab9419f7f024c5",
+      "bytes": 167088,
+      "sha256": "c63844fe2be0311805f5f1912636443d9f174d31340868705e1362dd20a04196",
       "duration": 15.5,
       "cues": [
         {
@@ -31,7 +31,7 @@
         },
         {
           "start": 11.3,
-          "end": 15.52,
+          "end": 15.48,
           "text": "Why here? shows how the score adds up"
         }
       ],
@@ -40,20 +40,20 @@
     {
       "name": "urgency-order-poster.jpg",
       "kind": "poster",
-      "bytes": 34831,
-      "sha256": "1ffbf88c16d2ef9f41931490cb20dfdfddd9a9c90f870cd16770ab5cbc00222a"
+      "bytes": 35013,
+      "sha256": "a86f002a870f5d3a57f53b01678f208349b0775f88f88eb48fa7025c177c34b3"
     },
     {
       "name": "urgency-order.en.vtt",
       "kind": "captions",
       "bytes": 373,
-      "sha256": "91d937d551010ee7c0f79bfd52059fbbef3e8eabb47757bab46bd7c3b1b261cf"
+      "sha256": "732555ab34415f5b9b1bdded7ec4fe7ceb61f4f7e6171df0a3ad519bffd99a36"
     },
     {
       "name": "urgency-order.webm",
       "kind": "webm",
-      "bytes": 217240,
-      "sha256": "94cef15999f4673caa817288508056ee41bcb210f871c5e66e385663dedaee0d"
+      "bytes": 186124,
+      "sha256": "12d6550089db2e2083709af235ec7f97bf724ff8b0798aa903bc17234b95e1dc"
     },
     {
       "name": "scores-light.webp",

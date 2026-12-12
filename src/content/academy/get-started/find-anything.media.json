@@ -1,5 +1,5 @@
 {
-  "release": "1.19.1",
+  "release": "1.20.0",
   "recordedOn": "2026-12-12",
   "files": [
     {
@@ -33,9 +33,9 @@
     {
       "name": "search-and-save.mp4",
       "kind": "clip",
-      "bytes": 399091,
-      "sha256": "51888426f5390bba7ab58dc9223a4ed27106ba6f70bc2f81f3bda6e08fe4daf2",
-      "duration": 16.2,
+      "bytes": 374730,
+      "sha256": "672373c4ab1be7a95e9f6ddf705c09d0c903fc0d4b3344fa19f726c590701e1a",
+      "duration": 16.3,
       "cues": [
         {
           "start": 0.4,
@@ -49,22 +49,22 @@
         },
         {
           "start": 5.73,
-          "end": 7.23,
+          "end": 7.24,
           "text": "Enter opens the task"
         },
         {
-          "start": 7.23,
-          "end": 9.63,
+          "start": 7.24,
+          "end": 9.64,
           "text": "A filter query works in the same box"
         },
         {
-          "start": 9.63,
+          "start": 9.64,
           "end": 11.14,
           "text": "Open it as a new view"
         },
         {
           "start": 11.14,
-          "end": 16.2,
+          "end": 16.32,
           "text": "Save it with a name: it is pinned in the sidebar"
         }
       ],
@@ -73,20 +73,20 @@
     {
       "name": "search-and-save-poster.jpg",
       "kind": "poster",
-      "bytes": 33630,
-      "sha256": "51bfba95aa94149d111c05197d1cef34d6af8f248a9c2801fb0e9cc9bf6ca2d1"
+      "bytes": 33707,
+      "sha256": "5767b89f0140c9282138f4f7b627bf4e071d8540b40174534306cac3a0e956d4"
     },
     {
       "name": "search-and-save.en.vtt",
       "kind": "captions",
       "bytes": 416,
-      "sha256": "02ad029feeaca1ecf64d1958b325b2148637683f8049a60942c10c5b836397f5"
+      "sha256": "6453477a42d712ca5dfc3436dd071df0cb490c3c29caed3449083c058ff2c688"
     },
     {
       "name": "search-and-save.webm",
       "kind": "webm",
-      "bytes": 436750,
-      "sha256": "b9007cfa52c4617d3a3236381d98be78ac4deac30fc1971855ae14eac7378215"
+      "bytes": 446803,
+      "sha256": "2d4c4aab18683238180000d2611ee8ef0496d8b441c23eb2470972b9ecfd3d70"
     }
   ]
 }

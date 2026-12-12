@@ -1,13 +1,13 @@
 {
-  "release": "1.19.0",
+  "release": "1.20.0",
   "recordedOn": "2026-12-12",
   "files": [
     {
       "name": "take-turns.mp4",
       "kind": "clip",
-      "bytes": 201215,
-      "sha256": "47d5cf9a738cf28e7408c0cab126787c07629b965dae378f13ab2efab2cfe997",
-      "duration": 16.4,
+      "bytes": 151745,
+      "sha256": "ecbd55f33510aac04856b6b61f221dc88c9a17edbe79a46c8c153d5392e8dc62",
+      "duration": 16.5,
       "cues": [
         {
           "start": 0.4,
@@ -31,7 +31,7 @@
         },
         {
           "start": 12.34,
-          "end": 16.4,
+          "end": 16.52,
           "text": "Tomorrow’s dishwasher is Alex’s turn"
         }
       ],
@@ -40,47 +40,47 @@
     {
       "name": "take-turns-poster.jpg",
       "kind": "poster",
-      "bytes": 33010,
-      "sha256": "dda13abbbb1bcb3a1210f04647620128b6b5263e0bc5e476324f10d5c98bdae2"
+      "bytes": 32810,
+      "sha256": "309ad14e7f89324b6febc1bd41c75eb7ff704e8d0918b39224c0bc993d617b8d"
     },
     {
       "name": "take-turns.en.vtt",
       "kind": "captions",
       "bytes": 398,
-      "sha256": "2a91d302f6ce91508ce26c52779b081f173df7eab7946b50cfa947d652cf2f7a"
+      "sha256": "10d9253779906411a496543d27a894596b3a1bf84889aaa9c9c58303c23c86c7"
     },
     {
       "name": "take-turns.webm",
       "kind": "webm",
-      "bytes": 198418,
-      "sha256": "6d0e089ab69d9ed361ff79b035c74c33923b1c33d9af38ee9100cb06f9e48679"
+      "bytes": 177152,
+      "sha256": "1e329d8ea70c5c0367ef9af3e0175ee130dcb684a87c71493f6f3b46c5012d71"
     },
     {
       "name": "turn-order-light.webp",
       "kind": "screenshot",
-      "bytes": 20974,
-      "sha256": "1ebafebe90fe85e11d51583cc3354e3f130e8834337e78f28921c967dca5e8d7",
+      "bytes": 20952,
+      "sha256": "54c7359e384dc0f647f079b0d1cc2bd363570ac823f1285db7bf86d0ffa0f1ef",
       "alt": "The Clean the bathroom task with Assignee You and, under it, the Take turns dialog: Completing the task assigns it to the next person in this order; 1 You (now), 2 Alex, each with a drag handle and a remove button; Everyone in the project takes turns; Assignee, Stop taking turns and Close."
     },
     {
       "name": "turn-order-dark.webp",
       "kind": "screenshot",
-      "bytes": 19742,
-      "sha256": "d9687f07cc4c1bf63b8f1e7cc2a18145309d4c4eb6a345bd90b822914ff86831",
+      "bytes": 19610,
+      "sha256": "b8560eab7ab8d99f7159b8c8d05d1ff1574795068710343025b53c90d8600c48",
       "alt": "The Clean the bathroom task with Assignee You and, under it, the Take turns dialog: Completing the task assigns it to the next person in this order; 1 You (now), 2 Alex, each with a drag handle and a remove button; Everyone in the project takes turns; Assignee, Stop taking turns and Close."
     },
     {
       "name": "chores-light.webp",
       "kind": "screenshot",
-      "bytes": 27348,
-      "sha256": "a4328727a18d2dc28bd933d407fb031138085c1510c5727eff121d82d2c3d7eb",
+      "bytes": 27360,
+      "sha256": "7b5b92593e8fbb6b67d6850265fc161dd5990f98eb3ee33261b2c43e2da6f29e",
       "alt": "The Home project, shared by Sam and Alex, with four repeating chores: Empty the dishwasher, tomorrow, Alex; Put the bins out, tomorrow, Alex; Clean the bathroom, Saturday, You; Water the plants, Wednesday, Alex. The first three have a small rotate sign next to the avatar."
     },
     {
       "name": "chores-dark.webp",
       "kind": "screenshot",
-      "bytes": 26032,
-      "sha256": "40ed85e2eb43d1f6c32bc1a7c879895b1848ac8b02e8d658e3d66124aaec4885",
+      "bytes": 25914,
+      "sha256": "6e7fe3f3344de22f79cd244d36dc000af45d3f5ef5e667b8db4963d26b3a15e6",
       "alt": "The Home project, shared by Sam and Alex, with four repeating chores: Empty the dishwasher, tomorrow, Alex; Put the bins out, tomorrow, Alex; Clean the bathroom, Saturday, You; Water the plants, Wednesday, Alex. The first three have a small rotate sign next to the avatar."
     }
   ]

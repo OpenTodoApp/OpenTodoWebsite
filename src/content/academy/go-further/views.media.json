@@ -1,12 +1,12 @@
 {
-  "release": "1.19.0",
+  "release": "1.20.0",
   "recordedOn": "2026-12-12",
   "files": [
     {
       "name": "launch-view.mp4",
       "kind": "clip",
-      "bytes": 228975,
-      "sha256": "45ed237e73489fccc9e146a9b0c8e560ba6969745fa5466255b477c7cf104d67",
+      "bytes": 206213,
+      "sha256": "8082873e00ed3799ee2f0959305d2fed518f94a4dcc713ea3c7ee83cfef2e878",
       "duration": 18,
       "cues": [
         {
@@ -21,11 +21,11 @@
         },
         {
           "start": 5.6,
-          "end": 8.33,
+          "end": 8.34,
           "text": "Group by Due date: Today, Tomorrow, later"
         },
         {
-          "start": 8.33,
+          "start": 8.34,
           "end": 10.94,
           "text": "Order by Priority, Descending: P1 first"
         },
@@ -36,7 +36,7 @@
         },
         {
           "start": 14.2,
-          "end": 18,
+          "end": 18.04,
           "text": "Close it: Channel stays on its rows"
         }
       ],
@@ -45,20 +45,20 @@
     {
       "name": "launch-view-poster.jpg",
       "kind": "poster",
-      "bytes": 36990,
-      "sha256": "e3c911d6332974b4a2d99394761e1d4b08f37ff443a565d54d10233b115dd19b"
+      "bytes": 36968,
+      "sha256": "87bd3d188e192ef26c9e91b41a4b98b917dcd7a49166214d5a3a7ec300824381"
     },
     {
       "name": "launch-view.en.vtt",
       "kind": "captions",
       "bytes": 453,
-      "sha256": "df9ddd4f4f1c8896c640edd0366ce2e5bae5aeb899538c897e4c13aebca1f68e"
+      "sha256": "449cebe6eb4db9379fdc9c9f5cd3b48230b8d9ff4d6605c233d1f58f9afd3cf5"
     },
     {
       "name": "launch-view.webm",
       "kind": "webm",
-      "bytes": 229843,
-      "sha256": "d43be7addcbd5d63444b439c2b0751234c5ec0b74687d8f3fa5186c406a44154"
+      "bytes": 244980,
+      "sha256": "120a1a70717bc3cd55096dd17d7ce35f85946c1bf30166e66be4d5708a26afef"
     },
     {
       "name": "fields-light.webp",

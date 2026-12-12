@@ -1,5 +1,5 @@
 {
-  "release": "1.19.0",
+  "release": "1.20.0",
   "recordedOn": "2026-12-12",
   "files": [
     {
@@ -19,9 +19,9 @@
     {
       "name": "friday-review.mp4",
       "kind": "clip",
-      "bytes": 178968,
-      "sha256": "9989dfa63830456d145734325f2af9eb82f880e024764db154a26ee248508f0b",
-      "duration": 17.4,
+      "bytes": 193324,
+      "sha256": "052826f3a584b5764c30e34c29698b0900359bc8b1f409d85fdfd16956462fb9",
+      "duration": 17.6,
       "cues": [
         {
           "start": 0.4,
@@ -30,11 +30,11 @@
         },
         {
           "start": 3.4,
-          "end": 6.34,
+          "end": 6.33,
           "text": "Look back: six done this week, one left over"
         },
         {
-          "start": 6.34,
+          "start": 6.33,
           "end": 8.47,
           "text": "Press ] to move on, step by step"
         },
@@ -45,12 +45,12 @@
         },
         {
           "start": 11.27,
-          "end": 13.94,
+          "end": 13.93,
           "text": "Look ahead: what is due in the next days"
         },
         {
-          "start": 13.94,
-          "end": 17.44,
+          "start": 13.93,
+          "end": 17.56,
           "text": "Finish review records the time"
         }
       ],
@@ -59,20 +59,20 @@
     {
       "name": "friday-review-poster.jpg",
       "kind": "poster",
-      "bytes": 28942,
-      "sha256": "5775365f75b1d9091820faab62ebd17e1ae0401516d8e36faf5592ca1eaa9367"
+      "bytes": 29050,
+      "sha256": "2602e1c393221b55556e19805991237c23b7d044e0ee79c3c01e34d415e3c3cd"
     },
     {
       "name": "friday-review.en.vtt",
       "kind": "captions",
       "bytes": 444,
-      "sha256": "cdc2d50ec2a7c9773de23f54a58fb438a69cae2f56fa2ceebd32a2a5ff8aa234"
+      "sha256": "6dc63d062bb3782866f58423bcd649f73a13fc88178347c6e6eb5a138277612d"
     },
     {
       "name": "friday-review.webm",
       "kind": "webm",
-      "bytes": 193752,
-      "sha256": "5b5547ff1051dab323a07b52bc991728eaf9f1954c4f20ea36470903be8bd897"
+      "bytes": 192894,
+      "sha256": "132f8ac7be90646d3d2b1cf8a794202f499ad9629b3634216d3ff92cf5da813b"
     }
   ]
 }
