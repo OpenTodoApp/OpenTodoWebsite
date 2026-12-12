@@ -1,21 +1,21 @@
 {
-  "release": "1.18.0",
-  "recordedOn": "2026-12-10",
+  "release": "1.19.0",
+  "recordedOn": "2026-12-12",
   "files": [
     {
       "name": "reminder-fires.mp4",
       "kind": "clip",
-      "bytes": 194344,
-      "sha256": "81d38d74908a5d8c6b5770dcce693d08f7583278be35795a66bfac5a3a2d648f",
-      "duration": 14.2,
+      "bytes": 179398,
+      "sha256": "e87cdc1156dcbf5c9e15c37d69a742de3054820ecae64c72a94b2761c3a685bb",
+      "duration": 14,
       "cues": [
         {
           "start": 0.4,
-          "end": 2.93,
+          "end": 2.94,
           "text": "The dentist is at 10:00. Open the task"
         },
         {
-          "start": 2.93,
+          "start": 2.94,
           "end": 4.6,
           "text": "Select Add, then Reminder"
         },
@@ -26,12 +26,12 @@
         },
         {
           "start": 6.1,
-          "end": 9.83,
+          "end": 9.84,
           "text": "It is 09:30, so the reminder shows in the corner at once"
         },
         {
-          "start": 9.83,
-          "end": 14.2,
+          "start": 9.84,
+          "end": 13.96,
           "text": "Snooze it for 10 minutes, or Dismiss it"
         }
       ],
@@ -40,47 +40,47 @@
     {
       "name": "reminder-fires-poster.jpg",
       "kind": "poster",
-      "bytes": 37266,
-      "sha256": "dc4db59cc7fdd14e9bf64144682f0ad2439970989a4829b32af3bd4629138660"
+      "bytes": 36675,
+      "sha256": "63e6cffdb55f6d75fab0e93df34aab7e955ff0561d4ad0546d2748a6b0006008"
     },
     {
       "name": "reminder-fires.en.vtt",
       "kind": "captions",
       "bytes": 357,
-      "sha256": "0ecde1fabdf59f94c8db1a28db62c54fa66497bccd6a678a7efaa01657e4b312"
+      "sha256": "5de20f5c14d6f968f76216b8e0ef31defe22e4bcd763af145dc7e69f859a7606"
     },
     {
       "name": "reminder-fires.webm",
       "kind": "webm",
-      "bytes": 190091,
-      "sha256": "63c849e1e9f647e7166f7526ae400dc0240cd4638087629095d908f1788f23b8"
+      "bytes": 174266,
+      "sha256": "759f97241334a6619835d898daad7cafaf6a2deb2cf24f1537cec525046a2b99"
     },
     {
       "name": "remind-me-light.webp",
       "kind": "screenshot",
-      "bytes": 33612,
-      "sha256": "7140ead6c97521d0a829d7917047f8f9a2c17acac9f5a8265d4ac92a96c5da94",
+      "bytes": 29608,
+      "sha256": "1bb259e03188f0dfee5bae3b38d77a6761b6ceaf9881c09ff83fe91e3aaaf799",
       "alt": "Quick add in Today with the line \"Pay the gas bill friday remind me 1 day before\"; under it a chip reading Friday, a chip reading 1 day before, and the preview says the title will be Pay the gas bill."
     },
     {
       "name": "remind-me-dark.webp",
       "kind": "screenshot",
-      "bytes": 31844,
-      "sha256": "bd3c5a68f404b7f3fd45e09d5e05c1e3833c1997c97ba2dd752ab1bdbab56b85",
+      "bytes": 28434,
+      "sha256": "8032f8f98d3525ee7d918e8fad113577d97bc010ef67aaffd75555854214fc24",
       "alt": "Quick add in Today with the line \"Pay the gas bill friday remind me 1 day before\"; under it a chip reading Friday, a chip reading 1 day before, and the preview says the title will be Pay the gas bill."
     },
     {
       "name": "in-app-light.webp",
       "kind": "screenshot",
-      "bytes": 55164,
-      "sha256": "e385343920f01d82622a70fd69d48e0e6b89d48a8102a5ba8ad74c25d0aeaf39",
+      "bytes": 56240,
+      "sha256": "7e429160ee0e10f7aa3b301664f8c28ebbd9e92de73221b23e42ba4d377ca5c0",
       "alt": "The Today list with Dentist check-up at 10:00; in the bottom right corner the reminder for Dentist check-up, back at 9:40 after a snooze, with the buttons Snooze 10 min, 1 hour, Tomorrow 09:00 and Dismiss."
     },
     {
       "name": "in-app-dark.webp",
       "kind": "screenshot",
-      "bytes": 52958,
-      "sha256": "d35c85df72dc7092424b99ad21250c098b18ecf12bd664948f74251d3fa438d2",
+      "bytes": 54344,
+      "sha256": "ebadad069100e52cd1e6f89852978480f0e93bc7ba6f4da3efe43a08ed9d7911",
       "alt": "The Today list with Dentist check-up at 10:00; in the bottom right corner the reminder for Dentist check-up, back at 9:40 after a snooze, with the buttons Snooze 10 min, 1 hour, Tomorrow 09:00 and Dismiss."
     }
   ]

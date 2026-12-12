@@ -35,7 +35,7 @@ export async function scenes({ page, shot, clip, base }) {
   // The week in numbers: Statistics, This week, on Friday afternoon.
   await page.clock.setSystemTime(FRIDAY);
   await page.goto(`${base}/stats`);
-  await page.getByText('Where does my time go?').waitFor();
+  await page.getByText('Where does my time go?').first().waitFor();
   await page.locator('text=Team day out >> visible=true').first().waitFor();
   await page.mouse.move(640, 790);
   await page.waitForTimeout(1000);

@@ -1,13 +1,13 @@
 {
-  "release": "1.18.0",
-  "recordedOn": "2026-12-10",
+  "release": "1.19.0",
+  "recordedOn": "2026-12-12",
   "files": [
     {
       "name": "launch-view.mp4",
       "kind": "clip",
-      "bytes": 218757,
-      "sha256": "242f9d1c61054747def0b71d1dff702b728e6d4761e65258decf8aa6e942d3d6",
-      "duration": 18.3,
+      "bytes": 228975,
+      "sha256": "45ed237e73489fccc9e146a9b0c8e560ba6969745fa5466255b477c7cf104d67",
+      "duration": 18,
       "cues": [
         {
           "start": 0.4,
@@ -21,11 +21,11 @@
         },
         {
           "start": 5.6,
-          "end": 8.34,
+          "end": 8.33,
           "text": "Group by Due date: Today, Tomorrow, later"
         },
         {
-          "start": 8.34,
+          "start": 8.33,
           "end": 10.94,
           "text": "Order by Priority, Descending: P1 first"
         },
@@ -36,7 +36,7 @@
         },
         {
           "start": 14.2,
-          "end": 18.28,
+          "end": 18,
           "text": "Close it: Channel stays on its rows"
         }
       ],
@@ -45,47 +45,47 @@
     {
       "name": "launch-view-poster.jpg",
       "kind": "poster",
-      "bytes": 37446,
-      "sha256": "56a08536b0a765bd3517bf375ff3f8c89ce39edc8810e78b37b78cf87550db07"
+      "bytes": 36990,
+      "sha256": "e3c911d6332974b4a2d99394761e1d4b08f37ff443a565d54d10233b115dd19b"
     },
     {
       "name": "launch-view.en.vtt",
       "kind": "captions",
       "bytes": 453,
-      "sha256": "45af27c862f5e42fd3cccec570c28ce9a62671669417dc6e8ba84baf0068a911"
+      "sha256": "df9ddd4f4f1c8896c640edd0366ce2e5bae5aeb899538c897e4c13aebca1f68e"
     },
     {
       "name": "launch-view.webm",
       "kind": "webm",
-      "bytes": 252485,
-      "sha256": "07d304488816ad3721afee6ea36657b8a5799d455fb343eb250e4ac24c8f6f3d"
+      "bytes": 229843,
+      "sha256": "d43be7addcbd5d63444b439c2b0751234c5ec0b74687d8f3fa5186c406a44154"
     },
     {
       "name": "fields-light.webp",
       "kind": "screenshot",
-      "bytes": 32176,
-      "sha256": "00c2d779fdba8daa9d63a861f750dfb1a6904765bd7a61a8a6c110a9ab7bcc8a",
+      "bytes": 28482,
+      "sha256": "42368caa0fb33f90c57dd8a1e6703874c529ec3d3c9ad1f88ba35afe58947ac8",
       "alt": "The dialog Fields of Spring launch: one field, Channel, of type Choice, with buttons to edit, reorder and delete it; below it a Name box, a Type list set to Text and the button Add field."
     },
     {
       "name": "fields-dark.webp",
       "kind": "screenshot",
-      "bytes": 29940,
-      "sha256": "c4179a8042f0b5f466ecc8ecc05d7c83e5c0e2e2d567637bace61950eb0fd092",
+      "bytes": 26298,
+      "sha256": "8d2f51fd23880a0da9cb96bd0abb99fb9803d6a0d3e70d4d8e5d1ace0fd187a4",
       "alt": "The dialog Fields of Spring launch: one field, Channel, of type Choice, with buttons to edit, reorder and delete it; below it a Name box, a Type list set to Text and the button Add field."
     },
     {
       "name": "columns-light.webp",
       "kind": "screenshot",
-      "bytes": 50364,
-      "sha256": "2d445e35f3101cc546c5dc242d642172c1b69c87607ada2948231d65f1b8da6e",
+      "bytes": 49660,
+      "sha256": "1d3aab5f6fc89b2e22eb21cdde50b22f18aa8379e041c6866825e4386c76463d",
       "alt": "Spring launch in the Columns layout, grouped by due date with detailed rows: a Task column and a Channel column, which reads Newsletter for Draft the newsletter, Social for Share the demo video and Blog for Post on the blog."
     },
     {
       "name": "columns-dark.webp",
       "kind": "screenshot",
-      "bytes": 48706,
-      "sha256": "fab9e516f8f037f5d1b7e23375dd3e03d181527e7c68d07f04c34219b376af72",
+      "bytes": 48020,
+      "sha256": "3f237629d5e3b80c324dadf4b35e33f1a5c9b3cfc06f66f917bbc4bfd8e8f39d",
       "alt": "Spring launch in the Columns layout, grouped by due date with detailed rows: a Task column and a Channel column, which reads Newsletter for Draft the newsletter, Social for Share the demo video and Blog for Post on the blog."
     }
   ]

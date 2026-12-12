@@ -1,13 +1,13 @@
 {
-  "release": "1.18.0",
-  "recordedOn": "2026-12-10",
+  "release": "1.19.0",
+  "recordedOn": "2026-12-12",
   "files": [
     {
       "name": "new-habit.mp4",
       "kind": "clip",
-      "bytes": 201007,
-      "sha256": "c02c620c75745f0fe294f36f23f383b7bbfca809e3f6d1ca00ded1f3a6a5686f",
-      "duration": 13.5,
+      "bytes": 177286,
+      "sha256": "7592a582aa4241db7103df9e57820a71ace6498c90801913f378258123f8e999",
+      "duration": 13.2,
       "cues": [
         {
           "start": 0.4,
@@ -16,11 +16,11 @@
         },
         {
           "start": 2.93,
-          "end": 5.34,
+          "end": 5.33,
           "text": "Name it; Every day is already chosen"
         },
         {
-          "start": 5.34,
+          "start": 5.33,
           "end": 7.6,
           "text": "Add the tiny version for hard days"
         },
@@ -31,7 +31,7 @@
         },
         {
           "start": 9.87,
-          "end": 13.48,
+          "end": 13.16,
           "text": "Choose Evening, then Create habit"
         }
       ],
@@ -40,47 +40,47 @@
     {
       "name": "new-habit-poster.jpg",
       "kind": "poster",
-      "bytes": 38551,
-      "sha256": "bb6029fb3cc8c5bbc53ef2cd6818b141a3616a9a65e491178278a68a207565b2"
+      "bytes": 38257,
+      "sha256": "f0d1f2e334dd08abae3fbd5df823116438205f2949154f57b7ccc7fb9dd8afac"
     },
     {
       "name": "new-habit.en.vtt",
       "kind": "captions",
       "bytes": 352,
-      "sha256": "6a83d2577341909954998e0e1243c9deac8c5b5455f1a3dc8b2d0d6a47b4888b"
+      "sha256": "cc710c2d1f66be498b1de88fd5b48ffabbf3545f0b76b9edaab8bb1251bdc144"
     },
     {
       "name": "new-habit.webm",
       "kind": "webm",
-      "bytes": 183918,
-      "sha256": "1639da88d87c9835112b574e4ec22e16554ee94b83ebc5d11c5a394a1b8f47b7"
+      "bytes": 154318,
+      "sha256": "162da1db57c570acd110c742e973ddc4866a697a0e8e05a2548237c1a569b4d3"
     },
     {
       "name": "week-light.webp",
       "kind": "screenshot",
-      "bytes": 67892,
-      "sha256": "65321e868f91678a14edca3bed0728c600a7312f8942a04fabb99fd667f1afee",
+      "bytes": 60728,
+      "sha256": "8b38715f92e3243d0d4c78c8c908931b77d874c312444ddc10c7d5acabee41d6",
       "alt": "The Habits screen: tiles for Today, Last 7 days and the longest streak, then the week board with a row per habit, Stretch for five minutes, Walk at lunch and Read before bed, each with a mark per day and its streak."
     },
     {
       "name": "week-dark.webp",
       "kind": "screenshot",
-      "bytes": 65370,
-      "sha256": "4cde5dda4b0ebdf1e0f6adf5c01964901e6f0be4cd7adc73624524b05fd3ef79",
+      "bytes": 58758,
+      "sha256": "1dcbfead89e5e93d117162482543e35c9e8281a6103c0d3f7643cb7e92ab96c0",
       "alt": "The Habits screen: tiles for Today, Last 7 days and the longest streak, then the week board with a row per habit, Stretch for five minutes, Walk at lunch and Read before bed, each with a mark per day and its streak."
     },
     {
       "name": "today-light.webp",
       "kind": "screenshot",
-      "bytes": 52048,
-      "sha256": "8a963b0f0a5940e85f3bcf3d2ac097c576a6a3e37002c3a3c765b9ea16501519",
+      "bytes": 45210,
+      "sha256": "febe6a689b20d27d355a04d7ca984f602ff7fa991a3b04db63c362f0381eab08",
       "alt": "Today, opening with a card per habit due today, each with its ring and title, above the task Pay the electricity bill."
     },
     {
       "name": "today-dark.webp",
       "kind": "screenshot",
-      "bytes": 49648,
-      "sha256": "0edb642d080b153279f3391e6cc2e39f65ac59159892851004b35d7a351cdb08",
+      "bytes": 43332,
+      "sha256": "e80e293814b37b3a7ade9199f809496cac6f99f2583c09934d7098414308748f",
       "alt": "Today, opening with a card per habit due today, each with its ring and title, above the task Pay the electricity bill."
     }
   ]

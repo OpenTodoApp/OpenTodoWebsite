@@ -1,12 +1,12 @@
 {
-  "release": "1.18.0",
-  "recordedOn": "2026-12-10",
+  "release": "1.19.0",
+  "recordedOn": "2026-12-12",
   "files": [
     {
       "name": "review-rule.mp4",
       "kind": "clip",
-      "bytes": 289023,
-      "sha256": "4b52bb7df9061c3222d80bc1f65d3e15877ef012e1d767007e74a9650879a252",
+      "bytes": 228990,
+      "sha256": "cceff568613fb2fcf86e280a74ecfa03a9438853868b216870e28c6557587b34",
       "duration": 17.8,
       "cues": [
         {
@@ -16,11 +16,11 @@
         },
         {
           "start": 2.93,
-          "end": 5.33,
+          "end": 5.34,
           "text": "Only for tasks with the label design"
         },
         {
-          "start": 5.33,
+          "start": 5.34,
           "end": 6.84,
           "text": "Add step: Create tasks"
         },
@@ -41,7 +41,7 @@
         },
         {
           "start": 13.27,
-          "end": 17.8,
+          "end": 17.84,
           "text": "The routine adds its review task"
         }
       ],
@@ -50,33 +50,33 @@
     {
       "name": "review-rule-poster.jpg",
       "kind": "poster",
-      "bytes": 27755,
-      "sha256": "c3324191076119317755c8fccc2027835882ce454fe0196a1529cbb9b7b70ee1"
+      "bytes": 27623,
+      "sha256": "d51bb9458975867982ea95f0b786dec3af89d710668f03f85111dca3a7bcf688"
     },
     {
       "name": "review-rule.en.vtt",
       "kind": "captions",
       "bytes": 469,
-      "sha256": "e3e9d1418934106d1de5b6814c0a00b0203fe064c71617f8a530285c570082d5"
+      "sha256": "628ef374fca7712e424e83d029ad9fbc53fe31fd5cac0412c156be77fe246612"
     },
     {
       "name": "review-rule.webm",
       "kind": "webm",
-      "bytes": 275300,
-      "sha256": "5d37e96dfb817b2e18e4f9f1d4f1916f02bf823bc6032158b51e0d4662d50654"
+      "bytes": 256018,
+      "sha256": "8c83e6a68f19381457cfd98a23daf89aed513c17cafadc56076f974372e5302a"
     },
     {
       "name": "routine-light.webp",
       "kind": "screenshot",
-      "bytes": 49008,
-      "sha256": "dd5ed5114103726f0889f2e6b933f796829553eba8f62ce85c5fcbe0cfa84181",
+      "bytes": 44108,
+      "sha256": "37e121529ffec5106b907e843407bfc1c1e14aa384cfecde0f7e47117607ec06",
       "alt": "The routine Review after design in its editor: the card When a task is completed if label design, 1 open task matches now; under it Create tasks from Review: and the chip the task that triggered, in Website redesign, which would create 1 task in Website redesign; beside it the Test and History tabs."
     },
     {
       "name": "routine-dark.webp",
       "kind": "screenshot",
-      "bytes": 46312,
-      "sha256": "74a3b564c00635c95972f5a8625eebcf557bdbc159023f0d4c3832c4c81fda25",
+      "bytes": 42252,
+      "sha256": "7198b3c785026fdd2c16a9b1cc8c88f9fe246933f183219dcaf2969aeac2ea01",
       "alt": "The routine Review after design in its editor: the card When a task is completed if label design, 1 open task matches now; under it Create tasks from Review: and the chip the task that triggered, in Website redesign, which would create 1 task in Website redesign; beside it the Test and History tabs."
     }
   ]

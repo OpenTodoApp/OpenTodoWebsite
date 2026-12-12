@@ -5,23 +5,23 @@ WEBVTT
 In Settings → AI, open AI apps
 
 2
-00:00:02.401 --> 00:00:05.403
+00:00:02.401 --> 00:00:05.402
 The server owner turns on AI apps may
 connect
 
 3
-00:00:05.403 --> 00:00:06.904
+00:00:05.402 --> 00:00:06.903
 Select Connect an app
 
 4
-00:00:06.904 --> 00:00:09.438
+00:00:06.903 --> 00:00:09.437
 Keep Read only and select Create token
 
 5
-00:00:09.438 --> 00:00:12.171
+00:00:09.437 --> 00:00:12.171
 Copy the token now: it is shown only once
 
 6
-00:00:12.171 --> 00:00:17.040
+00:00:12.171 --> 00:00:17.080
 Then paste the entry into your app, token
 included

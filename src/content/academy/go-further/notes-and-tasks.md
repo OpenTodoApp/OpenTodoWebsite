@@ -13,7 +13,7 @@ clips:
 shots:
   - name: linked-back
     caption: The task Send Priya the slides, due Friday, with Linked references leading back to the project whose note created it.
-lastReviewed: 2026-12-02
+lastReviewed: 2026-12-12
 ---
 <!-- no-claim -->
 A meeting ends with a page of notes and four things somebody promised to do. The notes go into one app, the promises are meant to go into another, and by Thursday nobody remembers which line said what. In this lesson the notes stay in the project they are about, the follow-ups become tasks without retyping them, and each task leads back to the notes it came from.
@@ -29,7 +29,7 @@ A meeting ends with a page of notes and four things somebody promised to do. The
 1. Open the project and press <kbd>Shift</kbd>+<kbd>P</kbd>, or select **Add a note** under the quick add. The project's note opens in place, above the tasks, so the brief is read before the work. Write or paste the meeting notes there; headings and lists format as you type. [Add or edit the note](/docs/project-notes/#add-or-edit-the-note)
 2. Under a heading such as *Follow-ups*, write each action as a checklist line, the way you would type it in quick add: `- [ ] Send Priya the slides friday`, then *Draft the FAQ page tomorrow p2* on the next line. [Type to format](/docs/formatting/#type-to-format)
 3. Select the checklist lines and press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Enter</kbd> (<kbd>⌘</kbd>+<kbd>Shift</kbd>+<kbd>Enter</kbd> on a Mac), or choose **Make tasks** in the / menu. Each line becomes a task in the note's project, read like quick add: *friday* is the due date, *p2* the priority. [Tasks from checklist lines](/docs/notes-to-tasks/#tasks-from-checklist-lines)
-4. Each line in the note is now a link to its task, which always shows the task's current title and is struck through once it is done. Select **Done**, or press <kbd>Esc</kbd>, and the tasks sit right under the notes. [Link notes, tasks and projects](/docs/note-links/#link-notes-tasks-and-projects)
+4. Each line in the note is now a link to its task, with the task's circle in front: tick it there and the task is done, and a task completed anywhere else ticks the line. Select **Done**, or press <kbd>Esc</kbd>, and the tasks sit right under the notes. [Tasks from checklist lines](/docs/notes-to-tasks/#tasks-from-checklist-lines)
 5. Open one of the tasks. Under its notes, **Linked references** lists every note that links to it, so a week later the task still tells you where it came from. [Linked references](/docs/note-links/#linked-references)
 
 ## Notes of their own
@@ -43,6 +43,8 @@ Not every note belongs to one project. Switch the sidebar to **Notes**, or press
 - A whole standalone note can become one task with **Turn into task** in its menu, and a long task note can move out into a note of its own. [Turning notes into tasks and back](/docs/notes-to-tasks/#turning-notes-into-tasks-and-back)
 - Linked references are worked out on your device, so they work offline and with end-to-end encryption. [Linked references](/docs/note-links/#linked-references)
 
+- For a thought that is not ready to be a task, write it in the Stream and choose **Make task** later: the task takes the note's first line, project and labels, and the note stays. [Making a task from a note](/docs/notes-to-tasks/#making-a-task-from-a-note)
+
 ## Next level
 
-For notes that belong to a day rather than a project, turn on daily notes and keep a few lines each evening: the idea [A journal in your daily notes](/learn/ideas/daily-journal/) sets it up in three steps. [Daily notes](/docs/daily-notes/)
+For notes that belong to a day rather than a project, turn on daily notes and keep a few lines each evening: the idea [A journal in your daily notes](/learn/ideas/daily-journal/) sets it up in three steps. [Daily notes](/docs/daily-notes/) For quick thoughts that become tasks later, see [A quick note now, a task later](/learn/ideas/quick-notes-tasks-later/), and to get older notes back in front of you, [Notes that come back](/learn/ideas/notes-come-back/).
