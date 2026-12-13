@@ -38,7 +38,8 @@ export function academy() {
     for (const l of all.values()) {
       const [pathSlug, slug] = l.id.split('/');
       const p = paths.find((x) => x.id === pathSlug);
-      if (!p || !p.data.lessons.includes(slug)) throw new Error(`lesson "${l.id}" is not listed by a path in src/content/academy/paths/`);
+      // A draft may wait outside its path (it is not built), so the path stays live meanwhile.
+      if (!l.data.draft && (!p || !p.data.lessons.includes(slug))) throw new Error(`lesson "${l.id}" is not listed by a path in src/content/academy/paths/`);
       for (const [kind, slugs] of Object.entries(l.data.reuses)) {
         const coll = REUSE_COLLECTIONS[kind];
         if (!coll) continue;
