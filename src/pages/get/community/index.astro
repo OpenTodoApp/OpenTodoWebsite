@@ -1,0 +1,104 @@
+---
+// /get/community/ (community-showcase, community-directory): the directory of apps and tools that
+// people outside the project built for OpenTodo. One compact card per project, by category,
+// featured projects first; each card opens the project's own page (./[slug].astro) with its
+// screenshots, highlights and links. The list is src/lib/community.ts. Plain HTML, no JavaScript.
+import { Picture } from 'astro:assets';
+import Base from '../../../layouts/Base.astro';
+import Icon from '../../../components/Icon.astro';
+import EndCta from '../../../components/EndCta.astro';
+import { SITE } from '../../../lib/site';
+import { PROJECTS, SUBMIT_URL, byCategory, projectHref } from '../../../lib/community';
+
+const categories = byCategory().map((c) => ({ ...c, projects: [...c.projects].sort((a, b) => Number(!!b.featured) - Number(!!a.featured)) }));
+---
+<Base title="Made by the community" description={`Apps and tools for OpenTodo built by the people who use it: ${PROJECTS.map((p) => p.name).join(', ')} and more, with screenshots, authors and where to get them.`} crumbs={[{ name: 'Community', href: '/get/community/' }]}>
+  <section class="page-head community-head" aria-labelledby="community-title">
+    <div class="wrap">
+      <p class="eyebrow"><Icon name="users-round" size={16} /> Community</p>
+      <h1 id="community-title">Made by the community</h1>
+      <p class="lede">OpenTodo is open, and so is its API. People who use it every day build their own apps on top of it. Here they are, {PROJECTS.length} so far.</p>
+      <nav class="community-jump" aria-label="Categories">
+        <ul class="plain">
+          {categories.map((c) => <li><a class="chip" href={`#${c.id}`}><Icon name={c.icon} size={16} />{c.title}<span class="community-count">{c.projects.length}</span></a></li>)}
+          <li><a class="chip" href="#yours"><Icon name="plus" size={16} />Add yours</a></li>
+        </ul>
+      </nav>
+      <p class="community-note" role="note"><Icon name="circle-help" size={16} /><span>These projects are made and maintained by their authors, not by the OpenTodo project. We read each one before listing it, but you are connecting it to your own server: read its page before you give it your address or a token.</span></p>
+    </div>
+  </section>
+
+  {categories.map((c) => (
+    <section class="section community-cat" id={c.id} aria-labelledby={`${c.id}-title`}>
+      <div class="wrap">
+        <header class="community-cat-head">
+          <h2 id={`${c.id}-title`}><Icon name={c.icon} size={20} />{c.title}</h2>
+          <p class="lede">{c.lede}</p>
+        </header>
+        <ul class="community-grid plain">
+          {c.projects.map((p) => (
+            <li>
+              <a class="dir-card" href={projectHref(p)} aria-labelledby={`${p.slug}-name`}>
+                <Picture src={p.icon} formats={['avif', 'webp']} widths={[56, 112]} sizes="56px" alt="" class="dir-icon" loading="lazy" />
+                <span class="dir-text">
+                  <span class="dir-name-row"><h3 id={`${p.slug}-name`} class="dir-name">{p.name}</h3>{p.featured && <span class="dir-badge">Featured</span>}</span>
+                  <span class="dir-tagline">{p.tagline}</span>
+                  <span class="dir-meta"><span>by {p.author.name}</span><span aria-hidden="true">·</span><span>{p.platforms.join(', ')}</span></span>
+                </span>
+                <Icon name="chevron-right" size={18} class="dir-go" />
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  ))}
+
+  <section class="section community-yours" id="yours" aria-labelledby="yours-title">
+    <div class="wrap narrow center">
+      <span class="card-icon"><Icon name="sparkles" size={18} /></span>
+      <h2 id="yours-title">Built something for OpenTodo?</h2>
+      <p class="lede center">An app, a widget, an integration, a script you use every day: tell us about it and we will add it here, with your name on it.</p>
+      <p class="community-yours-links">
+        <a class="btn btn-primary" href={SUBMIT_URL}><Icon name="plus" size={16} />Propose your project</a>
+        <a class="btn btn-secondary" href={SITE.discord}><Icon name="messages-square" size={16} />Show it on Discord</a>
+      </p>
+      <p class="meta">Everything you need to start is in <a href="/developers/build/">Build your own client</a> and the <a href="/developers/">developer pages</a>. Themes have their own <a href="/themes/">library</a>.</p>
+    </div>
+  </section>
+  <EndCta />
+</Base>
+
+<style>
+  .eyebrow { display: inline-flex; align-items: center; gap: 0.4rem; margin: 0 0 0.75rem; color: var(--accent-text); font-weight: 600; font-size: 0.9375rem; }
+  .community-jump ul { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1.5rem 0 0; padding: 0; list-style: none; }
+  .community-jump .chip { gap: 0.4rem; min-height: 36px; text-decoration: none; }
+  .community-count { display: inline-grid; place-items: center; min-width: 1.4rem; height: 1.4rem; padding: 0 0.35rem; border-radius: 999px; background: var(--surface); color: var(--muted); font-size: 0.75rem; font-weight: 600; }
+  .community-note { display: flex; gap: 0.6rem; align-items: flex-start; max-width: 46rem; margin: 1.5rem 0 0; padding: 0.85rem 1rem; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--surface); color: var(--muted); font-size: 0.9375rem; }
+  .community-note :global(.icon) { flex: none; margin-top: 0.2em; }
+
+  .community-cat { padding-block: 2rem; scroll-margin-top: 4rem; }
+  .community-cat + .community-cat { padding-top: 0; }
+  .community-cat-head { margin-bottom: 1rem; }
+  .community-cat-head h2 { display: flex; align-items: center; gap: 0.5rem; margin: 0 0 0.25rem; font-size: 1.375rem; }
+  .community-cat-head h2 :global(.icon) { color: var(--accent-text); }
+  .community-cat-head .lede { margin: 0; font-size: 1rem; }
+
+  .community-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.75rem; margin: 0; padding: 0; list-style: none; }
+  @media (min-width: 640px) { .community-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (min-width: 1024px) { .community-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  .dir-card { display: flex; align-items: center; gap: 0.9rem; height: 100%; padding: 0.9rem 1rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); color: var(--text); text-decoration: none; transition: border-color 120ms; }
+  .dir-card:hover { border-color: var(--ot-border-input); }
+  .dir-card:focus-visible { outline: 2px solid var(--ot-focus); outline-offset: 2px; }
+  .dir-card :global(.dir-icon) { flex: none; width: 56px; height: 56px; border-radius: 14px; }
+  .dir-text { display: flex; flex-direction: column; gap: 0.15rem; min-width: 0; flex: 1; }
+  .dir-name-row { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
+  .dir-name { margin: 0; font-size: 1.0625rem; color: var(--strong); }
+  .dir-badge { padding: 0.05rem 0.45rem; border-radius: 999px; background: var(--accent-soft, var(--sunken)); color: var(--accent-text); font-size: 0.75rem; font-weight: 600; }
+  .dir-tagline { font-size: 0.9375rem; color: var(--text); }
+  .dir-meta { display: flex; flex-wrap: wrap; gap: 0 0.35rem; font-size: 0.8125rem; color: var(--muted); }
+  .dir-card :global(.dir-go) { flex: none; color: var(--muted); }
+  @media (prefers-reduced-motion: reduce) { .dir-card { transition: none; } }
+
+  .community-yours-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem; margin: 1.25rem 0 0.75rem; }
+</style>

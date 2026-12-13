@@ -184,15 +184,16 @@ The site SHALL have a page at `/status/` describing the demo as the demo documen
 - **THEN** the page says the health endpoint names the demo's version and which version the site describes
 
 ### Requirement: Five-destination navigation
-From 768 px wide, the header SHALL show the logo, then Features, Learn, Get OpenTodo, Hosting, Blog and Docs on one line, then one primary action, Try the demo, and nothing else.
+From 768 px wide, the header SHALL show the logo, then Features, Learn, Get OpenTodo, Hosting, Community, Blog and Docs on one line, then one primary action, Try the demo, and nothing else.
 
 Below 768 px the header SHALL show the logo, Try the demo and a menu button. Its panel opens without JavaScript, by keyboard and pointer, and lists the same destinations and nothing else.
 
 A page whose address belongs to a destination SHALL mark that destination as current, and only that one:
 - Features: `/features/` and `/themes/`;
 - Learn: `/learn/`;
-- Get OpenTodo: `/get/`, except what Hosting owns;
+- Get OpenTodo: `/get/`, except what Hosting and Community own;
 - Hosting: `/get/run/` (where to run OpenTodo, self-hosting and the server planner);
+- Community: `/get/community/` (the community apps and each one's page);
 - Blog: `/blog/` and `/changelog/`;
 - Docs: `/docs/` and `/developers/`.
 
@@ -208,7 +209,7 @@ When two destinations own an address, the one with the longer prefix is current.
 
 #### Scenario: Phone menu
 - **WHEN** a visitor on a 360 px wide screen without JavaScript opens the menu
-- **THEN** it shows Features, Learn, Get OpenTodo, Hosting, Blog and Docs and nothing else, each works, and Try the demo stays visible in the bar
+- **THEN** it shows Features, Learn, Get OpenTodo, Hosting, Community, Blog and Docs and nothing else, each works, and Try the demo stays visible in the bar
 
 #### Scenario: Current destination deep in a hub
 - **WHEN** a visitor opens `/learn/library/how-tos/add-a-passkey/`
@@ -229,6 +230,10 @@ When two destinations own an address, the one with the longer prefix is current.
 #### Scenario: Tablet width
 - **WHEN** the header is shown at 768 px wide in English and in German
 - **THEN** every header item stays on one line and the page does not scroll sideways
+
+#### Scenario: Community is current on the community apps
+- **WHEN** a visitor opens `/get/community/` or `/get/community/dayline/`
+- **THEN** the header's Community link, on desktop and in the phone menu, is marked as the current page, and Get OpenTodo is not
 
 ### Requirement: Features page
 The site SHALL have a features overview at `/features/` and one page per group at `/features/<group>/`, on the catalog layout Learn shares. The overview SHALL show each group's first five features with the group's count and a link to its page, then the integrations, the apps it imports from and that nothing costs extra; a group's page SHALL list all its features. Every feature SHALL have a one-line description and link its documentation page in the pinned bundle. The header's Features link SHALL open this page. The page SHALL read without JavaScript and at 360 px wide, with each description under its feature's name.

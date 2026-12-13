@@ -1,0 +1,120 @@
+---
+// /get/community/<slug>/ (community-directory): one community project's own page, opened from
+// the directory and from the featured cards: its icon, author, platforms, licence, description,
+// highlights, caveat, links and screenshots, and when its facts were checked. The pictures are
+// copied into the site (community-showcase, community-featured), so nothing loads from elsewhere.
+// Plain HTML: the gallery scrolls sideways without JavaScript.
+import { Picture } from 'astro:assets';
+import Base from '../../../layouts/Base.astro';
+import Icon from '../../../components/Icon.astro';
+import EndCta from '../../../components/EndCta.astro';
+import { CATEGORIES, PROJECTS, licenceLine, projectHref, type Project } from '../../../lib/community';
+
+export function getStaticPaths() {
+  return PROJECTS.map((p) => ({ params: { slug: p.slug }, props: { project: p } }));
+}
+
+const { project: p } = Astro.props as { project: Project };
+const category = CATEGORIES.find((c) => c.id === p.category)!;
+const others = PROJECTS.filter((o) => o.category === p.category && o.slug !== p.slug);
+const date = (iso: string) => new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+---
+<Base title={`${p.name}: ${p.tagline}`} description={`${p.name}, a community app for OpenTodo by ${p.author.name}, for ${p.platforms.join(', ')}. ${p.tagline}.`} crumbs={[{ name: 'Community', href: '/get/community/' }, { name: p.name, href: projectHref(p) }]}>
+  <section class="page-head project-head" aria-labelledby="project-name">
+    <div class="wrap">
+      <p class="project-back"><a href={`/get/community/#${category.id}`}><Icon name="arrow-left" size={16} />{category.title}</a></p>
+      <div class="project-title">
+        <Picture src={p.icon} formats={['avif', 'webp']} widths={[72, 144]} sizes="72px" alt="" class="project-icon" />
+        <div>
+          <h1 id="project-name">{p.name}</h1>
+          <p class="lede">{p.tagline}</p>
+        </div>
+      </div>
+      <ul class="project-facts plain">
+        <li><Icon name="user-round" size={16} /><span>by <a href={p.author.url}>{p.author.name}</a></span></li>
+        <li><Icon name="monitor-smartphone" size={16} /><span>{p.platforms.join(', ')}</span></li>
+        <li><Icon name={p.licence ? 'scale' : 'code'} size={16} /><span>{licenceLine(p)}</span></li>
+      </ul>
+      <p class="project-links">
+        {p.links.map((l) => <a class:list={['btn', l.primary ? 'btn-primary' : 'btn-secondary']} href={l.href}>{l.primary && <Icon name="download" size={16} />}{l.label}</a>)}
+        {p.repo && <a class="btn btn-secondary" href={p.repo}><Icon name="code" size={16} />Source code</a>}
+      </p>
+    </div>
+  </section>
+
+  <section class="section project-gallery" aria-label={`${p.name} screenshots`}>
+    <div class="wrap">
+      <div class="project-shots" role="region" aria-label={`${p.name} screenshots, scroll sideways`} tabindex="0">
+        <ul class="plain">
+          {p.shots.map((s) => (
+            <li class:list={{ phone: s.phone }}>
+              <figure>
+                <Picture src={s.img} formats={['avif', 'webp']} widths={s.phone ? [240, 360, 480] : [480, 720, 960, 1280]} sizes={s.phone ? '(min-width: 900px) 14rem, 45vw' : '(min-width: 900px) 40rem, 88vw'} alt={s.alt} loading="lazy" />
+                <figcaption>{s.caption}</figcaption>
+              </figure>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section project-about" aria-labelledby="about-title">
+    <div class="wrap narrow">
+      <h2 id="about-title">About {p.name}</h2>
+      <p>{p.description}</p>
+      <ul class="project-highlights plain">
+        {p.highlights.map((h) => <li><Icon name="check" size={16} /><span>{h}</span></li>)}
+      </ul>
+      {p.note && <p class="project-caveat"><Icon name="circle-alert" size={16} /><span>{p.note}</span></p>}
+      <p class="community-note" role="note"><Icon name="circle-help" size={16} /><span>{p.name} is made and maintained by {p.author.name}, not by the OpenTodo project. Read its own page before you give it your server's address or a token.</span></p>
+      <p class="meta">Checked on {date(p.checkedOn)} · Screenshots from {p.shotsFrom ?? 'the project’s repository'}</p>
+      {others.length > 0 && (
+        <nav class="project-more" aria-label={`More ${category.title.toLowerCase()}`}>
+          <h2>More {category.title.toLowerCase()}</h2>
+          <ul class="plain">
+            {others.map((o) => <li><a href={projectHref(o)}>{o.name}</a> <span class="meta">{o.tagline}</span></li>)}
+          </ul>
+          <p><a href="/get/community/">Every community app</a></p>
+        </nav>
+      )}
+    </div>
+  </section>
+  <EndCta />
+</Base>
+
+<style>
+  .project-back { margin: 0 0 1rem; }
+  .project-back a { display: inline-flex; align-items: center; gap: 0.35rem; font-weight: 600; text-decoration: none; }
+  .project-title { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; }
+  .project-title :global(.project-icon) { flex: none; width: 72px; height: 72px; border-radius: 18px; box-shadow: var(--shadow); }
+  .project-title h1 { margin: 0; }
+  .project-title .lede { margin: 0.25rem 0 0; }
+  .project-facts { display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; margin: 0 0 1rem; padding: 0; list-style: none; font-size: 0.9375rem; color: var(--muted); }
+  .project-facts li { display: inline-flex; align-items: center; gap: 0.4rem; }
+  .project-facts a { font-weight: 600; }
+  .project-links { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1.25rem 0 0; }
+
+  .project-gallery { padding-block: 1rem 0; }
+  .project-shots { overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; border-radius: var(--radius-sm); padding-bottom: 0.5rem; }
+  .project-shots:focus-visible { outline: 2px solid var(--ot-focus); outline-offset: 2px; }
+  .project-shots ul { display: flex; gap: 1rem; margin: 0; padding: 0; list-style: none; width: max-content; }
+  .project-shots li { scroll-snap-align: start; width: min(40rem, 88vw); }
+  .project-shots li.phone { width: min(14rem, 45vw); }
+  .project-shots figure { margin: 0; }
+  .project-shots :global(img) { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--sunken); }
+  .project-shots li.phone :global(img) { border-radius: 18px; }
+  .project-shots figcaption { margin-top: 0.45rem; font-size: 0.875rem; color: var(--muted); }
+
+  .project-highlights { margin: 0 0 1rem; padding: 0; list-style: none; }
+  .project-highlights li { display: flex; gap: 0.55rem; align-items: flex-start; padding: 0.2rem 0; }
+  .project-highlights :global(.icon) { flex: none; margin-top: 0.25em; color: var(--accent-text); }
+  .project-caveat { display: flex; gap: 0.55rem; padding: 0.7rem 0.9rem; border-radius: var(--radius-sm); background: var(--ot-warning-soft); color: var(--ot-warning-soft-text); font-size: 0.9375rem; }
+  .community-note { display: flex; gap: 0.6rem; align-items: flex-start; margin: 1rem 0; padding: 0.85rem 1rem; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--surface); color: var(--muted); font-size: 0.9375rem; }
+  .project-caveat :global(.icon), .community-note :global(.icon) { flex: none; margin-top: 0.2em; }
+  .project-more { margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+  .project-more h2 { font-size: 1.125rem; margin: 0 0 0.5rem; }
+  .project-more ul { margin: 0 0 0.75rem; padding: 0; list-style: none; }
+  .project-more li { padding: 0.2rem 0; }
+  .project-more a { font-weight: 600; }
+</style>

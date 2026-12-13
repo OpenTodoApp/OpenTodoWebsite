@@ -17,7 +17,7 @@ export const DEFAULT_SPECS = [
   // Until structure-checks is archived, its requirement lives in the change's spec delta.
   path.join(ROOT, 'openspec/changes/structure-checks/specs/website-platform/spec.md'),
 ];
-export const MAX_HEADER_LINKS = 6;
+export const MAX_HEADER_LINKS = 7;
 export const MAX_DEPTH = 3;
 
 /**

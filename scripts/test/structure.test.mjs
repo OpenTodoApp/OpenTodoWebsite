@@ -87,16 +87,16 @@ test('header: a template page marking Learn fails naming Features; /about/ marki
   assert.deepEqual(of(problems, 'header'), ['/features/templates/weekly-review/: header: marks Learn as current; expected Features']);
 });
 
-test('header: more than six links, two current items, or none under a hub fail', () => {
-  const seven = [...NAV, ['/about/', 'About'], ['/support/', 'Support']];
+test('header: more than seven links, two current items, or none under a hub fail', () => {
+  const eight = [...NAV, ['/about/', 'About'], ['/support/', 'Support'], ['/press/', 'Press']];
   const problems = run({
     ...clean(),
-    'about/index.html': page({ h1: 'About', nav: seven }),
+    'about/index.html': page({ h1: 'About', nav: eight }),
     'learn/index.html': page({ h1: 'Learn', nav: NAV.map(([h, l]) => [h, l]), current: 'Learn' }).replace('href="/blog/"', 'href="/blog/" aria-current="page"'),
     'get/index.html': page({ h1: 'Get' }),
   });
   const h = of(problems, 'header');
-  assert.ok(h.some((p) => p.startsWith('/about/: header: the main navigation has 7 links')));
+  assert.ok(h.some((p) => p.startsWith('/about/: header: the main navigation has 8 links')));
   assert.ok(h.some((p) => p.startsWith('/learn/: header: 2 items are marked current')));
   assert.ok(h.includes('/get/: header: marks no item as current; expected Get OpenTodo'));
 });

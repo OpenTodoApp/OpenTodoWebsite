@@ -20,6 +20,10 @@ import otclipIcon from '../assets/community/otclip/icon.png';
 import otclipToday from '../assets/community/otclip/today.jpg';
 import otclipKeys from '../assets/community/otclip/keys.jpg';
 import otclipThemes from '../assets/community/otclip/themes.jpg';
+import doflowIcon from '../assets/community/doflow/icon.png';
+import doflowAndroid from '../assets/community/doflow/android.jpg';
+import doflowWindows from '../assets/community/doflow/windows.jpg';
+import doflowWearos from '../assets/community/doflow/wearos.jpg';
 import odotIcon from '../assets/community/odot/icon.png';
 import odotOverview from '../assets/community/odot/overview.jpg';
 import odotInbox from '../assets/community/odot/inbox.jpg';
@@ -61,7 +65,7 @@ export interface Project {
   highlights: string[];
   author: { name: string; url: string };
   platforms: string[];
-  /** The licence, or null while the source code is not published yet (then `source` says when). */
+  /** The licence; null when the project states none (its source may still be public, see `repo` and `source`). */
   licence: string | null;
   icon: ImageMetadata;
   /** The wide picture on cards. */
@@ -116,6 +120,39 @@ export const PROJECTS: Project[] = [
     shotsFrom: 'the project’s website, with its author’s permission',
     featured: true,
     note: 'A free public beta through TestFlight, for iOS 26, macOS 26 and watchOS 26, tested with OpenTodo 1.15. It needs a full-access API token.',
+    checkedOn: '2026-12-13',
+  },
+  {
+    slug: 'doflow',
+    name: 'DoFlow',
+    category: 'mobile',
+    tagline: 'A calm to-do list in the style of Microsoft To Do',
+    description:
+      'Brings the clean, distraction-free experience of Microsoft To Do to OpenTodo: My Day, Important, Planned and your lists, offline first and synced with your own server. Built with Kotlin Multiplatform for Android, Wear OS and Windows.',
+    highlights: [
+      'My Day, Important, Planned, Assigned to me and your own lists, with steps and sections',
+      'A home-screen widget on Android, a floating mini-widget on Windows and tiles on Wear OS',
+      'A Pomodoro focus timer on the phone, the desktop and the watch',
+      'Offline first, with end-to-end encrypted accounts and ten languages',
+    ],
+    author: { name: 'Mercu7io', url: 'https://github.com/Mercu7io' },
+    platforms: ['Android', 'Wear OS', 'Windows'],
+    licence: null,
+    icon: doflowIcon,
+    cover: { img: doflowAndroid, alt: 'DoFlow on three Android phones: the task list, a task with steps and a focus timer, and Settings', caption: 'Android' },
+    shots: [
+      { img: doflowAndroid, alt: 'DoFlow on three Android phones: the task list, a task with steps and a focus timer, and Settings', caption: 'Android' },
+      { img: doflowWindows, alt: 'DoFlow on a Windows laptop: the smart views, a list of tasks and the floating mini-widget', caption: 'Windows' },
+      { img: doflowWearos, alt: 'DoFlow on three Wear OS watches: the lists, the focus timer and the Inbox tile', caption: 'Wear OS' },
+    ],
+    links: [
+      { label: 'Get it on Google Play', href: 'https://play.google.com/store/apps/details?id=com.redpandaium.doflow', primary: true },
+      { label: 'Microsoft Store', href: 'https://apps.microsoft.com/detail/9PCXM5GM0BTH' },
+      { label: 'Download', href: 'https://github.com/Mercu7io/DoFlow/releases' },
+    ],
+    repo: 'https://github.com/Mercu7io/DoFlow',
+    source: 'Source code public, no licence stated',
+    shotsFrom: 'the project’s repository, shared by its author for this listing',
     checkedOn: '2026-12-13',
   },
   {
@@ -216,6 +253,12 @@ export const PROJECTS: Project[] = [
 /** The categories that have at least one project, each with its projects. */
 export const byCategory = () =>
   CATEGORIES.map((c) => ({ ...c, projects: PROJECTS.filter((p) => p.category === c.id) })).filter((c) => c.projects.length > 0);
+
+/** How a project's licence reads: "MIT, open source", or its `source` line when it states none. */
+export const licenceLine = (p: Project) => (p.licence ? `${p.licence}, open source` : p.source ?? 'No licence stated');
+
+/** A project's own page (community-directory). */
+export const projectHref = (p: Project) => `/get/community/${p.slug}/`;
 
 /** The projects shown as cards on the Get OpenTodo page and the home page (community-featured). */
 export const FEATURED = PROJECTS.filter((p) => p.featured);
