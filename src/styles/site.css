@@ -127,7 +127,7 @@ pre code { background: none; border: 0; padding: 0; font-size: 0.875rem; }
 .nav-menu .menu-panel { position: absolute; left: 0; right: 0; top: 100%; background: var(--bg); border-bottom: 1px solid var(--line); box-shadow: var(--pop-shadow); padding: 0.5rem var(--gutter) 1rem; }
 .nav-menu .nav-link { display: flex; min-height: 48px; font-size: 1.0625rem; color: var(--strong); padding-inline: 0.25rem; }
 .nav-menu .nav-link[aria-current="page"] { background: none; color: var(--accent-text); }
-/* The destinations and Try the demo fit on one line from 768 px, in English and German (site-hubs, hosting-in-header). */
+/* The destinations and Try the demo fit on one line from 768 px, in English and German (site-hubs, hosting-in-header, community-directory). */
 @media (min-width: 768px) {
   .nav-desktop { display: block; }
   .nav-menu { display: none; }

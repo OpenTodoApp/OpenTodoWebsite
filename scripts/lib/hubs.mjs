@@ -11,6 +11,8 @@ export const HUBS = [
   { id: 'get', label: 'Get OpenTodo', href: '/get/', prefixes: ['/get/'] },
   // Where to run OpenTodo (hosting-in-header): inside Get OpenTodo's addresses, current by the longer prefix.
   { id: 'hosting', label: 'Hosting', href: '/get/run/', prefixes: ['/get/run/'] },
+  // The community directory (community-directory): inside Get OpenTodo's addresses too, current by the longer prefix.
+  { id: 'community', label: 'Community', href: '/get/community/', prefixes: ['/get/community/'] },
   { id: 'blog', label: 'Blog', href: '/blog/', prefixes: ['/blog/', '/changelog/'] },
   { id: 'docs', label: 'Docs', href: '/docs/', prefixes: ['/docs/', '/developers/'] },
 ];

@@ -1,14 +1,14 @@
 ---
 // A community project as a card (community-showcase): its cover screenshot, icon, name, author
-// and platforms, linking to its entry on /get/community/. Used by the home page and Get OpenTodo.
+// and platforms, linking to its own page (community-directory). Used by the home page and Get OpenTodo.
 import { Picture } from 'astro:assets';
-import type { Project } from '../../lib/community';
+import { projectHref, type Project } from '../../lib/community';
 
 interface Props { project: Project; by?: string; headingLevel?: 3 | 4; lang?: string }
 const { project: p, by = 'by', headingLevel = 3, lang } = Astro.props;
 const H = (headingLevel === 4 ? "h4" : "h3") as "h3" | "h4";
 ---
-<a class="cc-card" href={`/get/community/#${p.slug}`} hreflang={lang && lang !== 'en' ? 'en' : undefined}>
+<a class="cc-card" href={projectHref(p)} hreflang={lang && lang !== 'en' ? 'en' : undefined}>
   <span class="cc-cover">
     <Picture src={p.cover.img} formats={['avif', 'webp']} widths={[400, 640, 960]} sizes="(min-width: 900px) 30rem, 92vw" alt="" loading="lazy" />
   </span>

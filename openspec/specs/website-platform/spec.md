@@ -330,7 +330,7 @@ A page SHALL show at most one notice above the header, such as the survey strip 
 `npm run check:dist` SHALL fail, naming the page and the rule, when the built site breaks one of the structure rules below.
 
 1. **Top-level sections.** A built page sits under a first path segment not in this list: `features`, `themes`, `learn`, `get`, `blog`, `changelog`, `docs`, `developers`, `about`, `support`, `security`, `privacy`, `accessibility`, `press-kit`, `status`, plus the language prefixes `de`, `fr`, `it`, `es`, `pt`, `zh` and `nl`. The check reads the list from this paragraph, so adding a section is a change to this requirement.
-2. **Header.** The header has more than six links, a page marks more than one as current, or a page under a hub's prefixes marks none.
+2. **Header.** The header has more than seven links, a page marks more than one as current, or a page under a hub's prefixes marks none.
 3. **Shared chrome.** A page lacks the site's shared header or footer. Docs served as shipped are exempt while the bundle has no `docs-content/`.
 4. **Headings.** Two pages share an `<h1>` and the pair isn't declared, with a reason, in `structure-pairs.json`.
 5. **Depth.** A page that isn't `noindex` is more than three links from the home page. A Docs or API page is missing from its section's navigation.
