@@ -13,7 +13,7 @@ import { NAV, SITE } from '../../lib/site';
 import { manifest } from '../../lib/bundle';
 import MsTodoLink from '../MsTodoLink.astro';
 import CommunityCard from '../community/CommunityCard.astro';
-import { PROJECTS } from '../../lib/community';
+import { FEATURED } from '../../lib/community';
 import { themes as libraryThemes } from '../../lib/themes';
 import { tokenStyle } from '../../../scripts/lib/themes.mjs';
 // How many languages quick add reads, from the pinned release (dutch-site): the count changes with a release.
@@ -136,7 +136,7 @@ const enLink = translated ? 'en' : undefined;
         <a class="lp-community-all" href="/get/community/" hreflang={enLink}>{s.ways.community.cta}<Icon name="arrow-right" size={16} /></a>
       </div>
       <ul class="lp-community-list plain">
-        {PROJECTS.map((p) => <li><CommunityCard project={p} by={s.ways.community.by} headingLevel={4} lang={lang} /></li>)}
+        {FEATURED.map((p) => <li><CommunityCard project={p} by={s.ways.community.by} headingLevel={4} lang={lang} /></li>)}
       </ul>
     </div>
     {latestPosts.length > 0 && (

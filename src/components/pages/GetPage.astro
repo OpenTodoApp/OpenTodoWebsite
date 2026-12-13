@@ -10,7 +10,7 @@ import Icon from '../Icon.astro';
 import LangNote from '../LangNote.astro';
 import RunChoice from '../RunChoice.astro';
 import CommunityCard from '../community/CommunityCard.astro';
-import { PROJECTS } from '../../lib/community';
+import { FEATURED } from '../../lib/community';
 import { canImport, manifest, versionTag } from '../../lib/bundle';
 import { platforms } from '../../lib/platforms';
 import { SITE } from '../../lib/site';
@@ -62,7 +62,7 @@ const switches = (await getCollection('switch', (e) => e.data.lang === 'en'))
       <h2 id="community-title">{s.communityH2}</h2>
       <p class="lede">{s.communityLede}</p>
       <ul class="grid get-community plain">
-        {PROJECTS.map((p) => <li><CommunityCard project={p} by={s.communityBy} lang={lang} /></li>)}
+        {FEATURED.map((p) => <li><CommunityCard project={p} by={s.communityBy} lang={lang} /></li>)}
       </ul>
       <p><a class="btn btn-secondary" href="/get/community/" hreflang={lang !== 'en' ? 'en' : undefined}>{s.communityAll}<Icon name="arrow-right" size={16} /></a></p>
     </div>

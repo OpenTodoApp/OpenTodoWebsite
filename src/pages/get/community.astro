@@ -1,8 +1,8 @@
 ---
 // /get/community/ (community-showcase): apps and tools that people outside the project built
 // for OpenTodo, by category, each with its screenshots, author, platforms, licence and links.
-// The list is src/lib/community.ts; the pictures are copied from each project's repository, so
-// nothing is loaded from GitHub. Plain HTML: the galleries scroll sideways without JavaScript.
+// The list is src/lib/community.ts; the pictures are copied from each project's repository or,
+// with its author's permission, its website (community-featured), so nothing is loaded from elsewhere. Plain HTML: the galleries scroll sideways without JavaScript.
 import { Picture } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
 import Icon from '../../components/Icon.astro';
@@ -52,7 +52,9 @@ const date = (iso: string) => new Date(`${iso}T00:00:00Z`).toLocaleDateString('e
               <ul class="project-facts plain">
                 <li><Icon name="user-round" size={16} /><span>by <a href={p.author.url}>{p.author.name}</a></span></li>
                 <li><Icon name="monitor-smartphone" size={16} /><span>{p.platforms.join(', ')}</span></li>
-                <li><Icon name="scale" size={16} /><span>{p.licence}, open source</span></li>
+                {p.licence
+                  ? <li><Icon name="scale" size={16} /><span>{p.licence}, open source</span></li>
+                  : p.source && <li><Icon name="code" size={16} /><span>{p.source}</span></li>}
               </ul>
               <p>{p.description}</p>
               <ul class="project-highlights">
@@ -61,9 +63,9 @@ const date = (iso: string) => new Date(`${iso}T00:00:00Z`).toLocaleDateString('e
               {p.note && <p class="project-caveat"><Icon name="circle-alert" size={16} /><span>{p.note}</span></p>}
               <p class="project-links">
                 {p.links.map((l) => <a class:list={['btn', l.primary ? 'btn-primary' : 'btn-secondary']} href={l.href}>{l.primary && <Icon name="download" size={16} />}{l.label}</a>)}
-                <a class="btn btn-secondary" href={p.repo}><Icon name="code" size={16} />Source code</a>
+                {p.repo && <a class="btn btn-secondary" href={p.repo}><Icon name="code" size={16} />Source code</a>}
               </p>
-              <p class="meta">Checked on {date(p.checkedOn)} · Screenshots from the project’s repository</p>
+              <p class="meta">Checked on {date(p.checkedOn)} · Screenshots from {p.shotsFrom ?? 'the project’s repository'}</p>
             </div>
             <div class="project-shots" role="region" aria-label={`${p.name} screenshots`} tabindex="0">
               <ul class="plain">
