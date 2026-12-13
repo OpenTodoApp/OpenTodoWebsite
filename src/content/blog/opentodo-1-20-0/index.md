@@ -15,6 +15,13 @@ OpenTodo 1.20.0 is out today, 12 December 2026, two days after 1.18.0. It is fir
 <!-- no-claim -->
 In December the server, the web app, the phone apps and the image went through a security audit, and 1.20.0 carries every fix. The ones that matter most: nothing can write in a deactivated account's name any more, including its routines; "Keep away from AI assistants" now holds for routines too; removing someone from a workspace ends their access to its sub-projects; attachments are shown in the browser only as one plain media type; and a stored token is sent only to the address it was entered for. The full list is in the [release notes](/changelog/#v1-20-0).
 
+<figure>
+<video controls muted playsinline preload="none" poster="/media/blog/opentodo-1-20-0/notes-poster.jpg" width="1280" height="720">
+<source src="/media/blog/opentodo-1-20-0/notes.mp4" type="video/mp4">
+</video>
+<figcaption>The new notes in under a minute: a quick note in the Stream, Markdown while you write, a voice note on a phone, two people writing in the same note, a plan in a note made into a project, and Resurface bringing an older note back. About 50 seconds, no sound.</figcaption>
+</figure>
+
 ## The Stream
 
 The Notes page has a third mode beside List and Graph: the **Stream**. At the top is a field for a quick note; below it, your notes as a journal, grouped by the day you wrote them. Type `#Kitchen` and `@call` in the field and the note goes into that project with that label. <kbd>Ctrl</kbd>+<kbd>Enter</kbd> saves it and keeps the field ready for the next one. A phone opens the Stream first. See [Write in the Stream](/docs/notes-stream/).
