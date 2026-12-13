@@ -27,7 +27,7 @@ Download the [Weekly review template](/features/templates/weekly-review/) and im
 
 Then create a saved view with the query `@review & due <= today` and pin it to the sidebar. When Friday comes, that view is your review checklist. [Saved views](/docs/views/) show a live count, so you can see at a glance whether the review is done.
 
-OpenTodo also has a guided weekly review of its own, in seven steps with live data. Its project walk shows one card per project, and only the projects that are due: each comes up every week unless you choose **Review every…** 2 weeks, month, quarter or paused for it (press <kbd>e</kbd> on its card). [The seven steps](/docs/review-and-statistics/#the-seven-steps) [How often a project comes up](/docs/review-intervals/#how-often-a-project-comes-up)
+OpenTodo also has a guided weekly review of its own, in eight steps with live data. Its project walk shows one card per project, and only the projects that are due: each comes up every week unless you choose **Review every…** 2 weeks, month, quarter or paused for it (press <kbd>e</kbd> on its card). [The eight steps](/docs/review-and-statistics/#the-eight-steps) [How often a project comes up](/docs/review-intervals/#how-often-a-project-comes-up)
 
 ## Make it stick
 

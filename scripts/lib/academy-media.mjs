@@ -14,6 +14,8 @@ export const BUDGETS = {
 };
 
 /** Every media manifest of the Academy, as { id, file, manifest }. */
+const readIf = (f) => (fs.existsSync(f) ? fs.readFileSync(f, 'utf8') : '');
+
 export function manifests(root = process.cwd()) {
   const out = [];
   const walk = (dir, group) => {
@@ -22,6 +24,8 @@ export function manifests(root = process.cwd()) {
       if (e.isDirectory() && !group) walk(path.join(dir, e.name), e.name);
       else if (e.isFile() && e.name.endsWith('.media.json')) {
         const slug = e.name.replace(/\.media\.json$/, '');
+        // A draft lesson is not published, so its media may wait for a later recording.
+        if (/^draft:\s*true\s*$/m.test(/^---\n([\s\S]*?)\n---/.exec(readIf(path.join(dir, `${slug}.md`)))?.[1] ?? '')) continue;
         out.push({ id: `${group}/${slug}`, file: path.join(dir, e.name), manifest: JSON.parse(fs.readFileSync(path.join(dir, e.name), 'utf8')) });
       }
     }

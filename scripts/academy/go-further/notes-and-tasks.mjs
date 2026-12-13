@@ -55,7 +55,7 @@ export async function scenes({ page, shot, clip, base, api }) {
       await editor.locator('a.note-ref', { hasText: 'Ask Jo for the venue quote' }).waitFor();
     });
     await step('Each line is now a task, dated, and a link to it', async () => {
-      await p.getByRole('button', { name: 'Complete Send Priya the slides' }).waitFor();
+      await p.getByRole('button', { name: 'Complete Send Priya the slides' }).last().waitFor();
     });
     await step('Done: the notes on top, the tasks right under them', async () => {
       await p.getByRole('button', { name: 'Done', exact: true }).click();

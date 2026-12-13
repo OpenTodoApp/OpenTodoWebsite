@@ -10,7 +10,7 @@ learn:
   - Approve or undo every change it proposes
   - Ask your list a question in plain words
   - Connect Claude or another AI tool, or give an agent its own account
-lessons: [assistant-setup, capture-by-describing, review-before-change, ask-your-list, claude-and-mcp, agent-accounts]
+lessons: [assistant-setup, review-before-change, ask-your-list, claude-and-mcp, agent-accounts]
 note: The assistant needs a model chosen by whoever runs the server. See AI on your terms.
 lastReviewed: 2026-12-10
 ---

@@ -155,10 +155,13 @@ export async function createRecorder({ base, images, media, manifest = null, req
 
   const { chromium } = await import('@playwright/test');
   const sharp = (await import('sharp')).default;
-  const browser = await chromium.launch(process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH } : {});
+  // A fake microphone (a steady tone) for the voice-note scenes; no scene hears a real one.
+  const fakeMic = ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream'];
+  const browser = await chromium.launch({ args: fakeMic, ...(process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH } : {}) });
   const [cookieName, cookieValue] = cookie.split('=');
   const context = async ({ phone = false, ...opts } = {}) => {
     const ctx = await browser.newContext({ viewport: phone ? PHONE : LAPTOP, deviceScaleFactor: phone ? 3 : 2, isMobile: phone, hasTouch: phone, colorScheme: 'light', timezoneId: 'Europe/London', locale: 'en-GB', ...opts });
+    await ctx.grantPermissions(['microphone'], { origin: base });
     if (clock) await ctx.clock.install({ time: CLOCK });
     await ctx.addCookies([{ name: cookieName, value: cookieValue, domain: new URL(base).hostname, path: '/' }]);
     return ctx;

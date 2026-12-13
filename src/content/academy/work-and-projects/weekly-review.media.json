@@ -1,26 +1,26 @@
 {
-  "release": "1.18.0",
-  "recordedOn": "2026-12-10",
+  "release": "1.20.0",
+  "recordedOn": "2026-12-12",
   "files": [
     {
       "name": "this-week-light.webp",
       "kind": "screenshot",
-      "bytes": 56026,
-      "sha256": "50bc80bc90292288a19e7237d82d1167940c8a7101568bde06ae80c2292c9763",
+      "bytes": 55764,
+      "sha256": "2d12651af61de25ab0c48b5681eec0fa38474fa216227ab31babe1e663606a39",
       "alt": "Statistics for This week on Friday: Done 6, up 6 on last week; On time 100 % of 6 tasks with a due date; a streak of 4 days; nothing tracked. Below, a chart of tasks completed per day this week, and completed tasks per project: Quarterly report 3, Client website 2, Team day out 1."
     },
     {
       "name": "this-week-dark.webp",
       "kind": "screenshot",
-      "bytes": 53002,
-      "sha256": "0642c3b146e9aec5f825fcfcff01cd4d5ba86837bf9be96810d3a3c8449e23e9",
+      "bytes": 52456,
+      "sha256": "cec06382d42d60d3170a4d7fd572d82fde7770ca0d7735b6ed61800d316c5caf",
       "alt": "Statistics for This week on Friday: Done 6, up 6 on last week; On time 100 % of 6 tasks with a due date; a streak of 4 days; nothing tracked. Below, a chart of tasks completed per day this week, and completed tasks per project: Quarterly report 3, Client website 2, Team day out 1."
     },
     {
       "name": "friday-review.mp4",
       "kind": "clip",
-      "bytes": 185951,
-      "sha256": "c95a382631cc934f6b5dfd3e3eb8e55a7cd21c2f921fda121f3a84585af1ec8e",
+      "bytes": 193324,
+      "sha256": "052826f3a584b5764c30e34c29698b0900359bc8b1f409d85fdfd16956462fb9",
       "duration": 17.6,
       "cues": [
         {
@@ -50,7 +50,7 @@
         },
         {
           "start": 13.93,
-          "end": 17.64,
+          "end": 17.56,
           "text": "Finish review records the time"
         }
       ],
@@ -59,20 +59,20 @@
     {
       "name": "friday-review-poster.jpg",
       "kind": "poster",
-      "bytes": 28900,
-      "sha256": "123521cdfa017ee2a56743e1f507437cd6eff102b40eceb7271b7f927310ef65"
+      "bytes": 29050,
+      "sha256": "2602e1c393221b55556e19805991237c23b7d044e0ee79c3c01e34d415e3c3cd"
     },
     {
       "name": "friday-review.en.vtt",
       "kind": "captions",
       "bytes": 444,
-      "sha256": "4e30120925c938d939810d8eac6b2b1cd508431e41cf9c670a8e0358fb08ee05"
+      "sha256": "6dc63d062bb3782866f58423bcd649f73a13fc88178347c6e6eb5a138277612d"
     },
     {
       "name": "friday-review.webm",
       "kind": "webm",
-      "bytes": 198164,
-      "sha256": "bf794cad14f5801dd45c56bfc6e2fb173b142252d9c5ba72dce902281f08bc12"
+      "bytes": 192894,
+      "sha256": "132f8ac7be90646d3d2b1cf8a794202f499ad9629b3634216d3ff92cf5da813b"
     }
   ]
 }

@@ -1,4 +1,6 @@
 ---
+# Draft until its clip is recorded on the pinned release (the local model could not record it on 1.20.0).
+draft: true
 title: Say what's on your mind
 need: "I have a paragraph in my head, not a list."
 query: ai turn notes into tasks
