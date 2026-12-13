@@ -42,7 +42,7 @@ async function send(p) {
   await p.getByText(/this month \d+% of your limit/).waitFor({ timeout: 200000 });
   const apply = p.getByRole('button', { name: /^Apply \d+ changes?$/ });
   // The proposal card follows the answer's text ("Preparing changes…").
-  await apply.waitFor({ timeout: 30000 }).catch(() => {});
+  await apply.waitFor({ timeout: 90000 }).catch(() => {});
   if (!(await apply.isVisible())) throw new Error(`the model answered without a proposal:\n${(await p.locator('body').innerText()).slice(-800)}`);
   // Since 1.20 a proposal with dates opens on its calendar; the list reads better in the clip.
   const proposal = p.getByText('Proposed changes').last().locator('xpath=ancestor::*[.//button[starts-with(normalize-space(.), "Apply")]][1]');
@@ -52,6 +52,9 @@ async function send(p) {
   // sometimes drops one or invents a project, and then the recording is tried again.
   const card = await p.getByText('Proposed changes').last().locator('xpath=ancestor::*[.//button[starts-with(normalize-space(.), "Apply")]][1]').innerText();
   const items = card.match(/New task in [^:]+: .+/g) ?? [];
+  // The recorder's clock is fixed in March but the model reads the server's real date, so a dated
+  // proposal would show the tasks as late: only an undated one is kept.
+  if (/\d{1,2} (Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)/.test(card)) throw new Error(`the proposal dates the tasks:\n${card}`);
   if (items.length !== 3 || /New project/.test(card) || !/vet/i.test(card) || !/insurance/i.test(card) || !/birthday card/i.test(card)) throw new Error(`the proposal is not the three tasks:\n${card}`);
 }
 
@@ -112,8 +115,14 @@ export async function scenes({ page, shot, clip, base }) {
   const { projects } = await (await page.request.get(`${base}/api/v1/projects`)).json();
   const project = projects.find((pr) => pr.id === added[0].project_id);
   const inbox = !project || project.is_inbox || project.inbox || project.name === 'Inbox';
+  let where = inbox ? 'The Inbox' : `The project ${project.name}`;
   await page.goto(inbox ? `${base}/inbox` : `${base}/project/${project.id}`);
-  await page.getByText(added[0].title).first().waitFor();
+  // A task the model dated today shows on Today rather than in the Inbox list.
+  if (!(await page.getByText(added[0].title).first().waitFor({ timeout: 15000 }).then(() => true, () => false))) {
+    await page.goto(`${base}/today`);
+    await page.getByText(added[0].title).first().waitFor();
+    where = 'Today';
+  }
   for (const name of [/Close the guide/i, /^Close$/, /Dismiss/, /Hide guide/i]) {
     const b = page.getByRole('button', { name }).first();
     if (await b.isVisible().catch(() => false)) { await b.click().catch(() => {}); break; }
@@ -121,6 +130,6 @@ export async function scenes({ page, shot, clip, base }) {
   await page.mouse.move(640, 760);
   await page.waitForTimeout(800);
   const list = added.map((t) => t.title).join(', ');
-  await shot('applied-tasks', { alt: `${inbox ? 'The Inbox' : `The project ${project.name}`} with the tasks the assistant proposed and Sam applied: ${list}, each marked Added by an AI assistant.`, clip: { x: 256, y: 0, width: 1024, height: 420 } });
+  await shot('applied-tasks', { alt: `${where} with the tasks the assistant proposed and Sam applied: ${list}, each marked Added by an AI assistant.`, clip: { x: 256, y: 0, width: 1024, height: 420 } });
   console.log(`  added to ${inbox ? 'Inbox' : project.name}: ${JSON.stringify(added.map((t) => ({ title: t.title, priority: t.priority, due: t.due })))}`);
 }
