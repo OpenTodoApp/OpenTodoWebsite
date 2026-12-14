@@ -103,7 +103,7 @@ export const PROJECTS: Project[] = [
     ],
     author: { name: 'Olli0103', url: 'https://github.com/Olli0103' },
     platforms: ['iPhone', 'Mac', 'Apple Watch'],
-    licence: null,
+    licence: 'MIT',
     icon: daylineIcon,
     cover: { img: daylineMac, alt: 'Dayline on the Mac: the sidebar with Inbox, Today and projects, Today with overdue and today’s tasks, and a task’s details', caption: 'Today on the Mac' },
     shots: [
@@ -116,11 +116,10 @@ export const PROJECTS: Project[] = [
       { label: 'Join the TestFlight beta', href: 'https://testflight.apple.com/join/XfPDGUBB', primary: true },
       { label: 'Website', href: 'https://dayline-todo.app/' },
     ],
-    source: 'The source code will be published with version 1.0.',
-    shotsFrom: 'the project’s website, with its author’s permission',
+    repo: 'https://github.com/OpenTodoApp/dayline-todo',
     featured: true,
     note: 'A free public beta through TestFlight, for iOS 26, macOS 26 and watchOS 26, tested with OpenTodo 1.15. It needs a full-access API token.',
-    checkedOn: '2026-12-13',
+    checkedOn: '2026-12-14',
   },
   {
     slug: 'doflow',

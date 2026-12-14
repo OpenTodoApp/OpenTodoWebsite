@@ -135,8 +135,8 @@ The Get OpenTodo page, in English and German, SHALL show the featured projects a
 - **THEN** they see the cards of Dayline and Buddy for OpenTodo, each opening its project's page, and no card for DoFlow, Odot or otclip
 
 #### Scenario: Source not published yet
-- **WHEN** a visitor reads Dayline's page, `/get/community/dayline/`
-- **THEN** it says the source code will be published with version 1.0, shows no licence and no Source code link, and says its screenshots come from the project's website with its author's permission
+- **WHEN** a project's entry in `src/lib/community.ts` has no repository and says its source code will be published with version 1.0
+- **THEN** its page says so in place of its licence, shows no Source code link, and says where its screenshots come from
 
 #### Scenario: No licence stated
 - **WHEN** a visitor reads DoFlow's page
