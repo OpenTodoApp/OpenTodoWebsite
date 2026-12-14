@@ -1,0 +1,116 @@
+---
+// /get/family/ (family-page): OpenTodoFamily, the project's own app for people who live together,
+// opened by the header's announcement link. What it is, why it exists, how it relates to OpenTodo
+// (same workspace, separate server), that it is early work, and its screenshots. Facts and pictures
+// come from src/lib/family.ts. Plain HTML: the gallery scrolls sideways without JavaScript.
+import { Picture } from 'astro:assets';
+import Base from '../../../layouts/Base.astro';
+import Icon from '../../../components/Icon.astro';
+import { FAMILY as F } from '../../../lib/family';
+
+const date = (iso: string) => new Date(`${iso}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+---
+<Base title={`${F.name}: a home app on your OpenTodo`} description={`${F.name} is a new, separate app for people who live together: chores, shopping, lists and meals, kept in a workspace of your own OpenTodo server.`} crumbs={[{ name: 'Get OpenTodo', href: '/get/' }, { name: F.name, href: F.href }]}>
+  <section class="page-head family-head" aria-labelledby="family-name">
+    <div class="wrap">
+      <p class="family-new"><span>New</span> Early work, made by the OpenTodo project</p>
+      <div class="family-title">
+        <Picture src={F.icon} formats={['avif', 'webp']} widths={[72, 144]} sizes="72px" alt="" class="family-icon" />
+        <div>
+          <h1 id="family-name">{F.name}</h1>
+          <p class="lede">{F.tagline} A simple app for people who live together, on a workspace of your own OpenTodo.</p>
+        </div>
+      </div>
+      <p class="family-links">
+        <a class="btn btn-primary" href={F.demo}>Try the demo</a>
+        <a class="btn btn-secondary" href={F.install}>Install it</a>
+        <a class="btn btn-secondary" href={F.repo}><Icon name="code" size={16} />Source code</a>
+      </p>
+    </div>
+  </section>
+
+  <section class="section family-gallery" aria-label={`${F.name} screenshots`}>
+    <div class="wrap">
+      <div class="family-shots" role="region" aria-label={`${F.name} screenshots, scroll sideways`} tabindex="0">
+        <ul class="plain">
+          {F.shots.map((s, i) => (
+            <li class:list={{ phone: s.phone }}>
+              <figure>
+                <Picture src={s.img} formats={['avif', 'webp']} widths={s.phone ? [240, 360, 480] : [480, 720, 960, 1280]} sizes={s.phone ? '(min-width: 900px) 14rem, 45vw' : '(min-width: 900px) 40rem, 88vw'} alt={s.alt} loading={i === 0 ? 'eager' : 'lazy'} />
+                <figcaption>{s.caption}</figcaption>
+              </figure>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section family-body">
+    <div class="wrap narrow">
+      <h2 id="what">What it is</h2>
+      <p>A home app for whoever lives with you: partners, flatmates, children, grandparents. It opens on what needs doing today, and leaves out everything else a task manager can do.</p>
+      <ul class="family-parts plain">
+        {F.parts.map((p) => <li><Icon name={p.icon} size={18} /><span><strong>{p.name}.</strong> {p.line}</span></li>)}
+      </ul>
+      <p>People without an account, such as small children, are added in the app with a name, a drawing and a colour. It runs on a phone and on a shared tablet in the kitchen, in English and Italian.</p>
+
+      <h2 id="why">Why we made it</h2>
+      <p>OpenTodo is for the person who wants everything: projects, filters, reminders, routines. Most people at home do not want a task manager. They want to know what to buy, what is for dinner and who empties the dishwasher, and they do not want to be told off about it.</p>
+      <p>So OpenTodoFamily is a second, smaller door onto the same tasks. Whoever wants everything keeps opening OpenTodo; the others open OpenTodoFamily, and both see the same things. It follows a few rules:</p>
+      <ul class="family-rules">
+        <li>Chores are taken, not handed out. A new chore belongs to anyone until someone says “I’ll take it”.</li>
+        <li>You can hand over a whole part of the home, remembering included.</li>
+        <li>No blame: no red, no leaderboards, no streaks to keep.</li>
+        <li>The app suggests, a person confirms.</li>
+        <li>You can always leave.</li>
+      </ul>
+
+      <h2 id="opentodo">It uses OpenTodo, and runs on its own</h2>
+      <!-- no-claim -->
+      <p>OpenTodoFamily is not part of OpenTodo and is not inside the OpenTodo app. It is a separate app with its own server, which you host next to your OpenTodo server.</p>
+      <ul class="family-facts plain">
+        <li><Icon name="server" size={18} /><span><strong>You need an OpenTodo server</strong>, version {F.minOpenTodo} or later. Already have one? Add OpenTodoFamily beside it. Starting fresh? Its Docker Compose file starts both.</span></li>
+        <li><Icon name="users" size={18} /><span><strong>Everything is kept in OpenTodo</strong>, in a <a href="/docs/workspaces/">workspace</a> for your home. OpenTodoFamily keeps only sign-ins and its settings. A chore taken in OpenTodoFamily is in that person’s Today in OpenTodo, and the kitchen tablet shows when it is done.</span></li>
+        <li><Icon name="arrow-right" size={18} /><span><strong>Stop using it and it all stays</strong>, readable in OpenTodo.</span></li>
+        <li><Icon name="bell" size={18} /><span><strong>Over https</strong>, phones can install it, open it without a network and receive notifications. The <a href={F.install}>install guide</a> shows how, with Docker, in about ten minutes.</span></li>
+      </ul>
+
+      <h2 id="early">New, and early</h2>
+      <p>OpenTodoFamily is new. It runs, and it has not yet lived in a real home: expect rough edges, and tell us what you find on <a href={`${F.repo}/issues`}>GitHub</a>. It is made by the OpenTodo project and is free software under the {F.licence} licence, like OpenTodo.</p>
+      <p>The <a href={F.demo}>demo</a> keeps everything in your browser and starts again every day, so you can try it without a server.</p>
+      <p class="meta">Checked on {date(F.checkedOn)} against its repository · Screenshots from its demo</p>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .family-new { display: flex; align-items: center; gap: 0.5rem; margin: 0 0 1rem; color: var(--muted); font-size: 0.9375rem; }
+  .family-new span { padding: 0.1rem 0.55rem; border-radius: 999px; background: var(--accent); color: var(--on-accent); font-weight: 650; font-size: 0.8125rem; }
+  .family-title { display: flex; align-items: flex-start; gap: 1rem; }
+  @media (max-width: 480px) { .family-title :global(.family-icon) { width: 56px; height: 56px; border-radius: 14px; } }
+  .family-title :global(picture) { flex: none; display: block; line-height: 0; }
+  .family-title :global(.family-icon) { flex: none; width: 72px; height: 72px; border-radius: 18px; }
+  .family-title h1 { margin: 0; }
+  .family-title .lede { margin: 0.35rem 0 0; }
+  .family-links { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1.5rem 0 0; }
+
+  .family-gallery { padding-block: 1rem 0; }
+  .family-shots { overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; border-radius: var(--radius-sm); padding-bottom: 0.5rem; }
+  .family-shots:focus-visible { outline: 2px solid var(--ot-focus); outline-offset: 2px; }
+  .family-shots ul { display: flex; gap: 1rem; margin: 0; padding: 0; list-style: none; width: max-content; }
+  .family-shots li { scroll-snap-align: start; width: min(40rem, 88vw); }
+  .family-shots li.phone { width: min(14rem, 45vw); }
+  .family-shots figure { margin: 0; }
+  .family-shots :global(img) { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--sunken); }
+  .family-shots li.phone :global(img) { border-radius: 18px; }
+  .family-shots figcaption { margin-top: 0.45rem; font-size: 0.875rem; color: var(--muted); }
+
+  .family-body h2 { margin-top: 2.25rem; }
+  .family-body h2:first-child { margin-top: 0; }
+  .family-parts, .family-facts { margin: 0 0 1rem; padding: 0; list-style: none; }
+  .family-parts li, .family-facts li { display: flex; gap: 0.65rem; align-items: flex-start; padding: 0.35rem 0; }
+  .family-parts :global(.icon), .family-facts :global(.icon) { flex: none; margin-top: 0.2em; color: var(--accent-text); }
+  .family-rules { padding-left: 1.25rem; }
+  .family-rules li { padding: 0.15rem 0; }
+</style>

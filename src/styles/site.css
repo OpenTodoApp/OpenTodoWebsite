@@ -141,6 +141,15 @@ pre code { background: none; border: 0; padding: 0; font-size: 0.875rem; }
   .nav-desktop .nav-link { padding-inline: 0.4rem; font-size: 0.875rem; }
   .header-demo { padding-inline: 0.6rem; }
 }
+/* The announcement link (family-page): a soft accent pill, a little more visible than the
+   destinations. From 1200 px between them and Try the demo; first in the phone menu below 768 px;
+   not shown between, where the destinations and Try the demo fill the line. */
+.header-new { display: inline-flex; align-items: center; gap: 0.45rem; white-space: nowrap; text-decoration: none; font-weight: 600; font-size: 0.875rem; color: var(--strong); background: color-mix(in srgb, var(--accent) 9%, var(--bg)); border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent); border-radius: 999px; padding: 0.3rem 0.8rem 0.3rem 0.35rem; }
+.header-new:hover { background: color-mix(in srgb, var(--accent) 15%, var(--bg)); }
+.header-new-tag { padding: 0.05rem 0.45rem; border-radius: 999px; background: var(--accent); color: var(--on-accent); font-size: 0.75rem; font-weight: 650; }
+.header-tools > .header-new { display: none; }
+.header-new-menu { margin: 0.5rem 0; font-size: 1rem; min-height: 44px; padding-right: 1rem; }
+@media (min-width: 1200px) { .header-tools > .header-new { display: inline-flex; } }
 /* The Microsoft To Do notice: one line in the home page's Use it card (site-hubs). */
 .ms-todo-line { margin: 0.5rem 0 0; font-size: 0.9375rem; }
 .get-aside { display: grid; gap: 0.75rem; align-content: start; }

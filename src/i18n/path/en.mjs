@@ -17,6 +17,7 @@ export default {
     'OpenTodo on GitHub': 'OpenTodo on GitHub',
     'Star on GitHub': 'Star on GitHub',
     'Try the demo': 'Try the demo',
+    'New': 'New',
     'Menu': 'Menu',
     'Main': 'Main',
     'Product': 'Product',
