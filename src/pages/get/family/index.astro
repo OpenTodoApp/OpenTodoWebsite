@@ -91,7 +91,9 @@ const date = (iso: string) => new Date(`${iso}T00:00:00Z`).toLocaleDateString('e
   @media (max-width: 480px) { .family-title :global(.family-icon) { width: 56px; height: 56px; border-radius: 14px; } }
   .family-title :global(picture) { flex: none; display: block; line-height: 0; }
   .family-title :global(.family-icon) { flex: none; width: 72px; height: 72px; border-radius: 18px; }
-  .family-title h1 { margin: 0; }
+  .family-title > div { min-width: 0; }
+  .family-title h1 { margin: 0; overflow-wrap: anywhere; }
+  @media (max-width: 400px) { .family-title h1 { font-size: 1.875rem; } }
   .family-title .lede { margin: 0.35rem 0 0; }
   .family-links { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1.5rem 0 0; }
 
