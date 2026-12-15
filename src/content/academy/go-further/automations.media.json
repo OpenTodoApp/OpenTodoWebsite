@@ -1,12 +1,12 @@
 {
-  "release": "1.20.0",
-  "recordedOn": "2026-12-12",
+  "release": "1.21.1",
+  "recordedOn": "2026-12-15",
   "files": [
     {
       "name": "review-rule.mp4",
       "kind": "clip",
-      "bytes": 244890,
-      "sha256": "4b892e296e87df93e963afc3a819bf7baa36e9149fd263c3dae1ee4bf128e487",
+      "bytes": 237848,
+      "sha256": "baf4bfd02743f9f82769ad1368fda35d8f1325ff5bbbb69b3276b3f136d5b2e5",
       "duration": 17.7,
       "cues": [
         {
@@ -21,11 +21,11 @@
         },
         {
           "start": 5.33,
-          "end": 6.83,
+          "end": 6.84,
           "text": "Add step: Create tasks"
         },
         {
-          "start": 6.83,
+          "start": 6.84,
           "end": 10.1,
           "text": "Text: \"Review:\" and / for the task that triggered"
         },
@@ -50,8 +50,8 @@
     {
       "name": "review-rule-poster.jpg",
       "kind": "poster",
-      "bytes": 27579,
-      "sha256": "daec1150c2db08355753daa9f8c087fc107b2413eca6d1d10ab15331d77193af"
+      "bytes": 27386,
+      "sha256": "80328ec347115146dca6cb7531c20dccc7d828e44502ab82f17c3684d5c3c898"
     },
     {
       "name": "review-rule.en.vtt",
@@ -62,8 +62,8 @@
     {
       "name": "review-rule.webm",
       "kind": "webm",
-      "bytes": 262760,
-      "sha256": "081e6b2a0d50c1a464a5f759e20a3716371fc75250f698c29830638b073455c5"
+      "bytes": 262014,
+      "sha256": "63baae91d4b1d0b7bbd5c88f082ffe1e7d1ae0317f23dcb04a0fb470a8743bb1"
     },
     {
       "name": "routine-light.webp",

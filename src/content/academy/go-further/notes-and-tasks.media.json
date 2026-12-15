@@ -1,13 +1,13 @@
 {
-  "release": "1.20.0",
-  "recordedOn": "2026-12-12",
+  "release": "1.21.1",
+  "recordedOn": "2026-12-15",
   "files": [
     {
       "name": "meeting-to-tasks.mp4",
       "kind": "clip",
-      "bytes": 185417,
-      "sha256": "2e9c33eb59c1e8e4344215706bb6fe8f102df2fc48fb508dff8a26e06a52ca66",
-      "duration": 19,
+      "bytes": 220696,
+      "sha256": "106c3865ea5bcff61681bac986a1fec65e2a6ea48fbef0615fda0434bf9f6c44",
+      "duration": 19.1,
       "cues": [
         {
           "start": 0.4,
@@ -31,7 +31,7 @@
         },
         {
           "start": 13.93,
-          "end": 19.04,
+          "end": 19.08,
           "text": "Done: the notes on top, the tasks right under them"
         }
       ],
@@ -40,20 +40,20 @@
     {
       "name": "meeting-to-tasks-poster.jpg",
       "kind": "poster",
-      "bytes": 40560,
-      "sha256": "5c437b094e14d04014d3b0ef60376e13c9ba2693b13a54dc3fa2ede2d366fab8"
+      "bytes": 40766,
+      "sha256": "59803784e724c62ec8e5e055d0b05fdb131828e136c6785904cac9f022c5ca96"
     },
     {
       "name": "meeting-to-tasks.en.vtt",
       "kind": "captions",
       "bytes": 430,
-      "sha256": "52948ad95e3ff5291de244657b5b85f43187361481a6a210e3ed47e3b919586f"
+      "sha256": "6f4359186984d047b3af552549776563ca9275f995c3a2f91dbb95b7e406dda1"
     },
     {
       "name": "meeting-to-tasks.webm",
       "kind": "webm",
-      "bytes": 202700,
-      "sha256": "d820f5199062891fd126ce7a8716decb03bda731d33323329359a9b092a0b439"
+      "bytes": 207871,
+      "sha256": "92e8c0c2eef9b5e132b8a95bb62f73436b9f0d2b8aec955412fb0a4bc98fe11e"
     },
     {
       "name": "linked-back-light.webp",

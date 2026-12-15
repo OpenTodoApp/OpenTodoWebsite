@@ -1,6 +1,6 @@
 {
-  "release": "1.20.0",
-  "recordedOn": "2026-12-12",
+  "release": "1.21.1",
+  "recordedOn": "2026-12-15",
   "files": [
     {
       "name": "bottom-bar-light.webp",
@@ -33,8 +33,8 @@
     {
       "name": "phone-add.mp4",
       "kind": "clip",
-      "bytes": 130782,
-      "sha256": "add2606232bd1780451e33175627897caf0111b68d638c7e0e9d3fde22a78aed",
+      "bytes": 127130,
+      "sha256": "65094c4015651fafdf188a11cb70e17c50d984e3d443e0c097e4640c34ff8ce3",
       "duration": 14.6,
       "phone": true,
       "cues": [
@@ -50,16 +50,16 @@
         },
         {
           "start": 4.8,
-          "end": 7.71,
+          "end": 7.7,
           "text": "Type the task; \"tomorrow\" becomes a chip"
         },
         {
-          "start": 7.71,
-          "end": 10.05,
+          "start": 7.7,
+          "end": 10.04,
           "text": "Tap the arrow; the sheet stays open"
         },
         {
-          "start": 10.05,
+          "start": 10.04,
           "end": 14.6,
           "text": "Close it, open Upcoming: there for tomorrow"
         }
@@ -69,20 +69,20 @@
     {
       "name": "phone-add-poster.jpg",
       "kind": "poster",
-      "bytes": 16602,
-      "sha256": "46d50696ed134ff32a68107286e0503d0099b647d70323a430bbe0a79b38f07f"
+      "bytes": 16744,
+      "sha256": "859a4b4bcdd372b523c4979c8fd026cecdfc159d2bd41a30d00654ca80720c04"
     },
     {
       "name": "phone-add.en.vtt",
       "kind": "captions",
       "bytes": 361,
-      "sha256": "e807addb46850130be8322ad2bde40ba17d10d9824a6786ae94fef2af7b23e1e"
+      "sha256": "48ff4470f30b41a25374f060c49b7e3a4e9f647fb8ac7688238387027886e67f"
     },
     {
       "name": "phone-add.webm",
       "kind": "webm",
-      "bytes": 116341,
-      "sha256": "0a7f8194f6f1ff3147bccb17562244ae80cf86fe15aca9c6305f660ffa5cf137"
+      "bytes": 111127,
+      "sha256": "2a604833a4d0224f84b13800e8163660db62b9b8a8a4dabc3a07e4a25c7904c0"
     }
   ]
 }

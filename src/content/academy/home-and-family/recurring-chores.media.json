@@ -1,37 +1,37 @@
 {
-  "release": "1.20.0",
-  "recordedOn": "2026-12-12",
+  "release": "1.21.1",
+  "recordedOn": "2026-12-15",
   "files": [
     {
       "name": "bins-every-tuesday.mp4",
       "kind": "clip",
-      "bytes": 124643,
-      "sha256": "a144930795182a711404daa1069f515d5e5eabcf88b46863bd803ed708c3ac91",
-      "duration": 16.2,
+      "bytes": 129521,
+      "sha256": "5db3b159e977e140f0ccbc92c12eadd4d79ed791419c8601db1d6b74bab2a8ba",
+      "duration": 16.3,
       "cues": [
         {
           "start": 0.4,
-          "end": 3.35,
+          "end": 3.34,
           "text": "Type the chore with its rule in quick add"
         },
         {
-          "start": 3.35,
-          "end": 7.02,
+          "start": 3.34,
+          "end": 7.01,
           "text": "Quick add reads it: every week on Tuesday, from 4 March"
         },
         {
-          "start": 7.02,
-          "end": 10.02,
+          "start": 7.01,
+          "end": 10.01,
           "text": "Enter: the bins are on the list, due tomorrow"
         },
         {
-          "start": 10.02,
-          "end": 11.52,
+          "start": 10.01,
+          "end": 11.51,
           "text": "Bins out? Tick them"
         },
         {
-          "start": 11.52,
-          "end": 16.24,
+          "start": 11.51,
+          "end": 16.28,
           "text": "They are back on Tuesday 11 March, by themselves"
         }
       ],
@@ -40,20 +40,20 @@
     {
       "name": "bins-every-tuesday-poster.jpg",
       "kind": "poster",
-      "bytes": 27380,
-      "sha256": "7f1643eb48cf1103300020f1f22704f9b0569b835444bd4a92e64d14d3ef5eab"
+      "bytes": 27361,
+      "sha256": "000ee4f057c220e7f4b602bb0b2719cc9537b0bfee8663dbd9e15e3682fab316"
     },
     {
       "name": "bins-every-tuesday.en.vtt",
       "kind": "captions",
       "bytes": 385,
-      "sha256": "5f969a7d4ddb7bb69635cb76d51c1c86ce04a05df61b96e688ddce7f26496248"
+      "sha256": "d3fc9d80908b161e717605c5a2b1456d855d60a09a7afd5dfe51d7da4dca8a0b"
     },
     {
       "name": "bins-every-tuesday.webm",
       "kind": "webm",
-      "bytes": 152473,
-      "sha256": "9eaeec2a58e583f80635bbca14be59d745cff63cfda3b770d4d549719e80c3c9"
+      "bytes": 135171,
+      "sha256": "4a3091b3fd90ea361846b11725a9b864d9ab1abd80d4d5c8caf20291e61a895f"
     },
     {
       "name": "chores-light.webp",
@@ -72,15 +72,15 @@
     {
       "name": "repeat-tab-light.webp",
       "kind": "screenshot",
-      "bytes": 54184,
-      "sha256": "49e4225615ecee8ac8d986fb20b4a7b8fd57383d77151b079afd2403c04bd1dc",
+      "bytes": 57104,
+      "sha256": "5ad02561b840b5950cff755a8de86e2cc019ef39d332b8452ee3aed518abb0af",
       "alt": "Water the plants open, with the Repeat tab: Every 3 days after completion, the common rules from Every day to Custom…, the rule field, the next dates Thu 6 Mar, Sun 9 Mar and Wed 12 Mar, and the buttons Skip and This occurrence only."
     },
     {
       "name": "repeat-tab-dark.webp",
       "kind": "screenshot",
-      "bytes": 51262,
-      "sha256": "f6e3642661553832e48db8b09a9a6a3b98df3e8df06c43fe9d855d33ac00d2e6",
+      "bytes": 54086,
+      "sha256": "dcbe0c4b253829f7c34ba3e3db801f81066f4a49a56eb42c21f4ca463793b81e",
       "alt": "Water the plants open, with the Repeat tab: Every 3 days after completion, the common rules from Every day to Custom…, the rule field, the next dates Thu 6 Mar, Sun 9 Mar and Wed 12 Mar, and the buttons Skip and This occurrence only."
     }
   ]

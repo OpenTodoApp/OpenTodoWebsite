@@ -1,6 +1,6 @@
 {
-  "release": "1.20.0",
-  "recordedOn": "2026-12-12",
+  "release": "1.21.1",
+  "recordedOn": "2026-12-15",
   "files": [
     {
       "name": "template-preview-light.webp",
@@ -19,22 +19,22 @@
     {
       "name": "moving-board.mp4",
       "kind": "clip",
-      "bytes": 395268,
-      "sha256": "e7ec237fd6a9243274e5a6dfe85785d922411e66844241c58a482ace7528d43c",
+      "bytes": 390866,
+      "sha256": "73b847cdd75070aa0bad855e0a0b9833e21a54e106ba8e94a4532afd7b2a2dd5",
       "duration": 16.7,
       "cues": [
         {
           "start": 0.4,
-          "end": 3.54,
+          "end": 3.53,
           "text": "Select + next to Projects, then From a template"
         },
         {
-          "start": 3.54,
-          "end": 5.74,
+          "start": 3.53,
+          "end": 5.73,
           "text": "Type moving and open Moving house"
         },
         {
-          "start": 5.74,
+          "start": 5.73,
           "end": 8.47,
           "text": "Its dates count from today. Select Create"
         },
@@ -45,7 +45,7 @@
         },
         {
           "start": 11.34,
-          "end": 16.72,
+          "end": 16.68,
           "text": "Boxes needed sooner? Drag them to Six weeks before"
         }
       ],
@@ -54,20 +54,20 @@
     {
       "name": "moving-board-poster.jpg",
       "kind": "poster",
-      "bytes": 44976,
-      "sha256": "93b46ccb2c7e9b525ab569c1564b89d62760e4a522e68018066f3d4e4d13a46d"
+      "bytes": 44826,
+      "sha256": "3d54af177f3b3662a2655a4acbc143b5c461aa701268321306eb37f7b9ecc426"
     },
     {
       "name": "moving-board.en.vtt",
       "kind": "captions",
       "bytes": 391,
-      "sha256": "7f4dbbaa0a9b0ef976c090a010d3d107a47be95d21006ae73fdc8c706ea82576"
+      "sha256": "7d59232c030e7389c6e784267750b94e781b84a3c4c3684be008712dab8c0364"
     },
     {
       "name": "moving-board.webm",
       "kind": "webm",
-      "bytes": 463385,
-      "sha256": "f0b2c87c986c09d0a8400eb39b626fadfc2d4b9572de55e8f3a7b185bb889032"
+      "bytes": 473003,
+      "sha256": "56d76c3041d8b28dc89a9ef97332f82e0516b465645c581fbf1608f064ecb973"
     },
     {
       "name": "board-light.webp",

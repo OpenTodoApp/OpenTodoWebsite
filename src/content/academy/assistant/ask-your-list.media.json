@@ -1,13 +1,13 @@
 {
-  "release": "1.20.0",
-  "recordedOn": "2026-12-12",
+  "release": "1.21.1",
+  "recordedOn": "2026-12-15",
   "files": [
     {
       "name": "ask-alex.mp4",
       "kind": "clip",
-      "bytes": 176670,
-      "sha256": "1559e4101e175e0e585bc0b96a1ae2a9f1f6df1f71fa141bc5fa252835795cda",
-      "duration": 12.8,
+      "bytes": 111137,
+      "sha256": "675b2642150a91ef4c0851479cd7d877e1c8ece1aab5f9e23fad39b98b78af47",
+      "duration": 10,
       "cues": [
         {
           "start": 0.4,
@@ -26,7 +26,7 @@
         },
         {
           "start": 9.97,
-          "end": 12.76,
+          "end": 11.17,
           "text": "Looked at 3 tasks shows exactly what it read"
         }
       ],
@@ -35,33 +35,33 @@
     {
       "name": "ask-alex-poster.jpg",
       "kind": "poster",
-      "bytes": 37653,
-      "sha256": "ffa2fe266a63fc585a87a1a235427ebf114dce21de3211074f7e74856c7592fe"
+      "bytes": 42929,
+      "sha256": "4a6dc89481d8a1cd80ee1d48ad158de43985013281bb25aa0b834de5e4d9066b"
     },
     {
       "name": "ask-alex.en.vtt",
       "kind": "captions",
       "bytes": 323,
-      "sha256": "7004869b39207dc9d0a4a068f95f1eef56db015b9696ad0c766099c914693f98"
+      "sha256": "25136e5e422c7a368228b508e34bc3c27c0ca05c2963474f705abf695cd316ee"
     },
     {
       "name": "ask-alex.webm",
       "kind": "webm",
-      "bytes": 172869,
-      "sha256": "4487fdc36039ddc1f170ca530d80040b44c2c202fcb67378b4b55ef74a1c9691"
+      "bytes": 117325,
+      "sha256": "fd7d9a66c084f1a5be5e16ec4c1c264c4b1242da2d2898aeef3200bc6433df0f"
     },
     {
       "name": "answer-light.webp",
       "kind": "screenshot",
-      "bytes": 81264,
-      "sha256": "f2f5f285ec0084ea6d66afc396cd05d4821e84adfb8fe7982e663ed80667470c",
+      "bytes": 94936,
+      "sha256": "419586a7db5c8379ed31e8fae65d0dfd113ea3c4f3d4f19204028e12a344fca9",
       "alt": "Today with the assistant open on the right. Under the question \"Find my tasks about Alex\", the answer: Looked at 3 tasks, opened to list Return Alex's cake tin, Book a table for Alex's birthday and Help Alex move the sofa; then the answer lists the same three tasks with their due dates; at the bottom the tokens used and the share of the monthly limit, and under the message box Model server with the model's name."
     },
     {
       "name": "answer-dark.webp",
       "kind": "screenshot",
-      "bytes": 76904,
-      "sha256": "092e8448a9973a3de7868247a9f182ef44b0817168d5530573c2dd0b83da587f",
+      "bytes": 90512,
+      "sha256": "02d94bb638d708344358127f94c2650bcc7f5d0bfdc2c9cf63792d27e2e5ea38",
       "alt": "Today with the assistant open on the right. Under the question \"Find my tasks about Alex\", the answer: Looked at 3 tasks, opened to list Return Alex's cake tin, Book a table for Alex's birthday and Help Alex move the sofa; then the answer lists the same three tasks with their due dates; at the bottom the tokens used and the share of the monthly limit, and under the message box Model server with the model's name."
     }
   ]

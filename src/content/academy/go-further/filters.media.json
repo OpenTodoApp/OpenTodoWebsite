@@ -1,6 +1,6 @@
 {
-  "release": "1.20.0",
-  "recordedOn": "2026-12-12",
+  "release": "1.21.1",
+  "recordedOn": "2026-12-15",
   "files": [
     {
       "name": "builder-light.webp",
@@ -19,22 +19,22 @@
     {
       "name": "dashboard-light.webp",
       "kind": "screenshot",
-      "bytes": 57922,
-      "sha256": "bca8f18e4a6fc73608f6c00605eed6dde7904e08171785904bb5389bdbbc611e",
+      "bytes": 57824,
+      "sha256": "ee94338a4ac32e084bd7b9bc4dc5027a049afc339f5697aca4a175d2f47aed18",
       "alt": "The dashboard Morning, 3 of 6 panels, with three saved views side by side: Due this week with six tasks from Home and Work, Errands with Buy light bulbs and Pick up the dry cleaning, and Waiting for with Council: date for the new bins and Priya: signed contract."
     },
     {
       "name": "dashboard-dark.webp",
       "kind": "screenshot",
-      "bytes": 55856,
-      "sha256": "03f89f624bbe299b19c428fbcde4bce04dd84b7291775cfa163e74268397f216",
+      "bytes": 55888,
+      "sha256": "42c4d35b07370675f92df59ae4899dfb2b736ad0b06cff2cfb1109058402443d",
       "alt": "The dashboard Morning, 3 of 6 panels, with three saved views side by side: Due this week with six tasks from Home and Work, Errands with Buy light bulbs and Pick up the dry cleaning, and Waiting for with Council: date for the new bins and Priya: signed contract."
     },
     {
       "name": "build-a-filter.mp4",
       "kind": "clip",
-      "bytes": 242666,
-      "sha256": "5e1c0eac6f824b309bb17787b653b1c4ff3cf1978227934e304e36f33f96aaa4",
+      "bytes": 244301,
+      "sha256": "fd8efdadb87f29f667dcb03ac71c9bccec275bca216d0c766c8c25b21b432078",
       "duration": 16.8,
       "cues": [
         {
@@ -73,20 +73,20 @@
     {
       "name": "build-a-filter-poster.jpg",
       "kind": "poster",
-      "bytes": 45570,
-      "sha256": "1c76399a562a281759b5533c4b5a4ceecdfeca065a77d0883b39095099199fac"
+      "bytes": 45069,
+      "sha256": "63ba83ca70a8550bb32c0d2f3c3f82cd3f6c3b274e8dfd3837c2b19589887a5a"
     },
     {
       "name": "build-a-filter.en.vtt",
       "kind": "captions",
       "bytes": 430,
-      "sha256": "73ad33b42432da4a071265110011a014c78f9857de24533957f88ba44cf71501"
+      "sha256": "b1334bf959fbb307b82ff513f10f1cff64ff517bacf1c83e5087e12ddcffade0"
     },
     {
       "name": "build-a-filter.webm",
       "kind": "webm",
-      "bytes": 252964,
-      "sha256": "50ce9cc9961369d95dd435b614fd228fc5b475d899faa2ec2b4740456e8118e1"
+      "bytes": 274684,
+      "sha256": "83c058a2c9cb4bd828159a8f8834d2d45eafaf89d536a36c53161f4cef49b6b3"
     }
   ]
 }
