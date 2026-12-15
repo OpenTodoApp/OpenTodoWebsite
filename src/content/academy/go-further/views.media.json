@@ -1,12 +1,12 @@
 {
-  "release": "1.20.0",
-  "recordedOn": "2026-12-12",
+  "release": "1.21.1",
+  "recordedOn": "2026-12-15",
   "files": [
     {
       "name": "launch-view.mp4",
       "kind": "clip",
-      "bytes": 206213,
-      "sha256": "8082873e00ed3799ee2f0959305d2fed518f94a4dcc713ea3c7ee83cfef2e878",
+      "bytes": 204482,
+      "sha256": "9f2aeca5a32484afbdef77d6519e56c9ce6a3aeb87476ae98325f88ddbb1f905",
       "duration": 18,
       "cues": [
         {
@@ -36,7 +36,7 @@
         },
         {
           "start": 14.2,
-          "end": 18.04,
+          "end": 17.96,
           "text": "Close it: Channel stays on its rows"
         }
       ],
@@ -45,33 +45,33 @@
     {
       "name": "launch-view-poster.jpg",
       "kind": "poster",
-      "bytes": 36968,
-      "sha256": "87bd3d188e192ef26c9e91b41a4b98b917dcd7a49166214d5a3a7ec300824381"
+      "bytes": 37050,
+      "sha256": "7539672e5d33859de4892fbadc3934cd2af985aec2f7beca422ad62e4c808eb1"
     },
     {
       "name": "launch-view.en.vtt",
       "kind": "captions",
       "bytes": 453,
-      "sha256": "449cebe6eb4db9379fdc9c9f5cd3b48230b8d9ff4d6605c233d1f58f9afd3cf5"
+      "sha256": "4e070da9029c5dbd43b739676003f06f3957fc2a965be906a332f3b30ae3d0a7"
     },
     {
       "name": "launch-view.webm",
       "kind": "webm",
-      "bytes": 244980,
-      "sha256": "120a1a70717bc3cd55096dd17d7ce35f85946c1bf30166e66be4d5708a26afef"
+      "bytes": 227932,
+      "sha256": "67d3e8a33ec8f5e3b11524f5212732300d59127f91b20e820f03ea7aa4060d1d"
     },
     {
       "name": "fields-light.webp",
       "kind": "screenshot",
-      "bytes": 28482,
-      "sha256": "42368caa0fb33f90c57dd8a1e6703874c529ec3d3c9ad1f88ba35afe58947ac8",
+      "bytes": 28112,
+      "sha256": "9f8b205b1782f5fa990fb17d4928e386a5f695b8893192155a4297460a97319b",
       "alt": "The dialog Fields of Spring launch: one field, Channel, of type Choice, with buttons to edit, reorder and delete it; below it a Name box, a Type list set to Text and the button Add field."
     },
     {
       "name": "fields-dark.webp",
       "kind": "screenshot",
-      "bytes": 26298,
-      "sha256": "8d2f51fd23880a0da9cb96bd0abb99fb9803d6a0d3e70d4d8e5d1ace0fd187a4",
+      "bytes": 26398,
+      "sha256": "8774dec248b44ecef0077535592c981c9aaba6b326ea01beca7ce24f57f60027",
       "alt": "The dialog Fields of Spring launch: one field, Channel, of type Choice, with buttons to edit, reorder and delete it; below it a Name box, a Type list set to Text and the button Add field."
     },
     {

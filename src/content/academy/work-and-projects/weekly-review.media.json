@@ -1,6 +1,6 @@
 {
-  "release": "1.20.0",
-  "recordedOn": "2026-12-12",
+  "release": "1.21.1",
+  "recordedOn": "2026-12-15",
   "files": [
     {
       "name": "this-week-light.webp",
@@ -19,9 +19,9 @@
     {
       "name": "friday-review.mp4",
       "kind": "clip",
-      "bytes": 193324,
-      "sha256": "052826f3a584b5764c30e34c29698b0900359bc8b1f409d85fdfd16956462fb9",
-      "duration": 17.6,
+      "bytes": 179824,
+      "sha256": "3b1b5d3aa13634892a9a32b4f0dd7bee26e54175ecc69b524741f7a19ad42a81",
+      "duration": 17.4,
       "cues": [
         {
           "start": 0.4,
@@ -50,7 +50,7 @@
         },
         {
           "start": 13.93,
-          "end": 17.56,
+          "end": 17.44,
           "text": "Finish review records the time"
         }
       ],
@@ -59,20 +59,20 @@
     {
       "name": "friday-review-poster.jpg",
       "kind": "poster",
-      "bytes": 29050,
-      "sha256": "2602e1c393221b55556e19805991237c23b7d044e0ee79c3c01e34d415e3c3cd"
+      "bytes": 28755,
+      "sha256": "ede53cb72a3a55a8dd39f9b24848451f1c2c1a4e0a40e78470dc211e6edff968"
     },
     {
       "name": "friday-review.en.vtt",
       "kind": "captions",
       "bytes": 444,
-      "sha256": "6dc63d062bb3782866f58423bcd649f73a13fc88178347c6e6eb5a138277612d"
+      "sha256": "519d88b223334cb8fe9d3c1dee313e1bc936abfb22beb4af16844328e1c5c4f0"
     },
     {
       "name": "friday-review.webm",
       "kind": "webm",
-      "bytes": 192894,
-      "sha256": "132f8ac7be90646d3d2b1cf8a794202f499ad9629b3634216d3ff92cf5da813b"
+      "bytes": 187651,
+      "sha256": "9a1e9e695ee433e7dfc49315760a6dfdc43d74d74aa34827f72e028176b4cc49"
     }
   ]
 }

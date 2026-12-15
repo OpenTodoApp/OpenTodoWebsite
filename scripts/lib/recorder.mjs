@@ -147,11 +147,12 @@ export async function createRecorder({ base, images, media, manifest = null, req
   }
 
   const status = await api('GET', '/api/v1/auth/status');
-  const version = String(status.version ?? '').replace(/^v/, '');
-  const pin = pinnedRelease(root);
-  if (requireRelease && version !== pin) throw new Error(`the server at ${base} runs OpenTodo ${version || 'of unknown version'}, but bundle.json pins ${pin}: start the pinned release on a fresh data folder`);
   if (status.setupRequired) await api('POST', '/api/v1/auth/register', OWNER);
   else await api('POST', '/api/v1/auth/login', { email: OWNER.email, password: OWNER.password });
+  // Since 1.21 the server names its version only to a signed-in request, so read it after signing in.
+  const version = String((await api('GET', '/api/v1/auth/status')).version ?? '').replace(/^v/, '');
+  const pin = pinnedRelease(root);
+  if (requireRelease && version !== pin) throw new Error(`the server at ${base} runs OpenTodo ${version || 'of unknown version'}, but bundle.json pins ${pin}: start the pinned release on a fresh data folder`);
 
   const { chromium } = await import('@playwright/test');
   const sharp = (await import('sharp')).default;

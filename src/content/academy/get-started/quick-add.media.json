@@ -1,6 +1,6 @@
 {
-  "release": "1.20.0",
-  "recordedOn": "2026-12-12",
+  "release": "1.21.1",
+  "recordedOn": "2026-12-15",
   "files": [
     {
       "name": "chips-light.webp",
@@ -19,8 +19,8 @@
     {
       "name": "one-line.mp4",
       "kind": "clip",
-      "bytes": 123654,
-      "sha256": "b7154f6594bd3e8ca551218dfa44f95260b86d1c08fd03225f8404cb3f8414ad",
+      "bytes": 118335,
+      "sha256": "29fa73f8eca00694c29acd62ca3b9fe9b5f3a86f7f24ae037086c72e358906d4",
       "duration": 14,
       "cues": [
         {
@@ -35,12 +35,12 @@
         },
         {
           "start": 7.46,
-          "end": 9.99,
+          "end": 10,
           "text": "Each part it understood becomes a chip"
         },
         {
-          "start": 9.99,
-          "end": 13.96,
+          "start": 10,
+          "end": 14.04,
           "text": "Enter: the task goes to Work, on Wednesday at 15:00"
         }
       ],
@@ -49,20 +49,20 @@
     {
       "name": "one-line-poster.jpg",
       "kind": "poster",
-      "bytes": 25997,
-      "sha256": "b34b1b711bf25326ba658f63bbc51f769f87add30f8a55e7895a194e27e8df76"
+      "bytes": 25952,
+      "sha256": "9a5a5914169d47d5644df7d15846665d074054d4e9983e6e2248849756adf35f"
     },
     {
       "name": "one-line.en.vtt",
       "kind": "captions",
       "bytes": 317,
-      "sha256": "01eed2c3c52b0e56788c401e584ae8032d18a0a4d07fbbe5dfea9a37e68db897"
+      "sha256": "a6ce0ab52324fd87f43d89b1437d8d413dad280583dcbae559f6fd7432f0471c"
     },
     {
       "name": "one-line.webm",
       "kind": "webm",
-      "bytes": 109060,
-      "sha256": "dbdd526167209e47086c51b9254b608866e9e33e3f70ceac71da9baae3a49f9e"
+      "bytes": 109253,
+      "sha256": "462156e2991939186c79a5ff414d50ae913cbc7eb2aadf6403d3ddd4ce8c7cb6"
     }
   ]
 }
