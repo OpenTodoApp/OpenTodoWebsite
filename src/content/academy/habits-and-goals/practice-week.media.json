@@ -1,0 +1,107 @@
+{
+  "release": "1.21.1",
+  "recordedOn": "2026-12-16",
+  "files": [
+    {
+      "name": "paste-the-lesson.mp4",
+      "kind": "clip",
+      "bytes": 112877,
+      "sha256": "721e01fbd8869c78338b06ec82292983170f211376680b159203f5640e84ac23",
+      "duration": 12,
+      "cues": [
+        {
+          "start": 0.4,
+          "end": 4.87,
+          "text": "After the lesson, paste what the teacher set, one exercise per line"
+        },
+        {
+          "start": 4.87,
+          "end": 8,
+          "text": "Each line says: every day until Sunday, for Mia"
+        },
+        {
+          "start": 8,
+          "end": 11.96,
+          "text": "Add 4 tasks: the week of piano is planned"
+        }
+      ],
+      "transcript": "After the lesson, paste what the teacher set, one exercise per line. Each line says: every day until Sunday, for Mia. Add 4 tasks: the week of piano is planned."
+    },
+    {
+      "name": "paste-the-lesson-poster.jpg",
+      "kind": "poster",
+      "bytes": 34151,
+      "sha256": "efbf8fbfc4415beff40c8535254048e0c92b30a0177d2a6dcc61169b70767ed5"
+    },
+    {
+      "name": "paste-the-lesson.en.vtt",
+      "kind": "captions",
+      "bytes": 264,
+      "sha256": "0395229b47bfa7087119d45f8d78566bd5c70715a10f56a92fce972ce544ab41"
+    },
+    {
+      "name": "paste-the-lesson.webm",
+      "kind": "webm",
+      "bytes": 119088,
+      "sha256": "9ab92733a5a562b2e9e026101de8cab488f32b0e536847757fd2842f976e5afe"
+    },
+    {
+      "name": "mia-ticks-them.mp4",
+      "kind": "clip",
+      "bytes": 112135,
+      "sha256": "38e26d8dfca25f155650285bf71d03f568a3e0da7c694e738c1b0c52a2f2b2c9",
+      "duration": 11.4,
+      "phone": true,
+      "cues": [
+        {
+          "start": 0.4,
+          "end": 4,
+          "text": "On her phone, Mia sees today’s practice and her chores"
+        },
+        {
+          "start": 4,
+          "end": 6.26,
+          "text": "She ticks what she has played"
+        },
+        {
+          "start": 6.26,
+          "end": 11.4,
+          "text": "They are done for today, and back tomorrow, until Sunday"
+        }
+      ],
+      "transcript": "On her phone, Mia sees today’s practice and her chores. She ticks what she has played. They are done for today, and back tomorrow, until Sunday."
+    },
+    {
+      "name": "mia-ticks-them-poster.jpg",
+      "kind": "poster",
+      "bytes": 24351,
+      "sha256": "f83f7bf8e2275550dd5a1408a6dd0db15b9d0dec3c5c45a2efb440a167584980"
+    },
+    {
+      "name": "mia-ticks-them.en.vtt",
+      "kind": "captions",
+      "bytes": 250,
+      "sha256": "a9c35b3b73fc5f7c1a6aaa49ebfc229a0e9d5e541780274afac9c4659d6a35c1"
+    },
+    {
+      "name": "mia-ticks-them.webm",
+      "kind": "webm",
+      "bytes": 100965,
+      "sha256": "a80adeab500ff119c2256c15998178bad9f9a2589e55e07aa89c85dac3e0cbfc"
+    },
+    {
+      "name": "completed-days-light.webp",
+      "kind": "screenshot",
+      "bytes": 32248,
+      "sha256": "938b3ff400ab2ec7f86c8a8ff4325ae8676980072e6ae8d35a8dcd7e8cc9d785",
+      "alt": "Piano: Piece 1 open on Sam's laptop: due tomorrow, repeating every day until 9 Mar, assigned to Mia, in Practice, and under Completed one day so far, Mon 3 Mar."
+    },
+    {
+      "name": "completed-days-dark.webp",
+      "kind": "screenshot",
+      "bytes": 30612,
+      "sha256": "b67e1d3ca252efdfaba9b18acd5f3f403a39b3350f4d9d10666af1635a4e5287",
+      "alt": "Piano: Piece 1 open on Sam's laptop: due tomorrow, repeating every day until 9 Mar, assigned to Mia, in Practice, and under Completed one day so far, Mon 3 Mar."
+    }
+  ]
+}
