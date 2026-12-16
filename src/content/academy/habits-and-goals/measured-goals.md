@@ -51,4 +51,4 @@ A goal such as *A healthier year* is easier to keep as a few smaller ones. In a 
 ## Next level
 
 <!-- no-claim -->
-That is the whole path. To see every goal and habit on one screen each morning, pin the goals that matter with **Pin tracker to Today**, as in [Goals that track themselves](/learn/habits-and-goals/goals/).
+To see every goal and habit on one screen each morning, pin the goals that matter with **Pin tracker to Today**, as in [Goals that track themselves](/learn/habits-and-goals/goals/). The last lesson of the path is for a family: [A week of practice, ticked off day by day](/learn/habits-and-goals/practice-week/).
