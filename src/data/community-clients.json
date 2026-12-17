@@ -1,1 +1,7 @@
-[]
+[
+  {
+    "name": "otclip",
+    "url": "https://github.com/jessejcollins/opentodo-cli-plus",
+    "description": "A keyboard-driven terminal client for Linux, macOS and Windows, with support for end-to-end encrypted accounts."
+  }
+]
