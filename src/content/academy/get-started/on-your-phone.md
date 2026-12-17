@@ -15,7 +15,7 @@ shots:
     caption: Today on a phone, with the bar at the bottom and the round + beside it.
   - name: add-sheet
     caption: The add sheet that the round + opens, with the date it read from the line as a chip.
-lastReviewed: 2026-12-02
+lastReviewed: 2026-12-04
 ---
 <!-- no-claim -->
 You wrote the shopping list at your desk this morning, and now you are standing in the shop without it. In this lesson you put the same list on your phone, find your way around the phone layout, and make sure reminders reach you even when the app is closed.
@@ -45,6 +45,7 @@ A task added on your phone appears on your laptop within seconds when both are o
 
 - On an iPhone or iPad, push needs iOS 16.4 or later and works only in the app opened from the home screen, not in a Safari tab. [On iPhone and iPad](/docs/push-notifications/#on-iphone-and-ipad)
 - Each device decides for itself whether it gets push notifications: turn them on on your laptop too if you want reminders there. [Get reminders when the app is closed](/docs/push-notifications/#get-reminders-when-the-app-is-closed)
+- Share a page or a message from another app to OpenTodo and it becomes a task, placed at the top or the bottom of its list as **Add new tasks** says. [Where new tasks go](/docs/quick-add/#where-new-tasks-go)
 - In a list, swipe a task right to complete it and left to choose a date; hold it for its menu. [The task lists](/docs/phone-screens/#the-task-lists)
 - There is no app store involved: when your server is updated, the app fetches the new version by itself. [Updates](/docs/install-app/#updates)
 
