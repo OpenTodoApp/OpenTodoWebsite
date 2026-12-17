@@ -1418,3 +1418,13 @@ h2.as-h3 { font-size: 1.0625rem; letter-spacing: -0.01em; font-weight: 600; }
   .lp-themes-text { display: flex; flex-wrap: wrap; gap: 0.15rem 0.6rem; }
   .lp-swatch { width: 1.875rem; height: 1.875rem; }
 }
+
+/* OpenTodoFamily (home, paths part; family-visibility): one quiet line to its page, before the community apps. */
+.lp-family { display: flex; align-items: center; gap: 0.875rem; margin-top: 2rem; padding: 0.75rem 1rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); color: var(--text); text-decoration: none; }
+.lp-family:hover { border-color: var(--strong); }
+.lp-family .lp-family-icon { flex: none; width: 40px; height: 40px; border-radius: 10px; }
+.lp-family-text { display: flex; flex-wrap: wrap; align-items: center; gap: 0.15rem 0.6rem; }
+.lp-family strong { color: var(--strong); }
+.lp-family-tag { padding: 0.05rem 0.45rem; border-radius: 999px; background: var(--accent-soft, var(--sunken)); color: var(--accent-text); font-size: 0.75rem; font-weight: 600; }
+/* Below 640 px the home page's closing line links it instead, as it does the community apps (height limit). */
+@media (max-width: 639px) { .lp-family { display: none; } }

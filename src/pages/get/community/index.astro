@@ -2,13 +2,15 @@
 // /get/community/ (community-showcase, community-directory): the directory of apps and tools that
 // people outside the project built for OpenTodo. One compact card per project, by category,
 // featured projects first; each card opens the project's own page (./[slug].astro) with its
-// screenshots, highlights and links. The list is src/lib/community.ts. Plain HTML, no JavaScript.
+// screenshots, highlights and links. The list is src/lib/community.ts. Before the categories, the
+// project's own OpenTodoFamily (family-visibility), opening /get/family/. Plain HTML, no JavaScript.
 import { Picture } from 'astro:assets';
 import Base from '../../../layouts/Base.astro';
 import Icon from '../../../components/Icon.astro';
 import EndCta from '../../../components/EndCta.astro';
 import { SITE } from '../../../lib/site';
 import { PROJECTS, SUBMIT_URL, byCategory, projectHref } from '../../../lib/community';
+import { FAMILY } from '../../../lib/family';
 
 const categories = byCategory().map((c) => ({ ...c, projects: [...c.projects].sort((a, b) => Number(!!b.featured) - Number(!!a.featured)) }));
 ---
@@ -20,11 +22,34 @@ const categories = byCategory().map((c) => ({ ...c, projects: [...c.projects].so
       <p class="lede">OpenTodo is open, and so is its API. People who use it every day build their own apps on top of it. Here they are, {PROJECTS.length} so far.</p>
       <nav class="community-jump" aria-label="Categories">
         <ul class="plain">
+          <li><a class="chip" href="#family"><Icon name="house" size={16} />{FAMILY.name}</a></li>
           {categories.map((c) => <li><a class="chip" href={`#${c.id}`}><Icon name={c.icon} size={16} />{c.title}<span class="community-count">{c.projects.length}</span></a></li>)}
           <li><a class="chip" href="#yours"><Icon name="plus" size={16} />Add yours</a></li>
         </ul>
       </nav>
       <p class="community-note" role="note"><Icon name="circle-help" size={16} /><span>These projects are made and maintained by their authors, not by the OpenTodo project. We read each one before listing it, but you are connecting it to your own server: read its page before you give it your address or a token.</span></p>
+    </div>
+  </section>
+
+  <section class="section community-cat" id="family" aria-labelledby="family-title">
+    <div class="wrap">
+      <header class="community-cat-head">
+        <h2 id="family-title"><Icon name="house" size={20} />From the OpenTodo project</h2>
+        <p class="lede">Made and maintained by the people who make OpenTodo.</p>
+      </header>
+      <ul class="community-grid plain">
+        <li>
+          <a class="dir-card" href={FAMILY.href} aria-labelledby="family-name">
+            <Picture src={FAMILY.icon} formats={['avif', 'webp']} widths={[56, 112]} sizes="56px" alt="" class="dir-icon" loading="lazy" />
+            <span class="dir-text">
+              <span class="dir-name-row"><h3 id="family-name" class="dir-name">{FAMILY.name}</h3><span class="dir-badge">New</span></span>
+              <span class="dir-tagline">A home app for the people you live with: chores, shopping and meals</span>
+              <span class="dir-meta"><span>by OpenTodo</span><span aria-hidden="true">·</span><span>Phone, tablet</span></span>
+            </span>
+            <Icon name="chevron-right" size={18} class="dir-go" />
+          </a>
+        </li>
+      </ul>
     </div>
   </section>
 

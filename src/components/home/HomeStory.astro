@@ -14,6 +14,8 @@ import { manifest } from '../../lib/bundle';
 import MsTodoLink from '../MsTodoLink.astro';
 import CommunityCard from '../community/CommunityCard.astro';
 import { FEATURED } from '../../lib/community';
+import { FAMILY } from '../../lib/family';
+import { Picture } from 'astro:assets';
 import { themes as libraryThemes } from '../../lib/themes';
 import { tokenStyle } from '../../../scripts/lib/themes.mjs';
 // How many languages quick add reads, from the pinned release (dutch-site): the count changes with a release.
@@ -129,6 +131,10 @@ const enLink = translated ? 'en' : undefined;
         <a class="btn btn-secondary" href="/get/run/" hreflang={enLink}>{s.ways.run.cta}</a>
       </li>
     </ul>
+    <a class="lp-family" href={FAMILY.href} hreflang={enLink}>
+      <Picture src={FAMILY.icon} formats={['avif', 'webp']} widths={[40, 80]} sizes="40px" alt="" class="lp-family-icon" loading="lazy" />
+      <span class="lp-family-text"><strong lang="en">{FAMILY.name}</strong> <span class="lp-family-tag">{s.ways.family.tag}</span> <span class="lp-family-desc">{s.ways.family.text}</span> <span class="lp-themes-link">{s.ways.family.link}<Icon name="arrow-right" size={16} /></span></span>
+    </a>
     <div class="lp-community" id="community-apps">
       <div class="lp-community-head">
         <h3><Icon name="users-round" size={18} />{s.ways.community.title}</h3>
@@ -143,7 +149,7 @@ const enLink = translated ? 'en' : undefined;
       <div class="lp-news" lang={enLang}>
         <h3>{s.end.news}</h3>
         <ol class="post-rows">{latestPosts.map((p) => <PostRow post={p} headingLevel={3} />)}</ol>
-        <p class="meta"><a href="/blog/">{s.end.allPosts}</a> · <a href={SITE.appRepo} data-star>{s.end.star}</a> · <a href="/support/" data-support>{s.end.support}</a><span class="lp-community-mini"> · <a href="/get/community/" hreflang={enLink}>{s.ways.community.title}</a></span></p>
+        <p class="meta"><a href="/blog/">{s.end.allPosts}</a> · <a href={SITE.appRepo} data-star>{s.end.star}</a> · <a href="/support/" data-support>{s.end.support}</a><span class="lp-community-mini"> · <a href="/get/community/" hreflang={enLink}>{s.ways.community.title}</a> · <a href={FAMILY.href} hreflang={enLink} lang="en">{FAMILY.name}</a></span></p>
       </div>
     )}
   </div>
