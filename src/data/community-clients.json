@@ -1,5 +1,25 @@
 [
   {
+    "name": "Buddy for OpenTodo",
+    "url": "https://github.com/giba0/buddy-for-opentodo",
+    "description": "A keyboard-first desktop companion for macOS, Windows and Linux."
+  },
+  {
+    "name": "Dayline",
+    "url": "https://github.com/OpenTodoApp/dayline-todo",
+    "description": "A native task app for iPhone, Mac and Apple Watch."
+  },
+  {
+    "name": "DoFlow",
+    "url": "https://github.com/Mercu7io/DoFlow",
+    "description": "A calm to-do list in the style of Microsoft To Do, for Android, Wear OS and Windows."
+  },
+  {
+    "name": "Odot",
+    "url": "https://github.com/driftywinds/odot",
+    "description": "An offline-first Android app for OpenTodo servers."
+  },
+  {
     "name": "otclip",
     "url": "https://github.com/jessejcollins/opentodo-cli-plus",
     "description": "A keyboard-driven terminal client for Linux, macOS and Windows, with support for end-to-end encrypted accounts."
