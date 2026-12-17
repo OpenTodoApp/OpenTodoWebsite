@@ -62,11 +62,16 @@ test('/get/run/ helps a person choose: the options side by side with the same fa
   const main = root.querySelector('main');
   assert.match(text(root.querySelector('head title')), /^Where to run OpenTodo/);
   assert.equal(text(main.querySelector('h1')), 'Where to run OpenTodo');
-  const which = main.querySelectorAll('.hosting-which li');
-  assert.deepEqual(which.map((li) => li.querySelector('a').getAttribute('href')), ['#pikapods', '#instapods', '#own'], 'which one is for me, linking each option');
   assert.match(text(main.querySelector('.hosting-order')), /least first/);
   const options = main.querySelectorAll('.hosting-option');
   assert.deepEqual(options.map((o) => text(o.querySelector('h2'))), ['PikaPods', 'InstaPods', 'Your own server'], 'the order');
+  // Each card opens with whom it suits, its cost in a few words and its button (hosting-cards).
+  assert.deepEqual(options.map((o) => text(o.querySelector('.hosting-price'))), ['From $2 a month', 'From $3 a month', 'Free']);
+  for (const o of options) {
+    assert.ok(text(o.querySelector('.hosting-who')), 'whom it suits');
+    assert.equal(o.querySelectorAll('.hosting-top a.btn, .hosting-top a.hosting-badge').length, 1, 'the button at the top');
+    assert.equal(text(o.querySelector('details.hosting-steps > summary')), 'Set it up', 'the steps folded, readable without JavaScript');
+  }
   const buttons = options.map((o) => o.querySelectorAll('a.btn, a.hosting-badge'));
   for (const [i, o] of options.entries()) {
     assert.deepEqual(o.querySelectorAll('dt').map(text), FACTS, `${text(o.querySelector('h2'))}: the same facts in the same order`);
@@ -90,7 +95,19 @@ test('/get/run/ says nothing about the arrangement, and shows no logo but the de
   assert.ok(!/receives a share|listed without one/.test(text(main)), 'no sentence about the arrangement (the owner, 2026-12-03)');
   assert.ok(!text(main).includes(NOTE), 'no PikaPods note here either');
   assert.deepEqual(main.querySelectorAll('img').map((i) => i.getAttribute('src')), ['/badges/pikapods-run.svg', '/badges/instapods-deploy.svg'], 'no logos but the hosts’ deploy buttons, served by the site');
+  assert.equal(main.querySelectorAll('.hosting-other a.hosting-badge, .hosting-other img').length, 0, 'other hosts have a text link, no button');
   assert.doesNotMatch(text(main), /\bbest\b|cheapest|recommended|easiest/i);
+});
+
+test('/get/run/ lists the other hosts under the options, one line each (hosting-cards)', { skip }, () => {
+  const main = load(path.join(dist, 'get/run/index.html')).querySelector('main');
+  const other = main.querySelector('.hosting-other');
+  assert.ok(other, 'an Also hosted by list');
+  assert.equal(text(other.querySelector('h2')), 'Also hosted by');
+  const items = other.querySelectorAll('li');
+  assert.deepEqual(items.map((li) => li.querySelector('a').getAttribute('href')), ['https://opentodo.werkstatt.site/?ref=opentodo']);
+  assert.match(text(items[0]), /^Werkstatt: .*\$9\.90 a month\.$/);
+  assert.ok(main.querySelectorAll('.hosting-option').every((o) => !text(o).includes('Werkstatt')), 'not among the options');
 });
 
 test('the header lists the hubs, each marked current on its own pages (site-hubs, hosting-in-header, community-directory)', { skip }, () => {

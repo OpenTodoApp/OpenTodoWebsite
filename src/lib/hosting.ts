@@ -13,8 +13,10 @@ export interface Host {
   button: string;
   /** The host's own deploy button, a copy served by the site (hosting-deploy-buttons). */
   badge: { src: string; width: number; height: number };
-  /** Who it suits, in a few words: the "which one is for me" line at the top of /get/run/./ */
+  /** Who it suits, in a few words: the line under the option's name on /get/run/. */
   who: string;
+  /** The cost in a few words, shown big at the top of the option; the Cost fact has the details. */
+  price: string;
   /** When the facts were read from the host's own pages. Read them again when they change; not shown. */
   checkedOn: string;
   facts: Facts;
@@ -36,6 +38,7 @@ export const MANAGED_HOSTS: Host[] = [
     button: 'Run on PikaPods',
     badge: { src: '/badges/pikapods-run.svg', width: 165, height: 36 },
     who: 'The least to look after',
+    price: 'From $2 a month',
     checkedOn: '2026-11-16',
     facts: {
       Cost: 'From $2 a month, billed by the hour from prepaid credit, with $5 of welcome credit. The smallest pod has 0.25 CPU, 0.25 GB of memory and 5 GB of storage.',
@@ -60,7 +63,8 @@ export const MANAGED_HOSTS: Host[] = [
     url: 'https://app.instapods.com/signup?r=opentodo',
     button: 'Deploy on InstaPods',
     badge: { src: '/badges/instapods-deploy.svg', width: 180, height: 36 },
-    who: 'A small server of your own, with SSH if you want it',
+    who: 'Your own small server, with SSH',
+    price: 'From $3 a month',
     checkedOn: '2026-12-03',
     facts: {
       Cost: 'From $3 a month on the Launch plan, the smallest OpenTodo runs on: 1 vCPU, 512 MB of memory and 10 GB of storage. New accounts start with $10 of free credit, and you can change plan at any time.',
@@ -79,7 +83,22 @@ export const MANAGED_HOSTS: Host[] = [
   },
 ];
 
+// Other hosts (hosting-cards): listed under the options in one line each, with a text link and
+// no deploy button or facts. Added on the owner's word. Werkstatt (2026-12-17): its address carries
+// the project's partner code. Facts from https://opentodo.werkstatt.site/ on `checkedOn`.
+export interface OtherHost { name: string; url: string; line: string; checkedOn: string }
+export const OTHER_HOSTS: OtherHost[] = [
+  {
+    name: 'Werkstatt',
+    url: 'https://opentodo.werkstatt.site/?ref=opentodo',
+    line: 'Your own OpenTodo that you change by asking in plain words. 48 hours free, then $9.90 a month.',
+    checkedOn: '2026-12-17',
+  },
+];
+
 // Your own server, the last option: free, and everything is yours to look after.
+export const OWN_SERVER_WHO = 'Free, on hardware you own';
+export const OWN_SERVER_PRICE = 'Free';
 export const OWN_SERVER: Facts = {
   Cost: 'Free, on your own computer, a Raspberry Pi, a NAS or any server.',
   Setup: 'One container and one volume, or your NAS’s app store.',

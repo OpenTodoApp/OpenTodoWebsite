@@ -748,27 +748,34 @@ a.btn-discord, a.btn-discord:hover, a.btn-discord:visited { color: #fff; text-de
   .ways li { padding: 1.4rem 1.5rem 1.4rem 0; border-bottom: 0; }
   .ways li + li { padding-left: 1.5rem; border-left: 1px solid var(--line); }
 }
-/* The hosting page (hosting-choice-page): the options one below the other, side by side from 768 px,
-   each with the same facts in the same order. */
-.hosting-which { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: 0.35rem; color: var(--muted); font-size: 1.0625rem; }
-.hosting-options-block { padding-top: 1rem; }
-.hosting-order { color: var(--muted); font-size: 0.9375rem; margin: 0 0 1rem; }
-.hosting-options { display: grid; border-top: 1px solid var(--strong); }
-.hosting-option { display: flex; flex-direction: column; align-items: flex-start; padding: 1.5rem 0; border-bottom: 1px solid var(--line); min-width: 0; }
+/* The hosting page (hosting-choice-page, hosting-cards): the options as cards, one below the other,
+   side by side from 768 px; whom it suits, the cost and the button at the top, the same facts in the
+   same order, the steps folded. Other hosts follow in one quiet line each. */
+.hosting-options-block { padding-top: 0.5rem; }
+.hosting-order { color: var(--muted); font-size: 1.0625rem; margin: 0.75rem 0 0; }
+.hosting-options { display: grid; gap: 1rem; }
+.hosting-option { display: flex; flex-direction: column; min-width: 0; padding: 1.5rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--raised); }
+.hosting-top { display: flex; flex-direction: column; align-items: flex-start; padding-bottom: 1.25rem; margin-bottom: 1.25rem; border-bottom: 1px solid var(--line); }
+.hosting-options .hosting-option h2 { font-size: 1.375rem; margin: 0; letter-spacing: -0.01em; }
+.hosting-who { margin: 0.25rem 0 0; color: var(--muted); font-size: 0.9375rem; }
+.hosting-price { margin: 1rem 0; font-size: 1.25rem; font-weight: 600; color: var(--strong); }
 .hosting-badge { display: inline-block; line-height: 0; border-radius: var(--radius-sm); }
 .hosting-badge img { display: block; max-width: 100%; height: auto; }
-.hosting-option h2 { font-size: 1.375rem; margin: 0 0 0.75rem; letter-spacing: -0.01em; }
-.hosting-option h3 { font-size: 1rem; margin: 1.5rem 0 0; }
-.hosting-option .steps { margin: 0.25rem 0 0; font-size: 0.9375rem; }
-.hosting-facts { margin: 0 0 1.25rem; font-size: 0.9375rem; }
-.hosting-facts dt { font-weight: 600; margin-top: 0.75rem; }
+.hosting-top .btn { min-height: 36px; padding-top: 0; padding-bottom: 0; display: inline-flex; align-items: center; }
+.hosting-facts { margin: 0; font-size: 0.9375rem; }
+.hosting-facts dt { font-weight: 600; margin-top: 0.875rem; }
 .hosting-facts dt:first-child { margin-top: 0; }
 .hosting-facts dd { margin: 0.15rem 0 0; color: var(--muted); }
+.hosting-steps { margin-top: auto; padding-top: 1.25rem; }
+.hosting-steps > summary { cursor: pointer; font-weight: 600; padding-top: 1rem; border-top: 1px solid var(--line); list-style-position: inside; }
+.hosting-steps[open] > summary { margin-bottom: 0.5rem; }
+.hosting-steps .steps { margin: 0; font-size: 0.9375rem; }
 .hosting-meta { margin: 0.75rem 0 0; color: var(--muted); font-size: 0.875rem; }
+.hosting-other { margin-top: 2.5rem; color: var(--muted); font-size: 0.9375rem; }
+.hosting-options-block .hosting-other h2 { font-size: 0.9375rem; font-weight: 600; color: var(--text); margin: 0 0 0.35rem; letter-spacing: 0; }
+.hosting-other ul { list-style: none; margin: 0; padding: 0; }
 @media (min-width: 768px) {
   .hosting-options { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .hosting-option { padding: 1.5rem 1.5rem 1.5rem 0; border-bottom: 0; }
-  .hosting-option + .hosting-option { padding-left: 1.5rem; border-left: 1px solid var(--line); }
 }
 .start-block h2 { font-size: clamp(1.4rem, 1.2rem + 0.8vw, 1.75rem); }
 .start-block .lede { font-size: 1rem; margin-bottom: 1.25rem; }
