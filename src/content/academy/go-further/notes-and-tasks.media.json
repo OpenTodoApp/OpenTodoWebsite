@@ -1,13 +1,13 @@
 {
-  "release": "1.21.1",
-  "recordedOn": "2026-12-15",
+  "release": "1.24.0",
+  "recordedOn": "2026-12-18",
   "files": [
     {
       "name": "meeting-to-tasks.mp4",
       "kind": "clip",
-      "bytes": 220696,
-      "sha256": "106c3865ea5bcff61681bac986a1fec65e2a6ea48fbef0615fda0434bf9f6c44",
-      "duration": 19.1,
+      "bytes": 194455,
+      "sha256": "51bdc5c46b47d53c7c403ef86df0927ca88145f9ad47cbcbe017f38b5ad82bdb",
+      "duration": 19,
       "cues": [
         {
           "start": 0.4,
@@ -26,12 +26,12 @@
         },
         {
           "start": 10.73,
-          "end": 13.93,
+          "end": 13.94,
           "text": "Each line is now a task, dated, and a link to it"
         },
         {
-          "start": 13.93,
-          "end": 19.08,
+          "start": 13.94,
+          "end": 19.04,
           "text": "Done: the notes on top, the tasks right under them"
         }
       ],
@@ -40,33 +40,33 @@
     {
       "name": "meeting-to-tasks-poster.jpg",
       "kind": "poster",
-      "bytes": 40766,
-      "sha256": "59803784e724c62ec8e5e055d0b05fdb131828e136c6785904cac9f022c5ca96"
+      "bytes": 41155,
+      "sha256": "7ee28d3941aa238b9064a696c5d5829015d02df34257a23105ebb94b685dba74"
     },
     {
       "name": "meeting-to-tasks.en.vtt",
       "kind": "captions",
       "bytes": 430,
-      "sha256": "6f4359186984d047b3af552549776563ca9275f995c3a2f91dbb95b7e406dda1"
+      "sha256": "16781010a403e2b93d736b5d9ca320eef936432fda0fdbca8f3a2151c5d6c949"
     },
     {
       "name": "meeting-to-tasks.webm",
       "kind": "webm",
-      "bytes": 207871,
-      "sha256": "92e8c0c2eef9b5e132b8a95bb62f73436b9f0d2b8aec955412fb0a4bc98fe11e"
+      "bytes": 203614,
+      "sha256": "dea0e733e41b43e57f3fa1b421b928a86fd26e8a42b948701865bedc307de28f"
     },
     {
       "name": "linked-back-light.webp",
       "kind": "screenshot",
-      "bytes": 20144,
-      "sha256": "2a4fe0f74a7d003f3f5f51679cd96b4395e3aa5a2964ea3793ade1fd4e00fa35",
+      "bytes": 20326,
+      "sha256": "392d9572a7956c2b13d015cbcd23727853c987137ba0a6d456f0cef9de972d0a",
       "alt": "The task Send Priya the slides, in Spring launch, due Friday. Under its empty notes, Linked references 1 lists the Spring launch project, whose note links to the task."
     },
     {
       "name": "linked-back-dark.webp",
       "kind": "screenshot",
-      "bytes": 19468,
-      "sha256": "47a2f33a92b79b8ae684bcdd2c49818c62c6f1da0fac8df574296c65a33e47a6",
+      "bytes": 19928,
+      "sha256": "307aa1ccc7b8049225e2ff424645ea720e7bb0131428f99505831c6c73a2fb36",
       "alt": "The task Send Priya the slides, in Spring launch, due Friday. Under its empty notes, Linked references 1 lists the Spring launch project, whose note links to the task."
     }
   ]

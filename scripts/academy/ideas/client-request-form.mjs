@@ -37,7 +37,11 @@ export async function scenes({ page, shot, base }) {
   };
   await send('PUT', `/api/v1/forms/${form}/logo`, Buffer.from(png), 'image/png');
   const { link } = await send('POST', `/api/v1/forms/${form}/link`, '{}');
-  await page.goto(link);
+  // The link names the server's public address, and the app's service worker would answer it
+  // with the app itself: a visitor has neither.
+  const url = new URL(link);
+  await page.evaluate(async () => { for (const r of await navigator.serviceWorker.getRegistrations()) await r.unregister(); });
+  await page.goto(`${base}${url.pathname}${url.search}`);
   await page.getByRole('heading', { level: 1, name: 'Printer support' }).waitFor();
   await page.locator('[data-form-logo]').waitFor();
   await page.waitForTimeout(800);

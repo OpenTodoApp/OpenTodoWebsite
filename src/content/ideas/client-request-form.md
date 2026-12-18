@@ -11,7 +11,6 @@ shot:
   name: client-request-form
   caption: The form Printer support with the logo and name Studio Verdi, an introduction, its fields and a Send button in the studio's colour.
 lastReviewed: 2026-12-18
-draft: true
 ---
 ## Set it up
 

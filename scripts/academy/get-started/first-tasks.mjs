@@ -7,21 +7,24 @@ export async function seed() {
 
 const TASKS = ['Renew the car insurance', 'Book a haircut', 'Reply to Alex about the boiler', 'Buy light bulbs'];
 
+// Shows what a brand new account sees: the setup on the first visit.
+export const firstRun = true;
+
 export async function scenes({ page, shot, clip, base }) {
-  // The first visit: the start guide opens over the Inbox. Skip all closes it for good.
+  // The first visit: a setup fills the page and welcomes you. Skip setup closes it for good.
   await page.goto(`${base}/inbox`);
-  await page.getByRole('button', { name: 'Skip all' }).waitFor();
+  await page.getByRole('button', { name: 'Skip setup' }).waitFor();
   await page.waitForTimeout(600);
-  await shot('start-guide', { alt: 'A new account\'s Inbox with the start guide open over it: "Add your first task", step 1 of 3, with its own Add a task box and the buttons Skip this step, Start with three sample tasks and Skip all.' });
-  await page.getByRole('button', { name: 'Skip all' }).click();
+  await shot('start-guide', { alt: 'A new account\'s first visit: the setup fills the page with "Welcome to OpenTodo." and three short lines, Skip setup at the top right and Let\'s set it up at the bottom right.' });
+  await page.getByRole('button', { name: 'Skip setup' }).click();
   await page.getByPlaceholder(/Add a task/).waitFor();
   await page.waitForTimeout(1000);
 
   await clip('empty-your-head', async ({ page: p, step }) => {
     await p.goto(`${base}/inbox`);
     const box = p.getByPlaceholder(/Add a task/);
-    // If the skipped guide has not reached this new page yet, close it here too.
-    const skip = p.getByRole('button', { name: 'Skip all' });
+    // If the skipped setup has not reached this new page yet, close it here too.
+    const skip = p.getByRole('button', { name: 'Skip setup' });
     await box.or(skip).first().waitFor();
     if (await skip.isVisible()) await skip.click();
     await box.waitFor();

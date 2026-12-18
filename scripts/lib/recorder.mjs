@@ -20,6 +20,10 @@ import { execFileSync } from 'node:child_process';
 export const OWNER = { name: 'Sam', email: 'sam@example.com', password: 'a long example passphrase' };
 export const LAPTOP = { width: 1280, height: 800 };
 export const PHONE = { width: 390, height: 844 };
+// Every optional feature of a workspace (the app's scripts/lib/features.mjs).
+export const ALL_FEATURES = Object.freeze({
+  notes: true, calendar: true, habits: true, 'time-tracking': true, focus: true, routines: true, reviews: true, locations: true,
+});
 /** The fixed clock (academy D6): every recording of a release shows the same day and time. It
  *  lies after any real recording date, so the browser's changes always win over the seeded ones. */
 export const CLOCK = new Date('2031-03-03T09:30:00Z');
@@ -177,6 +181,18 @@ export async function createRecorder({ base, images, media, manifest = null, req
     const ctx = await context({ phone });
     const page = await ctx.newPage();
     try {
+      // Since 1.22 a new account starts with the core features only and a full-page setup on its
+      // first visit (simple-core, full-page-setup). Scenes show the features they teach, so every
+      // feature is turned on and the setup marked done, unless the scene exports firstRun = true
+      // to show what a brand new account sees.
+      if (scene.firstRun !== true) {
+        const { workspaces } = await api('GET', '/api/v1/workspaces');
+        const ws = workspaces.find((w) => w.default);
+        if (ws) await api('PATCH', `/api/v1/workspaces/${encodeURIComponent(ws.id)}`, { features: ALL_FEATURES });
+        const ts = Date.now();
+        await api('POST', '/api/v1/sync', { device: 'recorder', cursor: 0, ops: [['first_run', 'done'], ['welcome', 'seen']].map(([field, value], i) => (
+          { id: `recorder-first-run-${ts}-${i}`, entity: 'user_prefs', entityId: 'me', field, value, ts: ts + i, device: 'recorder' })) });
+      }
       if (scene.seed) await scene.seed(api, { day });
 
       const shot = async (name, { alt, light = true, ...opts } = {}) => {

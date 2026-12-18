@@ -1,27 +1,27 @@
 {
-  "release": "1.21.1",
-  "recordedOn": "2026-12-15",
+  "release": "1.24.0",
+  "recordedOn": "2026-12-18",
   "files": [
     {
       "name": "start-guide-light.webp",
       "kind": "screenshot",
-      "bytes": 47466,
-      "sha256": "fd15fdbca5f6b889c3366ac550d1bde89498bc6856d6428af68ee1abd711d933",
-      "alt": "A new account's Inbox with the start guide open over it: \"Add your first task\", step 1 of 3, with its own Add a task box and the buttons Skip this step, Start with three sample tasks and Skip all."
+      "bytes": 53910,
+      "sha256": "9c7a4c30f7d753543685ae7ff30e81f6b853bd9a2a988ac55fb642a776bb152a",
+      "alt": "A new account's first visit: the setup fills the page with \"Welcome to OpenTodo.\" and three short lines, Skip setup at the top right and Let's set it up at the bottom right."
     },
     {
       "name": "start-guide-dark.webp",
       "kind": "screenshot",
-      "bytes": 42660,
-      "sha256": "25928c50b6fb32652b6d321f7b1de510cdec9e32f855e966e787efc4c04b21f2",
-      "alt": "A new account's Inbox with the start guide open over it: \"Add your first task\", step 1 of 3, with its own Add a task box and the buttons Skip this step, Start with three sample tasks and Skip all."
+      "bytes": 53910,
+      "sha256": "9c7a4c30f7d753543685ae7ff30e81f6b853bd9a2a988ac55fb642a776bb152a",
+      "alt": "A new account's first visit: the setup fills the page with \"Welcome to OpenTodo.\" and three short lines, Skip setup at the top right and Let's set it up at the bottom right."
     },
     {
       "name": "empty-your-head.mp4",
       "kind": "clip",
-      "bytes": 96674,
-      "sha256": "09914c345d9e37ed695e4ccd70af100aa52394768dcee3b38ecef7127d308947",
-      "duration": 12.1,
+      "bytes": 92541,
+      "sha256": "b82cc2485ed7dad9e40cc80781ab25348b75c50bbfa6a3d3cfc02d6523eae3cc",
+      "duration": 12.2,
       "cues": [
         {
           "start": 0.4,
@@ -30,17 +30,17 @@
         },
         {
           "start": 2.4,
-          "end": 6.47,
+          "end": 6.43,
           "text": "The box stays open: type the next"
         },
         {
-          "start": 6.47,
-          "end": 8.47,
+          "start": 6.43,
+          "end": 8.43,
           "text": "Done already? Click its circle"
         },
         {
-          "start": 8.47,
-          "end": 12.12,
+          "start": 8.43,
+          "end": 12.2,
           "text": "It moves to Completed, under More"
         }
       ],
@@ -49,33 +49,33 @@
     {
       "name": "empty-your-head-poster.jpg",
       "kind": "poster",
-      "bytes": 23622,
-      "sha256": "eb86191d89179f8bac10746b48a84e3371bdd7c9f81843a26b2a13a28f09b4e6"
+      "bytes": 23104,
+      "sha256": "51af6c9f040b5a39ad304c84b535e98bb01279854acd0fe3b0c09968c55095bd"
     },
     {
       "name": "empty-your-head.en.vtt",
       "kind": "captions",
       "bytes": 269,
-      "sha256": "00d0ab7f66998ba2545837d7fcf9c83d797e83623d8ddd37bad691004a00423e"
+      "sha256": "f750c064d6e48b1f1d3568fb351160030af1d8030dd6ee3fe1e9dbe56019fbda"
     },
     {
       "name": "empty-your-head.webm",
       "kind": "webm",
-      "bytes": 102666,
-      "sha256": "0083b3d15ae598dbc99671ef30a942ce6712b9624427e717ee80128df53d82c1"
+      "bytes": 98631,
+      "sha256": "95e43205c78a067ae5d7c20c84067e90d9a83aad52caba2c6b51bd83800899aa"
     },
     {
       "name": "completed-light.webp",
       "kind": "screenshot",
-      "bytes": 26264,
-      "sha256": "29951a95f79a93f5cd8ec9120d7b0310a74b7164090e5bf1d8202b47eb68cb5f",
+      "bytes": 25260,
+      "sha256": "48c3fd4b85c8ebb4f5b3698c78bf3362fc7398ebf204773630fd344593f38558",
       "alt": "The Completed view: under the heading Today, \"1 done\", Buy light bulbs with a ticked circle; the Inbox in the sidebar counts three open tasks."
     },
     {
       "name": "completed-dark.webp",
       "kind": "screenshot",
-      "bytes": 25774,
-      "sha256": "dc88072db40152d4e68086ae713d54e052372b84717894b2e0818a71302af264",
+      "bytes": 25296,
+      "sha256": "d1a85e84be0b280c5936775f1e46dd7ac178b161210206ae765d514899224aab",
       "alt": "The Completed view: under the heading Today, \"1 done\", Buy light bulbs with a ticked circle; the Inbox in the sidebar counts three open tasks."
     }
   ]
