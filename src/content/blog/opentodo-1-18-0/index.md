@@ -41,9 +41,9 @@ With **Show completed tasks** on, a project's menu offers **Keep completed tasks
 
 ## On your phone
 
-**Native screens (beta)** come to iPhone: with **Settings → Appearance → Theme → Native screens** on, the app draws the tab bar and the add button itself, slides tasks and pages in, and goes back with a swipe from the left edge. It needs iOS 17 or later. See [Native screens on iPhone](/docs/ios-app/#native-screens-beta).
+**Native screens (beta)** come to iPhone: with **Settings → Appearance → Theme → Native screens** on, the app draws the tab bar and the add button itself, slides tasks and pages in, and goes back with a swipe from the left edge. It needs iOS 17 or later. See [Native screens on iPhone](/docs/ios-app/#native-screens).
 
-On Android, Native screens now draw the Inbox, Upcoming, projects and labels as well as Today. They have **Process** at the top of the Inbox, an arrow that folds subtasks, a project's colour dot, **Display options** in the **•••** menu, and a quick add that tints each word it understood. Back on the first screen opens the sidebar, and list widgets have a **⋯** menu and a theme of their own. See [Native screens on Android](/docs/android-app/#native-screens-beta), [Back](/docs/android-app/#back) and [Widgets](/docs/android-app/#widgets).
+On Android, Native screens now draw the Inbox, Upcoming, projects and labels as well as Today. They have **Process** at the top of the Inbox, an arrow that folds subtasks, a project's colour dot, **Display options** in the **•••** menu, and a quick add that tints each word it understood. Back on the first screen opens the sidebar, and list widgets have a **⋯** menu and a theme of their own. See [Native screens on Android](/docs/android-app/#native-screens), [Back](/docs/android-app/#back) and [Widgets](/docs/android-app/#widgets).
 
 ## Fixes worth naming
 

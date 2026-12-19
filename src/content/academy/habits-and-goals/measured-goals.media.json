@@ -1,13 +1,13 @@
 {
-  "release": "1.21.1",
-  "recordedOn": "2026-12-15",
+  "release": "1.24.0",
+  "recordedOn": "2026-12-18",
   "files": [
     {
       "name": "count-books.mp4",
       "kind": "clip",
-      "bytes": 178631,
-      "sha256": "fefa698d0007254749459997a98456849a9fd5b3faeaab4a6846690aaa9cd81b",
-      "duration": 11.3,
+      "bytes": 167166,
+      "sha256": "5951e9dd7296a4cc609c032cc16f14d332e5a4d62aa25fc4eea6d2ba048cb32d",
+      "duration": 11.2,
       "cues": [
         {
           "start": 0.4,
@@ -26,7 +26,7 @@
         },
         {
           "start": 8,
-          "end": 11.28,
+          "end": 11.24,
           "text": "Log each book as an entry"
         }
       ],
@@ -35,47 +35,47 @@
     {
       "name": "count-books-poster.jpg",
       "kind": "poster",
-      "bytes": 34717,
-      "sha256": "8dced1d6dccb41cdecd3d57fb011ce76da254fe5e2510ee0b18ec06dedeccaaf"
+      "bytes": 34774,
+      "sha256": "46380b170d7c14177cd9593841baa2745ed9c77baa12b932bd04d2d14dd4de87"
     },
     {
       "name": "count-books.en.vtt",
       "kind": "captions",
       "bytes": 282,
-      "sha256": "71d0771d5450a4a54e101be8d23cd8fdc7ca6cf990de76d48f8fa430fcb2f1a9"
+      "sha256": "b9e137ba8200374384a4a7bb05771b7a03841a65c9a36372bd0f174224162aa3"
     },
     {
       "name": "count-books.webm",
       "kind": "webm",
-      "bytes": 188290,
-      "sha256": "e52aa63ecbb5c2ae6c0aeee9761112b5d93c449f71420205b4ca3e154d7e6029"
+      "bytes": 180259,
+      "sha256": "ef9650a0a63dcfcc33771034fd895e02ff5ed60bea62c26f4975d8c062640af3"
     },
     {
       "name": "metric-light.webp",
       "kind": "screenshot",
-      "bytes": 62682,
-      "sha256": "3004a8b9cb373d1017a276811a7be753b07adddc38db3064bef99b7bc6f6a705",
+      "bytes": 63102,
+      "sha256": "9f051af16f3ce392006c29789272f7d071bc9e2be423145ec3e9c3af274fb14b",
       "alt": "The goal Weigh 76 kg: Progress 45%, On pace with 33% expected, the chart of progress against pace, the metric from 80.4 to 76 kg under Breakdown, then Metric history with the fields to log a value and four weigh-ins from 84 kg down to 80.4 kg, one with the note After the holidays."
     },
     {
       "name": "metric-dark.webp",
       "kind": "screenshot",
-      "bytes": 60310,
-      "sha256": "86ba613421dce3cbf1d51713f7334ba98b2cf9e1bed653e3c672eb84aa297dd2",
+      "bytes": 62208,
+      "sha256": "56cddfdd2a6971faec2d8d634c8d1abd8e2d4aadca53177ca824a0ff7edd81d8",
       "alt": "The goal Weigh 76 kg: Progress 45%, On pace with 33% expected, the chart of progress against pace, the metric from 80.4 to 76 kg under Breakdown, then Metric history with the fields to log a value and four weigh-ins from 84 kg down to 80.4 kg, one with the note After the holidays."
     },
     {
       "name": "sub-goals-light.webp",
       "kind": "screenshot",
-      "bytes": 59154,
-      "sha256": "446faf129b119ff349241ec833db8ac9bf8525d258a3e5f4a12b1f0d3f36ea01",
+      "bytes": 59676,
+      "sha256": "0acba98633ae0ee95061e7ca3ebc29a7d7eb3424367bc58882a3a9f94ed64dbe",
       "alt": "The goal A healthier year: Progress 60%, On pace, and under Breakdown and Sub-goals its two sub-goals, Walk 8,000 steps a day at 75% and Weigh 76 kg at 45%, each with weight 1."
     },
     {
       "name": "sub-goals-dark.webp",
       "kind": "screenshot",
-      "bytes": 57136,
-      "sha256": "18c7840a2d49c6e4c57b4a5705eae33d34ef80a606af738013435200c8fcc1de",
+      "bytes": 60264,
+      "sha256": "abfc686ba6f038a33a9e64c5908f2ff61ee977848c923c52022ecc09117316cd",
       "alt": "The goal A healthier year: Progress 60%, On pace, and under Breakdown and Sub-goals its two sub-goals, Walk 8,000 steps a day at 75% and Weigh 76 kg at 45%, each with weight 1."
     }
   ]

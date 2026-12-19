@@ -1,40 +1,40 @@
 {
-  "release": "1.21.1",
-  "recordedOn": "2026-12-15",
+  "release": "1.24.0",
+  "recordedOn": "2026-12-18",
   "files": [
     {
       "name": "who-does-what-light.webp",
       "kind": "screenshot",
-      "bytes": 36850,
-      "sha256": "45f9cbb06e69dc945c1f77c772b9572771a4fd0415f3efc1e81432401e9490f4",
+      "bytes": 37676,
+      "sha256": "45fadf72542f10bf9fcc2f91957af92acfe35d6b00866a876c2838a5ee6f7a59",
       "alt": "The shared Client website project with Sam and Alex in its header and six tasks; each row shows its date and who it is assigned to, You or Alex, and Fix the contact form on mobile has one comment. Write the copy for the pricing page has no one yet."
     },
     {
       "name": "who-does-what-dark.webp",
       "kind": "screenshot",
-      "bytes": 35258,
-      "sha256": "2eb614724b26c3c80822839a9fbb22c79497663d60af6df086269969fc582bbf",
+      "bytes": 36744,
+      "sha256": "67fb531b881bb1db9bee21e010553f91ee97e9d1fae4890f5613d76a715bf14e",
       "alt": "The shared Client website project with Sam and Alex in its header and six tasks; each row shows its date and who it is assigned to, You or Alex, and Fix the contact form on mobile has one comment. Write the copy for the pricing page has no one yet."
     },
     {
       "name": "roles-light.webp",
       "kind": "screenshot",
-      "bytes": 55724,
-      "sha256": "4c0a66928902e5c2e2c0a59087bc30ff257a74f98480f745f80285f559e98de8",
+      "bytes": 56000,
+      "sha256": "ea392eefe03929e024877f0df8ff57f775be596787d2125e39bb38b3c31042ff",
       "alt": "The Share dialog of Client website: an email box with the role editor and a Share button, Invite with a link, Share with a public link, and at the bottom the members, Sam (you) as owner and Alex as editor, with Remove and Make owner."
     },
     {
       "name": "roles-dark.webp",
       "kind": "screenshot",
-      "bytes": 53048,
-      "sha256": "fcf5a9f1bcd9bf1be57a9a92987573d9d1b438910af155856ae956c1566a7a55",
+      "bytes": 53928,
+      "sha256": "8089c919e603ababaee3e3c2db50af9095e1bb60c187b5bf34ae2a8218eefc1a",
       "alt": "The Share dialog of Client website: an email box with the role editor and a Share button, Invite with a link, Share with a public link, and at the bottom the members, Sam (you) as owner and Alex as editor, with Remove and Make owner."
     },
     {
       "name": "assign-and-comment.mp4",
       "kind": "clip",
-      "bytes": 210146,
-      "sha256": "d885c1750989b425a0c624c1708b7d071d11601fb21c7ded152926516bcc4f48",
+      "bytes": 214466,
+      "sha256": "ce0548791309da56bd59f49d4d9d6b3731854bcc67e4a6e61298bc5ef24bc2f3",
       "duration": 17.5,
       "cues": [
         {
@@ -59,11 +59,11 @@
         },
         {
           "start": 10.33,
-          "end": 13.21,
+          "end": 13.22,
           "text": "Type @ to mention Alex, then the message"
         },
         {
-          "start": 13.21,
+          "start": 13.22,
           "end": 17.48,
           "text": "Ctrl+Enter posts it in the task's thread"
         }
@@ -73,20 +73,20 @@
     {
       "name": "assign-and-comment-poster.jpg",
       "kind": "poster",
-      "bytes": 36133,
-      "sha256": "67d76866f2648763480d26caeb99a8f924785c6c7d0adfef101e979b137c3f6b"
+      "bytes": 36094,
+      "sha256": "5dc8b34200ea121bc7329e05e45a291f897a94405cf77080f3d855dddf2c10f0"
     },
     {
       "name": "assign-and-comment.en.vtt",
       "kind": "captions",
       "bytes": 440,
-      "sha256": "987da47e68ecc0c38a250d2f6f2e7b64177c80b91935f1f8b48f05a85886c765"
+      "sha256": "5594a17aa9494758f46d36b39a78295b3eb31b72d0bfd8200c2d7d3cdce703a5"
     },
     {
       "name": "assign-and-comment.webm",
       "kind": "webm",
-      "bytes": 277480,
-      "sha256": "400f95fbcccd8ddbb728a80e2e30225961a70a164dee7dea7b22fd8af84e5ef6"
+      "bytes": 260387,
+      "sha256": "ab24be5f9ecadcb1f9eebdf2e28900c17c697f402bbafb699a757a2408324713"
     }
   ]
 }

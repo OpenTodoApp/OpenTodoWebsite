@@ -1,41 +1,41 @@
 {
-  "release": "1.21.1",
-  "recordedOn": "2026-12-15",
+  "release": "1.24.0",
+  "recordedOn": "2026-12-18",
   "files": [
     {
       "name": "bottom-bar-light.webp",
       "kind": "screenshot",
-      "bytes": 56698,
-      "sha256": "40034cb384047812912746b223c95a9d9dbaefdde0f5140ef55887d982a3d8f2",
+      "bytes": 54374,
+      "sha256": "0d08da3e675f89030ed1fe81dfabd4bb0cd622291b5aa1a1dcc085d4f30f276b",
       "alt": "OpenTodo on a phone: Today for Monday 3 March with an Up next card for Pick up the parcel at 17:00, a Done today count of 0 of 4, and the tasks Pick up the parcel, Milk, Bread and Washing-up liquid. At the bottom, a bar with Inbox, Today, Upcoming and Search, and a round green + button beside it."
     },
     {
       "name": "bottom-bar-dark.webp",
       "kind": "screenshot",
-      "bytes": 53824,
-      "sha256": "b84587a52903beaa44ab8f65024084f5043c223bf38b44957966da724a93a186",
+      "bytes": 53022,
+      "sha256": "bb681828e63e37a82229924acfe9a32363d2df55bb272dbfd1bc2fc7e26f01ad",
       "alt": "OpenTodo on a phone: Today for Monday 3 March with an Up next card for Pick up the parcel at 17:00, a Done today count of 0 of 4, and the tasks Pick up the parcel, Milk, Bread and Washing-up liquid. At the bottom, a bar with Inbox, Today, Upcoming and Search, and a round green + button beside it."
     },
     {
       "name": "add-sheet-light.webp",
       "kind": "screenshot",
-      "bytes": 25384,
-      "sha256": "13b176ef5a9d4da668dd8d316b31582a35f38becf6733cba465acea86158253c",
+      "bytes": 23924,
+      "sha256": "b628023522a6042071a98edd21881f982ce8dbec3784c3dedb143accc0f3de73",
       "alt": "The Add a task sheet over the lower part of the phone screen, with the line \"Batteries for the smoke alarm tomorrow\" typed in it, a chip reading Tomorrow, Tue 4 Mar, and buttons for project, label and the other details, with a round arrow button to add the task."
     },
     {
       "name": "add-sheet-dark.webp",
       "kind": "screenshot",
-      "bytes": 22706,
-      "sha256": "bd62f89f5ccb6ddcafd531a9472cbec4d949ed8f727218588f6f4e49e0773125",
+      "bytes": 22422,
+      "sha256": "a9a1a58a7ddfe162115ffb1919398a6749a9fb9a603b8214c1f2208a47d61882",
       "alt": "The Add a task sheet over the lower part of the phone screen, with the line \"Batteries for the smoke alarm tomorrow\" typed in it, a chip reading Tomorrow, Tue 4 Mar, and buttons for project, label and the other details, with a round arrow button to add the task."
     },
     {
       "name": "phone-add.mp4",
       "kind": "clip",
-      "bytes": 127130,
-      "sha256": "65094c4015651fafdf188a11cb70e17c50d984e3d443e0c097e4640c34ff8ce3",
-      "duration": 14.6,
+      "bytes": 128081,
+      "sha256": "53608edf3206dda1de848e18190d7eeb00538e6d282fbda8a0e74861ae93aede",
+      "duration": 14.4,
       "phone": true,
       "cues": [
         {
@@ -50,17 +50,17 @@
         },
         {
           "start": 4.8,
-          "end": 7.7,
+          "end": 7.66,
           "text": "Type the task; \"tomorrow\" becomes a chip"
         },
         {
-          "start": 7.7,
-          "end": 10.04,
+          "start": 7.66,
+          "end": 9.99,
           "text": "Tap the arrow; the sheet stays open"
         },
         {
-          "start": 10.04,
-          "end": 14.6,
+          "start": 9.99,
+          "end": 14.4,
           "text": "Close it, open Upcoming: there for tomorrow"
         }
       ],
@@ -69,20 +69,20 @@
     {
       "name": "phone-add-poster.jpg",
       "kind": "poster",
-      "bytes": 16744,
-      "sha256": "859a4b4bcdd372b523c4979c8fd026cecdfc159d2bd41a30d00654ca80720c04"
+      "bytes": 15974,
+      "sha256": "d973587c8baa5d75b320f2df95263fc7ecfb78ca1888a9bc5f021d5ada79166d"
     },
     {
       "name": "phone-add.en.vtt",
       "kind": "captions",
       "bytes": 361,
-      "sha256": "48ff4470f30b41a25374f060c49b7e3a4e9f647fb8ac7688238387027886e67f"
+      "sha256": "744b1b7f5add012bc74b1a20ca172a065ef43c7f2bcc3c35ae4416c450c31c05"
     },
     {
       "name": "phone-add.webm",
       "kind": "webm",
-      "bytes": 111127,
-      "sha256": "2a604833a4d0224f84b13800e8163660db62b9b8a8a4dabc3a07e4a25c7904c0"
+      "bytes": 111894,
+      "sha256": "9be25230b0a9a430d773bda85ecb1451459a0306426beb842a536896c031ceda"
     }
   ]
 }

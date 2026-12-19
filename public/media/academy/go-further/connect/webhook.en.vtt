@@ -1,24 +1,24 @@
 WEBVTT
 
 1
-00:00:00.400 --> 00:00:03.137
+00:00:00.400 --> 00:00:03.133
 In Settings → Integrations, open Webhooks
 
 2
-00:00:03.137 --> 00:00:07.003
+00:00:03.133 --> 00:00:06.999
 The receiver is on your own network: allow
 private targets
 
 3
-00:00:07.003 --> 00:00:10.671
+00:00:06.999 --> 00:00:10.667
 Add webhook: the receiver's address, and
 Task completed
 
 4
-00:00:10.671 --> 00:00:14.205
+00:00:10.667 --> 00:00:14.200
 Create it, and copy the signing secret: it
 shows once
 
 5
-00:00:14.205 --> 00:00:18.320
+00:00:14.200 --> 00:00:18.400
 Send test: the receiver answers HTTP 200

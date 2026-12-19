@@ -1,41 +1,41 @@
 {
-  "release": "1.21.1",
-  "recordedOn": "2026-12-15",
+  "release": "1.24.0",
+  "recordedOn": "2026-12-18",
   "files": [
     {
       "name": "settings-light.webp",
       "kind": "screenshot",
-      "bytes": 14928,
-      "sha256": "4d437951c7dcf3dd57d94b55c6039560891586c7fcbbdef11ec0586a7356fa81",
+      "bytes": 15022,
+      "sha256": "2d25ac2bb2424d19970368ad6058047312d6c3082a7f13b73ee6736c6b30eea9",
       "alt": "The Today limit section of the Start view and briefing settings: Today holds is set to 5 tasks, with the note \"The rest wait for a slot and come in, first come, first served, when you finish one\", and Show done today is switched on."
     },
     {
       "name": "settings-dark.webp",
       "kind": "screenshot",
-      "bytes": 14200,
-      "sha256": "3bb9eaf742a1305265a964212ee838375faaf9c16dd3d56547c9184322156f7d",
+      "bytes": 14646,
+      "sha256": "7304948242f3344734aed887effdd2ab9e987f22223b951375a6014d8f24911a",
       "alt": "The Today limit section of the Start view and briefing settings: Today holds is set to 5 tasks, with the note \"The rest wait for a slot and come in, first come, first served, when you finish one\", and Show done today is switched on."
     },
     {
       "name": "today-light.webp",
       "kind": "screenshot",
-      "bytes": 55310,
-      "sha256": "5f1e8026b2e7dff808f186e5306f4aafb967d86c53fb32596cbabccd5cfe1290",
+      "bytes": 55928,
+      "sha256": "e509a141f90bb4d8ec78e6694a50a74d3bd32e9aeff499ee2c1304903db5da4f",
       "alt": "Today, Monday 3 March, reading \"5 of 5 · 0 done\" under the title. Five tasks have a slot: Send the invoice to Jordan at 14:00, Reply to the landlord, Pay the electricity bill, Buy a birthday card and Book the dentist. Below them the folded group reads \"Waiting for a slot 4 — next: Send the school form, 16:00\", with that task and Take a slot under it, and then a folded Done today group with 0."
     },
     {
       "name": "today-dark.webp",
       "kind": "screenshot",
-      "bytes": 53476,
-      "sha256": "a302b9d9e44717babd261482214dd7fc956fc967b748f73caa64c564e320a901",
+      "bytes": 55668,
+      "sha256": "37cde43fca529928dcded898255c204b414637bbca486a5aba7379a73ddcd83c",
       "alt": "Today, Monday 3 March, reading \"5 of 5 · 0 done\" under the title. Five tasks have a slot: Send the invoice to Jordan at 14:00, Reply to the landlord, Pay the electricity bill, Buy a birthday card and Book the dentist. Below them the folded group reads \"Waiting for a slot 4 — next: Send the school form, 16:00\", with that task and Take a slot under it, and then a folded Done today group with 0."
     },
     {
       "name": "finish-one.mp4",
       "kind": "clip",
-      "bytes": 153055,
-      "sha256": "7bf5e71cb8013f8802e08bd5e94e93003dc11302f561889257cc54d6d43c6f1d",
-      "duration": 18.5,
+      "bytes": 166107,
+      "sha256": "62df7725dc780e6c66c10bcc7c118256eb2e6506fbc77f7f80b8555ba5f3e467",
+      "duration": 18.4,
       "cues": [
         {
           "start": 0.4,
@@ -54,7 +54,7 @@
         },
         {
           "start": 12.4,
-          "end": 18.48,
+          "end": 18.44,
           "text": "Take a slot: the school form comes in, and Call the bank waits again"
         }
       ],
@@ -63,20 +63,20 @@
     {
       "name": "finish-one-poster.jpg",
       "kind": "poster",
-      "bytes": 38562,
-      "sha256": "6f6c97310ad4f1f72f6af653a58dac9ce3e3191d0b70552c8306cdd188023d74"
+      "bytes": 38964,
+      "sha256": "5a5dd1fcfc22e058b1d5312fcbd35a724356652830c01208b7afc81897c15937"
     },
     {
       "name": "finish-one.en.vtt",
       "kind": "captions",
       "bytes": 391,
-      "sha256": "79e943cf983e2362a6f13b26e3749b0bdf1a6c40d0c8cd74b34997992fd640bd"
+      "sha256": "5f226662673c4a56e99c302bf585cf35e4eef260ae0de03b04aa408958ecc0e2"
     },
     {
       "name": "finish-one.webm",
       "kind": "webm",
-      "bytes": 184293,
-      "sha256": "caf45a90521d3f69d4976916defedd99c248912b959f2c4625acf9accdf1254c"
+      "bytes": 175761,
+      "sha256": "49a7978345be07f1b40bfdb122dcf62de596c818fd87a4de297559cd2bd8e94a"
     }
   ]
 }

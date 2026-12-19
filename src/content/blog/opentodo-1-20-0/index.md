@@ -66,7 +66,7 @@ Notes are easy to write and easy to forget. **Resurface** brings a few older not
 
 ## On your phone
 
-Native screens (beta) now draw Today, Inbox, Upcoming, projects and quick add on iPhone, and on Android tablets the app shows its own sidebar, opens a task in a pane beside its list and shows quick add as a dialog. Turn them on in **Settings → Appearance → Theme → Native screens**. See [Native screens on iPhone](/docs/ios-app/#native-screens-beta) and [Native screens on Android](/docs/android-app/#native-screens-beta).
+Native screens (beta) now draw Today, Inbox, Upcoming, projects and quick add on iPhone, and on Android tablets the app shows its own sidebar, opens a task in a pane beside its list and shows quick add as a dialog. Turn them on in **Settings → Appearance → Theme → Native screens**. See [Native screens on iPhone](/docs/ios-app/#native-screens) and [Native screens on Android](/docs/android-app/#native-screens).
 
 ## Try it in Learn
 

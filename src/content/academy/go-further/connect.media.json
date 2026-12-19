@@ -1,21 +1,21 @@
 {
-  "release": "1.21.1",
-  "recordedOn": "2026-12-15",
+  "release": "1.24.0",
+  "recordedOn": "2026-12-18",
   "files": [
     {
       "name": "webhook.mp4",
       "kind": "clip",
-      "bytes": 337789,
-      "sha256": "388f135f36e83279facbf1a269305d453fa4d0f9e5fdeb45722f3d25275248ad",
-      "duration": 18.3,
+      "bytes": 293255,
+      "sha256": "739dd0d0ec58e0a5ec1d19bf2ffa3c91b1df514f2a4d0e68d4faad7c756698ae",
+      "duration": 18.4,
       "cues": [
         {
           "start": 0.4,
-          "end": 3.14,
+          "end": 3.13,
           "text": "In Settings → Integrations, open Webhooks"
         },
         {
-          "start": 3.14,
+          "start": 3.13,
           "end": 7,
           "text": "The receiver is on your own network: allow private targets"
         },
@@ -26,12 +26,12 @@
         },
         {
           "start": 10.67,
-          "end": 14.21,
+          "end": 14.2,
           "text": "Create it, and copy the signing secret: it shows once"
         },
         {
-          "start": 14.21,
-          "end": 18.32,
+          "start": 14.2,
+          "end": 18.4,
           "text": "Send test: the receiver answers HTTP 200"
         }
       ],
@@ -40,47 +40,47 @@
     {
       "name": "webhook-poster.jpg",
       "kind": "poster",
-      "bytes": 43986,
-      "sha256": "571baf2a3b0db823de53713a305a0f9d0ff162167ce0b3a76d360f471261fc8b"
+      "bytes": 44235,
+      "sha256": "c716fca64b61fc8aff9b418a5565e2854396fd9b057412e157974fd84610e0e0"
     },
     {
       "name": "webhook.en.vtt",
       "kind": "captions",
       "bytes": 426,
-      "sha256": "670395f20379b0f545eec5f64b893808a4bacac616d615586d07abd037e5013e"
+      "sha256": "b05b115267de8e9855bc83741fb32561045555dd5c0f9f3a47032bdef264c821"
     },
     {
       "name": "webhook.webm",
       "kind": "webm",
-      "bytes": 366884,
-      "sha256": "7186b6fa45f16ce49989c1781107e28f945463013bc8f31d2f2d21d183b13b40"
+      "bytes": 337150,
+      "sha256": "c6d3f86ff6242067985c2988837575484b17e94af7df6badc53f224843000ab3"
     },
     {
       "name": "delivery-log-light.webp",
       "kind": "screenshot",
-      "bytes": 26180,
-      "sha256": "88babc5e715ee38ea6a0d04609798b27f925e583d654433e8c4bac125ae3eaa8",
+      "bytes": 26198,
+      "sha256": "529a926cbcbdd6054cd3f94acb5b2cae2f2e0e091bb7589d42ac5c34b7acf633",
       "alt": "The webhook to the receiver, for task.completed in all projects, Active. Its delivery log lists two deliveries, both delivered at the first attempt with HTTP 200: task.completed, whose response reads \"Received task.completed: Hang the laundry\", and the test ping below it."
     },
     {
       "name": "delivery-log-dark.webp",
       "kind": "screenshot",
-      "bytes": 25138,
-      "sha256": "3f3d7c659091c8cb1c91229d38b10d29db4c5d2756e0239c6014ae2f6b89bbed",
+      "bytes": 25686,
+      "sha256": "fd74f115682d3ce8445f612428c234cbd553c0cad9e0c3521bfc6a5df11f0b00",
       "alt": "The webhook to the receiver, for task.completed in all projects, Active. Its delivery log lists two deliveries, both delivered at the first attempt with HTTP 200: task.completed, whose response reads \"Received task.completed: Hang the laundry\", and the test ping below it."
     },
     {
       "name": "new-token-light.webp",
       "kind": "screenshot",
-      "bytes": 44694,
-      "sha256": "70a58d945acd789a9afa46285d10b82068f385fd75a7c545a833571ae439a802",
+      "bytes": 44710,
+      "sha256": "9edab7deb86753ec0b2b13b8380fc608fdc70b840a8b6e51ce60fae314974e0e",
       "alt": "The New API token dialog with the name Home Assistant and four kinds of access: Full access, selected, then Read only, Assistant and Admin, each with one line saying what it allows; Cancel and Create token at the bottom."
     },
     {
       "name": "new-token-dark.webp",
       "kind": "screenshot",
-      "bytes": 42630,
-      "sha256": "6eca303b7ca9729ece5b74e800310c89216936095db00b098f5d42d7495af378",
+      "bytes": 43888,
+      "sha256": "36f329ac440c66af00bb7c5aaf824d427a33a87e38438f762d9df98d4b0e2af9",
       "alt": "The New API token dialog with the name Home Assistant and four kinds of access: Full access, selected, then Read only, Assistant and Admin, each with one line saying what it allows; Cancel and Create token at the bottom."
     }
   ]
