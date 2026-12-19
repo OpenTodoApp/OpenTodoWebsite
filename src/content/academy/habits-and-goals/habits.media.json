@@ -1,12 +1,12 @@
 {
-  "release": "1.21.1",
-  "recordedOn": "2026-12-15",
+  "release": "1.24.0",
+  "recordedOn": "2026-12-19",
   "files": [
     {
       "name": "new-habit.mp4",
       "kind": "clip",
-      "bytes": 175355,
-      "sha256": "1888707039234fc798c6d1dc982ac6726e63e6af6cb0f790287f2352b52c8cfa",
+      "bytes": 169678,
+      "sha256": "78a1d24db263b309075aa9bb5f51fa041cf7313594f129928db262a377eb2306",
       "duration": 13.2,
       "cues": [
         {
@@ -40,47 +40,47 @@
     {
       "name": "new-habit-poster.jpg",
       "kind": "poster",
-      "bytes": 38334,
-      "sha256": "e0b3f3676f13fcb3b745ff56de1184b599b8fa146b78c9b9a9b7df372dad393d"
+      "bytes": 38779,
+      "sha256": "1f82ccd504e001e2f5875a0a0e21332a548f3e73f9cba9d04c10a73d85e9da45"
     },
     {
       "name": "new-habit.en.vtt",
       "kind": "captions",
       "bytes": 352,
-      "sha256": "cc710c2d1f66be498b1de88fd5b48ffabbf3545f0b76b9edaab8bb1251bdc144"
+      "sha256": "1f651fbe0a6e3a90f5c0ab6cd6587e1eac19c92e08afe6d9cc62806bc298111e"
     },
     {
       "name": "new-habit.webm",
       "kind": "webm",
-      "bytes": 148054,
-      "sha256": "abf6fe3bb65621448e31b4923087ad52cc2440a8907a76343b545e111de51108"
+      "bytes": 169889,
+      "sha256": "67d83370f7db28a4b4aad4a073c9ba4de5cef4d6a860af8e9e6d6c7edeea3d98"
     },
     {
       "name": "week-light.webp",
       "kind": "screenshot",
-      "bytes": 60910,
-      "sha256": "ca25dbccdcf0468ffd2fc1ee1fbd4a786e2e60b41f855d8b2c34ac608de4d9c9",
+      "bytes": 61260,
+      "sha256": "aeaa7b81e2aaf10e226c0ca0410dbe2bac691993c249e19bb96a9416d049bc07",
       "alt": "The Habits screen: tiles for Today, Last 7 days and the longest streak, then the week board with a row per habit, Stretch for five minutes, Walk at lunch and Read before bed, each with a mark per day and its streak."
     },
     {
       "name": "week-dark.webp",
       "kind": "screenshot",
-      "bytes": 59042,
-      "sha256": "589834e71004a0f44ad9a68a4a0b26fbeba9d5b7d4b8e95cfcb4c54734971635",
+      "bytes": 61416,
+      "sha256": "5e5616b37ee07433258bf56bbdd95e4f3e57e10b643e7e7afa078715ea4444aa",
       "alt": "The Habits screen: tiles for Today, Last 7 days and the longest streak, then the week board with a row per habit, Stretch for five minutes, Walk at lunch and Read before bed, each with a mark per day and its streak."
     },
     {
       "name": "today-light.webp",
       "kind": "screenshot",
-      "bytes": 46072,
-      "sha256": "41a0ad3bb9e901b55f701857d34fa63f808340af051a65af1a4013272bc791d3",
+      "bytes": 46638,
+      "sha256": "a8662d27c334affaf51d29a596e1e4371ddd028bb51a187c5fa3803e4eba34e0",
       "alt": "Today, opening with a card per habit due today, each with its ring and title, above the task Pay the electricity bill."
     },
     {
       "name": "today-dark.webp",
       "kind": "screenshot",
-      "bytes": 44146,
-      "sha256": "44fd0602ab4fc563de3c71ccee690d204420af37d7f3b6c182329b810eea4559",
+      "bytes": 45946,
+      "sha256": "3a55eb778cecfeec417e9c7a379c6f03dd3f432874cebca2f5ba769d93b682d9",
       "alt": "Today, opening with a card per habit due today, each with its ring and title, above the task Pay the electricity bill."
     }
   ]

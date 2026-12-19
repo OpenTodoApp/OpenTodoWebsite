@@ -1,6 +1,6 @@
 ---
 title: See your day on the Lock Screen and the Apple Watch
-query: iphone to-do widget lock screen apple watch
+query: iphone to-do lock screen widget
 summary: Add the Today widget as a ring on the Home Screen and a dial on the Lock Screen, and put OpenTodo on your Apple Watch.
 lastReviewed: 2026-12-18
 sources: [/docs/ios-app/]

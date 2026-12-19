@@ -45,4 +45,4 @@ Settings → Appearance → **Background picture** puts a picture behind Today a
 
 ## Upgrading
 
-Back up first, then replace the image or the binary and restart. There is no database migration, but upgrade the server before your devices: archived sections, Include sub-projects and a form's look are new synced fields an older server refuses. The full list is in the [release notes](/changelog/#v1-24-0) and on [GitHub](https://github.com/OpenTodoApp/OpenTodo/releases/tag/v1.24.0).
+Back up first, then replace the image or the binary and restart. There is no database migration, but upgrade the server before your devices: archived sections, Include sub-projects and a form's look are new [synced](/docs/offline-and-sync/) fields an older server refuses. The full list is in the [release notes](/changelog/#v1-24-0) and on [GitHub](https://github.com/OpenTodoApp/OpenTodo/releases/tag/v1.24.0).

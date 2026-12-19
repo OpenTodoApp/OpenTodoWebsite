@@ -3,7 +3,7 @@ title: Secure your account with a passkey or two-factor authentication
 query: passkey two-factor login
 summary: Sign in with your fingerprint or face, add a second lock with a code from your phone, and keep the recovery codes somewhere safe.
 lastReviewed: 2026-10-15
-sources: [/docs/account-security/]
+sources: [/docs/account-security/, /docs/two-factor/]
 group: Every day
 minutes: 3
 shot: settings-security
@@ -27,10 +27,10 @@ related: [cannot-sign-in]
 
 1. Open **Settings → Security → Two-factor authentication** and select **Set up two-factor authentication**. [Turn on two-factor authentication](/docs/account-security/#turn-on-two-factor-authentication)
 2. Scan the QR code with any authenticator app that supports time-based codes, or type the key shown under it, then enter the six-digit code the app shows. [Turn on two-factor authentication](/docs/account-security/#turn-on-two-factor-authentication)
-3. Save the recovery codes that appear. They are shown only once; each works once in place of a code if you lose your phone. [Recovery codes](/docs/account-security/#recovery-codes)
+3. Save the recovery codes that appear. They are shown only once; each works once in place of a code if you lose your phone. [Recovery codes](/docs/two-factor/#recovery-codes)
 
 ## Good to know
 
 - Signing in with a passkey skips the two-factor code, because the passkey already checks it is you. [Turn on two-factor authentication](/docs/account-security/#turn-on-two-factor-authentication)
-- Tick **Remember this device for 30 days** on a browser you trust so it does not ask every time. [Remember this browser](/docs/account-security/#remember-this-browser)
-- If you lose both your phone and your recovery codes, the owner of your server can reset your two-factor authentication. [Recovery codes](/docs/account-security/#recovery-codes)
+- Tick **Remember this device for 30 days** on a browser you trust so it does not ask every time. [Remember this browser](/docs/two-factor/#remember-this-browser)
+- If you lose both your phone and your recovery codes, the owner of your server can reset your two-factor authentication. [Recovery codes](/docs/two-factor/#recovery-codes)

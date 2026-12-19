@@ -14,7 +14,7 @@ related: [recover-the-owner-password, add-a-passkey]
 1. **Check the email address and that Caps Lock is off.** Passwords are at least 10 characters. [I can't sign in](/docs/troubleshooting/#i-cant-sign-in)
 2. **Wait a little after several failed attempts.** The server makes you wait before you can try again. [I can't sign in](/docs/troubleshooting/#i-cant-sign-in)
 3. **Forgot your password?** OpenTodo does not send reset emails. Ask the owner or an admin of your server for a reset link; it works once. [Change your password](/docs/account-security/#change-your-password)
-4. **Lost your two-factor phone?** Use one of your recovery codes in place of the code. Without them, the server owner can reset your two-factor authentication. [Recovery codes](/docs/account-security/#recovery-codes)
+4. **Lost your two-factor phone?** Use one of your recovery codes in place of the code. Without them, the server owner can reset your two-factor authentication. [Recovery codes](/docs/two-factor/#recovery-codes)
 5. **You are the owner and locked out?** The reset link comes from a command on the server itself. [Recover the owner password](/learn/library/how-tos/recover-the-owner-password/)
 
 ## Good to know

@@ -1,0 +1,20 @@
+{
+  "release": "1.24.0",
+  "recordedOn": "2026-12-19",
+  "files": [
+    {
+      "name": "client-request-form-light.webp",
+      "kind": "screenshot",
+      "bytes": 29496,
+      "sha256": "7c30f132c81456f410fa3b2d770426ff980b2eb8b8dbb10fab956dce088622a3",
+      "alt": "A request form as a client sees it: the logo and the name Studio Verdi, the form Printer support, an introduction, the fields Subject and Details, the requester's name and email, and a Send button in the studio's orange."
+    },
+    {
+      "name": "client-request-form-dark.webp",
+      "kind": "screenshot",
+      "bytes": 28742,
+      "sha256": "bcceb2f3301d35b9a1eee1a23252fb672a423102850730c40a6216de72f35c74",
+      "alt": "A request form as a client sees it: the logo and the name Studio Verdi, the form Printer support, an introduction, the fields Subject and Details, the requester's name and email, and a Send button in the studio's orange."
+    }
+  ]
+}
