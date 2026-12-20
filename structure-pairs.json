@@ -8,6 +8,20 @@
   },
   {
     "pages": [
+      "/blog/",
+      "/blog/page/3/"
+    ],
+    "reason": "Pagination: page 3 of the blog index keeps the index's heading."
+  },
+  {
+    "pages": [
+      "/blog/page/2/",
+      "/blog/page/3/"
+    ],
+    "reason": "Pagination: pages 2 and 3 of the blog index both keep the index's heading."
+  },
+  {
+    "pages": [
       "/blog/category/releases/",
       "/blog/category/releases/page/2/"
     ],
