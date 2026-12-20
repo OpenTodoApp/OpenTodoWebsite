@@ -1,12 +1,12 @@
 {
-  "release": "1.25.0",
+  "release": "1.25.1",
   "recordedOn": "2026-12-20",
   "files": [
     {
       "name": "launch-board.mp4",
       "kind": "clip",
-      "bytes": 294236,
-      "sha256": "cef5d3610bfbf9cdce58523e568085c9ae8dee0767ce64fc2e6c8e850b56bab1",
+      "bytes": 302183,
+      "sha256": "7be7cf6928e123c62f7342d4ee781e5d0f5cc4e774c1b9858aa67e2913f7dd4a",
       "duration": 18.8,
       "cues": [
         {
@@ -36,7 +36,7 @@
         },
         {
           "start": 13.94,
-          "end": 18.8,
+          "end": 18.84,
           "text": "Tick the first step: the next one is ready"
         }
       ],
@@ -45,20 +45,20 @@
     {
       "name": "launch-board-poster.jpg",
       "kind": "poster",
-      "bytes": 36080,
-      "sha256": "8a587e10d9f0255dbec53048d42f036e28f18f7a99562289c2f93953f13f76fd"
+      "bytes": 35753,
+      "sha256": "c077742b9aa9c92251d1e4297ca69df2476d9cf54af01ae5bedea3f1602a2e88"
     },
     {
       "name": "launch-board.en.vtt",
       "kind": "captions",
       "bytes": 458,
-      "sha256": "a4aa8b87174cabccdba1cbb091d59f56daf8851b9f16a3e97ecf9cb35b575298"
+      "sha256": "9dd62b17ad932b92fd234a0aa7d7d39bbc08163b4aacb0068187b1f01afe5a06"
     },
     {
       "name": "launch-board.webm",
       "kind": "webm",
-      "bytes": 328166,
-      "sha256": "7262d75786b1f2a115867570f9d113cd4bad35c3431d4776c8a43d1ec53b88c1"
+      "bytes": 342118,
+      "sha256": "760f3f341f48eaeade7890af724e14fd05f1fa66e46f1a8ba3cd7561d477c513"
     },
     {
       "name": "board-light.webp",

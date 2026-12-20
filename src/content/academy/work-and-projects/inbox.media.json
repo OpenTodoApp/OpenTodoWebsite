@@ -1,5 +1,5 @@
 {
-  "release": "1.25.0",
+  "release": "1.25.1",
   "recordedOn": "2026-12-20",
   "files": [
     {
@@ -33,9 +33,9 @@
     {
       "name": "process-the-inbox.mp4",
       "kind": "clip",
-      "bytes": 249547,
-      "sha256": "bfdd5bd146f185d02248a101075d4a91dd9dcb6af94d2aa5175303ad8fdc545c",
-      "duration": 15.9,
+      "bytes": 256104,
+      "sha256": "600b6154738c1087ef19555259a99acf9e09ecb047cd49ba944c54c28d0be807",
+      "duration": 15.8,
       "cues": [
         {
           "start": 0.4,
@@ -54,17 +54,17 @@
         },
         {
           "start": 8.27,
-          "end": 10.14,
+          "end": 10.13,
           "text": "Y: the idea waits in Someday"
         },
         {
-          "start": 10.14,
-          "end": 11.95,
+          "start": 10.13,
+          "end": 11.93,
           "text": "S: the ticket is for Friday"
         },
         {
-          "start": 11.95,
-          "end": 15.88,
+          "start": 11.93,
+          "end": 15.84,
           "text": "Inbox zero: every task has a place"
         }
       ],
@@ -73,20 +73,20 @@
     {
       "name": "process-the-inbox-poster.jpg",
       "kind": "poster",
-      "bytes": 34095,
-      "sha256": "89a5771a6fe5324f8b9d000994fb83155ac65213b4f4e3ea2af2ce1947cd2c3c"
+      "bytes": 34196,
+      "sha256": "803b7b83c34c793665bd2dd71d85a2b88725a1aede69e0084d23722424d46bff"
     },
     {
       "name": "process-the-inbox.en.vtt",
       "kind": "captions",
       "bytes": 418,
-      "sha256": "8fb5cd83b24d011abf6c0430e45dca9441502e8be57a67c919f8c20c218f1711"
+      "sha256": "2238865a0ca399a7921677f7cbea43a4f2862b88bd46a3514029951cbcfae5b7"
     },
     {
       "name": "process-the-inbox.webm",
       "kind": "webm",
-      "bytes": 251965,
-      "sha256": "d31eb7de4db6af4f982cdff876ba6c389e91c3dc597a0194a396d75b55d49fc3"
+      "bytes": 256312,
+      "sha256": "4e08a60952b683646158ba5122accebe308c9f73e9ddacb6812f98bcf53159ed"
     }
   ]
 }

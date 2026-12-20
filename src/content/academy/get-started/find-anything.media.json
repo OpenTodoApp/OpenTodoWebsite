@@ -1,5 +1,5 @@
 {
-  "release": "1.25.0",
+  "release": "1.25.1",
   "recordedOn": "2026-12-20",
   "files": [
     {
@@ -33,8 +33,8 @@
     {
       "name": "search-and-save.mp4",
       "kind": "clip",
-      "bytes": 419457,
-      "sha256": "c8a33d1c4f3bcfea3b544b89a6a0c89a576992482c628ed04e7f145204e1f6e6",
+      "bytes": 405035,
+      "sha256": "05146707ceb2016b6a81ee678677f9e04ecca153c429c7d4614438e8ac0fdd24",
       "duration": 16.2,
       "cues": [
         {
@@ -73,20 +73,20 @@
     {
       "name": "search-and-save-poster.jpg",
       "kind": "poster",
-      "bytes": 33730,
-      "sha256": "209a2e22f97d3bfba3bdcbaab9ab0864876662f3695e06e0b609221b2183359e"
+      "bytes": 33810,
+      "sha256": "d465d9f2bb828bb467dcbaaa47cba2846d877cb20c003ecb0ce07c4fec12a1c2"
     },
     {
       "name": "search-and-save.en.vtt",
       "kind": "captions",
       "bytes": 416,
-      "sha256": "c32fab3a980d7f04436383ba7b073ada5d22b7ee7d936589befa9667d50ca2d0"
+      "sha256": "95032cfe63876b2d3ce204b3132e4f6a7d570c497d7da121a6ed26060616ad13"
     },
     {
       "name": "search-and-save.webm",
       "kind": "webm",
-      "bytes": 442370,
-      "sha256": "fa927e5bed55146c27c5ae44021c854ffe14766c43a59909e40def867c5e497c"
+      "bytes": 418446,
+      "sha256": "69d0ebb356f0ef323d602d0224c42cfc6b3289b5c531fdefff2fb24f8be9fdaf"
     }
   ]
 }

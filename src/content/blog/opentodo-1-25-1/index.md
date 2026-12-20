@@ -4,11 +4,11 @@ summary: "Notes open on a home with today's note and your pinned notes, every no
 publishedAt: 2026-12-20
 author: raffaele
 category: releases
-release: 1.25.0
+release: 1.25.1
 tags: [task-management]
 ---
 <!-- no-claim -->
-OpenTodo 1.25.0 is out, released on 20 December 2026. Most of it is about notes, which we redesigned from the ground up, and it carries the fixes for the Android and iPhone apps that people reported after 1.24.
+OpenTodo 1.25.1 is out, released on 20 December 2026 (1.25.0 never reached you: its build stopped before publishing). Most of it is about notes, which we redesigned from the ground up, and it carries the fixes for the Android and iPhone apps that people reported after 1.24.
 
 ## A home for your notes
 
@@ -54,4 +54,4 @@ The journal reads your daily notes one after the other, with a month that marks 
 
 ## Upgrading
 
-Back up first, then replace the image or the binary and restart. There is no database migration, but upgrade the server before your devices: who created a task and where tasks without a date go are new [synced](/docs/offline-and-sync/) fields an older server refuses. The full list is in the [release notes](/changelog/#v1-25-0) and on [GitHub](https://github.com/OpenTodoApp/OpenTodo/releases/tag/v1.25.0).
+Back up first, then replace the image or the binary and restart. There is no database migration, but upgrade the server before your devices: who created a task and where tasks without a date go are new [synced](/docs/offline-and-sync/) fields an older server refuses. The full list is in the [release notes](/changelog/#v1-25-1) and on [GitHub](https://github.com/OpenTodoApp/OpenTodo/releases/tag/v1.25.1).

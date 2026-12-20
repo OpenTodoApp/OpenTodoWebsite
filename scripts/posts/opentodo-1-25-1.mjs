@@ -1,8 +1,8 @@
 // The pictures of "OpenTodo 1.25": the new Notes home, a note page with a formula and a diagram
 // beside its margin, and the journal. Example data only.
 //
-//   docker run --rm -p 8080:8080 ghcr.io/opentodoapp/opentodo:1.25.0   (a fresh volume)
-//   OPENTODO_URL=http://127.0.0.1:8080 node scripts/record-post.mjs opentodo-1-25-0
+//   docker run --rm -p 8080:8080 ghcr.io/opentodoapp/opentodo:1.25.1   (a fresh volume)
+//   OPENTODO_URL=http://127.0.0.1:8080 node scripts/record-post.mjs opentodo-1-25-1
 let budget;
 
 const day = (back) => {

@@ -1,12 +1,12 @@
 {
-  "release": "1.25.0",
+  "release": "1.25.1",
   "recordedOn": "2026-12-20",
   "files": [
     {
       "name": "new-goal.mp4",
       "kind": "clip",
-      "bytes": 143595,
-      "sha256": "071a8d349fca491b3c2bba1b31b3204720758aa52b84c481c6a77be0a114d09f",
+      "bytes": 130186,
+      "sha256": "10709a18773effaf53d57a8c693d0ecaba0f8bd079716b38ee313320c1075078",
       "duration": 13.8,
       "cues": [
         {
@@ -40,47 +40,47 @@
     {
       "name": "new-goal-poster.jpg",
       "kind": "poster",
-      "bytes": 28928,
-      "sha256": "314101d97d11356dcf95b33b48a8c96a5b35825979e4e9b929f2c1cfcfa7b3f9"
+      "bytes": 29687,
+      "sha256": "bddd3f635433bbdd3e06130b35482b5e71034785e2b82c073642025f19af9670"
     },
     {
       "name": "new-goal.en.vtt",
       "kind": "captions",
       "bytes": 355,
-      "sha256": "4d61f4f733d8054ddb0ea06bf777d5503cbec7912efa6ef3961787d850a30392"
+      "sha256": "4a31fafddcf573a0a74d90a2453d50900f79e8be8d018659c3f350aca985b74f"
     },
     {
       "name": "new-goal.webm",
       "kind": "webm",
-      "bytes": 155348,
-      "sha256": "75fedab9e237c4f6a8c696bde4a09757a3161db1b59cf9688b20857247bbe733"
+      "bytes": 166050,
+      "sha256": "e9da2b938f74c8b569fdf78a93df5a3aa57c5ee42806a4998fedd45de8ef713c"
     },
     {
       "name": "goal-light.webp",
       "kind": "screenshot",
-      "bytes": 49318,
-      "sha256": "27d0c2282db6ce50a2aa616bca81f7021467278959cec922dc87dd794f154573",
+      "bytes": 49408,
+      "sha256": "75812e6d3701a162946aaa74d411361c6f16a3fae8ed31107f1e02aae3ba4150",
       "alt": "The goal Run a half marathon, from 3 February to 5 May: Progress 75%, Pace On pace with 31% expected, 2 linked items, and a chart of progress against pace. Under Breakdown, the Race prep project at 3 of 6 tasks, 50%, and the Run habit at 4 of 4, 100%, each with weight 1 and Remove; below, the fields to link another item."
     },
     {
       "name": "goal-dark.webp",
       "kind": "screenshot",
-      "bytes": 49614,
-      "sha256": "f569852e279ce736dcbdd189b37a4624d4a46595a40fe213c54cd1b23e02b025",
+      "bytes": 49742,
+      "sha256": "1a560f2869dada3dbf65281d4b244f878fbc7a7a301e97ba8fdafc8988c14dd9",
       "alt": "The goal Run a half marathon, from 3 February to 5 May: Progress 75%, Pace On pace with 31% expected, 2 linked items, and a chart of progress against pace. Under Breakdown, the Race prep project at 3 of 6 tasks, 50%, and the Run habit at 4 of 4, 100%, each with weight 1 and Remove; below, the fields to link another item."
     },
     {
       "name": "today-light.webp",
       "kind": "screenshot",
-      "bytes": 45786,
-      "sha256": "dc5dc6e71c59e4771a56c8c5efdf972199a12c783785edf3090bfd65d62b285c",
+      "bytes": 45870,
+      "sha256": "3f315d0b7b843838575af9018a5727c145342db7b23e76c2c2147860dc525d7e",
       "alt": "Today with the Run habit card, 0 of 3 this week, and under Goals the tracker Run a half marathon at 75%, with a dot for on pace."
     },
     {
       "name": "today-dark.webp",
       "kind": "screenshot",
-      "bytes": 45076,
-      "sha256": "153da1bb657722f08713611aba200e6df348474b284fea0b627c1a35d79116ff",
+      "bytes": 45222,
+      "sha256": "845a08ea5d1da372899b7181b6c015bec07910e0457a98e3b59b51ff4d2e411d",
       "alt": "Today with the Run habit card, 0 of 3 this week, and under Goals the tracker Run a half marathon at 75%, with a dot for on pace."
     }
   ]
