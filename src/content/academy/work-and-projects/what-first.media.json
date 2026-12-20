@@ -1,13 +1,13 @@
 {
-  "release": "1.24.0",
-  "recordedOn": "2026-12-18",
+  "release": "1.25.1",
+  "recordedOn": "2026-12-20",
   "files": [
     {
       "name": "urgency-order.mp4",
       "kind": "clip",
-      "bytes": 161760,
-      "sha256": "9417ac6ab2a868a370d6de1df3f90ce32c8cc0cd19ca3e62b0b67aaa0d508015",
-      "duration": 15.4,
+      "bytes": 174206,
+      "sha256": "3a9c0c1c996e319facbde526fc79434e82f0f8557d67249629785215e7799f38",
+      "duration": 15.5,
       "cues": [
         {
           "start": 0.4,
@@ -16,22 +16,22 @@
         },
         {
           "start": 3.73,
-          "end": 5.23,
+          "end": 5.24,
           "text": "Give it priority 1"
         },
         {
-          "start": 5.23,
+          "start": 5.24,
           "end": 8.24,
           "text": "In Display options, order the list by Urgency"
         },
         {
           "start": 8.24,
-          "end": 11.3,
+          "end": 11.31,
           "text": "What needs you first is on top, with its score"
         },
         {
-          "start": 11.3,
-          "end": 15.44,
+          "start": 11.31,
+          "end": 15.52,
           "text": "Why here? shows how the score adds up"
         }
       ],
@@ -40,20 +40,20 @@
     {
       "name": "urgency-order-poster.jpg",
       "kind": "poster",
-      "bytes": 35212,
-      "sha256": "3d06207afe443a3f338adc094e7d4501e6dce5216a8ad293595b89659759a60b"
+      "bytes": 35486,
+      "sha256": "0b530b2608a7551cb232f409d823bee39fa5ab9336c54a1e910dc0ee6ebda734"
     },
     {
       "name": "urgency-order.en.vtt",
       "kind": "captions",
       "bytes": 373,
-      "sha256": "d6e68d19866b999219c9fde8bf1b734a5332a970da2f1ed1c631ffc372f79044"
+      "sha256": "9352140a07947def17d0d5caf72ef066ffcaa6944994084a8c155f6740f15b55"
     },
     {
       "name": "urgency-order.webm",
       "kind": "webm",
-      "bytes": 188271,
-      "sha256": "8ff0e78fbffa184b8fac3649430abf8a789d60f8490a616523fbc3010ab44885"
+      "bytes": 186292,
+      "sha256": "0447d6483b32b6a3613fbbc0ba6b2d43be1841bc32742827e56d677217ee4d32"
     },
     {
       "name": "scores-light.webp",

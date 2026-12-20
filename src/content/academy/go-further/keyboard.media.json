@@ -1,6 +1,6 @@
 {
-  "release": "1.24.0",
-  "recordedOn": "2026-12-18",
+  "release": "1.25.1",
+  "recordedOn": "2026-12-20",
   "files": [
     {
       "name": "commands-light.webp",
@@ -33,9 +33,9 @@
     {
       "name": "keyboard.mp4",
       "kind": "clip",
-      "bytes": 652433,
-      "sha256": "a63e9cb4f9a444f5797a2b2cc5fc8207e407cafa9c8232b675e49fcdd769f7fe",
-      "duration": 17,
+      "bytes": 596691,
+      "sha256": "e435f8ead3c9fe9abeaede81638ba3b3ba0e00f84f89d50421cb270ab5be2fc6",
+      "duration": 17.1,
       "cues": [
         {
           "start": 0.4,
@@ -64,7 +64,7 @@
         },
         {
           "start": 12.47,
-          "end": 17.04,
+          "end": 17.08,
           "text": "? lists every shortcut, with a search box"
         }
       ],
@@ -73,20 +73,20 @@
     {
       "name": "keyboard-poster.jpg",
       "kind": "poster",
-      "bytes": 26161,
-      "sha256": "e4200ac33f9262bbeca3ced5432358887adb7fca2bb72f331bdff4852c0c1b49"
+      "bytes": 26319,
+      "sha256": "fc0a3264ce61121ec0fb1d143693a8aa44c170bb361b4726cf6d1550ca65f614"
     },
     {
       "name": "keyboard.en.vtt",
       "kind": "captions",
       "bytes": 433,
-      "sha256": "73a122caf711542fefa9f3f7fee6e7a4fe70a02d30dd695713396d5854e0fba1"
+      "sha256": "3211f4c1a5904e142512abcd061a2cb0735d81b8b4079ce4962b4fadae6934c3"
     },
     {
       "name": "keyboard.webm",
       "kind": "webm",
-      "bytes": 628132,
-      "sha256": "30b7a765755f36faa3511aefc129a5d8d8b9d04e8f94ac4c00b54c1f6d5c740b"
+      "bytes": 594824,
+      "sha256": "7f1b0cfc9d92f5b0dc682deb80be91505d55b8e72ef2d6c7a0db466fac68e135"
     }
   ]
 }

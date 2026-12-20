@@ -1,27 +1,27 @@
 {
-  "release": "1.24.0",
-  "recordedOn": "2026-12-18",
+  "release": "1.25.1",
+  "recordedOn": "2026-12-20",
   "files": [
     {
       "name": "fix-a-day.mp4",
       "kind": "clip",
-      "bytes": 125108,
-      "sha256": "bbda7d2bc9f13d65af4cc7930e3381d3544e62e149d2c40ff5b77c42dbb96dd1",
-      "duration": 9.5,
+      "bytes": 124376,
+      "sha256": "88c48a0dff4ba0fe77ceb7714884967dcd88d196d1b78ea549824f838a93cdf5",
+      "duration": 10,
       "cues": [
         {
-          "start": 0.09,
-          "end": 3.37,
+          "start": 0.06,
+          "end": 3.77,
           "text": "Open the habit's page from its title"
         },
         {
-          "start": 3.37,
-          "end": 5.97,
+          "start": 3.77,
+          "end": 6.38,
           "text": "In the month, select the day you forgot"
         },
         {
-          "start": 5.97,
-          "end": 9.52,
+          "start": 6.38,
+          "end": 10,
           "text": "Choose Done: the day counts again"
         }
       ],
@@ -30,47 +30,47 @@
     {
       "name": "fix-a-day-poster.jpg",
       "kind": "poster",
-      "bytes": 53359,
-      "sha256": "768a8b7001fb43d247c936a926a8fae9aa723018b09f6b9d1990ae9da295711d"
+      "bytes": 53453,
+      "sha256": "3cf8a8ed2068aa17bb004a84ebef92da52c8b268fa2dc0f0e1770cd5ae1f2b2f"
     },
     {
       "name": "fix-a-day.en.vtt",
       "kind": "captions",
       "bytes": 217,
-      "sha256": "3f6e537fa50136dee8c786874fac4383c738a632a1d48196a7c4334da7b72a4a"
+      "sha256": "a9cfb772a81e3132e666abe0fe0f41a1cd9121aa77dd5aefb389b531b44f5469"
     },
     {
       "name": "fix-a-day.webm",
       "kind": "webm",
-      "bytes": 147218,
-      "sha256": "3968503c54f5a2d9c432389415a86e36ec9d2224e878e5fda99093c4220faed8"
+      "bytes": 148463,
+      "sha256": "df598d0426bf4779fe5da1a563cc67ab908eb33f7da7c0bbd9edb067cda80224"
     },
     {
       "name": "page-light.webp",
       "kind": "screenshot",
-      "bytes": 84152,
-      "sha256": "48bba09f4ed435d31acaafbbc8bc560546d7ac084cee21f241141e73adf941f6",
+      "bytes": 84178,
+      "sha256": "66efcbd9db3f63b78036d6eb46aab6300750e6dd28299184632577fd79f5d1e2",
       "alt": "The page of the habit Read before bed, Every day after brushing my teeth: Check in, Tiny version and Skip; tiles for Streak 18 days, Best 18 days, Strength 83 and Last 30 days 28 of 29; the month of March with the days kept; By weekday; the last 53 weeks; and the habit's note."
     },
     {
       "name": "page-dark.webp",
       "kind": "screenshot",
-      "bytes": 76384,
-      "sha256": "d28b4a66002cd5a9edc73dd564df883b0b760627d7520a9f2154ee74839e0ef2",
+      "bytes": 76366,
+      "sha256": "0231149497df7b12f3b809d592627f30985e0a2e2bd710922efa8ea6af3561b3",
       "alt": "The page of the habit Read before bed, Every day after brushing my teeth: Check in, Tiny version and Skip; tiles for Streak 18 days, Best 18 days, Strength 83 and Last 30 days 28 of 29; the month of March with the days kept; By weekday; the last 53 weeks; and the habit's note."
     },
     {
       "name": "day-menu-light.webp",
       "kind": "screenshot",
-      "bytes": 85596,
-      "sha256": "eecb43be8160b3d5bf86eb5c4443d8e799850aa8b983c7409de704fbd9768d4e",
+      "bytes": 85338,
+      "sha256": "295323a3490ce4255b6c6862dc6e5dd8c6c01aef44858ae03128b2f3bec5b778",
       "alt": "A past day in the month, opened: Done, ticked, then Tiny version, Skipped, Clear and Note…"
     },
     {
       "name": "day-menu-dark.webp",
       "kind": "screenshot",
-      "bytes": 78166,
-      "sha256": "9cc14cd9f3fc53d3bd5b0d00bf4dd538404fd6b2fb7d70a6160a08f5c686f23a",
+      "bytes": 78140,
+      "sha256": "49283a39bd2ca003dcfa5cbc22aa9babaf77d983111eaac3cfea5a649f095e93",
       "alt": "A past day in the month, opened: Done, ticked, then Tiny version, Skipped, Clear and Note…"
     }
   ]

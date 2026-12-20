@@ -1,6 +1,6 @@
 {
-  "release": "1.24.0",
-  "recordedOn": "2026-12-18",
+  "release": "1.25.1",
+  "recordedOn": "2026-12-20",
   "files": [
     {
       "name": "search-light.webp",
@@ -33,9 +33,9 @@
     {
       "name": "search-and-save.mp4",
       "kind": "clip",
-      "bytes": 395159,
-      "sha256": "10c1d7ae1897a7dfcc6903b77133098642bbd12fac791dd1f95dd810c12dd46b",
-      "duration": 16.4,
+      "bytes": 405035,
+      "sha256": "05146707ceb2016b6a81ee678677f9e04ecca153c429c7d4614438e8ac0fdd24",
+      "duration": 16.2,
       "cues": [
         {
           "start": 0.4,
@@ -64,7 +64,7 @@
         },
         {
           "start": 11.14,
-          "end": 16.36,
+          "end": 16.2,
           "text": "Save it with a name: it is pinned in the sidebar"
         }
       ],
@@ -73,20 +73,20 @@
     {
       "name": "search-and-save-poster.jpg",
       "kind": "poster",
-      "bytes": 33807,
-      "sha256": "0ec7e292424dfe82a3114e1e7ff73a485a4fa7fc14eb2be75d30323911478973"
+      "bytes": 33810,
+      "sha256": "d465d9f2bb828bb467dcbaaa47cba2846d877cb20c003ecb0ce07c4fec12a1c2"
     },
     {
       "name": "search-and-save.en.vtt",
       "kind": "captions",
       "bytes": 416,
-      "sha256": "6bbece71b7ef149dfa9af20a140d0bfb985353fc82199efa3acc65f2eb556e73"
+      "sha256": "95032cfe63876b2d3ce204b3132e4f6a7d570c497d7da121a6ed26060616ad13"
     },
     {
       "name": "search-and-save.webm",
       "kind": "webm",
-      "bytes": 428698,
-      "sha256": "584ffc00b8d96d039a920d2aa7dd3122bff0f5d29fdb3a8f34b514fb10a7015b"
+      "bytes": 418446,
+      "sha256": "69d0ebb356f0ef323d602d0224c42cfc6b3289b5c531fdefff2fb24f8be9fdaf"
     }
   ]
 }

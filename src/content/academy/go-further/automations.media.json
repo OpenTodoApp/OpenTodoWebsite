@@ -1,31 +1,31 @@
 {
-  "release": "1.24.0",
-  "recordedOn": "2026-12-18",
+  "release": "1.25.1",
+  "recordedOn": "2026-12-20",
   "files": [
     {
       "name": "review-rule.mp4",
       "kind": "clip",
-      "bytes": 223878,
-      "sha256": "790c8d86352a9c39946fa7a47a51558e803a2ab21f3af475184607bb3eda943f",
-      "duration": 17.7,
+      "bytes": 226487,
+      "sha256": "6815294fb60b85964dc787c1d90313af82ca93f54c693ddebd507f4af1247d1c",
+      "duration": 17.8,
       "cues": [
         {
           "start": 0.4,
-          "end": 2.94,
+          "end": 2.93,
           "text": "New routine. When: a task is completed"
         },
         {
-          "start": 2.94,
-          "end": 5.34,
+          "start": 2.93,
+          "end": 5.33,
           "text": "Only for tasks with the label design"
         },
         {
-          "start": 5.34,
-          "end": 6.84,
+          "start": 5.33,
+          "end": 6.83,
           "text": "Add step: Create tasks"
         },
         {
-          "start": 6.84,
+          "start": 6.83,
           "end": 10.1,
           "text": "Text: \"Review:\" and / for the task that triggered"
         },
@@ -41,7 +41,7 @@
         },
         {
           "start": 13.27,
-          "end": 17.68,
+          "end": 17.76,
           "text": "The routine adds its review task"
         }
       ],
@@ -50,20 +50,20 @@
     {
       "name": "review-rule-poster.jpg",
       "kind": "poster",
-      "bytes": 27767,
-      "sha256": "8a157864b9695f66a36b7180c0a15c6128c711391fc42e348f919fa6d00530d6"
+      "bytes": 27666,
+      "sha256": "871768806829621494aa0d9fe827532b9cea294aa7889f0702e89b6749a6d830"
     },
     {
       "name": "review-rule.en.vtt",
       "kind": "captions",
       "bytes": 469,
-      "sha256": "61c3f12b367b95c44cfed19829ad98e0efd50660e3ccddffe8d8f2a787865ef3"
+      "sha256": "a8691505e114bda12dc12f0ad376b5f5d9b95a002154b25606d2e548939aad1f"
     },
     {
       "name": "review-rule.webm",
       "kind": "webm",
-      "bytes": 264272,
-      "sha256": "63e01e84c4cecb621989a692508767fe3c0696a800b10c0dd402412235358aab"
+      "bytes": 265157,
+      "sha256": "a11933f4f4b7c28cb4e64945ac29e0ce5a72884f214a7daeff29eb1272dd0df0"
     },
     {
       "name": "routine-light.webp",

@@ -1,13 +1,13 @@
 {
-  "release": "1.24.0",
-  "recordedOn": "2026-12-18",
+  "release": "1.25.1",
+  "recordedOn": "2026-12-20",
   "files": [
     {
       "name": "paste-the-lesson.mp4",
       "kind": "clip",
-      "bytes": 105735,
-      "sha256": "c43b1420a7386ae21e57b75d2049e36d28cf613fc71aaeba884d2a70aebeba30",
-      "duration": 12.2,
+      "bytes": 122618,
+      "sha256": "e52a35a559f91ffee959f6f865b876dab61fc3592dff4fbd6c3a7b1aecfe4e5a",
+      "duration": 11.8,
       "cues": [
         {
           "start": 0.4,
@@ -21,7 +21,7 @@
         },
         {
           "start": 8,
-          "end": 12.16,
+          "end": 11.84,
           "text": "Add 4 tasks: the week of piano is planned"
         }
       ],
@@ -30,26 +30,26 @@
     {
       "name": "paste-the-lesson-poster.jpg",
       "kind": "poster",
-      "bytes": 34737,
-      "sha256": "d7c0178badf1e50c63690b276a230cdabed9c7c98b767132829662dd95683c86"
+      "bytes": 35250,
+      "sha256": "3b4ab7b4a883c8f5825c719406eec940f07e7993bb51359ef362c61098577d5e"
     },
     {
       "name": "paste-the-lesson.en.vtt",
       "kind": "captions",
       "bytes": 264,
-      "sha256": "89641ae4e50b523c39cf897318bd30078e4d625cd7660a567bd1aaa8cb4c458e"
+      "sha256": "9a93fbe199655778419a81a8f77330e7c91d74baf68ca9a8435797bfa8be6170"
     },
     {
       "name": "paste-the-lesson.webm",
       "kind": "webm",
-      "bytes": 109765,
-      "sha256": "cd1249e8a9537853916af79a742494b5cfe8b40a9830e2e7b6837464b905397e"
+      "bytes": 133648,
+      "sha256": "9b38f4786562eba15365c91fdf30d92b0a0482b43c5ae1ac70bae6c7bd49d21c"
     },
     {
       "name": "mia-ticks-them.mp4",
       "kind": "clip",
-      "bytes": 107767,
-      "sha256": "b957724cb20172d3576934a78ee7fc4c8da1839bb30b879812467d65d8ec4740",
+      "bytes": 109235,
+      "sha256": "212bbc9e0376b326efa75b1ad3d851c2ef50c92fd4312c3c7b2c5b5252518345",
       "duration": 11.4,
       "phone": true,
       "cues": [
@@ -65,7 +65,7 @@
         },
         {
           "start": 6.27,
-          "end": 11.4,
+          "end": 11.44,
           "text": "They are done for today, and back tomorrow, until Sunday"
         }
       ],
@@ -74,20 +74,20 @@
     {
       "name": "mia-ticks-them-poster.jpg",
       "kind": "poster",
-      "bytes": 23583,
-      "sha256": "55feede9d018be0f62fafe0babc14dee27131d8ce1b0c2ab3d08f9cf0bcff8db"
+      "bytes": 23681,
+      "sha256": "ed53017f48790be38f5ba29aa47cfb138f79ee0980c0643d07eead0ed02aca5a"
     },
     {
       "name": "mia-ticks-them.en.vtt",
       "kind": "captions",
       "bytes": 250,
-      "sha256": "b13cea2912e42f92eb32517ece72df4fcb55402c3f53a476a8ae8fa13afaf0d2"
+      "sha256": "5d54da1b7a453ce2c91308359d791fe6886d0b4533340dcb0b7a5dbaf6560d65"
     },
     {
       "name": "mia-ticks-them.webm",
       "kind": "webm",
-      "bytes": 100505,
-      "sha256": "dfb2b40c4f6ff6388d408ac9e08c47699fa6b672e6575e0c07a3adb2571e2f20"
+      "bytes": 100532,
+      "sha256": "8e3bbc48d9dc3686e93f349199ec606edbbae9e47c0aa81a490a8e2344507c89"
     },
     {
       "name": "completed-days-light.webp",

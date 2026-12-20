@@ -1,6 +1,6 @@
 {
-  "release": "1.24.0",
-  "recordedOn": "2026-12-18",
+  "release": "1.25.1",
+  "recordedOn": "2026-12-20",
   "files": [
     {
       "name": "this-week-light.webp",
@@ -19,8 +19,8 @@
     {
       "name": "friday-review.mp4",
       "kind": "clip",
-      "bytes": 168338,
-      "sha256": "36a0d52c2a9b521557045338f38ed3edb1db27b6b90913141dae4381ba2a022c",
+      "bytes": 176434,
+      "sha256": "1352d3c4855bbe081f11dc9b1d991c4a9e843d570d0ad02658b660a704a415f2",
       "duration": 17.4,
       "cues": [
         {
@@ -30,11 +30,11 @@
         },
         {
           "start": 3.4,
-          "end": 6.34,
+          "end": 6.33,
           "text": "Look back: six done this week, one left over"
         },
         {
-          "start": 6.34,
+          "start": 6.33,
           "end": 8.47,
           "text": "Press ] to move on, step by step"
         },
@@ -45,11 +45,11 @@
         },
         {
           "start": 11.27,
-          "end": 13.94,
+          "end": 13.93,
           "text": "Look ahead: what is due in the next days"
         },
         {
-          "start": 13.94,
+          "start": 13.93,
           "end": 17.44,
           "text": "Finish review records the time"
         }
@@ -59,20 +59,20 @@
     {
       "name": "friday-review-poster.jpg",
       "kind": "poster",
-      "bytes": 16551,
-      "sha256": "2423d0ce31508127d22bd5c3b3bce3afc43be433708cf3ce5af9731a99f38019"
+      "bytes": 29036,
+      "sha256": "9cffb97bf7b4f99a379518042ba66a4799e2be5509a411ea426d616697f8e5bc"
     },
     {
       "name": "friday-review.en.vtt",
       "kind": "captions",
       "bytes": 444,
-      "sha256": "97c81b16a8cdd398036e335bf24657dd171366a113cc897fae6b20d43838fb58"
+      "sha256": "70721898c8df2cb1e8fa5b8dfba2a530bc592c1ecbca20f108bf7e89ec3438cb"
     },
     {
       "name": "friday-review.webm",
       "kind": "webm",
-      "bytes": 174217,
-      "sha256": "7c3b2ebe7425125c09f3c875586e17204679d65ac67d2a35a27b64d52b9462f6"
+      "bytes": 191121,
+      "sha256": "8ab85a761c2331ecc66b664bd7f07b8e20532411c156f294d63adc6eb85a295c"
     }
   ]
 }
