@@ -1,13 +1,13 @@
 {
-  "release": "1.24.0",
-  "recordedOn": "2026-12-18",
+  "release": "1.25.0",
+  "recordedOn": "2026-12-20",
   "files": [
     {
       "name": "reminder-fires.mp4",
       "kind": "clip",
-      "bytes": 174648,
-      "sha256": "c59339315671711de9fbecc102436118db9d6c8c52c288f46bb517278354cf10",
-      "duration": 14,
+      "bytes": 166303,
+      "sha256": "b6a9f01d7824d7e19ec9212bba6ddae3288e277965984bca71d27f6676ccf0ec",
+      "duration": 13.9,
       "cues": [
         {
           "start": 0.4,
@@ -31,7 +31,7 @@
         },
         {
           "start": 9.83,
-          "end": 14,
+          "end": 13.88,
           "text": "Snooze it for 10 minutes, or Dismiss it"
         }
       ],
@@ -40,20 +40,20 @@
     {
       "name": "reminder-fires-poster.jpg",
       "kind": "poster",
-      "bytes": 37003,
-      "sha256": "8955453ceec688440f391d4579f1e027ed9866681686a499f79a621c3fcd1c27"
+      "bytes": 37034,
+      "sha256": "c79ec4d478d55af3e7e237dd11601a0d646f2db916c89d2f6c7bfa283268f7de"
     },
     {
       "name": "reminder-fires.en.vtt",
       "kind": "captions",
       "bytes": 357,
-      "sha256": "3ff6423a264bececd84a6ddae4cacbe9fc85c11fd064d48844792945ee18e111"
+      "sha256": "4dd21ddf105c40b435827500c1266ee321a2c7ae8e04e711acb9095685c61b12"
     },
     {
       "name": "reminder-fires.webm",
       "kind": "webm",
-      "bytes": 180810,
-      "sha256": "87b02dd237dc728d81e6ac6fcf550db8fc181ad44186749c52bc162be7bd1bd7"
+      "bytes": 186117,
+      "sha256": "79986a6078a73060137f13295f8459e3c2bd6ca4342b830cce3ee22fcaeafa09"
     },
     {
       "name": "remind-me-light.webp",
@@ -72,15 +72,15 @@
     {
       "name": "in-app-light.webp",
       "kind": "screenshot",
-      "bytes": 57306,
-      "sha256": "c45bd9ee22c1cccd16ea4140a75e304c154875bf8dc19bfdec8722c22947bc38",
+      "bytes": 57262,
+      "sha256": "e0ae51fc927b88807fa1133118ff32e0823216ae79bb1df4acfef44f53f47999",
       "alt": "The Today list with Dentist check-up at 10:00; in the bottom right corner the reminder for Dentist check-up, back at 9:40 after a snooze, with the buttons Snooze 10 min, 1 hour, Tomorrow 09:00 and Dismiss."
     },
     {
       "name": "in-app-dark.webp",
       "kind": "screenshot",
-      "bytes": 56630,
-      "sha256": "a6fdd8afa8c842d3cdd5e5ed7b82e33a8eed6d6b32ce4e9c56c848cd90539f19",
+      "bytes": 56568,
+      "sha256": "2a6354b557833561b2f33a73e49565a6a722e6040e4e6daa04d599de4ac07f4b",
       "alt": "The Today list with Dentist check-up at 10:00; in the bottom right corner the reminder for Dentist check-up, back at 9:40 after a snooze, with the buttons Snooze 10 min, 1 hour, Tomorrow 09:00 and Dismiss."
     }
   ]

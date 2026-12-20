@@ -31,9 +31,8 @@ export async function scenes({ page, shot, base }) {
   await page.getByText('Tired but calm.').waitFor();
   await page.mouse.move(0, 0);
   await page.waitForTimeout(1200);
-  // The note pane only: the notes list beside it shows when each note last reached the server.
+  // The whole note page (1.25: a note is a page of its own, with nothing about sync beside it).
   await shot('journal', {
     alt: "Today's daily note in OpenTodo, Monday 03/03/2031: under Plan an open item, Call Mum about Easter; under Notes a few lines about the rain, a run at lunch and a finished book; under How it went, Slow start, good evening. Tired but calm.",
-    clip: { x: 864, y: 0, width: 416, height: 370 },
   });
 }

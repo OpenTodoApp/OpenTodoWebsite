@@ -1,12 +1,12 @@
 {
-  "release": "1.24.0",
-  "recordedOn": "2026-12-18",
+  "release": "1.25.0",
+  "recordedOn": "2026-12-20",
   "files": [
     {
       "name": "urgency-order.mp4",
       "kind": "clip",
-      "bytes": 161760,
-      "sha256": "9417ac6ab2a868a370d6de1df3f90ce32c8cc0cd19ca3e62b0b67aaa0d508015",
+      "bytes": 177363,
+      "sha256": "7c2c932646a604647c6c1a4b5be5357d8855a3113a9eb45fc1545af6407e41c0",
       "duration": 15.4,
       "cues": [
         {
@@ -16,11 +16,11 @@
         },
         {
           "start": 3.73,
-          "end": 5.23,
+          "end": 5.24,
           "text": "Give it priority 1"
         },
         {
-          "start": 5.23,
+          "start": 5.24,
           "end": 8.24,
           "text": "In Display options, order the list by Urgency"
         },
@@ -40,20 +40,20 @@
     {
       "name": "urgency-order-poster.jpg",
       "kind": "poster",
-      "bytes": 35212,
-      "sha256": "3d06207afe443a3f338adc094e7d4501e6dce5216a8ad293595b89659759a60b"
+      "bytes": 35544,
+      "sha256": "6310998aa6dd0a8540e9d6776a926ca7e52a781fab7c9358d47340eca19d1302"
     },
     {
       "name": "urgency-order.en.vtt",
       "kind": "captions",
       "bytes": 373,
-      "sha256": "d6e68d19866b999219c9fde8bf1b734a5332a970da2f1ed1c631ffc372f79044"
+      "sha256": "9f2eb4714f38796afd1a1c714db18d01d1726f04c0580f4b042506c8595f51e5"
     },
     {
       "name": "urgency-order.webm",
       "kind": "webm",
-      "bytes": 188271,
-      "sha256": "8ff0e78fbffa184b8fac3649430abf8a789d60f8490a616523fbc3010ab44885"
+      "bytes": 205292,
+      "sha256": "f0c29355211f252b91d118c6ea23405170fd1e0bfe0fb2dbe43ed326244b5630"
     },
     {
       "name": "scores-light.webp",

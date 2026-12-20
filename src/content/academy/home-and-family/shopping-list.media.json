@@ -1,6 +1,6 @@
 {
-  "release": "1.24.0",
-  "recordedOn": "2026-12-19",
+  "release": "1.25.0",
+  "recordedOn": "2026-12-20",
   "files": [
     {
       "name": "list-settings-light.webp",
@@ -19,9 +19,9 @@
     {
       "name": "bring-it-back.mp4",
       "kind": "clip",
-      "bytes": 142194,
-      "sha256": "0ac25275dfebcf612b0401c8aa11d3e7351b6900aae9c8b89b7b704d59ecd9e4",
-      "duration": 16.8,
+      "bytes": 127983,
+      "sha256": "39ba509e10e20ade1b143ad01627b88c46927e3a7cb338471df8b8064eb3385e",
+      "duration": 16.7,
       "cues": [
         {
           "start": 0.4,
@@ -45,7 +45,7 @@
         },
         {
           "start": 11.8,
-          "end": 16.8,
+          "end": 16.68,
           "text": "Something new, Greek yoghurt, finds its own aisle"
         }
       ],
@@ -54,20 +54,20 @@
     {
       "name": "bring-it-back-poster.jpg",
       "kind": "poster",
-      "bytes": 31197,
-      "sha256": "5b3a707569d91940fa63ea288401611c065f92313078377491044b91845a83c5"
+      "bytes": 25792,
+      "sha256": "ade2ca60c2cb9de7e169fbc3674646bb2fd933e95ea92b10743cc1e680d49d77"
     },
     {
       "name": "bring-it-back.en.vtt",
       "kind": "captions",
       "bytes": 401,
-      "sha256": "d2c0979aae48979390d75f6c4c9a54eb7a2176e8ae6bff857d03de13eb5b80ff"
+      "sha256": "d04bc5e72583e54768528117dbb6c5478235c7ecd3afa37eeff94990151bda8c"
     },
     {
       "name": "bring-it-back.webm",
       "kind": "webm",
-      "bytes": 146080,
-      "sha256": "2a9aa21c720db5710755bca6ecc703a0e5fccde3b6f991c54e367c5d9aceab95"
+      "bytes": 137832,
+      "sha256": "34b36a0b5c4b01cf8b2ace87d029a2ccd7b77dcd93de7d27f37ed64b7587e01e"
     },
     {
       "name": "groceries-light.webp",

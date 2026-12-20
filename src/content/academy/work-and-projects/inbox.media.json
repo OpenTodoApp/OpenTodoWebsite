@@ -1,6 +1,6 @@
 {
-  "release": "1.24.0",
-  "recordedOn": "2026-12-18",
+  "release": "1.25.0",
+  "recordedOn": "2026-12-20",
   "files": [
     {
       "name": "inbox-light.webp",
@@ -33,17 +33,17 @@
     {
       "name": "process-the-inbox.mp4",
       "kind": "clip",
-      "bytes": 238281,
-      "sha256": "a3b6800721c10aefca1d6d46e5dd6e526b99d5f35288ab49a018419185116f07",
-      "duration": 16,
+      "bytes": 249547,
+      "sha256": "bfdd5bd146f185d02248a101075d4a91dd9dcb6af94d2aa5175303ad8fdc545c",
+      "duration": 15.9,
       "cues": [
         {
           "start": 0.4,
-          "end": 3.34,
+          "end": 3.33,
           "text": "Four things to sort. Press P to process them"
         },
         {
-          "start": 3.34,
+          "start": 3.33,
           "end": 5.87,
           "text": "T: the reply to the venue is due today"
         },
@@ -59,12 +59,12 @@
         },
         {
           "start": 10.14,
-          "end": 11.94,
+          "end": 11.95,
           "text": "S: the ticket is for Friday"
         },
         {
-          "start": 11.94,
-          "end": 15.96,
+          "start": 11.95,
+          "end": 15.88,
           "text": "Inbox zero: every task has a place"
         }
       ],
@@ -73,20 +73,20 @@
     {
       "name": "process-the-inbox-poster.jpg",
       "kind": "poster",
-      "bytes": 34247,
-      "sha256": "0478541d1e9a5b0c5815cc005cf94717cfd9c0cc921c10fffcd2248e558b6550"
+      "bytes": 34095,
+      "sha256": "89a5771a6fe5324f8b9d000994fb83155ac65213b4f4e3ea2af2ce1947cd2c3c"
     },
     {
       "name": "process-the-inbox.en.vtt",
       "kind": "captions",
       "bytes": 418,
-      "sha256": "668c114ad308b25bec2666b9d1a0a2a6f4666d58fd9fe298f8c7494d418e333f"
+      "sha256": "8fb5cd83b24d011abf6c0430e45dca9441502e8be57a67c919f8c20c218f1711"
     },
     {
       "name": "process-the-inbox.webm",
       "kind": "webm",
-      "bytes": 249578,
-      "sha256": "d1f4cd2fa5290ad42a44e73f49250eb915f434ed0cae6d0a1d0a9a79ff90a77e"
+      "bytes": 251965,
+      "sha256": "d31eb7de4db6af4f982cdff876ba6c389e91c3dc597a0194a396d75b55d49fc3"
     }
   ]
 }

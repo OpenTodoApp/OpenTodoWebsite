@@ -1,13 +1,13 @@
 {
-  "release": "1.24.0",
-  "recordedOn": "2026-12-18",
+  "release": "1.25.0",
+  "recordedOn": "2026-12-20",
   "files": [
     {
       "name": "launch-view.mp4",
       "kind": "clip",
-      "bytes": 205779,
-      "sha256": "5599f2ac06cdda800905909c2dff2aee8001b00821e76f44a82f835a82027251",
-      "duration": 18,
+      "bytes": 209344,
+      "sha256": "ca27460eac1b16d374f2ccf547f7e7c82db2cb69ec48da8bd100b376f3ad3f08",
+      "duration": 17.9,
       "cues": [
         {
           "start": 0.4,
@@ -21,22 +21,22 @@
         },
         {
           "start": 5.6,
-          "end": 8.33,
+          "end": 8.34,
           "text": "Group by Due date: Today, Tomorrow, later"
         },
         {
-          "start": 8.33,
-          "end": 10.93,
+          "start": 8.34,
+          "end": 10.94,
           "text": "Order by Priority, Descending: P1 first"
         },
         {
-          "start": 10.93,
+          "start": 10.94,
           "end": 14.2,
           "text": "Detailed rows: the details on a line of their own"
         },
         {
           "start": 14.2,
-          "end": 17.96,
+          "end": 17.88,
           "text": "Close it: Channel stays on its rows"
         }
       ],
@@ -45,20 +45,20 @@
     {
       "name": "launch-view-poster.jpg",
       "kind": "poster",
-      "bytes": 37376,
-      "sha256": "bd3d64c052dcc7e93ea482b254f5dfee5def12f1a08425149ff5e04945dcf8e8"
+      "bytes": 37048,
+      "sha256": "1b3ad89473c161a53b7d4664e1d7e7e78d53cb0e9e5fead0c2eb8b7cf3ee8048"
     },
     {
       "name": "launch-view.en.vtt",
       "kind": "captions",
       "bytes": 453,
-      "sha256": "662083f864c6fa3399c1d7f946e334e1c0f2424b867e08947e25fadcecc8de77"
+      "sha256": "8bd76f551b059c7b5f985b1ded116fbcb95c1d5b961495987a789af4f42a9931"
     },
     {
       "name": "launch-view.webm",
       "kind": "webm",
-      "bytes": 223822,
-      "sha256": "69885a98429a76d6402d53c92ef7ae9e34dd5e256b8a9a6648dc3ebc3d4da7fc"
+      "bytes": 232471,
+      "sha256": "69e4006969916c99378eb1d748fef0989f9203f786357d80d5a9dfdc803deeaf"
     },
     {
       "name": "fields-light.webp",

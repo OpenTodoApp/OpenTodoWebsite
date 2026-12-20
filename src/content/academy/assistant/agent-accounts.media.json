@@ -1,13 +1,13 @@
 {
-  "release": "1.24.0",
-  "recordedOn": "2026-12-18",
+  "release": "1.25.0",
+  "recordedOn": "2026-12-20",
   "files": [
     {
       "name": "new-agent.mp4",
       "kind": "clip",
-      "bytes": 263189,
-      "sha256": "666ed62f194cc88f74c25627646ac936319ceccebdbdad8cceec7bef4b4ea9e5",
-      "duration": 14.3,
+      "bytes": 229206,
+      "sha256": "4997620e84278baa41b787414285e03649606a35b82e466d17a968f6a34ff9e9",
+      "duration": 14,
       "cues": [
         {
           "start": 0.4,
@@ -31,7 +31,7 @@
         },
         {
           "start": 10.07,
-          "end": 14.32,
+          "end": 14.04,
           "text": "Copy the configuration into your agent"
         }
       ],
@@ -40,47 +40,47 @@
     {
       "name": "new-agent-poster.jpg",
       "kind": "poster",
-      "bytes": 34744,
-      "sha256": "91adf9e26047115026a82156a533799ae6f5c5fe1afa1fe3eca2a52e07023974"
+      "bytes": 34313,
+      "sha256": "27cee6cff82e3408e69ba5b31406c86891f70064a0d692ad87a881aa8e5c4fe0"
     },
     {
       "name": "new-agent.en.vtt",
       "kind": "captions",
       "bytes": 362,
-      "sha256": "ed65cfe733cc374c929df04e1f7b622a154fba8b3d58c738d1f4aca48e2cc55a"
+      "sha256": "88ff24d419cf7df75b131401487db3fd58268de81eaf29a97a5b63d985292dc3"
     },
     {
       "name": "new-agent.webm",
       "kind": "webm",
-      "bytes": 241162,
-      "sha256": "f63ece64f2c077f40e44adf84229ff5dc38720bf9bf4f318a4f0f99acc0ed6d5"
+      "bytes": 213764,
+      "sha256": "8c11f7855715c88062b7cdc383071eee01b139ec8be2bd9b9d87b5456c0af641"
     },
     {
       "name": "assigned-light.webp",
       "kind": "screenshot",
-      "bytes": 54984,
-      "sha256": "6bc9a95f7c67442fb978a5afb371167906dbd374d65fc641902998e9dc36844b",
+      "bytes": 55160,
+      "sha256": "04340059254e30ed23d2ffef8441aab69e17af28e4573a8985f39676b3b82604",
       "alt": "The task Order dishwasher salt in the Home project, assigned to Chore manager. Its Activity shows a comment by Chore manager: Ordered two packs from the usual shop. They arrive on Thursday."
     },
     {
       "name": "assigned-dark.webp",
       "kind": "screenshot",
-      "bytes": 54104,
-      "sha256": "295735837db9bf70c72df43663e4d292d94c3759458618aeff593ffc37c0b396",
+      "bytes": 54260,
+      "sha256": "67a9584c7d28851d4f6b306c9bb8f8cc022379bc3639895ff97922e23acfb41b",
       "alt": "The task Order dishwasher salt in the Home project, assigned to Chore manager. Its Activity shows a comment by Chore manager: Ordered two packs from the usual shop. They arrive on Thursday."
     },
     {
       "name": "agent-panel-light.webp",
       "kind": "screenshot",
-      "bytes": 93744,
-      "sha256": "8ad607b708bbfac85f117d7593fb97de169180744ab66dbabe4d693070d8bc13",
+      "bytes": 93732,
+      "sha256": "5130adcc27ebe0cf387c85a70eefff4649c44c2d62bb10dacc58af555c72a2e2",
       "alt": "Settings, AI, Agent accounts, with the panel of Chore manager open: Projects, with Home switched on; API tokens, with the tokens Scheduler and Agent token, each with Revoke; What AI may do, Read and change your tasks, with Let AI apps and agents change my tasks on; Hand tasks to another service, folded and not connected; then Disable and Delete."
     },
     {
       "name": "agent-panel-dark.webp",
       "kind": "screenshot",
-      "bytes": 83580,
-      "sha256": "c466d5cf9c4b10af45415a7298a55a49dfd7ead08f3f8b31072fdc9d3163a488",
+      "bytes": 83592,
+      "sha256": "284615c18462c4096cc5fcf89df4466fde94af10ef47b76ebdd90c1aad775848",
       "alt": "Settings, AI, Agent accounts, with the panel of Chore manager open: Projects, with Home switched on; API tokens, with the tokens Scheduler and Agent token, each with Revoke; What AI may do, Read and change your tasks, with Let AI apps and agents change my tasks on; Hand tasks to another service, folded and not connected; then Disable and Delete."
     }
   ]

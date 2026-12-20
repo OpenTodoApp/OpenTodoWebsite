@@ -1,21 +1,21 @@
 {
-  "release": "1.24.0",
-  "recordedOn": "2026-12-18",
+  "release": "1.25.0",
+  "recordedOn": "2026-12-20",
   "files": [
     {
       "name": "review-rule.mp4",
       "kind": "clip",
-      "bytes": 223878,
-      "sha256": "790c8d86352a9c39946fa7a47a51558e803a2ab21f3af475184607bb3eda943f",
+      "bytes": 234669,
+      "sha256": "303135ab334b18ebc977f4452f974493cfa99e4f75895a477b8d41a4a38f4797",
       "duration": 17.7,
       "cues": [
         {
           "start": 0.4,
-          "end": 2.94,
+          "end": 2.93,
           "text": "New routine. When: a task is completed"
         },
         {
-          "start": 2.94,
+          "start": 2.93,
           "end": 5.34,
           "text": "Only for tasks with the label design"
         },
@@ -41,7 +41,7 @@
         },
         {
           "start": 13.27,
-          "end": 17.68,
+          "end": 17.72,
           "text": "The routine adds its review task"
         }
       ],
@@ -50,20 +50,20 @@
     {
       "name": "review-rule-poster.jpg",
       "kind": "poster",
-      "bytes": 27767,
-      "sha256": "8a157864b9695f66a36b7180c0a15c6128c711391fc42e348f919fa6d00530d6"
+      "bytes": 27891,
+      "sha256": "812a0dd57ac079566be987c09160345f5acee1ba1429c3a9c406177f2bc8a7dd"
     },
     {
       "name": "review-rule.en.vtt",
       "kind": "captions",
       "bytes": 469,
-      "sha256": "61c3f12b367b95c44cfed19829ad98e0efd50660e3ccddffe8d8f2a787865ef3"
+      "sha256": "adf95329df8b242c94317280b32b39d2de5f609371b83874e796e9d8b884770b"
     },
     {
       "name": "review-rule.webm",
       "kind": "webm",
-      "bytes": 264272,
-      "sha256": "63e01e84c4cecb621989a692508767fe3c0696a800b10c0dd402412235358aab"
+      "bytes": 286727,
+      "sha256": "db08d082c4d798e131297d3ad1aa409f3729d70855f2ec710ec306dc7b03ff3a"
     },
     {
       "name": "routine-light.webp",

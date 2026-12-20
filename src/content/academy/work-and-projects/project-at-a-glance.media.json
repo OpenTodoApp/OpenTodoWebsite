@@ -1,13 +1,13 @@
 {
-  "release": "1.24.0",
-  "recordedOn": "2026-12-18",
+  "release": "1.25.0",
+  "recordedOn": "2026-12-20",
   "files": [
     {
       "name": "launch-board.mp4",
       "kind": "clip",
-      "bytes": 324507,
-      "sha256": "d8f7c536f9dd985fa46ab9b35cb7685dee2923e7850a78a7f8179d0525cb711b",
-      "duration": 19.1,
+      "bytes": 294236,
+      "sha256": "cef5d3610bfbf9cdce58523e568085c9ae8dee0767ce64fc2e6c8e850b56bab1",
+      "duration": 18.8,
       "cues": [
         {
           "start": 0.4,
@@ -16,27 +16,27 @@
         },
         {
           "start": 3.2,
-          "end": 5.73,
+          "end": 5.74,
           "text": "Press V: each section becomes a column"
         },
         {
-          "start": 5.73,
+          "start": 5.74,
           "end": 8.47,
           "text": "Select the new card, Shift + →: into Plan"
         },
         {
           "start": 8.47,
-          "end": 11.18,
+          "end": 11,
           "text": "Ctrl + K, Set project flow: Sequential"
         },
         {
-          "start": 11.18,
-          "end": 14.12,
+          "start": 11,
+          "end": 13.94,
           "text": "One step at a time: the rest wait their turn"
         },
         {
-          "start": 14.12,
-          "end": 19.12,
+          "start": 13.94,
+          "end": 18.8,
           "text": "Tick the first step: the next one is ready"
         }
       ],
@@ -45,20 +45,20 @@
     {
       "name": "launch-board-poster.jpg",
       "kind": "poster",
-      "bytes": 35980,
-      "sha256": "a54277621acc5482c3c0fda63e5ad3c5a48f341bf1b6d318abbe5812f8f331f1"
+      "bytes": 36080,
+      "sha256": "8a587e10d9f0255dbec53048d42f036e28f18f7a99562289c2f93953f13f76fd"
     },
     {
       "name": "launch-board.en.vtt",
       "kind": "captions",
       "bytes": 458,
-      "sha256": "bd139d5bef325e28143827817b87ecbac8dea44ffe5117ca352cc17566a0ac8e"
+      "sha256": "a4aa8b87174cabccdba1cbb091d59f56daf8851b9f16a3e97ecf9cb35b575298"
     },
     {
       "name": "launch-board.webm",
       "kind": "webm",
-      "bytes": 346595,
-      "sha256": "f892db8b59df956e5803efaa993dafa034a2d158e45293a70570621d3dfb3247"
+      "bytes": 328166,
+      "sha256": "7262d75786b1f2a115867570f9d113cd4bad35c3431d4776c8a43d1ec53b88c1"
     },
     {
       "name": "board-light.webp",
