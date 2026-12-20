@@ -41,6 +41,7 @@ The journal reads your daily notes one after the other, with a month that marks 
 ## Fixes for the phone apps
 
 - **Android 15 and later:** quick add no longer grows by the keyboard's height, and a list's header stays in place. See [Native screens on Android](/docs/android-app/#native-screens).
+- **iPad:** the app no longer freezes after sign-in. See [Native screens on iPhone](/docs/ios-app/#native-screens).
 - **iPhone Duo:** the app now fills the inner screen and uses the tablet layout when unfolded. See [Native screens on iPhone](/docs/ios-app/#native-screens).
 - On a phone, Habits keeps its add button, the Projects tiles stay in one place, and Show notes as → List works.
 
