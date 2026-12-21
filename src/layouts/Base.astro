@@ -8,6 +8,7 @@ import '../styles/site.css';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
 import SurveyStrip from '../components/SurveyStrip.astro';
+import EcosystemBar from '../components/EcosystemBar.astro';
 import { SURVEY } from '../lib/survey.mjs';
 import { currentNotice } from '../../scripts/lib/notices.mjs';
 import { bundle } from '../lib/bundle';
@@ -121,6 +122,7 @@ const survey = currentNotice()?.id === 'survey';
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
+    <EcosystemBar />
     {bundle.preview && (
       <div class="preview-banner" role="note">
         <div class="wrap"><strong>Preview</strong>: built from {bundle.label}, not from a release. Not for production.</div>

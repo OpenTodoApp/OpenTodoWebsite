@@ -1,0 +1,28 @@
+---
+// The ecosystem bar (ecosystem-bar): one thin line above the header on every page, naming the three
+// apps of the OpenTodo ecosystem with their marks, OpenTodo marked as the one you are on. The same
+// bar sits on OpenTodo Read's website (src/components/EcosystemBar.astro there); keep the two alike.
+import Mark from './Mark.astro';
+import Icon from './Icon.astro';
+import { ECOSYSTEM, ECOSYSTEM_PAGE } from '../lib/site';
+import { hreflangOf, splitLang } from '../i18n/index.mjs';
+import { chromeLabel, href as hrefIn } from '../i18n/path/index.mjs';
+
+const [lang] = splitLang(Astro.url.pathname);
+const t = chromeLabel(lang);
+const to = hrefIn(lang as 'en' | 'de');
+// OpenTodo and Family lead to this page's language where it has them; Read's site is English.
+const apps = ECOSYSTEM.map((a) => ({ ...a, href: to(a.href), hreflang: hreflangOf(to(a.href), lang) }));
+const moreLang = lang === 'en' ? undefined : 'en';
+---
+<nav class="eco-bar" aria-label={t('The OpenTodo ecosystem')}>
+  <div class="wrap eco-bar-inner">
+    <span class="eco-bar-label">{t('The OpenTodo ecosystem')}</span>
+    <ul>
+      {apps.map((a) => (
+        <li><a href={a.href} hreflang={a.hreflang} aria-current={a.id === 'opentodo' ? 'page' : undefined}><Mark app={a.id} size={15} /><span>{a.name}</span></a></li>
+      ))}
+    </ul>
+    <a class="eco-bar-more" href={ECOSYSTEM_PAGE} hreflang={moreLang}>{t('How they fit')} <Icon name="arrow-right" size={14} /></a>
+  </div>
+</nav>

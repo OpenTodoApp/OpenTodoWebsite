@@ -28,6 +28,18 @@ export const SITE = {
   analytics: { src: 'https://analytics.pixari.dev/script.js', websiteId: 'c7bcfbcc-b1cc-4168-b49b-8a4bb5e47f92' },
 };
 
+// The OpenTodo ecosystem (ecosystem-bar): the project's three apps, named in the bar above the
+// header on every page, as on OpenTodo Read's website. OpenTodo and Family live on this site; Read
+// has its own, which also explains how the three fit together.
+export const ECOSYSTEM = [
+  { id: 'opentodo', name: 'OpenTodo', href: '/' },
+  { id: 'family', name: 'Family', href: '/get/family/' },
+  { id: 'read', name: 'Read', href: 'https://read.open-todo.app' },
+] as const;
+export type AppId = (typeof ECOSYSTEM)[number]['id'];
+/** How the three apps fit together: a page of Read's website. */
+export const ECOSYSTEM_PAGE = 'https://read.open-todo.app/ecosystem/';
+
 // The header's destinations are the hubs (scripts/lib/hubs.mjs, site-hubs D1). NAV keeps the two
 // targets other components link by name.
 export const NAV = {

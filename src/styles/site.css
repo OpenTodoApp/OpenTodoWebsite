@@ -107,6 +107,24 @@ pre code { background: none; border: 0; padding: 0; font-size: 0.875rem; }
 .survey-close:hover { background: color-mix(in srgb, currentColor 12%, transparent); }
 .no-js .survey-close, .survey-closed .survey-strip { display: none; }
 
+/* The ecosystem bar (ecosystem-bar): one quiet line above the header on every page, as on OpenTodo
+   Read's website. The marks' ink follows the theme; the greens are OpenTodo's brand greens. */
+.mark { flex: none; display: block; }
+.mark-ink { stroke: var(--strong); }
+.mark-deep { stroke: #0f7a5f; }
+.mark-green { stroke: #12b886; }
+@media (prefers-color-scheme: dark) { .mark-deep { stroke: #12b886; } .mark-green { stroke: #34d399; } }
+.eco-bar { background: var(--band); border-bottom: 1px solid var(--line); font-size: 0.8125rem; color: var(--muted); }
+.eco-bar-inner { display: flex; align-items: center; gap: 0.25rem 1rem; min-height: 36px; }
+.eco-bar a { color: var(--muted); text-decoration: none; display: inline-flex; align-items: center; gap: 0.4rem; min-height: 32px; transition: color 120ms; }
+.eco-bar a:hover { color: var(--strong); }
+.eco-bar-label { font-weight: 600; color: var(--strong); margin-right: 0.25rem; }
+.eco-bar ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 0.15rem; }
+.eco-bar li a { padding: 0 0.55rem; border-radius: 999px; }
+.eco-bar li a[aria-current="page"] { color: var(--strong); background: var(--surface); box-shadow: inset 0 0 0 1px var(--line); font-weight: 600; }
+.eco-bar-more { margin-left: auto; }
+@media (max-width: 639px) { .eco-bar .eco-bar-more, .eco-bar-label { display: none; } .eco-bar-inner { justify-content: center; } }
+
 /* ------------------------------------------------------------------- header */
 .site-header { position: sticky; top: 0; z-index: 50; background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: saturate(1.4) blur(12px); border-bottom: 1px solid var(--line); }
 .header-inner { display: flex; align-items: center; gap: 1rem; min-height: var(--header-h); }
