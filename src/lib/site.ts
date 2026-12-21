@@ -8,6 +8,8 @@ export const SITE = {
   // Optional support for the maintainer; nothing in the app is behind it.
   coffee: 'https://buymeacoffee.com/pixari',
   sponsor: 'https://github.com/sponsors/pixari',
+  // The merch shop (website-merch-link): a plain link, nothing is loaded from Spreadshop.
+  merch: 'https://opentodo.myspreadshop.de',
   // The community chat (website-discord-link): a plain link, nothing is loaded from Discord.
   discord: 'https://discord.gg/mmSsuCRduD',
   // The project's account on X (website-x-link): a plain link, nothing is loaded from X.

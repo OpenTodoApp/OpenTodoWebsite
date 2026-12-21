@@ -10,7 +10,7 @@ import { htmlFiles, load } from '../checks/lib.mjs';
 // The site-wide constants, read from the source so this test needs no TypeScript loader.
 const siteSource = fs.readFileSync(path.resolve('src/lib/site.ts'), 'utf8');
 const constant = (key) => /'([^']+)'/.exec(siteSource.split(`${key}:`)[1])[1];
-const SITE = { discord: constant('discord'), appRepo: constant('appRepo'), x: constant('x') };
+const SITE = { discord: constant('discord'), appRepo: constant('appRepo'), x: constant('x'), sponsor: constant('sponsor'), merch: constant('merch') };
 
 const dist = path.resolve('dist');
 const built = fs.existsSync(path.join(dist, 'index.html'));
@@ -139,4 +139,22 @@ test('Buy Me a Coffee comes before GitHub Sponsors wherever both are offered', {
   before(load(path.join(dist, 'index.html')).querySelectorAll('footer nav[aria-label="Community"] a'), 'the footer');
   const post = fs.readdirSync(path.join(dist, 'blog')).find((d) => fs.existsSync(path.join(dist, 'blog', d, 'index.html')) && !['page', 'category', 'series'].includes(d));
   before(load(path.join(dist, 'blog', post, 'index.html')).querySelectorAll('.end-cta-support a'), 'the end of a blog post');
+});
+
+// The merch shop (website-merch-link): a text item after Sponsor in every footer, one line
+// on Support, and nothing loaded from Spreadshop on any page.
+test('the footer and Support link the merch shop, and nothing loads from Spreadshop', { skip: !built && 'no dist/ (run npm run build first)' }, () => {
+  for (const page of ['index.html', 'de/index.html']) {
+    const root = load(path.join(dist, page));
+    const hrefs = root.querySelectorAll('footer nav[aria-label="Community"] a').map((a) => a.getAttribute('href'));
+    const i = hrefs.indexOf(SITE.merch);
+    assert.ok(i > 0, `${page}: footer links the shop`);
+    assert.equal(hrefs[i - 1], SITE.sponsor, `${page}: Merch comes right after Sponsor`);
+  }
+  const support = load(path.join(dist, 'support', 'index.html'));
+  assert.ok(support.querySelector(`#help a[href="${SITE.merch}"]`), 'Support links the shop');
+  for (const page of ['index.html', 'support/index.html']) {
+    const html = fs.readFileSync(path.join(dist, page), 'utf8');
+    assert.ok(!/<(script|img|iframe|link)[^>]+myspreadshop/i.test(html), `${page}: nothing is requested from Spreadshop`);
+  }
 });

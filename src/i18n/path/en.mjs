@@ -48,6 +48,7 @@ export default {
     'Community': 'Community',
     'Sponsor': 'Sponsor',
     'Buy me a coffee': 'Buy me a coffee',
+    'Merch': 'Merch',
     'Discord': 'Discord',
     'X': 'X',
     'RSS': 'RSS',
