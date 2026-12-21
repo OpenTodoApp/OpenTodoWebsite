@@ -1,0 +1,18 @@
+---
+// The marks of the OpenTodo ecosystem, drawn inline so their ink follows light and dark. OpenTodo's
+// tray and tick (OpenTodo brand/svg), and the open frame that Family (a tick) and Read (lines)
+// share (OpenTodoFamily brand/, OpenTodoRead web/public/icon.svg). Copied from OpenTodo Read's
+// website (src/components/Mark.astro) so the ecosystem bar looks the same on both sites.
+import type { AppId } from '../lib/site';
+interface Props { app: AppId; size?: number; class?: string }
+const { app, size = 24, class: cls } = Astro.props;
+---
+{app === 'opentodo' ? (
+  <svg class:list={['mark', cls]} width={size} height={size} viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 11.5 4.5 13v4.5a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2V13L18 11.5" class="mark-ink" /><path d="m8 8 4 4 7.5-7.5" class="mark-green" /></svg>
+) : (
+  <svg class:list={['mark', cls]} width={size} height={size} viewBox="230 230 1472 1472" aria-hidden="true" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M645 362h763a162 162 0 0 1 162 162v762" class="mark-deep" stroke-width="161" />
+    <path d="M362 645v763a162 162 0 0 0 162 162h762" class="mark-ink" stroke-width="161" />
+    {app === 'family' ? <path d="m641 948 194 194 415-415" class="mark-green" stroke-width="145" /> : <path d="M680 760h570M680 966h570M680 1172h360" class="mark-green" stroke-width="130" />}
+  </svg>
+)}

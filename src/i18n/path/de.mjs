@@ -17,6 +17,8 @@ export default {
     'Star on GitHub': 'Star auf GitHub',
     'Try the demo': 'Demo ausprobieren',
     'New': 'Neu',
+    'The OpenTodo ecosystem': 'Das OpenTodo-Ökosystem',
+    'How they fit': 'Wie sie zusammenpassen',
     'Menu': 'Menü',
     'Main': 'Hauptnavigation',
     'Product': 'Produkt',
