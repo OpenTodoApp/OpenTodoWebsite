@@ -1,19 +1,19 @@
 {
-  "release": "1.25.1",
-  "recordedOn": "2026-12-20",
+  "release": "1.25.2",
+  "recordedOn": "2026-12-21",
   "files": [
     {
       "name": "note-version-restore-light.webp",
       "kind": "screenshot",
-      "bytes": 50132,
-      "sha256": "a53ac56de3f7130c2cc53b099cedebad33241ff37765c2a2bb20bbc29aa86f9e",
+      "bytes": 49300,
+      "sha256": "6f0253991a7852967ba1f7a02c15c6bdd7b350eb953ae3870421a71a853a18ee",
       "alt": "The Versions window of the note Party for Ana in OpenTodo: two versions on the left, and on the right the Music lines removed since the older one, in red, above Restore this version."
     },
     {
       "name": "note-version-restore-dark.webp",
       "kind": "screenshot",
-      "bytes": 44234,
-      "sha256": "e7baebaa29c5d35d14b850b836c35d43bfcdc1db0f94ea984e9e193029893662",
+      "bytes": 43452,
+      "sha256": "58355a78e2417c9c79c701a13e2711b64e239090d34733607fb2997346222af2",
       "alt": "The Versions window of the note Party for Ana in OpenTodo: two versions on the left, and on the right the Music lines removed since the older one, in red, above Restore this version."
     }
   ]
