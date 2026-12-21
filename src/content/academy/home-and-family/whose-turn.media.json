@@ -1,13 +1,13 @@
 {
-  "release": "1.25.1",
-  "recordedOn": "2026-12-20",
+  "release": "1.25.2",
+  "recordedOn": "2026-12-21",
   "files": [
     {
       "name": "take-turns.mp4",
       "kind": "clip",
-      "bytes": 168488,
-      "sha256": "28d32a6b3f8d7ac3cb2de2a5ec88f88cace165954f9a9da83db41ef053b79842",
-      "duration": 16.4,
+      "bytes": 171008,
+      "sha256": "8d775042a60906809d0da79f541714ea14f937a59910f4884e4fdd00a2848dc4",
+      "duration": 16.5,
       "cues": [
         {
           "start": 0.4,
@@ -26,12 +26,12 @@
         },
         {
           "start": 9.4,
-          "end": 12.33,
+          "end": 12.34,
           "text": "Close it, and tick the chore when it is done"
         },
         {
-          "start": 12.33,
-          "end": 16.44,
+          "start": 12.34,
+          "end": 16.52,
           "text": "Tomorrow’s dishwasher is Alex’s turn"
         }
       ],
@@ -40,47 +40,47 @@
     {
       "name": "take-turns-poster.jpg",
       "kind": "poster",
-      "bytes": 34070,
-      "sha256": "a85cef64feadbe8519141796224e4300a929edb5903950316081ab9adfb40cc5"
+      "bytes": 34180,
+      "sha256": "76972389d5e2bd4ffb62a4dd2c21d4cdcd107377c383a6e91afb520e6dd371f1"
     },
     {
       "name": "take-turns.en.vtt",
       "kind": "captions",
       "bytes": 398,
-      "sha256": "f6dc3b4d22c18865271c3b89f38fde788bfa43d06243a2f14e44e9c28d252e28"
+      "sha256": "afa2cacba53efc53116b9d5debcebdafdee35458d9948ba2ce2244253133a61e"
     },
     {
       "name": "take-turns.webm",
       "kind": "webm",
-      "bytes": 182898,
-      "sha256": "eba2e6eaeae90056fdf08e08786d5b18af3758e0cad51f7d293f800d3f3440df"
+      "bytes": 188115,
+      "sha256": "ad1ab69b299fe004f097aa5cde3eedad2437812f77f2dceb64783f1c21b3d054"
     },
     {
       "name": "turn-order-light.webp",
       "kind": "screenshot",
-      "bytes": 21100,
-      "sha256": "a92f3384def6327f8187825fcbf64a4901313b94238fd87d56011b985cf97061",
+      "bytes": 21086,
+      "sha256": "e48af8aa01e12d7d0a37c12a29c7a18761e7cd9767fedcb46cd67174617ff2ce",
       "alt": "The Clean the bathroom task with Assignee You and, under it, the Take turns dialog: Completing the task assigns it to the next person in this order; 1 You (now), 2 Alex, each with a drag handle and a remove button; Everyone in the project takes turns; Assignee, Stop taking turns and Close."
     },
     {
       "name": "turn-order-dark.webp",
       "kind": "screenshot",
-      "bytes": 20346,
-      "sha256": "4712d859c2f4a015e61ea92e3c400fff1b17950cfeb0841daa90092ea6ace791",
+      "bytes": 20260,
+      "sha256": "487f3854a07a76b0e4c01d0421c2deb9370e269783d07de4c6e11d1b8ca79248",
       "alt": "The Clean the bathroom task with Assignee You and, under it, the Take turns dialog: Completing the task assigns it to the next person in this order; 1 You (now), 2 Alex, each with a drag handle and a remove button; Everyone in the project takes turns; Assignee, Stop taking turns and Close."
     },
     {
       "name": "chores-light.webp",
       "kind": "screenshot",
-      "bytes": 27774,
-      "sha256": "0369c09728dfdc1eeddd212709eac6bb3b951f7bca2c24b73ee7f286e0472786",
+      "bytes": 27702,
+      "sha256": "8ededf5208e00c577bb93d3afbc5a784c46c10ea8aabb8fcb17fe26e88c6c01e",
       "alt": "The Home project, shared by Sam and Alex, with four repeating chores: Empty the dishwasher, tomorrow, Alex; Put the bins out, tomorrow, Alex; Clean the bathroom, Saturday, You; Water the plants, Wednesday, Alex. The first three have a small rotate sign next to the avatar."
     },
     {
       "name": "chores-dark.webp",
       "kind": "screenshot",
-      "bytes": 27040,
-      "sha256": "26b6961add6315eee330bb956f75cc4d3eb1e7eba893a76c05c25df6031e979f",
+      "bytes": 26968,
+      "sha256": "959ba1f169cf6507b0ca023f118b456af5c477e719ec0e19984370c3bbea14d5",
       "alt": "The Home project, shared by Sam and Alex, with four repeating chores: Empty the dishwasher, tomorrow, Alex; Put the bins out, tomorrow, Alex; Clean the bathroom, Saturday, You; Water the plants, Wednesday, Alex. The first three have a small rotate sign next to the avatar."
     }
   ]

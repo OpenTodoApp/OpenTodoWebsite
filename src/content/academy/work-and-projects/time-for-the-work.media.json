@@ -1,13 +1,13 @@
 {
-  "release": "1.25.1",
-  "recordedOn": "2026-12-20",
+  "release": "1.25.2",
+  "recordedOn": "2026-12-21",
   "files": [
     {
       "name": "time-block.mp4",
       "kind": "clip",
-      "bytes": 240127,
-      "sha256": "9cb64783a285914804d643c14bfb562abf22dcb7aa2cc6b81202e6d38f91e100",
-      "duration": 16.2,
+      "bytes": 230965,
+      "sha256": "29bb06cc3f60f9d0c251a55ec348c9bcc86ab9f761826fae28465309e27c0bbc",
+      "duration": 16.1,
       "cues": [
         {
           "start": 0.4,
@@ -31,7 +31,7 @@
         },
         {
           "start": 11.87,
-          "end": 16.2,
+          "end": 16.12,
           "text": "Open it: Do now reads Today 14:00–16:30"
         }
       ],
@@ -40,33 +40,33 @@
     {
       "name": "time-block-poster.jpg",
       "kind": "poster",
-      "bytes": 49580,
-      "sha256": "1ef8e858e95048370790581e924dc95e726e76b454effc8b49204a7b875d60fb"
+      "bytes": 48625,
+      "sha256": "791ddc4c318f80c8f0a26c1d1e8b781810003c38a05f78ac53d3d1433bccf411"
     },
     {
       "name": "time-block.en.vtt",
       "kind": "captions",
       "bytes": 392,
-      "sha256": "b257ef687ea707d45539cf89518458c7fe17dd0ae6c4dc8a71648597348942f3"
+      "sha256": "d9a5ea09984e86691d9e11b039f0ac3e16ea3ed3a86daf2f27e3a3abe8b587b0"
     },
     {
       "name": "time-block.webm",
       "kind": "webm",
-      "bytes": 292065,
-      "sha256": "79efc8295f2086f06b804dc706926b14b80c165e0e2ceb969f9992359cabd3c2"
+      "bytes": 290326,
+      "sha256": "842663d5b0d1544afb96ebce29abf7c9fd8782f76e709290c0706acdf8400911"
     },
     {
       "name": "day-plan-light.webp",
       "kind": "screenshot",
-      "bytes": 55846,
-      "sha256": "297891e144e2a8d4141aca8c0129734db47a6df88c24c9992dc7141257a42d59",
+      "bytes": 55798,
+      "sha256": "81f537429716be52bd5617e6d8d91bb75c620cfefd33f2640b77d162943c7654",
       "alt": "The Day calendar for Monday 3 March: Answer the office survey waits in the Unscheduled lane; Call Priya about the contract at 10:00, Review the slides for Thursday at 11:00 and Finish the quarterly report as a block from 14:00 to 16:30; the header reads 4h / 8h, the planned time against an 8-hour day."
     },
     {
       "name": "day-plan-dark.webp",
       "kind": "screenshot",
-      "bytes": 54484,
-      "sha256": "2eaef036ab7bfdae1ea3c3900259b7018db3e7ab2591801c591f8f2d06d207c9",
+      "bytes": 54554,
+      "sha256": "7b21a541fd7f493cc2dd307d0e2475eaf4a280a6cf75d3b92a0d0081bfdcf169",
       "alt": "The Day calendar for Monday 3 March: Answer the office survey waits in the Unscheduled lane; Call Priya about the contract at 10:00, Review the slides for Thursday at 11:00 and Finish the quarterly report as a block from 14:00 to 16:30; the header reads 4h / 8h, the planned time against an 8-hour day."
     }
   ]

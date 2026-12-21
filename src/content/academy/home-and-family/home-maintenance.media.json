@@ -1,13 +1,13 @@
 {
-  "release": "1.25.1",
-  "recordedOn": "2026-12-20",
+  "release": "1.25.2",
+  "recordedOn": "2026-12-21",
   "files": [
     {
       "name": "boiler-every-year.mp4",
       "kind": "clip",
-      "bytes": 260393,
-      "sha256": "a6ea6e509c586297891fd1c2e0ecfb9f1dcd186d200a826744d4ae1ef20631c4",
-      "duration": 18.8,
+      "bytes": 247549,
+      "sha256": "bad8a9d115633da2f700841b5c53441dc585a059218e3b586237b8740a731e94",
+      "duration": 18.7,
       "cues": [
         {
           "start": 0.4,
@@ -26,12 +26,12 @@
         },
         {
           "start": 10.4,
-          "end": 13.61,
+          "end": 13.6,
           "text": "It goes off on 1 September: time to book someone"
         },
         {
-          "start": 13.61,
-          "end": 18.84,
+          "start": 13.6,
+          "end": 18.72,
           "text": "Gutters done? Tick them: they come back in three months"
         }
       ],
@@ -40,20 +40,20 @@
     {
       "name": "boiler-every-year-poster.jpg",
       "kind": "poster",
-      "bytes": 34031,
-      "sha256": "61a85525605e4ca7f0a153113baf71e1ac051c8a80ac8c1ad674b9ae98713f8e"
+      "bytes": 34130,
+      "sha256": "e8567720b4b70f6b248e67e19c5f0005df79d6f7420ae127203f7b2332be2e18"
     },
     {
       "name": "boiler-every-year.en.vtt",
       "kind": "captions",
       "bytes": 430,
-      "sha256": "70a6c3b711dee822e731cd5b8217c56321f7ba7ba686b375d9380ec6b0c178f7"
+      "sha256": "aacff5e7d640163addd850e80abee8adbd6654124fe03d03ff06f6d518605400"
     },
     {
       "name": "boiler-every-year.webm",
       "kind": "webm",
-      "bytes": 281134,
-      "sha256": "a0a60850f45d5c5818631c76ab51b3137445dcf022eb76db838dd28b474ce269"
+      "bytes": 277387,
+      "sha256": "12ca35db08d82ff9b21b0e70072e2317892f1c007a69ee626feeb03e26060a4f"
     },
     {
       "name": "maintenance-list-light.webp",

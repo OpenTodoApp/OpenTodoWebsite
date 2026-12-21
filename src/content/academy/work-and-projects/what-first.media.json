@@ -1,13 +1,13 @@
 {
-  "release": "1.25.1",
-  "recordedOn": "2026-12-20",
+  "release": "1.25.2",
+  "recordedOn": "2026-12-21",
   "files": [
     {
       "name": "urgency-order.mp4",
       "kind": "clip",
-      "bytes": 174206,
-      "sha256": "3a9c0c1c996e319facbde526fc79434e82f0f8557d67249629785215e7799f38",
-      "duration": 15.5,
+      "bytes": 192114,
+      "sha256": "6193a88e420997c0a1591e78a66089901106c228771774ad621868e095528468",
+      "duration": 15.6,
       "cues": [
         {
           "start": 0.4,
@@ -26,12 +26,12 @@
         },
         {
           "start": 8.24,
-          "end": 11.31,
+          "end": 11.3,
           "text": "What needs you first is on top, with its score"
         },
         {
-          "start": 11.31,
-          "end": 15.52,
+          "start": 11.3,
+          "end": 15.56,
           "text": "Why here? shows how the score adds up"
         }
       ],
@@ -40,20 +40,20 @@
     {
       "name": "urgency-order-poster.jpg",
       "kind": "poster",
-      "bytes": 35486,
-      "sha256": "0b530b2608a7551cb232f409d823bee39fa5ab9336c54a1e910dc0ee6ebda734"
+      "bytes": 35087,
+      "sha256": "b441f06b18ae7c9c1b40e6dff16a736de1a840e3ad8ca14a9bad7e9446396469"
     },
     {
       "name": "urgency-order.en.vtt",
       "kind": "captions",
       "bytes": 373,
-      "sha256": "9352140a07947def17d0d5caf72ef066ffcaa6944994084a8c155f6740f15b55"
+      "sha256": "81c59d6ab2433f7609da607148b89230b8160d4e7a443b46cb4a7cafe8978c55"
     },
     {
       "name": "urgency-order.webm",
       "kind": "webm",
-      "bytes": 186292,
-      "sha256": "0447d6483b32b6a3613fbbc0ba6b2d43be1841bc32742827e56d677217ee4d32"
+      "bytes": 194665,
+      "sha256": "5acaf68d56b7851e240d2bfd9217f1db319f0f5b0b36b9b270114e565ff7c2d0"
     },
     {
       "name": "scores-light.webp",
