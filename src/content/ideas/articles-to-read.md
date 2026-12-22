@@ -1,5 +1,5 @@
 ---
-title: What you want to read, among your tasks
+title: Turn articles to read into tasks
 trigger: "You save an article for the weekend, and at the weekend you have forgotten it."
 query: read later list with due dates
 seoTitle: A read later list among your tasks
@@ -19,7 +19,7 @@ lastReviewed: 2026-12-22
 
 ## Good to know
 
-- OpenTodo Read is a reader you install on its own server. OpenTodo works the same without it.
+- OpenTodo Read is a separate app with its own installation. You don't need it to use OpenTodo.
 - It goes both ways: tick the task and the article is read in Read, within about three minutes; read the article there and the task is done. You can turn off either way.
-- Rather have one task than ten? Choose a digest a day or a week: one task, with the articles as a list to tick.
+- If one task per article is too many, choose a digest a day or a week: one task, with the articles as a list to tick.
 - If your OpenTodo has an address on your home network, start Read with `OTR_ALLOW_PRIVATE=true`, or it refuses to connect.

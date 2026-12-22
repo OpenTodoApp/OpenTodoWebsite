@@ -1,4 +1,4 @@
-// Idea "What you want to read, among your tasks": the tasks OpenTodo Read makes of articles put off
+// Idea "Turn articles to read into tasks": the tasks OpenTodo Read makes of articles put off
 // for later. The recorder runs OpenTodo alone, so the tasks are written through the same API with
 // exactly what Read 0.4.0 sends (checked against the real app on 2026-12-22): the article's title,
 // its source and a link as the note, an origin, and the day it was put off to. Example data only;

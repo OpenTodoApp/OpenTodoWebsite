@@ -1,21 +1,19 @@
 ---
-title: "OpenTodo Read is a separate app"
-summary: "I made a reader for the sites, blogs and newsletters I follow. It is an app of its own: nothing changes in OpenTodo, and you can connect the two if you want."
+title: "OpenTodo Read, a reader for RSS feeds and newsletters"
+summary: "A new app next to OpenTodo, for reading the sites, blogs and newsletters you follow. OpenTodo itself doesn't change, and you can connect the two if you want."
 publishedAt: 2026-12-22
 author: raffaele
 category: news
 tags: [ownership]
 ---
 <!-- no-claim -->
-First of all, don't worry: this is not a new feature of OpenTodo. I promised that OpenTodo would stay focused on what it is for, and it does. There is no feed in your task list, and there won't be.
+Don't worry, this is not a new feature of OpenTodo. I said OpenTodo would stay a task manager, and I'm not putting an RSS reader inside it.
 
-[OpenTodo Read](https://read.open-todo.app) is another app. You install it on its own, and if you never do, nothing changes for you.
+[OpenTodo Read](https://read.open-todo.app) is another app with its own installation. If you don't install it, you won't notice it exists.
 
-## Why I made it
+## Why another app
 
-I follow too many sites. Every time I opened my reader it was full. I felt overwhelmed, picked something more or less at random, and closed it. A week later I couldn't find what I had read.
-
-I wanted a reader where I can see everything, and that remembers what mattered to me.
+I follow too many sites. I would open my reader, find a long list of unread articles, click on one or two more or less at random and close it again. And when I wanted to go back to something I had read a week before, I couldn't find it.
 
 <figure>
 <video controls muted playsinline preload="none" poster="/media/blog/opentodo-read/tour-poster.jpg" width="1280" height="720">
@@ -24,24 +22,20 @@ I wanted a reader where I can see everything, and that remembers what mattered t
 <figcaption>A tour of OpenTodo Read 0.4: the list of everything that came in, an article with two sentences highlighted, a watcher that follows one street across the sources, a recipe put off until the weekend, the page called Today, a search in what was kept, a route from one kept article to the next, and the same app on a phone. 57 seconds, no sound. The articles are made up, the app is real.</figcaption>
 </figure>
 
-You follow sites, blogs and newsletters, and everything they publish is in one list, newest first. You read an article, put it off until the weekend, or keep it with your highlights and notes. What you keep stays on your server, and you can find it again months later.
+Read shows everything your sites, blogs and newsletters publish in one list, newest first. You can put an article off until the weekend, or keep it with your highlights and notes. The text of what you keep is saved on your server, so you can search it later even if the site has removed it.
 
-None of this needs an AI. If you want one, you bring your own key or a model on your own machine.
+It works without AI. If you want summaries or answers from your articles, you can add your own key or a model running on your machine.
 
-The rest is as in OpenTodo: your server, one container, open source, no telemetry.
+Like OpenTodo, it is open source, runs as one container on your server and has no telemetry.
 
-## If you want, connect them
+## Connecting it to OpenTodo
 
-You can link the two in Read's settings. I put a recipe off until Saturday, and it is a task in OpenTodo, due on Saturday. When I tick it there, it is read in Read. When I read it first, the task is done.
+This is optional, and you turn it on in Read's settings. If I put a recipe off until Saturday, I get a task in OpenTodo due on Saturday. If I tick the task, the article is marked as read in Read, and if I read the article, the task is completed.
 
-You choose what goes across, and it is off until you set it up. The steps are in Learn: [What you want to read, among your tasks](/learn/ideas/articles-to-read/).
+The steps are on this page: [Turn articles to read into tasks](/learn/ideas/articles-to-read/).
 
-## It is early
+## What is missing
 
-Read is a young project. The first version came out this week, and things still move around from one version to the next. Podcasts are basic, a site without a feed can't be followed, and there is no iPhone app. If you are happy with a complete RSS app, keep it for now.
+The first version came out this week, so expect bugs and changes. You can play podcasts, but Read doesn't remember where you stopped. It can't follow a site that has no feed. There is no iPhone app. If you already have an RSS app you like, Read will not replace it today.
 
-I still hope you'll try it:
-
-- **Have a look:** the [demo](https://demo-read.open-todo.app) needs no installation.
-- **Read more:** the [longer post](https://read.open-todo.app/blog/opentodo-stays-a-task-manager/) on Read's own site says what it does, what is missing and how to run it.
-- **Tell me what doesn't work:** on [Discord](https://discord.gg/mmSsuCRduD) or in the [issues on GitHub](https://github.com/OpenTodoApp/OpenTodoRead/issues). At this stage that helps me more than anything else.
+If you want to try it anyway, there is a [demo](https://demo-read.open-todo.app), and the [longer post on Read's site](https://read.open-todo.app/blog/opentodo-stays-a-task-manager/) explains how to install it. When something doesn't work, please tell me on [Discord](https://discord.gg/mmSsuCRduD) or open an [issue on GitHub](https://github.com/OpenTodoApp/OpenTodoRead/issues).
