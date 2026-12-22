@@ -1,5 +1,5 @@
 ---
-title: "OpenTodo 1.26: Today, quick add and the side panel, your way"
+title: "OpenTodo 1.26: views in Today, a week board"
 summary: "Today can also list a saved view, Completed groups each day by project, a new Week ahead board sorts your week by due date, the Project widget comes to the iPhone, and OpenTodo speaks Catalan and Danish."
 publishedAt: 2026-12-22
 author: raffaele
