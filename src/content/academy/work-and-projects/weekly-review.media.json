@@ -1,6 +1,6 @@
 {
-  "release": "1.25.2",
-  "recordedOn": "2026-12-21",
+  "release": "1.26.0",
+  "recordedOn": "2026-12-22",
   "files": [
     {
       "name": "this-week-light.webp",
@@ -19,9 +19,9 @@
     {
       "name": "friday-review.mp4",
       "kind": "clip",
-      "bytes": 192328,
-      "sha256": "23e5eaf9ad906f2b8d7b1cc7214ab746e410d4245102a62bb36d09da90145319",
-      "duration": 17.5,
+      "bytes": 184284,
+      "sha256": "018e17b5ef59c20ecd1e119295a32eda993e7eca95960364fa91ffe1fa961d1b",
+      "duration": 17.3,
       "cues": [
         {
           "start": 0.4,
@@ -30,27 +30,27 @@
         },
         {
           "start": 3.4,
-          "end": 6.33,
+          "end": 6.34,
           "text": "Look back: six done this week, one left over"
         },
         {
-          "start": 6.33,
+          "start": 6.34,
           "end": 8.47,
           "text": "Press ] to move on, step by step"
         },
         {
           "start": 8.47,
-          "end": 11.27,
+          "end": 11.29,
           "text": "One project at a time: r marks it reviewed"
         },
         {
-          "start": 11.27,
-          "end": 13.94,
+          "start": 11.29,
+          "end": 13.96,
           "text": "Look ahead: what is due in the next days"
         },
         {
-          "start": 13.94,
-          "end": 17.52,
+          "start": 13.96,
+          "end": 17.28,
           "text": "Finish review records the time"
         }
       ],
@@ -59,20 +59,20 @@
     {
       "name": "friday-review-poster.jpg",
       "kind": "poster",
-      "bytes": 28963,
-      "sha256": "21be59b33ee738412a1a2fb1d4c9524df810af1711be68e618b3bfee37773af3"
+      "bytes": 29318,
+      "sha256": "d48ab1a4ab2b8d96bc84f1c68ab8981ae9c487ae28aa3ed15860f83052e795f0"
     },
     {
       "name": "friday-review.en.vtt",
       "kind": "captions",
       "bytes": 444,
-      "sha256": "683d6ff0b9a371655ff75d7c939ea3acf781228cdce8c4983983015f7dfff97b"
+      "sha256": "6101992eabbb765779d965e5d2fce3cb245ea1af4c11bf179b90bcbf3ae6206f"
     },
     {
       "name": "friday-review.webm",
       "kind": "webm",
-      "bytes": 202343,
-      "sha256": "55986f36846ddd2c898aef4e95d188f2e1d6db0d69980005ce0bab638e2cff3b"
+      "bytes": 192772,
+      "sha256": "6b30ce7bc7c606d9ee586e577486a73620cc38711c2ac21ba6f9dc3473cd5449"
     }
   ]
 }

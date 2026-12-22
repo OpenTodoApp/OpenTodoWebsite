@@ -1,13 +1,13 @@
 {
-  "release": "1.25.2",
-  "recordedOn": "2026-12-21",
+  "release": "1.26.0",
+  "recordedOn": "2026-12-22",
   "files": [
     {
       "name": "boiler-every-year.mp4",
       "kind": "clip",
-      "bytes": 247549,
-      "sha256": "bad8a9d115633da2f700841b5c53441dc585a059218e3b586237b8740a731e94",
-      "duration": 18.7,
+      "bytes": 260065,
+      "sha256": "7c5a33a2a33b83f85ea26724fac12ca871d14c890952528ea77e949f61efaa02",
+      "duration": 19.4,
       "cues": [
         {
           "start": 0.4,
@@ -21,17 +21,17 @@
         },
         {
           "start": 8.07,
-          "end": 10.4,
+          "end": 10.75,
           "text": "Press Enter, then open the reminder"
         },
         {
-          "start": 10.4,
-          "end": 13.6,
+          "start": 10.75,
+          "end": 13.95,
           "text": "It goes off on 1 September: time to book someone"
         },
         {
-          "start": 13.6,
-          "end": 18.72,
+          "start": 13.95,
+          "end": 19.44,
           "text": "Gutters done? Tick them: they come back in three months"
         }
       ],
@@ -40,20 +40,20 @@
     {
       "name": "boiler-every-year-poster.jpg",
       "kind": "poster",
-      "bytes": 34130,
-      "sha256": "e8567720b4b70f6b248e67e19c5f0005df79d6f7420ae127203f7b2332be2e18"
+      "bytes": 34212,
+      "sha256": "8a7b2fb221fbae6081f4aaeb150a155b0c14509334cfac19478f3cbc8a2cb999"
     },
     {
       "name": "boiler-every-year.en.vtt",
       "kind": "captions",
       "bytes": 430,
-      "sha256": "aacff5e7d640163addd850e80abee8adbd6654124fe03d03ff06f6d518605400"
+      "sha256": "523b057369c7a6125744489defb03910bb1d8797a66a30b37883bcc07563b08a"
     },
     {
       "name": "boiler-every-year.webm",
       "kind": "webm",
-      "bytes": 277387,
-      "sha256": "12ca35db08d82ff9b21b0e70072e2317892f1c007a69ee626feeb03e26060a4f"
+      "bytes": 263503,
+      "sha256": "0ebe3b3a5bc8f98e3c44be9989246a174abea34c9e25ae34f01a0bf7b1e7cd57"
     },
     {
       "name": "maintenance-list-light.webp",

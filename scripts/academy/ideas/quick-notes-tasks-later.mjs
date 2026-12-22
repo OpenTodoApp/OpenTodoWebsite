@@ -19,6 +19,8 @@ export async function scenes({ page, shot, base }) {
   await page.locator('[data-stream-chip]').nth(1).waitFor();
   await page.keyboard.press('Control+Enter');
   await page.locator('[data-stream-entry]', { hasText: 'Ask the fitters' }).first().waitFor();
+  // The field empties once the note is saved; typing before then would add to the old text.
+  await page.waitForFunction(() => !document.querySelector('[data-stream-composer-field]')?.value);
   await page.keyboard.type('Paint sample for the hall: warm white, not the grey');
   await page.keyboard.press('Control+Enter');
   await page.locator('[data-stream-entry]', { hasText: 'Paint sample' }).waitFor();
@@ -27,7 +29,11 @@ export async function scenes({ page, shot, base }) {
   await page.waitForTimeout(800);
   const entry = page.locator('[data-stream-entry]', { hasText: 'Ask the fitters' }).first();
   await entry.hover();
-  await entry.locator('[data-stream-make-task]').click();
+  // A click while the row is still settling after the new note can be lost: try once more.
+  for (let i = 0; i < 2; i++) {
+    await entry.locator('[data-stream-make-task]').click();
+    if (await entry.locator('[data-stream-tasks]').waitFor({ timeout: 5000 }).then(() => true, () => false)) break;
+  }
   await entry.locator('[data-stream-tasks]').waitFor();
   await entry.locator('[data-note-open]').click();
   await page.getByText('Tasks from this note').waitFor();
