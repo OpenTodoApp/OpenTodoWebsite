@@ -1,13 +1,13 @@
 {
-  "release": "1.25.2",
-  "recordedOn": "2026-12-21",
+  "release": "1.26.0",
+  "recordedOn": "2026-12-22",
   "files": [
     {
       "name": "review-rule.mp4",
       "kind": "clip",
-      "bytes": 249178,
-      "sha256": "87f16f77421d6efaad661bd93405c70ce202b33f01c5b53a857f9abf30090d37",
-      "duration": 17.6,
+      "bytes": 244128,
+      "sha256": "323b264f679bda12412f9cd0f3e6626016c0089f9a83d449e5ab436ede6d218b",
+      "duration": 17.8,
       "cues": [
         {
           "start": 0.4,
@@ -41,7 +41,7 @@
         },
         {
           "start": 13.27,
-          "end": 17.64,
+          "end": 17.76,
           "text": "The routine adds its review task"
         }
       ],
@@ -50,20 +50,20 @@
     {
       "name": "review-rule-poster.jpg",
       "kind": "poster",
-      "bytes": 27632,
-      "sha256": "fbec341ae05eb22477a0fe214b2d0fec7cbdf1ab8d4e221efd40ea5afe69f0f7"
+      "bytes": 28486,
+      "sha256": "88f97f91dbf97741c00411d9a02ee101a2d9bfad002ff9ed25bc740959a379e2"
     },
     {
       "name": "review-rule.en.vtt",
       "kind": "captions",
       "bytes": 469,
-      "sha256": "877f3ac3bda9f58d514f47c2884f22a59374ad48e8e36766d23874f841815740"
+      "sha256": "2c2132c94c5572f1fcfe728b4187a3d39f7dfb7d88d4322dbb7f10d834890b18"
     },
     {
       "name": "review-rule.webm",
       "kind": "webm",
-      "bytes": 306133,
-      "sha256": "4e80b60cfc3155e7117bcdff00a29bf94480dad32d6c4c62e0ab324d77ff3e50"
+      "bytes": 281048,
+      "sha256": "4b59ae6c55d927298f3b6a77978e3c8de2b4d699761da218c00c7a81c31de01a"
     },
     {
       "name": "routine-light.webp",

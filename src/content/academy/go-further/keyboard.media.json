@@ -1,6 +1,6 @@
 {
-  "release": "1.25.2",
-  "recordedOn": "2026-12-21",
+  "release": "1.26.0",
+  "recordedOn": "2026-12-22",
   "files": [
     {
       "name": "commands-light.webp",
@@ -33,17 +33,17 @@
     {
       "name": "keyboard.mp4",
       "kind": "clip",
-      "bytes": 510206,
-      "sha256": "748a4556583df41ea48b85fd67fac717b5070eebb92a6f9469e596ed192fb236",
-      "duration": 17.1,
+      "bytes": 465976,
+      "sha256": "a8b209a7b624686b8e0b6018e750bd962d16e5e359c83565a4535d0383084dff",
+      "duration": 16.8,
       "cues": [
         {
           "start": 0.4,
-          "end": 2.93,
+          "end": 2.94,
           "text": "J and K move the selection down and up"
         },
         {
-          "start": 2.93,
+          "start": 2.94,
           "end": 5.27,
           "text": "Enter opens the task; Esc closes it"
         },
@@ -64,7 +64,7 @@
         },
         {
           "start": 12.47,
-          "end": 17.12,
+          "end": 16.8,
           "text": "? lists every shortcut, with a search box"
         }
       ],
@@ -73,20 +73,20 @@
     {
       "name": "keyboard-poster.jpg",
       "kind": "poster",
-      "bytes": 25958,
-      "sha256": "c1280f493ce338e14fc1236bac7fb5a6b436eb1897ada9fc97b29206971da6a5"
+      "bytes": 27570,
+      "sha256": "45fae1bd88a4275582a65020d0fa015668bc7827d6a876888fcc61a5ecdefbef"
     },
     {
       "name": "keyboard.en.vtt",
       "kind": "captions",
       "bytes": 433,
-      "sha256": "f3a8b76e1b5207889e043bc68558d9d53b89fb8da4e6a97dcaae93bc35bdd9e7"
+      "sha256": "e3d0121831b2bd1796325c820863656cab4846cba5f9c057bcb124f4dd043c34"
     },
     {
       "name": "keyboard.webm",
       "kind": "webm",
-      "bytes": 520601,
-      "sha256": "33da2aafa4a07682cc7d74be9ada145baa3aad40aa9ea1d1f0ebfd18410c87e9"
+      "bytes": 512513,
+      "sha256": "9d137e2877a86315464da5f3e66f55a909a89be6908c5373299dd53e9dd78c38"
     }
   ]
 }

@@ -1,19 +1,19 @@
 {
-  "release": "1.25.2",
-  "recordedOn": "2026-12-21",
+  "release": "1.26.0",
+  "recordedOn": "2026-12-22",
   "files": [
     {
       "name": "scan-receipt-light.webp",
       "kind": "screenshot",
-      "bytes": 59726,
-      "sha256": "862b19bbea40d5a363b597add7b38f68e8d8c70c428705f02571c8db494fa303",
+      "bytes": 60060,
+      "sha256": "e01e3a3437f56d0202785018ce17ae43387e0e58eda8080167ec950d2ced3a2d",
       "alt": "The note Painting receipts with a photo of a hardware store receipt and, under it, its lines as text: Corner Hardware, 2 brushes 11.80, Masking tape 3.40, Total 15.20."
     },
     {
       "name": "scan-receipt-dark.webp",
       "kind": "screenshot",
-      "bytes": 59286,
-      "sha256": "6498495fe60166643122657598a6f1cf9f7674033bb21f7fa031aacf75fc6aaa",
+      "bytes": 59552,
+      "sha256": "6675bfc439e770c11172d507454aa344b4de38091ade240385a0f0c31429deb2",
       "alt": "The note Painting receipts with a photo of a hardware store receipt and, under it, its lines as text: Corner Hardware, 2 brushes 11.80, Masking tape 3.40, Total 15.20."
     }
   ]
