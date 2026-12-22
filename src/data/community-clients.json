@@ -20,8 +20,18 @@
     "description": "An offline-first Android app for OpenTodo servers."
   },
   {
+    "name": "OpenTodo for Vicinae and Raycast",
+    "url": "https://github.com/RayBB/opentodo-vicinae-raycast",
+    "description": "An extension for the Vicinae and Raycast keyboard launchers: quick add, what's due, and editing tasks."
+  },
+  {
     "name": "otclip",
     "url": "https://github.com/jessejcollins/opentodo-cli-plus",
     "description": "A keyboard-driven terminal client for Linux, macOS and Windows, with support for end-to-end encrypted accounts."
+  },
+  {
+    "name": "techo5-opentodo",
+    "url": "https://github.com/tioan/techo5-opentodo",
+    "description": "Today's tasks on an Echo Show running the TECHO5 firmware."
   }
 ]

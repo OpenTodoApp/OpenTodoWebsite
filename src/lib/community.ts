@@ -29,6 +29,15 @@ import odotOverview from '../assets/community/odot/overview.jpg';
 import odotInbox from '../assets/community/odot/inbox.jpg';
 import odotToday from '../assets/community/odot/today.jpg';
 import odotUpcoming from '../assets/community/odot/upcoming.jpg';
+import raycastIcon from '../assets/community/raycast/icon.png';
+import raycastQuickAdd from '../assets/community/raycast/quick-add.jpg';
+import raycastMyTasks from '../assets/community/raycast/my-tasks.jpg';
+import raycastDetails from '../assets/community/raycast/details.jpg';
+import raycastProjects from '../assets/community/raycast/projects.jpg';
+import techo5Icon from '../assets/community/techo5/icon.png';
+import techo5Page from '../assets/community/techo5/page.jpg';
+import techo5Project from '../assets/community/techo5/page-project.jpg';
+import techo5Card from '../assets/community/techo5/card-more.jpg';
 
 export type CategoryId = 'desktop' | 'mobile' | 'integrations';
 
@@ -246,6 +255,68 @@ export const PROJECTS: Project[] = [
     repo: 'https://github.com/jessejcollins/opentodo-cli-plus',
     note: 'Try it without a server first: otclip demo opens a made-up account.',
     checkedOn: '2026-12-13',
+  },
+  {
+    slug: 'vicinae-raycast',
+    name: 'OpenTodo for Vicinae and Raycast',
+    category: 'desktop',
+    tagline: 'Your tasks in the keyboard launcher',
+    description:
+      'An extension for Vicinae and Raycast, the keyboard launchers. Add a task in OpenTodo’s own quick-add syntax and see what your server understood before you save it, then go through what is due and complete, reschedule, move or edit tasks without opening the app.',
+    highlights: [
+      'Quick Add read by your server, with a live preview and project and label suggestions',
+      'My Tasks: Overdue, Today, Upcoming and No date, with priorities, labels and deadlines',
+      'Complete, reschedule, set a priority, relabel, move or edit a task from the keyboard',
+      'Projects with their open-task counts, and a task’s notes, links and files in a side panel',
+    ],
+    author: { name: 'RayBB', url: 'https://github.com/RayBB' },
+    platforms: ['macOS', 'Linux', 'Windows'],
+    licence: 'MIT',
+    icon: raycastIcon,
+    cover: { img: raycastQuickAdd, alt: 'Quick Add in the launcher: a task typed in plain words, with the date, project, label and priority it understood', caption: 'Quick Add' },
+    shots: [
+      { img: raycastQuickAdd, alt: 'Quick Add in the launcher: a task typed in plain words, with the date, project, label and priority it understood', caption: 'Quick Add' },
+      { img: raycastMyTasks, alt: 'My Tasks in the launcher, grouped into Overdue, Today and Upcoming, with priorities and labels', caption: 'My Tasks' },
+      { img: raycastDetails, alt: 'A task’s details panel in the launcher, with its notes and properties', caption: 'Details' },
+      { img: raycastProjects, alt: 'Show Projects in the launcher, each project with its open-task count', caption: 'Projects' },
+    ],
+    links: [
+      { label: 'Website and guide', href: 'https://rayberger.org/opentodo-vicinae-raycast/', primary: true },
+    ],
+    repo: 'https://github.com/RayBB/opentodo-vicinae-raycast',
+    note: 'Installed from source for now: it is not in the Vicinae or Raycast store yet. Tested on macOS. It needs a full-access API token and does not support end-to-end encrypted accounts.',
+    checkedOn: '2026-12-21',
+  },
+  {
+    slug: 'techo5',
+    name: 'techo5-opentodo',
+    category: 'integrations',
+    tagline: 'Today’s tasks on an Echo Show',
+    description:
+      'An add-on for TECHO5, an open firmware that runs an Amazon Echo Show without Alexa. It adds a page with Today, and the Inbox or the projects you choose, where a tap marks a task done, and a card over the clock with what is due today. It talks only to your own server, with an API token of its own, and writes nothing to the device.',
+    highlights: [
+      'Today first: overdue since when, due today by what time',
+      'The Inbox or chosen projects, subtasks indented under their parents',
+      'A tap on Done, with five seconds to undo',
+      'A card over the clock, in one line, compact or with more tasks',
+    ],
+    author: { name: 'tioan', url: 'https://github.com/tioan' },
+    platforms: ['Echo Show with TECHO5'],
+    licence: 'MIT',
+    icon: techo5Icon,
+    cover: { img: techo5Page, alt: 'The add-on’s page on an Echo Show 8: overdue and today’s tasks, each with a Done button', caption: 'The page' },
+    shots: [
+      { img: techo5Page, alt: 'The add-on’s page on an Echo Show 8: overdue and today’s tasks, each with a Done button', caption: 'The page' },
+      { img: techo5Project, alt: 'A project’s tab on the Echo Show, its subtasks indented under their parent', caption: 'A project' },
+      { img: techo5Card, alt: 'The card over the clock with Today’s count and the next tasks', caption: 'Card over the clock' },
+    ],
+    links: [
+      { label: 'Download', href: 'https://github.com/tioan/techo5-opentodo/releases/latest', primary: true },
+      { label: 'TECHO5', href: 'https://github.com/HuskerMinion/techo5' },
+    ],
+    repo: 'https://github.com/tioan/techo5-opentodo',
+    note: 'It needs an Echo Show running the TECHO5 firmware, which replaces the device’s own software, and a full-access API token (a read token shows tasks but cannot mark them done). Use an https:// address: over http:// the token travels in clear text. English and German.',
+    checkedOn: '2026-12-21',
   },
 ];
 
