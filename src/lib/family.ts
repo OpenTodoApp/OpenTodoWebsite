@@ -28,6 +28,8 @@ export const FAMILY = {
   icon,
   repo: 'https://github.com/OpenTodoApp/OpenTodoFamily',
   install: 'https://github.com/OpenTodoApp/OpenTodoFamily/blob/main/docs/install.md',
+  /** docs/platforms.md: Unraid (in Community Applications, from OpenTodoApp/opentodo-unraid), Home Assistant, CasaOS and the rest. */
+  platforms: 'https://github.com/OpenTodoApp/OpenTodoFamily/blob/main/docs/platforms.md',
   demo: 'https://demo-family.open-todo.app',
   licence: 'AGPL-3.0',
   /** docs/install.md: "Already have OpenTodo, version 1.18 or later?" */
@@ -49,7 +51,7 @@ export const FAMILY = {
     { icon: 'house', name: 'Home', line: 'Who lives here, with or without an account, and who looks after what.' },
     { icon: 'bell', name: 'Notifications, if you want them', line: 'Someone asks you, someone answers, and once a day if you have chores. No details on a locked screen.' },
   ],
-  checkedOn: '2026-12-14',
+  checkedOn: '2026-12-22',
 };
 
 const MAX_AGE_DAYS = 180;
