@@ -1,0 +1,127 @@
+---
+// The integrations map (integrations-map): what comes into the server, what goes out and what
+// works both ways, around the server itself; then one card per integration with what leaves the
+// server and who turns it on. The map's entries link their cards on the same page, so it works
+// without JavaScript; the card a visitor jumped to is marked with :target.
+import Icon from '../Icon.astro';
+import { integrationsMap, type Direction, type Kind } from '../../lib/integrations';
+import { href as hrefIn } from '../../i18n/path/index.mjs';
+
+interface Props { lang?: 'en' | 'de' }
+const { lang = 'en' } = Astro.props;
+const to = hrefIn(lang);
+const all = integrationsMap(lang);
+const T = {
+  en: {
+    dir: { in: 'Comes in', both: 'Both ways', out: 'Goes out' } as Record<Direction, string>,
+    kind: { 'built-in': 'Built in', plugin: 'Official plugin', community: 'Community app' } as Record<Kind, string>,
+    server: 'Your OpenTodo server',
+    telemetry: 'No telemetry: it contacts only what you set up.',
+    off: 'Each integration is off until you, or whoever runs the server, turns it on.',
+    with: 'With',
+    leaves: 'What leaves your server',
+    on: 'Who turns it on',
+    guide: 'Guide',
+    more: 'Missing one? Webhooks and the API reach almost anything, and',
+    community: 'community apps',
+    moreEnd: 'add more.',
+  },
+  de: {
+    dir: { in: 'Kommt herein', both: 'In beide Richtungen', out: 'Geht hinaus' } as Record<Direction, string>,
+    kind: { 'built-in': 'Eingebaut', plugin: 'Offizielles Plugin', community: 'Community-App' } as Record<Kind, string>,
+    server: 'Dein OpenTodo-Server',
+    telemetry: 'Keine Telemetrie: Er kontaktiert nur, was du einrichtest.',
+    off: 'Jede Integration ist aus, bis du oder wer den Server betreibt sie einschaltet.',
+    with: 'Mit',
+    leaves: 'Was deinen Server verlässt',
+    on: 'Wer sie einschaltet',
+    guide: 'Anleitung',
+    more: 'Fehlt dir eine? Webhooks und die API erreichen fast alles, und',
+    community: 'Community-Apps',
+    moreEnd: 'ergänzen mehr.',
+  },
+}[lang];
+const by = (d: Direction) => all.filter((i) => i.dir === d);
+const order: Direction[] = ['in', 'both', 'out'];
+---
+<div class="imap">
+  <div class="imap-map">
+    <section class="imap-side" aria-labelledby="imap-in">
+      <h2 id="imap-in" class="imap-label">{T.dir.in}</h2>
+      <ul>{by('in').map((i) => <li><a class="imap-chip" href={`#i-${i.id}`}><span>{i.name}</span><Icon name="arrow-right" size={16} /></a></li>)}</ul>
+    </section>
+    <section class="imap-server" aria-labelledby="imap-server">
+      <h2 id="imap-server"><Icon name="server" size={22} />{T.server}</h2>
+      <ul class="imap-facts">
+        <li><a href="/developers/docs/architecture/">{T.telemetry}</a></li>
+        <li>{T.off}</li>
+      </ul>
+      <h3 class="imap-label">{T.dir.both}</h3>
+      <ul class="imap-pills">{by('both').map((i) => <li><a href={`#i-${i.id}`}>{i.name}</a></li>)}</ul>
+    </section>
+    <section class="imap-side" aria-labelledby="imap-out">
+      <h2 id="imap-out" class="imap-label">{T.dir.out}</h2>
+      <ul>{by('out').map((i) => <li><a class="imap-chip" href={`#i-${i.id}`}><Icon name="arrow-right" size={16} /><span>{i.name}</span></a></li>)}</ul>
+    </section>
+  </div>
+
+  {order.map((d) => (
+    <section class="imap-group" aria-labelledby={`imap-group-${d}`}>
+      <h2 id={`imap-group-${d}`}>{T.dir[d]}<span class="count">{by(d).length}</span></h2>
+      <div class="imap-cards">
+        {by(d).map((i) => (
+          <article class="imap-card" id={`i-${i.id}`}>
+            <p class="imap-kind">{T.kind[i.kind]}</p>
+            <h3>{i.name}</h3>
+            <p>{i.line}</p>
+            <p class="imap-with">{T.with} {i.with}</p>
+            <dl>
+              <div><dt>{T.leaves}</dt><dd>{i.leaves}</dd></div>
+              <div><dt>{T.on}</dt><dd>{i.on}</dd></div>
+            </dl>
+            <a class="imap-guide" href={i.doc}>{T.guide}<span class="visually-hidden">: {i.name}</span> <Icon name="arrow-right" size={14} /></a>
+          </article>
+        ))}
+      </div>
+    </section>
+  ))}
+
+  <p class="imap-more">{T.more} <a href={to('/get/community/')}>{T.community}</a> {T.moreEnd}</p>
+</div>
+
+<style>
+  .imap { display: flex; flex-direction: column; gap: 2.5rem; }
+  .imap ul { margin: 0; padding: 0; list-style: none; }
+  .imap-map { display: grid; grid-template-columns: 1fr; gap: 1rem; align-items: start; }
+  @media (min-width: 64rem) { .imap-map { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr) minmax(0, 1fr); } }
+  @media (min-width: 40rem) and (max-width: 63.99rem) { .imap-map { grid-template-columns: repeat(2, minmax(0, 1fr)); } .imap-server { grid-column: 1 / -1; grid-row: 1; } }
+  .imap-label { margin: 0 0 .5rem; font-size: .8125rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+  .imap-side ul { display: flex; flex-direction: column; gap: .5rem; }
+  .imap-chip { display: flex; align-items: center; gap: .5rem; min-height: 2.75rem; padding: .5rem .875rem; border: 1px solid var(--border); border-radius: .75rem; background: var(--surface); color: var(--text); font-weight: 600; font-size: .9375rem; text-decoration: none; }
+  .imap-chip span { flex: 1; }
+  .imap-chip .icon { color: var(--accent-text); flex: none; }
+  .imap-chip:hover { border-color: var(--accent); }
+  .imap-server { background: var(--strong); color: var(--bg); border-radius: 1.25rem; padding: 1.25rem; display: flex; flex-direction: column; gap: .75rem; }
+  .imap-server h2 { color: inherit; margin: 0; display: flex; align-items: center; gap: .625rem; font-size: 1.125rem; }
+  .imap-server .imap-label { color: inherit; opacity: .8; margin: .25rem 0 0; }
+  .imap-facts { display: flex; flex-direction: column; gap: .375rem; font-size: .875rem; line-height: 1.5; }
+  .imap-facts a { color: inherit; }
+  .imap-pills { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .imap-pills a { display: inline-flex; align-items: center; min-height: 2.5rem; padding: .375rem .875rem; border-radius: 999px; border: 1px solid color-mix(in oklab, var(--bg) 35%, transparent); color: inherit; font-size: .875rem; font-weight: 600; text-decoration: none; }
+  .imap-pills a:hover { background: color-mix(in oklab, var(--bg) 14%, transparent); }
+  .imap-server a:focus-visible { outline-color: var(--bg); }
+  .imap-group h2 { display: flex; align-items: baseline; gap: .5rem; margin: 0 0 1rem; font-size: 1.25rem; }
+  .imap-group .count { color: var(--muted); font-size: .9375rem; font-weight: 500; }
+  .imap-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 1rem; }
+  .imap-card { border: 1px solid var(--border); border-radius: 1rem; padding: 1.125rem; display: flex; flex-direction: column; gap: .5rem; background: var(--surface); scroll-margin-top: 5rem; }
+  .imap-card:target { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+  .imap-card h3 { margin: 0; font-size: 1.0625rem; }
+  .imap-card p { margin: 0; line-height: 1.5; }
+  .imap-kind { font-size: .8125rem; font-weight: 600; color: var(--accent-text); }
+  .imap-with { font-size: .875rem; color: var(--muted); }
+  .imap-card dl { margin: .25rem 0 0; display: flex; flex-direction: column; gap: .5rem; font-size: .875rem; line-height: 1.5; }
+  .imap-card dt { font-weight: 600; color: var(--muted); }
+  .imap-card dd { margin: 0; }
+  .imap-guide { margin-top: auto; padding-top: .25rem; display: inline-flex; align-items: center; gap: .25rem; min-height: 2.75rem; font-weight: 600; font-size: .9375rem; text-decoration: none; }
+  .imap-more { margin: 0; color: var(--muted); }
+</style>
