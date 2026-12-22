@@ -1,5 +1,5 @@
 ---
-title: "OpenTodo Read, a reader for RSS feeds and newsletters"
+title: "OpenTodo Read, a new RSS reader"
 summary: "A new app next to OpenTodo, for reading the sites, blogs and newsletters you follow. OpenTodo itself doesn't change, and you can connect the two if you want."
 publishedAt: 2026-12-22
 author: raffaele
