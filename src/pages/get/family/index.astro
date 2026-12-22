@@ -71,6 +71,7 @@ const date = (iso: string) => new Date(`${iso}T00:00:00Z`).toLocaleDateString('e
       <p>OpenTodoFamily is not part of OpenTodo and is not inside the OpenTodo app. It is a separate app with its own server, which you host next to your OpenTodo server.</p>
       <ul class="family-facts plain">
         <li><Icon name="server" size={18} /><span><strong>You need an OpenTodo server</strong>, version {F.minOpenTodo} or later. Already have one? Add OpenTodoFamily beside it. Starting fresh? Its Docker Compose file starts both.</span></li>
+        <li><Icon name="package" size={18} /><span><strong>On Unraid, it is in Apps</strong>: search for {F.name}, and OpenTodo is there too. Other platforms are in its <a href={F.platforms}>platform guide</a>.</span></li>
         <li><Icon name="users" size={18} /><span><strong>Everything is kept in OpenTodo</strong>, in a <a href="/docs/workspaces/">workspace</a> for your home. OpenTodoFamily keeps only sign-ins and its settings. A chore taken in OpenTodoFamily is in that person’s Today in OpenTodo, and the kitchen tablet shows when it is done.</span></li>
         <li><Icon name="arrow-right" size={18} /><span><strong>Stop using it and it all stays</strong>, readable in OpenTodo.</span></li>
         <li><Icon name="bell" size={18} /><span><strong>Over https</strong>, phones can install it, open it without a network and receive notifications. The <a href={F.install}>install guide</a> shows how, with Docker, in about ten minutes.</span></li>

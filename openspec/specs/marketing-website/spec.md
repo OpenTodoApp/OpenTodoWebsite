@@ -481,7 +481,7 @@ The site SHALL have an English page at `/get/family/`, titled "OpenTodoFamily", 
 2. its screenshots, each with a caption, in a gallery that scrolls sideways;
 3. what it is: a separate, optional app for people who live together, with Today, Lists (shopping first), Meals and Home;
 4. why it was made, in the words of the project's plan (the home belongs to everyone, and so does remembering it; things are taken, not handed out; no blame);
-5. how it relates to OpenTodo: everything stays in a workspace of the visitor's own OpenTodo server, linked to the workspaces documentation of the pinned release, so a chore taken in one app is in the other; it runs as its own server beside OpenTodo (Docker), needs OpenTodo 1.18 or later, and leaving it keeps all the data readable in OpenTodo;
+5. how it relates to OpenTodo: everything stays in a workspace of the visitor's own OpenTodo server, linked to the workspaces documentation of the pinned release, so a chore taken in one app is in the other; it runs as its own server beside OpenTodo (Docker), on Unraid from Apps (Community Applications) with OpenTodo beside it, linked to its platform guide, needs OpenTodo 1.18 or later, and leaving it keeps all the data readable in OpenTodo;
 6. that it is early work, made by the OpenTodo project, under AGPL-3.0, and the date its facts were last checked against its repository, at most 180 days before the build.
 
 The facts SHALL be defined once in `src/lib/family.ts` and come from its repository (README, install guide, plan); the screenshots SHALL be taken from its demo and stored in `src/assets/family/`, so that the page requests nothing from the demo or GitHub. The page SHALL read at 360 px wide and without JavaScript, in light and dark, the gallery reachable by keyboard, with no serious or critical accessibility violation. Its breadcrumbs SHALL read OpenTodo, Get OpenTodo, OpenTodoFamily.
@@ -497,6 +497,10 @@ The facts SHALL be defined once in `src/lib/family.ts` and come from its reposit
 #### Scenario: Facts get old
 - **WHEN** the date in `src/lib/family.ts` is more than 180 days before the build
 - **THEN** the build fails, naming the file
+
+#### Scenario: Installing on Unraid
+- **WHEN** a visitor with an Unraid server reads how OpenTodoFamily relates to OpenTodo
+- **THEN** the page says that both OpenTodoFamily and OpenTodo are in Unraid's Apps, and links the platform guide in its repository for other platforms
 
 ### Requirement: OpenTodoFamily on the home page
 From 640 px wide, the home page in every language SHALL show one quiet bordered row for OpenTodoFamily after the Use it and Run it cards: its icon, name, a "New" mark and one sentence in the page's language, linking `/get/family/`, with no screenshot or button. Below 640 px the closing line SHALL link it after the community apps instead.
