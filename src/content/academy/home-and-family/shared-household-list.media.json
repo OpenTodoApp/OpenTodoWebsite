@@ -1,13 +1,13 @@
 {
-  "release": "1.26.0",
-  "recordedOn": "2026-12-22",
+  "release": "1.27.0",
+  "recordedOn": "2026-12-23",
   "files": [
     {
       "name": "share-home.mp4",
       "kind": "clip",
-      "bytes": 285380,
-      "sha256": "0db2923461c7ddc2e88594cfc235738fd1284c2b3651a3b85f1e6e19fe174955",
-      "duration": 17.7,
+      "bytes": 269401,
+      "sha256": "0c9a847e0e3c0ef47960eaa7bd7f649201ab9c0aaf7bb50e54afa8c90d0a36e9",
+      "duration": 17.6,
       "cues": [
         {
           "start": 0.4,
@@ -26,17 +26,17 @@
         },
         {
           "start": 8.07,
-          "end": 10.37,
+          "end": 10.2,
           "text": "Alex signs in: a dot on the bell"
         },
         {
-          "start": 10.37,
-          "end": 13.19,
+          "start": 10.2,
+          "end": 12.74,
           "text": "Alex opens the bell and selects Accept"
         },
         {
-          "start": 13.19,
-          "end": 17.68,
+          "start": 12.74,
+          "end": 17.56,
           "text": "Home is now on both lists, with the same tasks"
         }
       ],
@@ -45,20 +45,20 @@
     {
       "name": "share-home-poster.jpg",
       "kind": "poster",
-      "bytes": 26020,
-      "sha256": "c755d473f36fa95b26b9d54223a6356b8952d2101688165f4a9d0e0662d2a5ce"
+      "bytes": 26230,
+      "sha256": "aa0c9263c52b639e1016ea9b8d59b251cc3571696f301f388a8f0f92d75f3c80"
     },
     {
       "name": "share-home.en.vtt",
       "kind": "captions",
       "bytes": 442,
-      "sha256": "4f6d14d9b764c67fdbcdabb4ef56d9ed047df562f496d30e2b599f573a8fa96b"
+      "sha256": "2e63363ee2bf3fbb5aafe8faf47bce213ccb9143f37bd2e86f5c0a994e9d3ade"
     },
     {
       "name": "share-home.webm",
       "kind": "webm",
-      "bytes": 289693,
-      "sha256": "0abaceb410d4ef9d6e7128dbd3ee672bfb86eab60d66b9e20649bc37c703ebad"
+      "bytes": 274795,
+      "sha256": "fbf1f210232ca40f715fbee6c645dbeb91d915306dc3bf6d838bb00008169610"
     },
     {
       "name": "members-light.webp",

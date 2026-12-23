@@ -1,6 +1,6 @@
 {
-  "release": "1.26.0",
-  "recordedOn": "2026-12-22",
+  "release": "1.27.0",
+  "recordedOn": "2026-12-23",
   "files": [
     {
       "name": "list-settings-light.webp",
@@ -19,32 +19,32 @@
     {
       "name": "bring-it-back.mp4",
       "kind": "clip",
-      "bytes": 129938,
-      "sha256": "54018784272cd57cac69d367424f1d20a2f272fa9093992fc2cd7b94c8d16c58",
+      "bytes": 128046,
+      "sha256": "badd5f5620be74dfd76ecb4c1d59d8a63bd0eb49dbf9d4f952061f48c0cd7ccc",
       "duration": 16.9,
       "cues": [
         {
           "start": 0.4,
-          "end": 2.99,
+          "end": 2.93,
           "text": "Last week’s shop waits under Completed"
         },
         {
-          "start": 2.99,
-          "end": 5.53,
+          "start": 2.93,
+          "end": 5.47,
           "text": "Type mi: last week’s Milk is suggested"
         },
         {
-          "start": 5.53,
-          "end": 8.79,
+          "start": 5.47,
+          "end": 8.73,
           "text": "Down, then Enter: Milk is back, in Dairy and eggs"
         },
         {
-          "start": 8.79,
-          "end": 11.86,
+          "start": 8.73,
+          "end": 11.8,
           "text": "Type Eggs in full: back too, not a second Eggs"
         },
         {
-          "start": 11.86,
+          "start": 11.8,
           "end": 16.88,
           "text": "Something new, Greek yoghurt, finds its own aisle"
         }
@@ -54,20 +54,20 @@
     {
       "name": "bring-it-back-poster.jpg",
       "kind": "poster",
-      "bytes": 31063,
-      "sha256": "f32720c8b144e1c418d637ddaa25e7ce9363e638dcd6ed6f10fe782bc5803165"
+      "bytes": 31459,
+      "sha256": "17f467ca411b7688ae626a5b3c5c2d0b0d7d003daa2dfb5841eeb7d40a3cb451"
     },
     {
       "name": "bring-it-back.en.vtt",
       "kind": "captions",
       "bytes": 401,
-      "sha256": "d38172f510cbb494453d726873cde2968cadecc4161268eedeb23229be6ac50f"
+      "sha256": "f782a5dfdd39b139a09a887ce3653bf4afc084ca5e34a344d7f98376ee83eb01"
     },
     {
       "name": "bring-it-back.webm",
       "kind": "webm",
-      "bytes": 142700,
-      "sha256": "ba4cadde5a769f15cd3de485c9341cf392b92b4cb423935711f4abef85d2e411"
+      "bytes": 142068,
+      "sha256": "928ed37f5f5a26d39ebb633efaaef30554b26354f2aaf18417006e0c58953852"
     },
     {
       "name": "groceries-light.webp",

@@ -1,6 +1,6 @@
 {
-  "release": "1.26.0",
-  "recordedOn": "2026-12-22",
+  "release": "1.27.0",
+  "recordedOn": "2026-12-23",
   "files": [
     {
       "name": "inbox-light.webp",
@@ -33,17 +33,17 @@
     {
       "name": "process-the-inbox.mp4",
       "kind": "clip",
-      "bytes": 241079,
-      "sha256": "c8c0ce84b5511a08df1b13545d21e5d2ae1435445e6acba527c848f1e8aca8f5",
-      "duration": 16.2,
+      "bytes": 237364,
+      "sha256": "0666978ff25cae177b5878365a75712343c2ec38b0ff88f141c4efce3ae8bfd2",
+      "duration": 16,
       "cues": [
         {
           "start": 0.4,
-          "end": 3.34,
+          "end": 3.33,
           "text": "Four things to sort. Press P to process them"
         },
         {
-          "start": 3.34,
+          "start": 3.33,
           "end": 5.87,
           "text": "T: the reply to the venue is due today"
         },
@@ -54,17 +54,17 @@
         },
         {
           "start": 8.27,
-          "end": 10.14,
+          "end": 10.13,
           "text": "Y: the idea waits in Someday"
         },
         {
-          "start": 10.14,
-          "end": 12.08,
+          "start": 10.13,
+          "end": 11.94,
           "text": "S: the ticket is for Friday"
         },
         {
-          "start": 12.08,
-          "end": 16.16,
+          "start": 11.94,
+          "end": 15.96,
           "text": "Inbox zero: every task has a place"
         }
       ],
@@ -73,20 +73,20 @@
     {
       "name": "process-the-inbox-poster.jpg",
       "kind": "poster",
-      "bytes": 34253,
-      "sha256": "9dad003eb9fb95e20dbb065aeb5137d0ac4ce823e025fa4debd1af5781b61e6f"
+      "bytes": 34118,
+      "sha256": "1dc8d80ba50311c5abc9b8e4244314217cc95d450d26c69ced4d66bb9a749a1a"
     },
     {
       "name": "process-the-inbox.en.vtt",
       "kind": "captions",
       "bytes": 418,
-      "sha256": "293c4bfdeea02fd8c4acde17b3b03ce77962afcb4f3d2347fd793f7f0213be27"
+      "sha256": "b9c583e41c4fe878a07bdcb35983c0b90f9fc96aee9c580ab4f6210edd9a685e"
     },
     {
       "name": "process-the-inbox.webm",
       "kind": "webm",
-      "bytes": 243747,
-      "sha256": "99faccf8f7452ca3497b5d349984211c29ed20a2d5fdae56e17eb3e0f5e7a065"
+      "bytes": 252682,
+      "sha256": "fdfdcc8f59ea43bf1daf2433a84218a770a55f71f73f82f31428289613f5b085"
     }
   ]
 }

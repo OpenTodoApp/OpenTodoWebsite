@@ -1,19 +1,19 @@
 {
-  "release": "1.26.0",
-  "recordedOn": "2026-12-22",
+  "release": "1.27.0",
+  "recordedOn": "2026-12-23",
   "files": [
     {
       "name": "email-task-light.webp",
       "kind": "screenshot",
-      "bytes": 56388,
-      "sha256": "68df326faaf578e0d406d41c97f8fcbf315e40c7bbe0b609846cdd105789a51a",
+      "bytes": 56436,
+      "sha256": "e816c54748ba1250c44b096c0fd5df94ecfa4d7b223de615dad472669a841e2d",
       "alt": "A task opened from the saved view From email: its title is the email's subject, Venue for the team day: two dates to choose from, and its notes hold the message with its bold dates. On the right, Project reads Inbox and Origin reads Email; no date is set."
     },
     {
       "name": "email-task-dark.webp",
       "kind": "screenshot",
-      "bytes": 55274,
-      "sha256": "b6b71e4ecdfdda6e99a2e7292129af9e38894d8e6dd2ca86910629245004252d",
+      "bytes": 55260,
+      "sha256": "790b1a7eb9b2a503c9be601ccbf842b3a5df2a4a0eb01f95fef1bc2adaac9956",
       "alt": "A task opened from the saved view From email: its title is the email's subject, Venue for the team day: two dates to choose from, and its notes hold the message with its bold dates. On the right, Project reads Inbox and Origin reads Email; no date is set."
     }
   ]
