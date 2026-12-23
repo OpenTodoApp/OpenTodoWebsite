@@ -1,19 +1,19 @@
 {
-  "release": "1.27.0",
+  "release": "1.28.0",
   "recordedOn": "2026-12-23",
   "files": [
     {
       "name": "note-and-task-light.webp",
       "kind": "screenshot",
-      "bytes": 48654,
-      "sha256": "6e42c1e11416f9aef00628999019aeeb1b8cc3e5db21e12c9e9fb08332d229a9",
+      "bytes": 48862,
+      "sha256": "321550fdf348efd57b6fcd1629a9678e9a4965f6f390c77b8471ef7e96ce9dcd",
       "alt": "The Stream in OpenTodo with two notes written today; the note Ask the fitters about a socket under the window, in Kitchen with the label call and 1 task, is open beside it, with Tasks from this note listing the task of the same name."
     },
     {
       "name": "note-and-task-dark.webp",
       "kind": "screenshot",
-      "bytes": 48064,
-      "sha256": "18019844a5372a329211be66d508a6a3ebb8d6aa52b54352a530f9be38ecdde1",
+      "bytes": 48250,
+      "sha256": "195890ae3a81c6b0de9da83299ed22046158adb0d4bba712545c879d241b8d5e",
       "alt": "The Stream in OpenTodo with two notes written today; the note Ask the fitters about a socket under the window, in Kitchen with the label call and 1 task, is open beside it, with Tasks from this note listing the task of the same name."
     }
   ]

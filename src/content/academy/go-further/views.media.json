@@ -1,13 +1,13 @@
 {
-  "release": "1.27.0",
+  "release": "1.28.0",
   "recordedOn": "2026-12-23",
   "files": [
     {
       "name": "launch-view.mp4",
       "kind": "clip",
-      "bytes": 218167,
-      "sha256": "c0bb2759fdde620c04e592cc78b6376aeccc3389a575b8407dc4c1a22c64d65a",
-      "duration": 17.9,
+      "bytes": 243715,
+      "sha256": "a53bd341ce1074e6f5616a2bfb6337c61af517d75343136de91107dbd920123a",
+      "duration": 18,
       "cues": [
         {
           "start": 0.4,
@@ -36,7 +36,7 @@
         },
         {
           "start": 14.2,
-          "end": 17.88,
+          "end": 17.96,
           "text": "Close it: Channel stays on its rows"
         }
       ],
@@ -45,20 +45,20 @@
     {
       "name": "launch-view-poster.jpg",
       "kind": "poster",
-      "bytes": 37308,
-      "sha256": "4ff3b86054f95ee30face4b5369a9701701fac49ade3b6d3801f1f11cb427476"
+      "bytes": 37315,
+      "sha256": "e55bbe6c6a7328f167b9e743ebc55a4064a3860cbbec350760185beb0ff8ebf1"
     },
     {
       "name": "launch-view.en.vtt",
       "kind": "captions",
       "bytes": 453,
-      "sha256": "88c725a3b6c3a131692d7cf533272dcea906d0c3540d9d45976b8c1161b40e08"
+      "sha256": "bcbc8c4136843f8f790ce0b48af74fafab545b55c553485c20b8fda990cd9b12"
     },
     {
       "name": "launch-view.webm",
       "kind": "webm",
-      "bytes": 238020,
-      "sha256": "1775dda41a760ca3c2bb94bb05ed2a08270c2e3bcfc328d0eec4972d85723558"
+      "bytes": 230963,
+      "sha256": "38d269256d309bb9d01ac8797675b48de0c9ad354d1052d0b469f17a63ce0564"
     },
     {
       "name": "fields-light.webp",
