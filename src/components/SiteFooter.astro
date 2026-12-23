@@ -22,7 +22,7 @@ const groups: [string, [string, string][]][] = [
   ['Product', [['Features', '/features/'], ['Themes', '/themes/'], ['Templates', '/features/templates/'], ['Get OpenTodo', '/get/'], ['Community apps', '/get/community/'], ['Changelog', '/changelog/']]],
   ['Learn', [['Learn', '/learn/'], ['Moving from another app', '/learn/library/switch/'], ['Docs', '/docs/'], ...(blog ? [['Blog', '/blog/'] as [string, string]] : [])]],
   ['Developers', [['Developers', '/developers/'], ...(api ? [['API reference', '/developers/api/'] as [string, string]] : []), ['Build your own client', '/developers/build/'], ['Demo status', '/status/']]],
-  ['Project', [['About', '/about/'], ['Support OpenTodo', '/support/'], ['Security', '/security/'], ['Accessibility', '/accessibility/'], ['Privacy', '/privacy/'], ['Press kit', '/press-kit/']]],
+  ['Project', [['About', '/about/'], ['Ecosystem', '/ecosystem/'], ['Support OpenTodo', '/support/'], ['Security', '/security/'], ['Accessibility', '/accessibility/'], ['Privacy', '/privacy/'], ['Press kit', '/press-kit/']]],
 ];
 const localGroups = groups.map(([title, items]) => [t(title), items.map(([label, href]) => [t(label), to(href)])] as [string, [string, string][]]);
 // Ways to help and follow (website-restyle-chrome D4): plain text links, nothing loaded from the services.

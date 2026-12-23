@@ -17,7 +17,6 @@ export const MOVES = [
   { from: '/self-host/plan/', to: '/get/run/plan/' },
   { from: '/self-host/', to: '/get/run/self-host/' },
   { from: '/hosting/', to: '/get/run/' },
-  { from: '/ecosystem/', to: '/get/run/self-host/', exact: true },
   { from: '/capture/', to: '/features/capture/', exact: true },
   { from: '/playground/', to: '/features/playground/' },
   { from: '/under-the-hood/', to: '/developers/', exact: true },

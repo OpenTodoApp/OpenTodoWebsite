@@ -1,0 +1,2 @@
+- [x] 1.1 The page, the bar, the footer, the redirect of the old translated addresses; `npm run check:dist`, `npm test`
+- [x] 1.2 The events; `node --test scripts/test/analytics.test.mjs`

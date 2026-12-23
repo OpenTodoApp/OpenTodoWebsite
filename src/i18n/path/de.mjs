@@ -45,6 +45,7 @@ export default {
     'Support OpenTodo': 'OpenTodo unterstützen',
     'Demo status': 'Status der Demo',
     'Security': 'Sicherheit',
+    'Ecosystem': 'Ökosystem',
     'Accessibility': 'Barrierefreiheit',
     'Privacy': 'Datenschutz',
     'Community': 'Community',

@@ -35,7 +35,7 @@ export function rewriteNginx(conf, docs = null) {
   return lines.join('\n');
 }
 
-const PREFIX = '(?:/(?:de|fr|it|es|pt|zh|nl))?/(?:academy|guides|how-to|toolkit|switch|templates|start|install|apps|self-host|hosting|ecosystem|capture|playground|under-the-hood|build|api-reference)';
+const PREFIX = '(?:/(?:de|fr|it|es|pt|zh|nl))?/(?:academy|guides|how-to|toolkit|switch|templates|start|install|apps|self-host|hosting|capture|playground|under-the-hood|build|api-reference)';
 const LINK = new RegExp(`(?<=["'(\`=\\s\\[])(${PREFIX})((?:/[^"'()\`\\s<>\\]{}$]*)?)(?=["'()\`\\s<>\\]{}$]|$)`, 'gm');
 
 export function rewriteLinks(text, docs = null) {

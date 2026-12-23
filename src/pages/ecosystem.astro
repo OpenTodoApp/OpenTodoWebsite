@@ -1,0 +1,63 @@
+---
+// /ecosystem (ecosystem-page): the project's three apps, what they share and how they connect. What is said of all three
+// must be true of all three: check their READMEs when one of them changes.
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import Mark from '../components/Mark.astro';
+import { ECOSYSTEM, SITE } from '../lib/site';
+
+const apps = {
+  opentodo: { name: 'OpenTodo', line: 'Your day, your projects and your notes, alone or with others, on every device and offline.', demo: SITE.demo, source: SITE.appRepo },
+  family: { name: 'OpenTodo Family', line: 'Chores, shopping and meals for the people you live with, on their phones and on a tablet in the kitchen.', demo: 'https://demo-family.open-todo.app', source: 'https://github.com/OpenTodoApp/OpenTodoFamily' },
+  read: { name: 'OpenTodo Read', line: 'Feeds, blogs, newsletters and podcasts in one place, and a memory of what you keep.', demo: 'https://demo-read.open-todo.app', source: 'https://github.com/OpenTodoApp/OpenTodoRead' },
+} as const;
+const shared = [
+  { icon: 'server', title: 'Your server', text: 'One container each, with everything inside. Your data stays on a machine you choose.' },
+  { icon: 'eye-off', title: 'No telemetry', text: 'The apps report nothing to us, and have no ads and no paid tier.' },
+  { icon: 'heart', title: 'Free and open', text: 'All three are open source under the AGPL-3.0, and made in public.' },
+];
+---
+<Base title="The OpenTodo ecosystem" description="OpenTodo, OpenTodo Family and OpenTodo Read: three apps you host yourself, for your tasks, your home and what you read, and how they work together.">
+  <section class="page-head">
+    <div class="wrap">
+      <h1>Three apps, one way of working.</h1>
+      <p class="lede">OpenTodo is for your tasks, Family for your home, Read for what you follow.</p>
+    </div>
+  </section>
+  <section class="section" style="padding-top: 0" aria-label="The apps">
+    <div class="wrap">
+      <ul class="grid grid-3 plain">
+        {ECOSYSTEM.map((e) => ({ ...e, ...apps[e.id] })).map((a) => (
+          <li class="card eco-app">
+            <Mark app={a.id} size={40} />
+            <h2>{a.name}</h2>
+            <p>{a.line}</p>
+            <p class="eco-app-links">
+              <a href={a.href}>{a.id === 'opentodo' ? 'Home page' : 'Website'}<span class="visually-hidden"> of {a.name}</span></a>
+              <a href={a.demo}>Demo<span class="visually-hidden"> of {a.name}</span></a>
+              <a href={a.source}>Source<span class="visually-hidden"> of {a.name}</span></a>
+            </p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+  <section class="section section-alt" aria-labelledby="connect-title">
+    <div class="wrap">
+      <h2 id="connect-title">How they connect</h2>
+      <div class="narrow">
+        <p><strong>Family needs OpenTodo.</strong> It lives in a workspace of your OpenTodo server, version 1.18 or later. A chore you take in Family is in your Today in OpenTodo.</p>
+        <p><strong>Read runs on its own.</strong> Link it to your OpenTodo if you want: what you put off to read becomes a task, and ticking it marks the article read.</p>
+        <p><strong>AI agents and scripts</strong> reach OpenTodo and Read through an API, an MCP server and a command line. Family has none of its own: its chores are tasks in OpenTodo.</p>
+      </div>
+    </div>
+  </section>
+  <section class="section" aria-labelledby="shared-title">
+    <div class="wrap">
+      <h2 id="shared-title">What they share</h2>
+      <ul class="grid grid-3 plain">
+        {shared.map((s) => <li class="eco-shared"><Icon name={s.icon} size={20} /><h3>{s.title}</h3><p>{s.text}</p></li>)}
+      </ul>
+    </div>
+  </section>
+</Base>
