@@ -3,7 +3,7 @@ title: "OpenTodo Family: the home belongs to everyone"
 summary: "A new, separate app for the people you live with: chores, shopping and meals, on a phone and on a tablet in the kitchen, kept in your own OpenTodo. It is early, and there is a demo to try."
 publishedAt: 2026-12-14
 author: raffaele
-category: news
+category: family
 cover: ./cover.jpg
 coverAlt: "Today in OpenTodo Family on a phone and on a kitchen tablet, under the words Chores are taken, not handed out. Both show lunch and the same chores; the tablet has one column for each person."
 tags: [task-management, ownership]

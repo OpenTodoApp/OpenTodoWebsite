@@ -68,7 +68,7 @@ Content is drafted following `content/VOICE.md`, picked from `content/BACKLOG.md
    publishedAt: 2026-10-14        # the post is hidden until this date
    updatedAt: 2026-11-02          # optional, shown next to the publish date
    author: raffaele               # a key in src/content/authors.json
-   category: releases             # news | releases | development | ownership
+   category: releases             # news | releases | development | ownership | community | family | read
    release: 0.3.0                 # releases only, and required there: a version in the pinned bundle's changelog
    cover: ./cover.jpg             # optional; also the social preview image
    coverAlt: What the cover shows # required with a cover

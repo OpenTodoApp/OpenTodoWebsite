@@ -34,7 +34,7 @@ const pageUrl = (n: number) => (n === 1 ? base : `${base}page/${n}/`);
       {pages > 1 && (
         <nav class="pager" aria-label="Pages">
           {page > 1 ? <a class="btn btn-secondary" href={pageUrl(page - 1)} rel="prev"><Icon name="arrow-left" size={18} /> Newer posts</a> : <span />}
-          <span class="muted">Page {page} of {pages}</span>
+          <ol class="pager-pages">{Array.from({ length: pages }, (_, i) => i + 1).map((n) => <li><a href={pageUrl(n)} aria-label={`Page ${n}`} aria-current={n === page ? 'page' : undefined}>{n}</a></li>)}</ol>
           {page < pages ? <a class="btn btn-secondary" href={pageUrl(page + 1)} rel="next">Older posts <Icon name="arrow-right" size={18} /></a> : <span />}
         </nav>
       )}
