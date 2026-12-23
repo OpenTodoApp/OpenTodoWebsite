@@ -15,7 +15,7 @@ OpenTodo 1.28.0 is out, released on 23 December 2026. If you keep your tasks as 
 <!-- no-claim -->
 ![The project Acme inside Work, with the four tasks of the notes Kick-off and Research. The sidebar lists the projects Home, Work, Acme and Writing, one for each folder of the vault.](./vault-projects.webp)
 
-Until now, the Obsidian plugin synced one folder of task files. Pick **The whole vault** in its **Folder sync** instead, and every `- [ ]` line in your notes becomes a task. Your folders become projects, so `Work/Acme/Kick-off.md` holds tasks of the project Acme inside Work. Each line stays where it is, in its note, and syncs both ways: tick it in Obsidian or complete it on your phone. See [Obsidian](/docs/obsidian/#sync-the-whole-vault).
+Until now, the Obsidian plugin synced one folder of task files, the Markdown vault that came in [OpenTodo 0.10.0](/blog/opentodo-0-10-0/). Pick **The whole vault** in its **Folder sync** instead, and every `- [ ]` line in your notes becomes a task. Your folders become projects, so `Work/Acme/Kick-off.md` holds tasks of the project Acme inside Work. Each line stays where it is, in its note, and syncs both ways: tick it in Obsidian or complete it on your phone. See [Obsidian](/docs/obsidian/#sync-the-whole-vault).
 
 Only task lines ever change. A new line gets a short id at its end, and the text around it, your front matter and your notes stay as they are. The first sync shows a preview, each note is backed up before its first change, and a sync that would move more than 20 tasks to the Trash waits for your yes. On a computer without Obsidian, `ot vault init --whole` does the same. See [A whole Obsidian vault](/docs/vault/#a-whole-obsidian-vault).
 
