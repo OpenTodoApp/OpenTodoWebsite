@@ -2,7 +2,7 @@
 # Coolify: build pack Dockerfile, base directory /, port 80. No variables needed.
 
 # 1. Build: fetch the bundle pinned in bundle.json, check the content, build dist/.
-FROM node:22-alpine@sha256:83d923b3c7447fd998cbada9d918d67f64efc7375a104f4ce681f0e8cd496400 AS build
+FROM node:25-alpine@sha256:bdf2cca6fe3dabd014ea60163eca3f0f7015fbd5c7ee1b0e9ccb4ced6eb02ef4 AS build
 WORKDIR /site
 COPY package.json package-lock.json ./
 RUN npm ci --no-audit --no-fund
@@ -13,7 +13,7 @@ RUN npm run build
 
 # 2. Serve the static output.
 # The stable branch, which gets nginx's security fixes; Dependabot moves the digest.
-FROM nginx:1.30-alpine@sha256:83cc137be6094da4a311e2882a048eb15d463ff06250f4c05dd611d27468bdce
+FROM nginx:1.31-alpine@sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8
 COPY nginx.conf /etc/nginx/conf.d/default.conf
 COPY --from=build /site/dist/ /usr/share/nginx/html/
 EXPOSE 80
