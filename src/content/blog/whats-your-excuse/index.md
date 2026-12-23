@@ -32,7 +32,7 @@ They can come with you. OpenTodo [imports from fifteen task apps](/docs/switch/R
 
 Your app isn't in the list? A spreadsheet works too: the [CSV columns](/docs/import/#csv-csv) cover every field a task has, and an [iCalendar file of tasks](/docs/import/#icalendar-ics) from Nextcloud Tasks or Thunderbird is read as it is. Notes from Obsidian, Bear or Evernote [come in as notes](/docs/import/#notes-from-other-apps-markdown-notes-enex).
 
-Every guide is honest about the gaps. Some things don't come across, like other people's assignments in [Todoist](/docs/switch/todoist/) or locations in [Apple Reminders](/docs/switch/apple-reminders/), and the guide says so before you start.
+The list has grown a lot since [0.10.0](/blog/opentodo-0-10-0/), when Trello, Asana and four others arrived. Every guide is honest about the gaps. Some things don't come across, like other people's assignments in [Todoist](/docs/switch/todoist/) or locations in [Apple Reminders](/docs/switch/apple-reminders/), and the guide says so before you start.
 
 ## "But what if I don't like it?"
 
