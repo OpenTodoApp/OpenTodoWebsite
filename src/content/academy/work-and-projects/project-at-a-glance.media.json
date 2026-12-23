@@ -1,13 +1,13 @@
 {
-  "release": "1.27.0",
+  "release": "1.28.0",
   "recordedOn": "2026-12-23",
   "files": [
     {
       "name": "launch-board.mp4",
       "kind": "clip",
-      "bytes": 307846,
-      "sha256": "fa4b8a8982e4c82f82e0912da252da5a92e7cafa2df3c143924ad2b19b17548b",
-      "duration": 19.1,
+      "bytes": 291267,
+      "sha256": "f83648300e46cb8b1aa87bfaadd9fbc4b2d02d8fcf6272604e03c5d82978b4e5",
+      "duration": 18.8,
       "cues": [
         {
           "start": 0.4,
@@ -26,17 +26,17 @@
         },
         {
           "start": 8.47,
-          "end": 11,
+          "end": 11.01,
           "text": "Ctrl + K, Set project flow: Sequential"
         },
         {
-          "start": 11,
+          "start": 11.01,
           "end": 13.94,
           "text": "One step at a time: the rest wait their turn"
         },
         {
           "start": 13.94,
-          "end": 19.08,
+          "end": 18.8,
           "text": "Tick the first step: the next one is ready"
         }
       ],
@@ -45,20 +45,20 @@
     {
       "name": "launch-board-poster.jpg",
       "kind": "poster",
-      "bytes": 36094,
-      "sha256": "9e15590484a87987c3aea5558c41a8cc1a3abd5f2f2c58b2205a28f863a45d83"
+      "bytes": 36215,
+      "sha256": "f70fbdaf850fee68778e3a5e49f6e8cd09799cb5be3a204559ef4178fa8bcaa3"
     },
     {
       "name": "launch-board.en.vtt",
       "kind": "captions",
       "bytes": 458,
-      "sha256": "1f0f89e9a380762091738a451788971f451bfd419e3f6c135081ecbaa71417ab"
+      "sha256": "178287ad58c158a3692b5aa2270d08e8752832f064008a68014f37f499a4953d"
     },
     {
       "name": "launch-board.webm",
       "kind": "webm",
-      "bytes": 350678,
-      "sha256": "87a35c308bb1251caab163c817652a20d3d2b7f3261c5292df737a26a7d85b31"
+      "bytes": 328336,
+      "sha256": "eb210abe18b9327a5f0c53bc96f37ff50c788393f1e5f401b9404cbec03d7120"
     },
     {
       "name": "board-light.webp",

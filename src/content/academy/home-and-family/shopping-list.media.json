@@ -1,5 +1,5 @@
 {
-  "release": "1.27.0",
+  "release": "1.28.0",
   "recordedOn": "2026-12-23",
   "files": [
     {
@@ -19,9 +19,9 @@
     {
       "name": "bring-it-back.mp4",
       "kind": "clip",
-      "bytes": 128046,
-      "sha256": "badd5f5620be74dfd76ecb4c1d59d8a63bd0eb49dbf9d4f952061f48c0cd7ccc",
-      "duration": 16.9,
+      "bytes": 132422,
+      "sha256": "7a6beb4b4c73119245e5bded9863e3eaacd992ab9b25d5d7044dc91dadb008d1",
+      "duration": 16.6,
       "cues": [
         {
           "start": 0.4,
@@ -35,17 +35,17 @@
         },
         {
           "start": 5.47,
-          "end": 8.73,
+          "end": 8.74,
           "text": "Down, then Enter: Milk is back, in Dairy and eggs"
         },
         {
-          "start": 8.73,
+          "start": 8.74,
           "end": 11.8,
           "text": "Type Eggs in full: back too, not a second Eggs"
         },
         {
           "start": 11.8,
-          "end": 16.88,
+          "end": 16.64,
           "text": "Something new, Greek yoghurt, finds its own aisle"
         }
       ],
@@ -54,20 +54,20 @@
     {
       "name": "bring-it-back-poster.jpg",
       "kind": "poster",
-      "bytes": 31459,
-      "sha256": "17f467ca411b7688ae626a5b3c5c2d0b0d7d003daa2dfb5841eeb7d40a3cb451"
+      "bytes": 31172,
+      "sha256": "484c382fa6dfb86565b4a6bd7abf1b193f848442b163c4d631cd06f938e0836d"
     },
     {
       "name": "bring-it-back.en.vtt",
       "kind": "captions",
       "bytes": 401,
-      "sha256": "f782a5dfdd39b139a09a887ce3653bf4afc084ca5e34a344d7f98376ee83eb01"
+      "sha256": "bcb6e07995b63dd529c3914665c5eada5785a6110ba6dae2609721c750bb4fd6"
     },
     {
       "name": "bring-it-back.webm",
       "kind": "webm",
-      "bytes": 142068,
-      "sha256": "928ed37f5f5a26d39ebb633efaaef30554b26354f2aaf18417006e0c58953852"
+      "bytes": 143585,
+      "sha256": "784a3ea3d26955d7c8e5b4f65e0aad04b82cb5935b06c3699ff204e3e8f8c00c"
     },
     {
       "name": "groceries-light.webp",
