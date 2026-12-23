@@ -27,7 +27,7 @@ A label's **Appearance…** now offers icons after the colours. The icon takes t
 ## Also new
 
 - **Copy tasks as text.** A task's right-click menu, also for several selected tasks, has **Copy as text**: the titles as a list with their open subtasks indented, ready for an email or a chat. See [Notes and subtasks](/docs/notes-and-subtasks/).
-- **A subtotal per section** in the Columns layout, under each Number column, with the Total still at the bottom. See [Custom fields](/docs/custom-fields/#see-values-on-rows-cards-and-columns).
+- **A subtotal per section** in the Columns layout, under each Number column, with the Total still at the bottom. Custom fields came in [OpenTodo 0.6.0](/blog/opentodo-0-6-0/); a project's sections now add up on their own. See [Custom fields](/docs/custom-fields/#see-values-on-rows-cards-and-columns).
 - **Shorter task menus.** Picking Someday again brings a parked task back, and a task's menu leaves out what you don't use.
 - **For assistants:** `update_tasks` can set or clear a task's parent, and `list_sections` lists a project's sections. See [MCP](/docs/mcp/).
 
