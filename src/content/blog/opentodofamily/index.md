@@ -56,7 +56,7 @@ OpenTodoFamily runs, and its tests run against a real OpenTodo. The first releas
 
 - **Try it:** the [demo](https://demo-family.open-todo.app) needs no account and no server. What you do there stays in your browser.
 - **Run it:** you need Docker, on a small server or a Raspberry Pi with a 64-bit system. The [install guide](https://github.com/OpenTodoApp/OpenTodoFamily/blob/main/docs/install.md) starts OpenTodo and OpenTodoFamily together, or only this one beside the OpenTodo you have, version 1.18 or later.
-- **See more:** [its page](/get/family/) has more pictures, and the [source code](https://github.com/OpenTodoApp/OpenTodoFamily) is free software under the same licence as OpenTodo. It speaks English and Italian.
+- **See more:** [its website](https://family.open-todo.app) has more pictures, and the [source code](https://github.com/OpenTodoApp/OpenTodoFamily) is free software under the same licence as OpenTodo. It speaks English and Italian.
 
 <!-- no-claim -->
 Once you serve it over https, phones can install it as an app and receive notifications.

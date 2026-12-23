@@ -1,7 +1,7 @@
 ---
 // The ecosystem bar (ecosystem-bar): one thin line above the header on every page, naming the three
 // apps of the OpenTodo ecosystem with their marks, OpenTodo marked as the one you are on. The same
-// bar sits on OpenTodo Read's website (src/components/EcosystemBar.astro there); keep the two alike.
+// bar sits on Family's and Read's websites (src/components/EcosystemBar.astro there); keep the three alike.
 import Mark from './Mark.astro';
 import Icon from './Icon.astro';
 import { ECOSYSTEM, ECOSYSTEM_PAGE } from '../lib/site';
@@ -11,7 +11,7 @@ import { chromeLabel, href as hrefIn } from '../i18n/path/index.mjs';
 const [lang] = splitLang(Astro.url.pathname);
 const t = chromeLabel(lang);
 const to = hrefIn(lang as 'en' | 'de');
-// OpenTodo and Family lead to this page's language where it has them; Read's site is English.
+// OpenTodo leads to this page's language; the sites of Family and Read are English.
 const apps = ECOSYSTEM.map((a) => ({ ...a, href: to(a.href), hreflang: hreflangOf(to(a.href), lang) }));
 const moreLang = lang === 'en' ? undefined : 'en';
 ---

@@ -45,7 +45,7 @@ for (const t of TOPICS) pages.add(`/learn/library/topic/${t.slug}/`);
 pages.add('/learn/library/methods/');
 // The German path (german-pages): its pages, so German content may link them.
 for (const p of (await import('../src/i18n/index.mjs')).GERMAN_PAGES) pages.add(`/de${p}`);
-for (const p of ['/get/apps/', '/get/run/self-host/', '/features/capture/', '/accessibility/', '/privacy/', '/status/', '/features/playground/', '/get/run/plan/', '/support/', '/get/run/', '/get/family/']) pages.add(p);
+for (const p of ['/get/apps/', '/get/run/self-host/', '/features/capture/', '/accessibility/', '/privacy/', '/status/', '/features/playground/', '/get/run/plan/', '/support/', '/get/run/']) pages.add(p);
 for (const c of COLLECTIONS) for (const s of slugs(c)) pages.add(entryHref(c, s));
 for (const s of slugs('templates')) pages.add(`/features/templates/${s}.json`);
 for (const c of BLOG_CATEGORIES) pages.add(`/blog/category/${c}/`);
