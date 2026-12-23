@@ -49,7 +49,10 @@ jobs:
           # Releases up to 0.14.2 exist only as ghcr.io/pixari/opentodo (imageFor in scripts/lib/bundle.mjs).
           IMAGE=$(node --input-type=module -e "import fs from 'node:fs'; import { imageFor } from './scripts/lib/bundle.mjs'; const m = JSON.parse(fs.readFileSync('.bundle/manifest.json', 'utf8')); const v = String(m.version).replace(/^v/, ''); console.log(m.image ?? imageFor(v) + ':' + v)")
           echo "Using $IMAGE"
-          docker run -d --name opentodo -p 8080:8080 "$IMAGE"
+          # From 1.28.0 a new server asks for the setup code when its owner signs up from another
+          # machine, and the runner reaches the container through Docker's network: this throwaway
+          # server skips it.
+          docker run -d --name opentodo -p 8080:8080 -e OPENTODO_SETUP_CODE=off "$IMAGE"
           for i in $(seq 1 30); do curl -fsS http://127.0.0.1:8080/api/v1/auth/status >/dev/null && break; sleep 1; done
       - name: Install Chromium
         run: npx playwright install --with-deps chromium

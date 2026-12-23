@@ -1,7 +1,7 @@
 // The pictures of "OpenTodo 1.28": a small Obsidian vault synced whole with `ot vault`, so its
 // folders are projects and its task lines are tasks. Example data only.
 //
-//   ./opentodo (1.28.0) on a fresh data folder, or docker run --rm -p 8080:8080 ghcr.io/opentodoapp/opentodo:1.28.0
+//   ./opentodo (1.28.0) on a fresh data folder, or docker run --rm -p 8080:8080 -e OPENTODO_SETUP_CODE=off ghcr.io/opentodoapp/opentodo:1.28.0
 //   OT_BIN=/path/to/ot OPENTODO_URL=http://127.0.0.1:8080 node scripts/record-post.mjs opentodo-1-28-0
 import { execFileSync } from 'node:child_process';
 import { mkdtempSync, mkdirSync, writeFileSync } from 'node:fs';
