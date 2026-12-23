@@ -16,8 +16,6 @@ on:
 
 permissions:
   contents: read
-  # The checks job comments the preview link on pull requests (website-content-hub D6).
-  pull-requests: write
 
 concurrency:
   group: checks-${{ github.event_name }}-${{ github.ref }}
@@ -33,9 +31,10 @@ jobs:
       content_only: ${{ steps.files.outputs.content_only }}
       docker: ${{ steps.files.outputs.docker }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         if: github.event_name == 'pull_request'
         with:
+          persist-credentials: false
           # The merge commit and its first parent, the base branch.
           fetch-depth: 2
       - name: Changed files
@@ -65,9 +64,15 @@ jobs:
     runs-on: ubuntu-24.04 # Playwright 1.56 has no Chromium for ubuntu-26.04 (ubuntu-latest since 2026-11)
     # The run of every page (main, nightly) visits the Docs too since the site builds them (docs-in-site-layout).
     timeout-minutes: 55
+    permissions:
+      contents: read
+      # Comments the preview link on pull requests (website-content-hub D6).
+      pull-requests: write
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 22
           cache: npm
@@ -87,14 +92,14 @@ jobs:
           ' >> "$GITHUB_OUTPUT"
       - name: Restore the pinned bundle
         if: steps.pin.outputs.key != ''
-        uses: actions/cache@v4
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: .bundle
           key: ${{ steps.pin.outputs.key }}
       # D5: the build spends its time optimising images, not rendering pages. Astro keys
       # each optimised image by its source and options, so an older cache is safe to reuse.
       - name: Restore optimised images
-        uses: actions/cache@v4
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: node_modules/.astro/assets
           key: astro-assets-v1-${{ hashFiles('package-lock.json') }}-${{ hashFiles('bundle.json', 'astro.config.mjs', 'src/**/*.png', 'src/**/*.jpg', 'src/**/*.jpeg', 'src/**/*.webp', 'src/**/*.avif', 'src/**/*.gif', 'src/**/*.svg') }}
@@ -111,7 +116,7 @@ jobs:
       - name: Restore the page hashes of main
         id: hashes
         if: needs.changes.outputs.content_only == 'true'
-        uses: actions/cache/restore@v4
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: ${{ runner.temp }}/page-hashes.json
           # The build of the pull request's base when it has one, else the latest build of main.
@@ -148,14 +153,14 @@ jobs:
         run: node scripts/checks/pages.mjs hashes > "$RUNNER_TEMP/page-hashes.json"
       - name: Save the page hashes
         if: github.event_name != 'pull_request'
-        uses: actions/cache/save@v4
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: ${{ runner.temp }}/page-hashes.json
           key: page-hashes-${{ github.sha }}-${{ github.run_id }}
       - name: Upload the built site (pull request preview)
         id: site
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: site
           path: dist/
@@ -174,7 +179,7 @@ jobs:
             || gh pr comment "$PR" --repo "$GITHUB_REPOSITORY" --body "$body" || true
       - name: Upload the browser report
         if: failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: playwright-report
           path: playwright-report/
@@ -186,7 +191,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
       - name: Build the production image
         run: docker build -t opentodo-website .
       - name: Serve the home page, a docs page and the health check
@@ -213,7 +220,9 @@ jobs:
       contents: read
       issues: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
       - name: Open, update or close the ci-nightly issue
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
