@@ -3,7 +3,7 @@ title: "OpenTodo Read, a new RSS reader"
 summary: "A new app next to OpenTodo, for reading the sites, blogs and newsletters you follow. OpenTodo itself doesn't change, and you can connect the two if you want."
 publishedAt: 2026-12-22
 author: raffaele
-category: news
+category: read
 tags: [ownership]
 ---
 <!-- no-claim -->
@@ -38,4 +38,4 @@ The steps are on this page: [Turn articles to read into tasks](/learn/ideas/arti
 
 The first version came out this week, so expect bugs and changes. You can play podcasts, but Read doesn't remember where you stopped. It can't follow a site that has no feed. There is no iPhone app. If you already have an RSS app you like, Read will not replace it today.
 
-If you want to try it anyway, there is a [demo](https://demo-read.open-todo.app), and the [longer post on Read's site](https://read.open-todo.app/blog/opentodo-stays-a-task-manager/) explains how to install it. When something doesn't work, please tell me on [Discord](https://discord.gg/mmSsuCRduD) or open an [issue on GitHub](https://github.com/OpenTodoApp/OpenTodoRead/issues).
+If you want to try it anyway, there is a [demo](https://demo-read.open-todo.app), and a [longer post](/blog/opentodo-stays-a-task-manager/) explains how to install it. When something doesn't work, please tell me on [Discord](https://discord.gg/mmSsuCRduD) or open an [issue on GitHub](https://github.com/OpenTodoApp/OpenTodoRead/issues).

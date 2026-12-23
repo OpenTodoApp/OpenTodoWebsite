@@ -1,0 +1,2 @@
+- [x] Posts, pictures and categories
+- [x] Specs, notes for writers and checks

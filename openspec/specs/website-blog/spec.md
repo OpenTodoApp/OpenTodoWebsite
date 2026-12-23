@@ -18,11 +18,15 @@ The site SHALL have a blog index at `/blog/` that lists published posts newest f
 - **THEN** every row shows its date, category, title and summary, links to its post, and the page does not scroll sideways
 
 ### Requirement: Blog pagination
-The blog index and each category page SHALL show at most twenty posts per page and link to the previous and next pages with plain links that work without JavaScript.
+The blog index and each category page SHALL show at most twenty posts per page and link to the previous and next pages, and to every page by its number, with plain links that work without JavaScript.
 
 #### Scenario: More posts than fit one page
 - **WHEN** there are twenty-three published posts
 - **THEN** `/blog/` shows twenty and links to `/blog/page/2/`, which shows the remaining three and links back
+
+#### Scenario: The oldest posts
+- **WHEN** a visitor is on the first of three pages
+- **THEN** the third is one link away
 
 ### Requirement: Post page
 Each published post SHALL have its own page at `/blog/<slug>/` showing its category, publish date and reading time on one line above its title, update date when set, author with a short bio, category, cover image when set, the full text, links to the previous and next posts, up to three related posts from the same category as rows, and a closing call to action that offers the RSS feed and one line of ways to support the project. It SHALL read fully at 360 px wide without JavaScript.
@@ -36,14 +40,18 @@ Each published post SHALL have its own page at `/blog/<slug>/` showing its categ
 - **THEN** its page shows both the publish date and the update date
 
 ### Requirement: Categories
-Every post SHALL belong to exactly one category: News, Releases, Development, Ownership or Community stories. Each category SHALL have its own page listing its posts, linked from the blog index and from every post of that category, readable without JavaScript.
+Every post SHALL belong to exactly one category: News, Releases, Development, Ownership, Community stories, OpenTodo Family or OpenTodo Read. This is the one blog of the OpenTodo ecosystem: a post about OpenTodo Family or OpenTodo Read SHALL be in that app's category, whatever its kind. Each category SHALL have its own page listing its posts, linked from the blog index and from every post of that category, readable without JavaScript.
 
 #### Scenario: Browsing a category
 - **WHEN** a visitor selects the Development category
 - **THEN** a page lists only Development posts, newest first
 
+#### Scenario: News of one app
+- **WHEN** a visitor opens `/blog/category/read/`
+- **THEN** a page lists only the posts about OpenTodo Read, newest first, those moved from its former blog included
+
 #### Scenario: Post without a valid category
-- **WHEN** a post's category is missing or not one of the five
+- **WHEN** a post's category is missing or not one of the seven
 - **THEN** the build fails and names the post and the field
 
 ### Requirement: Checked post metadata

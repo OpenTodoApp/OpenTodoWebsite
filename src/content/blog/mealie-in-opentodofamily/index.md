@@ -3,7 +3,7 @@ title: "Planned in Mealie, seen in the kitchen"
 summary: "OpenTodo Family can now connect to Mealie: import your recipes, show its meal plan on the kitchen tablet, and send ingredients to its shopping list. Each part is optional and off until you choose it. It comes with the next release."
 publishedAt: 2026-12-21
 author: raffaele
-category: development
+category: family
 inDevelopment: true
 tags: [task-management, ownership]
 ---
