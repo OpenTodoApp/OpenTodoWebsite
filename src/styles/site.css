@@ -976,6 +976,7 @@ a.article-step:hover { background: var(--sel); color: var(--strong); }
 .support-note { margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: calc(var(--radius) + 4px); padding: clamp(1.25rem, 1rem + 1.5vw, 2rem); box-shadow: var(--pop-shadow); }
 .support-note blockquote { margin: 1rem 0 1.25rem; font-size: 1.0625rem; line-height: 1.7; color: var(--text); }
 .support-note blockquote p { margin: 0; }
+.support-note blockquote p + p { margin-top: 0.75rem; }
 .support-note figcaption { display: flex; align-items: center; gap: 0.6rem; font-weight: 600; }
 .support-note-icon { display: inline-grid; place-items: center; width: 44px; height: 44px; border-radius: 999px; background: var(--ot-hue-pink-soft); color: var(--ot-hue-pink-text); }
 .support-note-icon .icon { fill: currentColor; }
@@ -990,8 +991,6 @@ a.article-step:hover { background: var(--sel); color: var(--strong); }
 @media (min-width: 1024px) { .promise-grid { grid-template-columns: repeat(6, 1fr); } .promise-grid > :nth-child(-n+3) { grid-column: span 2; } .promise-grid > :nth-child(n+4) { grid-column: span 3; } }
 .support-soft { display: flex; gap: 0.5rem; align-items: flex-start; color: var(--muted); font-style: italic; margin: 0; }
 .support-soft .icon { flex: none; margin-top: 0.25em; color: var(--faint); }
-.support-pikapods { display: flex; justify-content: center; gap: 0.5rem; align-items: flex-start; margin: 1rem 0 0; }
-.support-pikapods .icon { flex: none; margin-top: 0.25em; color: var(--accent-text); }
 .cost-card { padding: 0.25rem 0; }
 .cost-card table { width: 100%; border-collapse: collapse; font-size: 0.9688rem; }
 .cost-card th, .cost-card td { text-align: left; padding: 0.85rem 1.5rem; border-top: 1px solid var(--border); vertical-align: top; }
@@ -999,22 +998,20 @@ a.article-step:hover { background: var(--sel); color: var(--strong); }
 .cost-card tbody th { font-weight: 500; color: var(--text); }
 .cost-card td, .cost-card thead th:last-child { text-align: right; }
 .cost-card td { white-space: nowrap; font-weight: 650; color: var(--strong); font-variant-numeric: tabular-nums; }
-.support-callout { text-align: center; max-width: 50rem; margin: 0 auto; padding: clamp(2rem, 1.5rem + 2vw, 3rem) clamp(1.25rem, 1rem + 2vw, 3rem); border-radius: calc(var(--radius) + 6px); background: color-mix(in oklab, var(--ot-hue-pink-soft) 75%, var(--surface)); border: 1px solid color-mix(in oklab, var(--ot-hue-pink-text) 22%, transparent); }
-.support-callout h2 { margin: 0.85rem 0 0.6rem; }
-.support-callout .lede { margin: 0 auto 1.5rem; color: var(--text); }
-.support-more { text-align: center; max-width: 40rem; margin: clamp(2.5rem, 2rem + 2vw, 3.5rem) auto 1.25rem; font-size: 1.0625rem; color: var(--text); }
+.support-monthly { margin: 0.75rem 0 0; }
+.support-more { text-align: center; margin: 0 0 1.5rem; }
 .help-grid { list-style: none; margin: 0 auto; padding: 0; max-width: 64rem; display: grid; gap: 0.75rem; }
 .help-grid li { display: flex; gap: 0.75rem; align-items: flex-start; padding: 1rem 1.25rem; border-radius: var(--radius); background: var(--band); border: 1px solid var(--border); }
 .help-grid .icon { flex: none; margin-top: 0.15em; color: var(--accent-text); }
 @media (min-width: 640px) { .help-grid { grid-template-columns: repeat(2, 1fr); } }
-@media (min-width: 1024px) { .help-grid { grid-template-columns: repeat(6, 1fr); } .help-grid > :nth-child(-n+3) { grid-column: span 2; } .help-grid > :nth-child(n+4) { grid-column: span 3; } }
+@media (min-width: 1024px) { .help-grid { grid-template-columns: repeat(3, 1fr); } }
 .support-discord { margin-top: 1.75rem; }
 .support-signoff { display: flex; align-items: center; justify-content: center; gap: 1rem; }
 .support-thanks { margin: 0; font-size: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem); font-weight: 600; color: var(--strong); }
 .support-name { margin: 0.15rem 0 0; font-weight: 600; }
 @media (max-width: 639px) {
   .cost-card th, .cost-card td { padding-inline: 1rem; }
-  .support-hero .cta-row .btn, .support-callout .cta-row .btn { flex: 1 1 100%; }
+  .support-hero .cta-row .btn { flex: 1 1 100%; }
 }
 .page-head.blog-head { padding-block: clamp(2rem, 1.5rem + 2vw, 3rem) 0; }
 .series-head .lede { font-size: 1.0625rem; margin-bottom: 0.5rem; }

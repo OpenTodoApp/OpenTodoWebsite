@@ -1,0 +1,2 @@
+- [x] Words, page and styles
+- [x] Specs, tests and checks

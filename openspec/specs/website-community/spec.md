@@ -58,7 +58,7 @@ Every page, in every language, SHALL link to the OpenTodo account on X from the 
 - **THEN** every X link on every page carries the new address and the link check passes
 
 ### Requirement: Support page
-The site SHALL have an English page at `/support/` that shows the maintainer's approved text about why OpenTodo stays free, what he promises, what it costs to run and how to help, without changing its wording. The promises SHALL be an ordered list, the costs a table with a header row, and the sponsor links buttons: "Sponsor on GitHub" and "Buy me a coffee" in the opening section and again in the section about helping, and the Discord button with the ways to help without money. Under the ways to give money, the page SHALL name hosting on PikaPods as a way to help, in the line "Host on PikaPods: part of what you pay goes to the project." linking PikaPods' OpenTodo page from the site-wide constants. The sponsor, coffee and Discord addresses SHALL come from the site-wide constants. The buttons SHALL be drawn by the site, loading nothing from GitHub, Buy Me a Coffee or Discord. The costs are the project's own and SHALL stay in the currency the maintainer wrote them in; when they change, the maintainer's text and the page change together. The page SHALL read at 360 px wide and without JavaScript, in light and dark, with no serious or critical accessibility violation.
+The site SHALL have an English page at `/support/` that shows the maintainer's approved text about why OpenTodo stays free, what he promises, what it costs to run and how to help, without changing its wording. The promises SHALL be an ordered list, the costs a table with a header row, and the sponsor links buttons: "Sponsor on GitHub" and "Buy me a coffee" once, in the opening section, and the Discord button with the other ways to help. Among the other ways to help, the page SHALL name hosting on PikaPods, in the line "Host on PikaPods: part of what you pay goes to the project." linking PikaPods' OpenTodo page from the site-wide constants. The sponsor, coffee and Discord addresses SHALL come from the site-wide constants. The buttons SHALL be drawn by the site, loading nothing from GitHub, Buy Me a Coffee or Discord. The costs are the project's own and SHALL stay in the currency the maintainer wrote them in; when they change, the maintainer's text and the page change together. The page SHALL read at 360 px wide and without JavaScript, in light and dark, with no serious or critical accessibility violation.
 
 #### Scenario: Reading the page on a phone
 - **WHEN** a visitor opens `/support/` at 360 px wide with JavaScript disabled
@@ -70,7 +70,7 @@ The site SHALL have an English page at `/support/` that shows the maintainer's a
 
 #### Scenario: Hosting as a way to help
 - **WHEN** a visitor reads the section about helping
-- **THEN** below the sponsor and coffee buttons a line says "Host on PikaPods: part of what you pay goes to the project." and links PikaPods' OpenTodo page
+- **THEN** one of the other ways to help says "Host on PikaPods: part of what you pay goes to the project." and links PikaPods' OpenTodo page
 
 ### Requirement: Ways to the support page
 Every page SHALL link to `/support/` from the footer's Project group, and the footer's Community row SHALL link the GitHub repository (Star on GitHub), GitHub Sponsors, Buy me a coffee and Discord as plain text links. The header SHALL carry no support pill or button. The closing call to action of blog posts and blog listings SHALL say that OpenTodo is free and always will be, in one line of text links to the star, Sponsors, Buy me a coffee and `/support/`; the home page's closing line (the latest posts, the star) SHALL end with a text link "Support OpenTodo", in the page's language, leading to `/support/`; other content pages SHALL NOT repeat the ask. The About page's licence section SHALL link to `/support/`, and the Support page SHALL say that both ways to give take a one-off amount or a monthly membership. The footer SHALL fit without sideways scrolling from 360 px.
@@ -88,11 +88,11 @@ Every page SHALL link to `/support/` from the footer's Project group, and the fo
 - **THEN** the line under the latest posts links the blog, the star and "Support OpenTodo" ("OpenTodo unterstützen" in German), leading to `/support/`, and no other part of the page asks for support
 
 ### Requirement: Buy Me a Coffee first
-Wherever the site offers both Buy Me a Coffee and GitHub Sponsors, Buy Me a Coffee SHALL come first: in both button rows of the support page, in the footer's Community row, and in the support line at the end of blog posts and blog listings. The wording and the addresses of both SHALL stay as they are, from the site-wide constants.
+Wherever the site offers both Buy Me a Coffee and GitHub Sponsors, Buy Me a Coffee SHALL come first: in the button row of the support page, in the footer's Community row, and in the support line at the end of blog posts and blog listings. The wording and the addresses of both SHALL stay as they are, from the site-wide constants.
 
 #### Scenario: Support page buttons
 - **WHEN** a visitor opens `/support/` at 360 px wide without JavaScript
-- **THEN** each button row shows "Buy me a coffee" before "Sponsor on GitHub"
+- **THEN** the button row shows "Buy me a coffee" before "Sponsor on GitHub"
 
 #### Scenario: Footer and blog posts
 - **WHEN** a visitor reaches the footer of any page, or the end of a blog post
@@ -154,7 +154,7 @@ Before its categories, `/get/community/` SHALL show a group "From the OpenTodo p
 - **THEN** the first group is "From the OpenTodo project" with the OpenTodo Family card, which opens `https://family.open-todo.app`, and the intro's count names only the community projects
 
 ### Requirement: Merch shop link
-Every page, in every language, SHALL link to the OpenTodo merch shop from the footer's Community list, as a text item named "Merch" after the Sponsor item. The Support page's "If you'd like to help" callout SHALL link the shop in one line that says buying there supports the project. Both SHALL be plain anchors that load nothing from the shop until followed: no script, image, frame or request to a Spreadshop address appears in any built page. The address SHALL be defined once in the site-wide constants so that a changed shop address is one edit that updates every page. The links SHALL read at 360 px wide and without JavaScript, reachable by keyboard with a visible focus state, in light and dark.
+Every page, in every language, SHALL link to the OpenTodo merch shop from the footer's Community list, as a text item named "Merch" after the Sponsor item. The Support page's "Other ways to help" SHALL link the shop in one line that says buying there supports the project. Both SHALL be plain anchors that load nothing from the shop until followed: no script, image, frame or request to a Spreadshop address appears in any built page. The address SHALL be defined once in the site-wide constants so that a changed shop address is one edit that updates every page. The links SHALL read at 360 px wide and without JavaScript, reachable by keyboard with a visible focus state, in light and dark.
 
 #### Scenario: Footer on the home page
 - **WHEN** a visitor opens `/` at 360 px wide with JavaScript disabled
@@ -165,5 +165,5 @@ Every page, in every language, SHALL link to the OpenTodo merch shop from the fo
 - **THEN** the same shop link is present in the footer
 
 #### Scenario: Support page
-- **WHEN** a visitor reads "If you'd like to help" on `/support/`
+- **WHEN** a visitor reads "Other ways to help" on `/support/`
 - **THEN** a line links to the shop and says buying there supports the project
