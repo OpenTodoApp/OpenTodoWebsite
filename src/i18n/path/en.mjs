@@ -219,9 +219,9 @@ export default {
   },
   install: {
     title: 'Install the app',
-    description: 'Install OpenTodo on iPhone, iPad, Android, Windows, Mac, Linux and ChromeOS straight from the browser. No app store, works offline, reminders included.',
+    description: 'Install OpenTodo on iPhone, iPad, Android, Windows, Mac, Linux and ChromeOS from the App Store, Google Play or straight from the browser. Works offline, reminders included.',
     h1: 'On your phone and your computer, from the browser.',
-    lede: 'The iPhone and iPad app is now <a href="/get/apps/">in the App Store</a> as a first release, but no store is needed: open your server\'s address, choose install, and it gets its own icon, its own window, works without a connection and shows reminders while it is closed. Pick your device.',
+    lede: 'The apps are <a href="/get/apps/">in the App Store and on Google Play</a>, but no store is needed: open your server\'s address, choose install, and it gets its own icon, its own window, works without a connection and shows reminders while it is closed. Pick your device.',
     howLink: 'How installing works',
     firefox: 'Firefox on a computer does not install web apps; OpenTodo still works fully in a Firefox tab, offline included.',
     details: 'Details',
@@ -229,9 +229,9 @@ export default {
   },
   platform: {
     title: 'Install OpenTodo on {name}',
-    description: 'How to install OpenTodo on {name} from the browser, get reminders there and save pages into it. No app store involved.',
+    description: 'How to install OpenTodo on {name} from the browser, get reminders there and save pages into it.',
     crumb: 'Install the app',
-    lede: 'OpenTodo is a web app you install from your server\'s address, in {browser}. There is no app store involved. Once installed it has its own icon, opens in its own window, starts without a connection, and updates by itself when your server is updated.',
+    lede: 'OpenTodo also installs as a web app from your server\'s address, in {browser}. Once installed it has its own icon, opens in its own window, starts without a connection, and updates by itself when your server is updated.',
     ledeLink: 'Installing the app',
     beforeH2: 'Before you start',
     before: 'Sign in to your OpenTodo address in the browser once. Installing needs a secure address, one that starts with <code>https://</code>. If the browser offers no install option at all, ask whoever runs your server to set that up; the <a href="{noInstall}">troubleshooting page</a> says what they need to do.',
@@ -257,7 +257,7 @@ export default {
     android: '<strong>Get the Android app from Google Play.</strong> It is also an APK on GitHub; switching between the two means reinstalling the app. <a href="/docs/android-app/#install-the-app">Install the app</a>. Many apps on Google Play have names similar to OpenTodo; the real one has the ID <code>app.opentodo</code>. You can also install OpenTodo from the browser as described below.',
     iosLabel: 'iPhone and iPad app',
     iosBadge: 'Download on the App Store',
-    ios: '<strong>OpenTodo for iPhone and iPad is in the App Store.</strong> It is the first release, a first step: it connects to your OpenTodo server and adds reminders on the phone, the share sheet, a Today widget and Face ID unlock. Expect some rough edges, and <a href="https://github.com/OpenTodoApp/OpenTodo/issues/new/choose">tell us what to improve</a>. Installing from the browser, as described below, works too and starts offline.',
+    ios: '<strong>OpenTodo for iPhone and iPad is in the App Store.</strong> It connects to your OpenTodo server, draws the screens you use every day natively and adds reminders on the phone, widgets, the share sheet, Siri and Shortcuts, Face ID unlock and an Apple Watch app. <a href="/docs/ios-app/">The iOS app</a>. Installing from the browser, as described below, works too.',
   },
   switchIndex: {
     title: 'Moving from another app',

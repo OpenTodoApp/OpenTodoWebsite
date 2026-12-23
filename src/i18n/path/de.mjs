@@ -219,9 +219,9 @@ export default {
   },
   install: {
     title: 'Die App installieren',
-    description: 'Installiere OpenTodo auf iPhone, iPad, Android, Windows, Mac, Linux und ChromeOS direkt aus dem Browser. Ohne App-Store, offline nutzbar, mit Erinnerungen.',
+    description: 'Installiere OpenTodo auf iPhone, iPad, Android, Windows, Mac, Linux und ChromeOS aus dem App Store, von Google Play oder direkt aus dem Browser. Offline nutzbar, mit Erinnerungen.',
     h1: 'Auf deinem Handy und deinem Computer, aus dem Browser.',
-    lede: 'Die App für iPhone und iPad ist jetzt als erste Version <a href="/de/get/apps/">im App Store</a>, aber du brauchst keinen Store: Öffne die Adresse deines Servers, wähle Installieren, und die App bekommt ein eigenes Symbol und Fenster, funktioniert ohne Verbindung und zeigt Erinnerungen, auch wenn sie geschlossen ist. Wähle dein Gerät.',
+    lede: 'Die Apps gibt es <a href="/de/get/apps/">im App Store und bei Google Play</a>, aber du brauchst keinen Store: Öffne die Adresse deines Servers, wähle Installieren, und die App bekommt ein eigenes Symbol und Fenster, funktioniert ohne Verbindung und zeigt Erinnerungen, auch wenn sie geschlossen ist. Wähle dein Gerät.',
     howLink: 'So funktioniert die Installation',
     firefox: 'Firefox auf dem Computer installiert keine Web-Apps; OpenTodo funktioniert trotzdem vollständig in einem Firefox-Tab, auch offline.',
     details: 'Mehr dazu',
@@ -229,9 +229,9 @@ export default {
   },
   platform: {
     title: 'OpenTodo auf {name} installieren',
-    description: 'So installierst du OpenTodo auf {name} aus dem Browser, bekommst dort Erinnerungen und speicherst Seiten darin. Ohne App-Store.',
+    description: 'So installierst du OpenTodo auf {name} aus dem Browser, bekommst dort Erinnerungen und speicherst Seiten darin.',
     crumb: 'Die App installieren',
-    lede: 'OpenTodo ist eine Web-App, die du von der Adresse deines Servers aus installierst, in {browser}. Ein App-Store ist nicht beteiligt. Einmal installiert hat sie ein eigenes Symbol, öffnet sich in einem eigenen Fenster, startet ohne Verbindung und aktualisiert sich selbst, wenn dein Server aktualisiert wird.',
+    lede: 'OpenTodo lässt sich auch als Web-App von der Adresse deines Servers aus installieren, in {browser}. Einmal installiert hat sie ein eigenes Symbol, öffnet sich in einem eigenen Fenster, startet ohne Verbindung und aktualisiert sich selbst, wenn dein Server aktualisiert wird.',
     ledeLink: 'Die App installieren',
     beforeH2: 'Bevor du anfängst',
     before: 'Melde dich einmal im Browser bei deiner OpenTodo-Adresse an. Zum Installieren braucht es eine sichere Adresse, eine, die mit <code>https://</code> beginnt. Bietet der Browser gar keine Installation an, bitte die Person, die deinen Server betreibt, das einzurichten; die <a href="{noInstall}">Seite zur Fehlerbehebung</a> sagt, was dafür nötig ist.',
@@ -257,7 +257,7 @@ export default {
     android: '<strong>Hol dir die Android-App von Google Play.</strong> Es gibt sie auch als APK auf GitHub; wer zwischen beiden wechselt, installiert die App neu. <a href="/docs/android-app/#install-the-app">App installieren</a>. Viele Apps bei Google Play haben ähnliche Namen wie OpenTodo; die echte erkennst du an der Kennung <code>app.opentodo</code>. Du kannst OpenTodo auch wie unten beschrieben aus dem Browser installieren.',
     iosLabel: 'App für iPhone und iPad',
     iosBadge: 'Laden im App Store',
-    ios: '<strong>OpenTodo für iPhone und iPad ist im App Store.</strong> Es ist die erste Version, ein erster Schritt: Sie verbindet sich mit deinem OpenTodo-Server und bringt Erinnerungen auf dem Handy, das Teilen-Menü, ein Widget für Heute und das Entsperren mit Face ID. Rechne mit Ecken und Kanten, und <a href="https://github.com/OpenTodoApp/OpenTodo/issues/new/choose">sag uns, was besser werden soll</a>. Die Installation aus dem Browser, wie unten beschrieben, funktioniert auch und startet offline.',
+    ios: '<strong>OpenTodo für iPhone und iPad ist im App Store.</strong> Die App verbindet sich mit deinem OpenTodo-Server, zeichnet die Bildschirme, die du jeden Tag nutzt, nativ und bringt Erinnerungen auf dem Handy, Widgets, das Teilen-Menü, Siri und Kurzbefehle, das Entsperren mit Face ID und eine App für die Apple Watch. <a href="/docs/ios-app/">Die iOS-App</a>. Die Installation aus dem Browser, wie unten beschrieben, funktioniert auch.',
   },
   switchIndex: {
     title: 'Von einer anderen App wechseln',

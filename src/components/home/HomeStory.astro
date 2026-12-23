@@ -35,7 +35,7 @@ const latestPosts = (await publishedPosts()).slice(0, 3);
 
 // The stage: three real screens of the pinned release, each with its caption.
 const slides = [
-  { shot: 'today', caption: `${s.hero.say} ${s.hero.late} ${s.hero.soft}`, alt: s.hero.alt },
+  { shot: 'today', caption: s.hero.caption, alt: s.hero.alt },
   { shot: 'quick-add', caption: s.day.quickCaption, alt: s.day.quickAlt },
   { shot: 'board', caption: s.day.boardCaption, alt: s.day.boardAlt },
 ];
