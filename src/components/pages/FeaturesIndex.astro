@@ -8,6 +8,7 @@ import EndCta from '../EndCta.astro';
 import MakeItYours from '../themes/MakeItYours.astro';
 import { featureCount, featureGroups, importApps, integrations } from '../../lib/features';
 import { featuresRail } from '../../lib/catalog';
+import { integrationsMap } from '../../lib/integrations';
 import { versionTag } from '../../lib/bundle';
 import { p as strings, href as hrefIn } from '../../i18n/path/index.mjs';
 import { fill } from '../../i18n/dict.mjs';
@@ -22,7 +23,7 @@ const SHOWN = 5;
 <Catalog title={s.title} heading={s.title} description={fill(s.description, { version: versionTag, count: featureCount(), groups: groups.length })} rail={featuresRail(lang)} lang={lang}>
   <MakeItYours lang={lang} />
   {groups.map((g) => (
-    <CatalogRows id={g.key} title={g.title} icon={g.icon} total={g.items.length} more={to(`/features/${g.key}/`)} items={g.items.slice(0, SHOWN).map((f) => ({ title: f.name, href: f.doc, line: f.line }))} lang={lang} />
+    <CatalogRows id={g.key} title={g.title} icon={g.icon} total={g.key === 'integrations' ? integrationsMap(lang).length : g.items.length} more={to(`/features/${g.key}/`)} items={g.items.slice(0, SHOWN).map((f) => ({ title: f.name, href: f.doc, line: f.line }))} lang={lang} />
   ))}
   <dl class="catalog-strips">
     <div><dt>{s.connectsTo}</dt><dd>{integrations(lang).join(' · ')}</dd></div>

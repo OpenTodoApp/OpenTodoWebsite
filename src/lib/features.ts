@@ -42,7 +42,7 @@ const GROUPS: FeatureGroup[] = [
     { name: 'Statistics and a weekly digest', line: 'What you finished and where the time went.', doc: '/docs/statistics/' },
   ] },
   { key: 'capture', title: 'Capture', icon: 'inbox', items: [
-    { name: 'Quick add in six languages', line: 'Dates, projects, labels, priority and estimate in one line.', doc: '/docs/quick-add/' },
+    { name: 'Quick add in {n} languages', line: 'Dates, projects, labels, priority and estimate in one line.', doc: '/docs/quick-add/' },
     { name: 'Paste a list', line: 'Pasted lines become one task each, removed with one Undo.', doc: '/docs/quick-add/#paste-a-list', since: '0.17.0' },
     { name: 'Command bar', line: 'Every action and every task from one search box.', doc: '/docs/search/' },
     { name: 'Process the Inbox', line: 'Decide where each new task goes, one at a time.', doc: '/docs/process-the-inbox/' },
@@ -81,7 +81,7 @@ const GROUPS: FeatureGroup[] = [
     { name: 'Offline on every device', line: 'Edit anywhere; changes merge field by field.', doc: '/docs/offline-and-sync/' },
     { name: 'Phone, desktop and browser', line: 'Install from the browser on any system.', doc: '/docs/install-app/' },
     { name: 'An Android app', line: 'On Google Play, and as an APK from GitHub; F-Droid is coming.', doc: '/docs/android-app/#install-the-app', since: '0.10.0' },
-    { name: 'Eight languages', line: 'English, Deutsch, Français, Español, Italiano, Português, 简体中文, Nederlands.', doc: '/docs/language/' },
+    { name: 'Eighteen languages', line: 'Ten languages, plus eight community translations, with dates to match.', doc: '/docs/language/' },
     { name: 'Themes', line: 'Fourteen editor palettes, your own in an editor or from a VS Code theme.', doc: '/docs/themes/', since: '0.20.0' },
     { name: 'Today’s count on the app icon', line: 'The installed app’s icon shows how many of today’s tasks are open.', doc: '/docs/app-icon-badge/', since: '0.20.0' },
     { name: 'Your own accent colour', line: 'Any colour, adjusted until it reads well in light and dark.', doc: '/docs/custom-accent/', since: '0.19.0' },
@@ -150,11 +150,18 @@ export function featureGroups(lang: 'en' | 'de' = 'en'): FeatureGroup[] {
       if (!docExists(f.doc)) throw new Error(`features: "${f.name}" links ${f.doc}, which the pinned bundle (${manifest.version}) does not have; fix the slug or its "since"`);
       return true;
     }).map((f) => {
-      if (lang !== 'de') return f;
-      const de = german(FEATURES_DE[f.doc], `feature "${f.name}" (${f.doc})`);
-      return { ...f, name: de.name, line: de.line };
+      const named = lang === 'de' ? { ...f, ...pick(german(FEATURES_DE[f.doc], `feature "${f.name}" (${f.doc})`)) } : f;
+      return named.name.includes('{n}') ? { ...named, name: named.name.replace('{n}', String(quickAddCount())) } : named;
     }),
   })).filter((g) => g.items.length > 0);
+}
+
+const pick = (de: { name: string; line: string }) => ({ name: de.name, line: de.line });
+// How many languages quick add reads, from the pinned release, as on the home page.
+function quickAddCount(): number {
+  const n = manifest.facts.quickAddLanguages?.length;
+  if (!n) throw new Error('features: the pinned bundle does not list quickAddLanguages');
+  return n;
 }
 
 // A German twin is required (german-pages, "The German text stays complete"): the build stops

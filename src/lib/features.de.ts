@@ -42,7 +42,7 @@ export const FEATURES_DE: Record<string, { name: string; line: string }> = {
   '/docs/statistics/': { name: 'Statistiken und eine wöchentliche Zusammenfassung', line: 'Was du erledigt hast und wohin die Zeit ging.' },
 
   // capture
-  '/docs/quick-add/': { name: 'Schnelleingabe in sechs Sprachen', line: 'Datum, Projekt, Labels, Priorität und Schätzung in einer Zeile.' },
+  '/docs/quick-add/': { name: 'Schnelleingabe in {n} Sprachen', line: 'Datum, Projekt, Labels, Priorität und Schätzung in einer Zeile.' },
   '/docs/quick-add/#paste-a-list': { name: 'Eine Liste einfügen', line: 'Eingefügte Zeilen werden je eine Aufgabe, mit einem Rückgängig wieder entfernt.' },
   '/docs/search/': { name: 'Befehlsleiste', line: 'Jede Aktion und jede Aufgabe aus einem Suchfeld.' },
   '/docs/process-the-inbox/': { name: 'Eingang abarbeiten', line: 'Entscheide für jede neue Aufgabe, wohin sie gehört, eine nach der anderen.' },
@@ -81,7 +81,7 @@ export const FEATURES_DE: Record<string, { name: string; line: string }> = {
   '/docs/offline-and-sync/': { name: 'Offline auf jedem Gerät', line: 'Bearbeite überall; Änderungen werden Feld für Feld zusammengeführt.' },
   '/docs/install-app/': { name: 'Smartphone, Computer und Browser', line: 'Aus dem Browser installieren, auf jedem System.' },
   '/docs/android-app/#install-the-app': { name: 'Eine Android-App', line: 'Bei Google Play und als APK von GitHub; F-Droid folgt.' },
-  '/docs/language/': { name: 'Acht Sprachen', line: 'English, Deutsch, Français, Español, Italiano, Português, 简体中文, Nederlands.' },
+  '/docs/language/': { name: 'Achtzehn Sprachen', line: 'Zehn Sprachen und acht Übersetzungen aus der Community, mit passenden Datumsangaben.' },
   '/docs/themes/': { name: 'Designs', line: 'Vierzehn Editor-Paletten, deine eigene im Editor oder aus einem VS-Code-Design.' },
   '/docs/app-icon-badge/': { name: 'Die Zahl für Heute auf dem App-Symbol', line: 'Das Symbol der installierten App zeigt, wie viele Aufgaben von heute offen sind.' },
   '/docs/custom-accent/': { name: 'Deine eigene Akzentfarbe', line: 'Jede Farbe, angepasst, bis sie hell und dunkel gut lesbar ist.' },
