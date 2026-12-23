@@ -226,13 +226,23 @@
 
   /* ----------------------------------------------------------- errors */
   // A broken tour or demo shows up here instead of in a visitor's console.
+  // Left out: page transitions the browser skips by itself, errors from other
+  // origins (no message, no file) and code that browsers and extensions inject.
+  const NOISE = [
+    /^skipping view transition|^transition was (aborted|skipped)/i,
+    /^script error\.?$/i,
+    /__gCrWeb|__firefox__|window\.ethereum|runtime\.sendMessage|\bGM_\w+/,
+  ];
+  const noise = (message) => NOISE.some((re) => re.test(message));
   let errors = 0;
   window.addEventListener("error", (e) => {
-    if (errors++ >= 3) return;
-    send("js-error", { message: String(e.message || "error").slice(0, 120), file: fileOf(e.filename), line: e.lineno || 0 });
+    const message = String(e.message || "error");
+    if (noise(message) || errors++ >= 3) return;
+    send("js-error", { message: message.slice(0, 120), file: fileOf(e.filename), line: e.lineno || 0 });
   });
   window.addEventListener("unhandledrejection", (e) => {
-    if (errors++ >= 3) return;
-    send("js-error", { message: String((e.reason && e.reason.message) || e.reason || "rejection").slice(0, 120), file: "promise", line: 0 });
+    const message = String((e.reason && e.reason.message) || e.reason || "rejection");
+    if (noise(message) || errors++ >= 3) return;
+    send("js-error", { message: message.slice(0, 120), file: "promise", line: 0 });
   });
 })();
