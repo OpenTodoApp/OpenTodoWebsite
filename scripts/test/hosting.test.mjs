@@ -35,7 +35,7 @@ test('/get/ offers own hardware first, then managed hosting, naming no host (sit
 
 test('Support names hosting on PikaPods as a way to help', { skip }, () => {
   const help = load(path.join(dist, 'support/index.html')).querySelector('#help');
-  const line = help.querySelectorAll('p').find((p) => text(p) === 'Host on PikaPods: part of what you pay goes to the project.');
+  const line = help.querySelectorAll('li').find((p) => text(p) === 'Host on PikaPods: part of what you pay goes to the project.');
   assert.ok(line && line.querySelector(`a[href="${PIKAPODS}"]`));
 });
 

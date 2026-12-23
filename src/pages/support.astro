@@ -37,11 +37,13 @@ const costs: [string, string][] = [
         <h1 id="support-title">Support OpenTodo</h1>
         <p class="lede"><strong>OpenTodo is free, and it will stay free.</strong> That means the server, the web app, the Android and iOS apps, and everything that grows out of them. No paid tier, no "pro" features, no ads.</p>
         <div class="cta-row"><CoffeeButton /><SponsorButton /></div>
+        <p class="meta support-monthly">Both take a one-off amount or a monthly membership. <a href="#costs">What it costs to run</a></p>
       </div>
       <figure class="support-note">
         <span class="support-note-icon"><Icon name="heart" size={22} /></span>
         <blockquote>
-          <p>For years I've taken from the open-source community: tools, libraries, answers, ideas, other people's evenings and weekends. OpenTodo is my way of giving something back. So I don't expect anything in return, and I'm happy to keep paying for it myself.</p>
+          <p>I've been building on other people's open-source work for years: their tools, their answers, their evenings and weekends. OpenTodo is my way of giving some of that back.</p>
+          <p>It's free, and nothing is locked behind a donation. If it's useful to you and you'd like to chip in, your support helps pay for the servers, the demos and the app store fees, and it buys me a few more evenings to work on it. If you can't, that's completely fine. Enjoy the app.</p>
         </blockquote>
         <figcaption><span class="support-avatar" aria-hidden="true">R</span> <a href={maintainer.url}>Raffaele</a></figcaption>
       </figure>
@@ -88,23 +90,14 @@ const costs: [string, string][] = [
 
   <section class="section" id="help" aria-labelledby="help-title">
     <div class="wrap">
-      <div class="support-callout">
-        <span class="support-note-icon"><Icon name="heart" size={22} /></span>
-        <h2 id="help-title">If you'd like to help</h2>
-        <p class="lede">If OpenTodo makes your days a little calmer and you'd like to chip in, it is genuinely appreciated, and it goes straight into the costs above:</p>
-        <div class="cta-row center"><CoffeeButton /><SponsorButton /></div>
-        <p class="meta support-monthly">Both take a one-off amount or a monthly membership.</p>
-        <p class="support-pikapods"><Icon name="server" size={18} /> <span><a href={SITE.pikapods}>Host on PikaPods</a>: part of what you pay goes to the project.</span></p>
-        <p class="support-pikapods"><Icon name="shopping-cart" size={18} /> <span><a href={SITE.merch} data-merch>Wear it</a>: tees, mugs, totes and more from the OpenTodo shop support the project.</span></p>
-      </div>
-
-      <p class="support-more">And if money isn't your thing (no judgement at all), these help just as much:</p>
+      <h2 id="help-title" class="support-more">Other ways to help</h2>
       <ul class="help-grid">
-        <li><Icon name="star" size={20} /> <span>a ⭐ on <a href={SITE.appRepo} data-star>GitHub</a>, so other people find it;</span></li>
-        <li><Icon name="send" size={20} /> <span>telling a friend, or writing about how you use it;</span></li>
-        <li><Icon name="flag" size={20} /> <span>reporting a bug, suggesting a feature, or joining the Android test;</span></li>
-        <li><Icon name="languages" size={20} /> <span>translating, improving the docs, or sending a pull request;</span></li>
-        <li><Icon name="messages-square" size={20} /> <span>saying hello on <a href={SITE.discord}>Discord</a>.</span></li>
+        <li><Icon name="star" size={20} /> <span>A star on <a href={SITE.appRepo} data-star>GitHub</a>, so other people find it</span></li>
+        <li><Icon name="send" size={20} /> <span>Telling a friend, or writing about how you use it</span></li>
+        <li><Icon name="flag" size={20} /> <span><a href={`${SITE.appRepo}/issues`}>Reporting a bug</a> or suggesting a feature</span></li>
+        <li><Icon name="languages" size={20} /> <span>Translating, improving the docs, or sending a pull request</span></li>
+        <li><Icon name="server" size={20} /> <span><a href={SITE.pikapods}>Host on PikaPods</a>: part of what you pay goes to the project.</span></li>
+        <li><Icon name="shopping-cart" size={20} /> <span><a href={SITE.merch} data-merch>Wearing it</a>: tees, mugs and totes from the OpenTodo shop support the project</span></li>
       </ul>
       <div class="cta-row center support-discord"><DiscordButton /></div>
     </div>

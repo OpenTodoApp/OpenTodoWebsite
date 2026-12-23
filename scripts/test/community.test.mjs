@@ -91,8 +91,8 @@ test('the support page shows the promises, the costs and the buttons', { skip: !
   assert.equal(main.querySelectorAll('#promise ol > li').length, 5, 'five promises');
   assert.equal(main.querySelectorAll('#costs tbody tr').length, 5, 'five costs');
   assert.match(main.querySelector('#costs table').text, /about €200 a month/);
-  assert.equal(main.querySelectorAll(`a.btn-sponsor[href="${SUPPORT.sponsor}"]`).length, 2, 'two sponsor buttons');
-  assert.equal(main.querySelectorAll(`a.btn-coffee[href="${SUPPORT.coffee}"]`).length, 2, 'two coffee buttons');
+  assert.equal(main.querySelectorAll(`a.btn-sponsor[href="${SUPPORT.sponsor}"]`).length, 1, 'one sponsor button');
+  assert.equal(main.querySelectorAll(`a.btn-coffee[href="${SUPPORT.coffee}"]`).length, 1, 'one coffee button');
   assert.ok(main.querySelector(`#help a.btn-discord[href="${SITE.discord}"]`), 'the Discord button');
   for (const a of main.querySelectorAll('a.btn-sponsor')) assert.equal(a.querySelector('svg').getAttribute('aria-hidden'), 'true');
 });
