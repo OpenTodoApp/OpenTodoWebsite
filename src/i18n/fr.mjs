@@ -15,7 +15,7 @@ export default {
       late: 'Deux tâches sont en retard,',
       soft: 'lundi est déjà complet, et Mia a répondu à votre question sur le voyage.',
       caption: 'C\'est ainsi que commence Aujourd\'hui dans OpenTodo : une phrase sur ce qui compte, calculée sur votre appareil.',
-      ledeStrong: 'Une liste de tâches sereine pour votre journée, votre foyer et votre équipe.',
+      ledeStrongHtml: 'Une liste de tâches sereine <span class="accent">pour votre journée, votre foyer et votre équipe.</span>',
       lede: 'Planifiez votre journée, gardez vos projets en ordre et partagez des listes avec les personnes avec qui vous vivez et travaillez.',
       tryDemo: 'Essayer la démo',
       getStarted: 'Obtenir OpenTodo',

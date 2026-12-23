@@ -15,7 +15,7 @@ export default {
       late: 'Zwei Aufgaben sind spät dran,',
       soft: 'Montag ist schon voll, und Mia hat auf deine Frage zur Reise geantwortet.',
       caption: 'So beginnt Heute in OpenTodo: ein Satz darüber, was auffällt, berechnet auf deinem Gerät.',
-      ledeStrong: 'Eine ruhige Aufgabenliste für deinen Tag, dein Zuhause und dein Team.',
+      ledeStrongHtml: 'Eine ruhige Aufgabenliste <span class="accent">für deinen Tag, dein Zuhause und dein Team.</span>',
       lede: 'Plane deinen Tag, halte Projekte in Ordnung und teile Listen mit den Menschen, mit denen du lebst und arbeitest.',
       tryDemo: 'Demo ausprobieren',
       getStarted: 'OpenTodo holen',

@@ -15,7 +15,7 @@ export default {
       late: 'Dos tareas van con retraso,',
       soft: 'el lunes ya está completo y Mia ha respondido a tu pregunta sobre el viaje.',
       caption: 'Así empieza Hoy en OpenTodo: una frase sobre lo que destaca, calculada en tu dispositivo.',
-      ledeStrong: 'Una lista de tareas tranquila para tu día, tu casa y tu equipo.',
+      ledeStrongHtml: 'Una lista de tareas tranquila <span class="accent">para tu día, tu casa y tu equipo.</span>',
       lede: 'Planifica tu día, mantén tus proyectos en orden y comparte listas con las personas con las que vives y trabajas.',
       tryDemo: 'Probar la demo',
       getStarted: 'Consigue OpenTodo',
