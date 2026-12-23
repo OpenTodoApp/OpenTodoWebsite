@@ -100,7 +100,7 @@ The German visitor's path also exists in German only: Features and its groups, G
 2. **Build pack**: Dockerfile. **Base directory**: `/`. **Port**: `80`. No environment variables.
 3. Assign the domain `open-todo.app` and deploy.
 
-The Dockerfile builds the site (fetching the pinned bundle) and copies `dist/` into `nginx:1.27-alpine`. Any static host works too: publish `dist/`, serving `index.html` for directory URLs and `404.html` for unknown paths. The security headers (Content-Security-Policy, Strict-Transport-Security and the others) are in `nginx.conf`; `npm run serve` sends the same ones, and the browser checks fail on anything they refuse, so another host should send them too.
+The Dockerfile builds the site (fetching the pinned bundle) and copies `dist/` into `nginx:1.30-alpine`. Any static host works too: publish `dist/`, serving `index.html` for directory URLs and `404.html` for unknown paths. The security headers (Content-Security-Policy, Strict-Transport-Security and the others) are in `nginx.conf`; `npm run serve` sends the same ones, and the browser checks fail on anything they refuse, so another host should send them too.
 
 ## Licence
 
