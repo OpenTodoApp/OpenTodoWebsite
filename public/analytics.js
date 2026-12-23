@@ -40,9 +40,14 @@
   const label = (el) => (el.getAttribute("aria-label") || el.textContent || "").replace(/\s+/g, " ").trim().slice(0, 60);
   const fileOf = (src) => (src || "").split("/").pop().replace(/\.\w+$/, "");
 
+  // The ecosystem's demos and websites. Family's and Read's websites count the same events (public/events.js there).
+  const demos = { "demo.open-todo.app": "opentodo", "demo-family.open-todo.app": "family", "demo-read.open-todo.app": "read" };
+  const sites = { "family.open-todo.app": "family", "read.open-todo.app": "read" };
+
   // Where an outbound link goes, as a short category for grouping.
   const targetOf = (url) => {
-    if (url.hostname === "demo.open-todo.app") return "demo";
+    if (demos[url.hostname]) return "demo";
+    if (sites[url.hostname]) return "app";
     if (url.hostname === "github.com") {
       const p = url.pathname.toLowerCase();
       if (p.includes("/openspec/")) return "github-specs";
@@ -90,7 +95,8 @@
       if (a.hasAttribute("data-coffee")) { send("cta-coffee", { section, page: location.pathname.slice(0, 120) }); return; }
       const target = targetOf(url);
       const data = { target, section, label: label(a), path: (url.hostname + url.pathname).slice(0, 120) };
-      if (target === "demo") send("cta-demo", data);
+      if (target === "demo") send("cta-demo", { app: demos[url.hostname], ...data });
+      else if (target === "app") send("app-switch", { to: sites[url.hostname], section });
       else if (target === "github-repo") send("cta-github", data);
       else send("outbound", data);
       return;

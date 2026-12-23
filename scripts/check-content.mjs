@@ -34,7 +34,7 @@ const posts = (fs.existsSync(blogDir) ? fs.readdirSync(blogDir, { withFileTypes:
     return { slug: e.name, file, text, inDevelopment: fm.inDevelopment === true, live, series: fm.series };
   });
 
-const pages = new Set(['/', '/about/', '/get/', '/get/run/self-host/', '/developers/', '/security/', '/changelog/', '/features/templates/', '/learn/library/switch/', '/features/', '/learn/', '/learn/library/', '/get/', '/feed.xml', '/blog/', '/blog/feed.xml']);
+const pages = new Set(['/', '/about/', '/ecosystem/', '/get/', '/get/run/self-host/', '/developers/', '/security/', '/changelog/', '/features/templates/', '/learn/library/switch/', '/features/', '/learn/', '/learn/library/', '/get/', '/feed.xml', '/blog/', '/blog/feed.xml']);
 for (const p of ['iphone-ipad', 'android', 'windows', 'mac', 'linux', 'chromeos']) pages.add(`/get/${p}/`);
 // Methods catalogue, quiz and topics (website-templates-and-methods): filter pages and topics are static routes.
 for (const a of TEMPLATE_AUDIENCES) pages.add(`/features/templates/for/${slugify(a)}/`);

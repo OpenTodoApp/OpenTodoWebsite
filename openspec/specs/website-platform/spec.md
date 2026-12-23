@@ -49,7 +49,7 @@ Every page SHALL share one header and one footer. The header is as "Five-destina
   - **Product**: Features, Themes, Templates, Get OpenTodo, Changelog;
   - **Learn**: Learn, Moving from another app, Docs, Blog;
   - **Developers**: Developers, API reference, Build your own client, Demo status;
-  - **Project**: About, Support OpenTodo, Security, Accessibility, Privacy, Press kit;
+  - **Project**: About, Ecosystem, Support OpenTodo, Security, Accessibility, Privacy, Press kit;
 - a Community row of text links: Discord, Sponsor, Buy me a coffee, X, RSS;
 - one line of version and licence links.
 
@@ -329,7 +329,7 @@ A page SHALL show at most one notice above the header, such as the survey strip 
 ### Requirement: Structure checks
 `npm run check:dist` SHALL fail, naming the page and the rule, when the built site breaks one of the structure rules below.
 
-1. **Top-level sections.** A built page sits under a first path segment not in this list: `features`, `themes`, `learn`, `get`, `blog`, `changelog`, `docs`, `developers`, `about`, `support`, `security`, `privacy`, `accessibility`, `press-kit`, `status`, plus the language prefixes `de`, `fr`, `it`, `es`, `pt`, `zh` and `nl`. The check reads the list from this paragraph, so adding a section is a change to this requirement.
+1. **Top-level sections.** A built page sits under a first path segment not in this list: `features`, `themes`, `learn`, `get`, `blog`, `changelog`, `docs`, `developers`, `about`, `ecosystem`, `support`, `security`, `privacy`, `accessibility`, `press-kit`, `status`, plus the language prefixes `de`, `fr`, `it`, `es`, `pt`, `zh` and `nl`. The check reads the list from this paragraph, so adding a section is a change to this requirement.
 2. **Header.** The header has more than seven links, a page marks more than one as current, or a page under a hub's prefixes marks none.
 3. **Shared chrome.** A page lacks the site's shared header or footer. Docs served as shipped are exempt while the bundle has no `docs-content/`.
 4. **Headings.** Two pages share an `<h1>` and the pair isn't declared, with a reason, in `structure-pairs.json`.
@@ -364,7 +364,7 @@ These rules read the built HTML only, so they behave the same at every width and
 - **THEN** the shared-chrome rule skips `/docs/` pages and the other rules still apply to them
 
 ### Requirement: Ecosystem bar
-Every page, in every language, SHALL open with one line above the header naming the apps of the OpenTodo ecosystem: the label "The OpenTodo ecosystem" (translated where the chrome is), OpenTodo (marked current), Family and Read with their marks, and a "How they fit" link to the ecosystem page of OpenTodo Read's website. The apps and addresses SHALL be defined once in the site-wide constants, and the bar SHALL look like the one on Read's website.
+Every page, in every language, SHALL open with one line above the header naming the apps of the OpenTodo ecosystem: the label "The OpenTodo ecosystem" (translated where the chrome is), OpenTodo (marked current), Family and Read with their marks, and a "How they fit" link to `/ecosystem/`. The apps and addresses SHALL be defined once in the site-wide constants, and the bar SHALL look like the one on Read's website.
 
 #### Scenario: Home page
 - **WHEN** a visitor opens `/`
@@ -384,3 +384,14 @@ The ecosystem bar SHALL be plain links that work without JavaScript and by keybo
 #### Scenario: Phone without JavaScript
 - **WHEN** a page is opened at 360 px with JavaScript turned off
 - **THEN** the bar shows OpenTodo, Family and Read centred on one line, each a working link
+
+### Requirement: Ecosystem page
+`/ecosystem/` SHALL say what OpenTodo, Family and Read each are for, what they share, and how they connect, with links to each app's website, demo and source. It SHALL claim for all three only what is true of all three, and SHALL name what one of them lacks. At phone width the three apps SHALL be stacked, and the page SHALL read without JavaScript. Addresses SHALL come from the site constants; the text is checked against the three READMEs when one of the apps releases a change to it.
+
+#### Scenario: From the bar
+- **WHEN** a visitor follows "How they fit" on any page
+- **THEN** they land on `/ecosystem/`, which says that Family needs an OpenTodo server and Read does not
+
+#### Scenario: An old address
+- **WHEN** a visitor opens `/de/ecosystem/`
+- **THEN** they are sent to `/ecosystem/`

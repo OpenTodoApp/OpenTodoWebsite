@@ -30,6 +30,6 @@ test('the bar names the three apps before the header, OpenTodo current', { skip 
     assert.equal(links[1].getAttribute('href'), family, `${page}: Family leads to its site`);
     assert.equal(links[2].getAttribute('href'), 'https://read.open-todo.app', `${page}: Read leads to its site`);
     assert.deepEqual(links.map((a) => a.getAttribute('aria-current') ?? null), ['page', null, null], `${page}: OpenTodo is current`);
-    assert.equal(bar.querySelector('.eco-bar-more')?.getAttribute('href'), 'https://read.open-todo.app/ecosystem/', `${page}: links how they fit`);
+    assert.equal(bar.querySelector('.eco-bar-more')?.getAttribute('href'), '/ecosystem/', `${page}: links how they fit`);
   }
 });
