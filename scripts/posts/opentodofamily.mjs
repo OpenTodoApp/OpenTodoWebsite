@@ -1,7 +1,7 @@
-// The promo video of "OpenTodoFamily": a phone and the kitchen tablet of one made-up home, then the
-// same chores in OpenTodo, recorded from a real OpenTodo server and a real OpenTodoFamily.
+// The promo video of "OpenTodo Family": a phone and the kitchen tablet of one made-up home, then the
+// same chores in OpenTodo, recorded from a real OpenTodo server and a real OpenTodo Family.
 //
-//   FAMILY_DIR=<checkout of OpenTodoFamily, with web/node_modules> \
+//   FAMILY_DIR=<checkout of OpenTodo Family, with web/node_modules> \
 //   OTF_TEST_OPENTODO=<OpenTodo binary of the pinned release> \
 //   node scripts/record-post.mjs opentodofamily
 //
@@ -17,7 +17,7 @@ const ICON = '<svg viewBox="0 0 1932 1932"><rect width="1932" height="1932" fill
 
 export async function record({ media }) {
   const family = process.env.FAMILY_DIR;
-  if (!family) throw new Error('set FAMILY_DIR to a checkout of OpenTodoFamily');
+  if (!family) throw new Error('set FAMILY_DIR to a checkout of OpenTodo Family');
   const from = (file) => import(pathToFileURL(path.join(path.resolve(family), 'web/e2e-live', file)).href);
   const { startHouse, password } = await from('house.ts');
   const { share } = await from('share.ts');
@@ -94,7 +94,7 @@ export async function record({ media }) {
     };
     const dinner = (page) => page.getByRole('button', { name: /^Dinner/ });
 
-    promo.card(2.9, `${ICON}<h1>OpenTodoFamily</h1><p>The home belongs to everyone. So does remembering it.</p>`);
+    promo.card(2.9, `${ICON}<h1>OpenTodo Family</h1><p>The home belongs to everyone. So does remembering it.</p>`);
 
     await promo.scene({ head: 'Chores are taken, not handed out.', devices, place: pair }, async ({ look, tap, wait }) => {
       await look('phone', [60, 440], 1.45);
@@ -155,7 +155,7 @@ export async function record({ media }) {
       await wait(2.2);
     });
 
-    promo.card(4, `${ICON}<h1>OpenTodoFamily</h1><p>Free, open source, on your own server.</p><p class="link">demo-family.open-todo.app</p>`);
+    promo.card(4, `${ICON}<h1>OpenTodo Family</h1><p>Free, open source, on your own server.</p><p class="link">demo-family.open-todo.app</p>`);
 
     fs.mkdirSync(media, { recursive: true });
     const web = path.join(media, 'family.mp4');

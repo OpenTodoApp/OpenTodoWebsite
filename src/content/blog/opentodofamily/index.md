@@ -1,17 +1,17 @@
 ---
-title: "OpenTodoFamily: the home belongs to everyone"
+title: "OpenTodo Family: the home belongs to everyone"
 summary: "A new, separate app for the people you live with: chores, shopping and meals, on a phone and on a tablet in the kitchen, kept in your own OpenTodo. It is early, and there is a demo to try."
 publishedAt: 2026-12-14
 author: raffaele
 category: news
 cover: ./cover.jpg
-coverAlt: "Today in OpenTodoFamily on a phone and on a kitchen tablet, under the words Chores are taken, not handed out. Both show lunch and the same chores; the tablet has one column for each person."
+coverAlt: "Today in OpenTodo Family on a phone and on a kitchen tablet, under the words Chores are taken, not handed out. Both show lunch and the same chores; the tablet has one column for each person."
 tags: [task-management, ownership]
 ---
 <!-- no-claim -->
 Most homes have one person who remembers. They know that the bins go out tonight, that there is no milk, and that nobody has thought about dinner. An app with a shared list often makes it worse: now the same person remembers, and also types.
 
-I made OpenTodoFamily to spread that around. It is a small app for people who live together, and it keeps everything in a workspace of your own OpenTodo.
+I made OpenTodo Family to spread that around. It is a small app for people who live together, and it keeps everything in a workspace of your own OpenTodo.
 
 <figure>
 <video controls muted playsinline preload="none" poster="/media/blog/opentodofamily/family-poster.jpg" width="1280" height="720">
@@ -24,7 +24,7 @@ I made OpenTodoFamily to spread that around. It is a small app for people who li
 
 OpenTodo is for the person who wants everything: projects, [filters](/docs/filters/), [reminders](/docs/reminders/), [routines](/docs/routines/). The people you live with may not want a task manager at all. They want to know what to buy, what is for dinner and who empties the dishwasher.
 
-So this is another door to the same tasks. Chores and shopping are ordinary tasks, and recipes are ordinary notes, in one [workspace](/docs/workspaces/) that you choose. Take a chore in OpenTodoFamily and it is in your Today in OpenTodo; choose [All workspaces](/docs/all-workspaces/) to see it beside the rest of your life. If you stop using OpenTodoFamily, everything stays where it was, readable.
+So this is another door to the same tasks. Chores and shopping are ordinary tasks, and recipes are ordinary notes, in one [workspace](/docs/workspaces/) that you choose. Take a chore in OpenTodo Family and it is in your Today in OpenTodo; choose [All workspaces](/docs/all-workspaces/) to see it beside the rest of your life. If you stop using OpenTodo Family, everything stays where it was, readable.
 
 ## Taken, not handed out
 
@@ -52,10 +52,10 @@ Nothing in it assumes who you are to each other. A couple, flatmates, three gene
 
 ## It is early
 
-OpenTodoFamily runs, and its tests run against a real OpenTodo. The first release, [0.1.0](https://github.com/OpenTodoApp/OpenTodoFamily/releases/tag/v0.1.0), is out today. It has not lived in a real home for weeks, with real crumbs on the tablet. Expect rough edges, and keep the list on the fridge for now.
+OpenTodo Family runs, and its tests run against a real OpenTodo. The first release, [0.1.0](https://github.com/OpenTodoApp/OpenTodoFamily/releases/tag/v0.1.0), is out today. It has not lived in a real home for weeks, with real crumbs on the tablet. Expect rough edges, and keep the list on the fridge for now.
 
 - **Try it:** the [demo](https://demo-family.open-todo.app) needs no account and no server. What you do there stays in your browser.
-- **Run it:** you need Docker, on a small server or a Raspberry Pi with a 64-bit system. The [install guide](https://github.com/OpenTodoApp/OpenTodoFamily/blob/main/docs/install.md) starts OpenTodo and OpenTodoFamily together, or only this one beside the OpenTodo you have, version 1.18 or later.
+- **Run it:** you need Docker, on a small server or a Raspberry Pi with a 64-bit system. The [install guide](https://github.com/OpenTodoApp/OpenTodoFamily/blob/main/docs/install.md) starts OpenTodo and OpenTodo Family together, or only this one beside the OpenTodo you have, version 1.18 or later.
 - **See more:** [its website](https://family.open-todo.app) has more pictures, and the [source code](https://github.com/OpenTodoApp/OpenTodoFamily) is free software under the same licence as OpenTodo. It speaks English and Italian.
 
 <!-- no-claim -->

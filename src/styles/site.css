@@ -1437,7 +1437,7 @@ h2.as-h3 { font-size: 1.0625rem; letter-spacing: -0.01em; font-weight: 600; }
   .lp-swatch { width: 1.875rem; height: 1.875rem; }
 }
 
-/* OpenTodoFamily (home, paths part; family-visibility): one quiet line to its page, before the community apps. */
+/* OpenTodo Family (home, paths part; family-visibility): one quiet line to its page, before the community apps. */
 .lp-family { display: flex; align-items: center; gap: 0.875rem; margin-top: 2rem; padding: 0.75rem 1rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); color: var(--text); text-decoration: none; }
 .lp-family:hover { border-color: var(--strong); }
 .lp-family .lp-family-icon { flex: none; width: 40px; height: 40px; border-radius: 10px; }
