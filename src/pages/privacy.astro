@@ -1,18 +1,18 @@
 ---
-// /privacy: the privacy policy for the Android app's and the browser extension's
-// store listings and for this website. The app's answers mirror mobile/android/store/data-safety.md in the app
-// repository; a change there changes this page in the same release.
+// /privacy: the privacy policy for the phone apps' and the browser extension's store listings and for this website.
+// The apps' answers mirror mobile/android/store/data-safety.md and mobile/ios/store/privacy.md in the app repository; a
+// change there changes this page in the same release. "This website" says what public/analytics.js records: change both.
 import Base from '../layouts/Base.astro';
 import { SITE } from '../lib/site';
 
-const updated = '2026-12-03';
+const updated = '2026-12-23';
 const day = (s: string) => new Date(`${s}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 ---
 <Base title="Privacy policy" description="What the OpenTodo apps, the demo and this website do with your data: the apps talk only to the server you choose, and nothing is sent to the developer or to third parties.">
   <section class="page-head">
     <div class="wrap narrow">
       <h1>Your tasks stay on your server.</h1>
-      <p class="lede">OpenTodo is software you run yourself. The developer runs no service that your tasks pass through, and the apps send nothing to the developer or to anyone else. This policy covers the Android app, the browser extension, the server software, the public demo and this website. Last updated on {day(updated)}.</p>
+      <p class="lede">OpenTodo is software you run yourself. The developer runs no service that your tasks pass through, and the apps send nothing to the developer or to anyone else. This policy covers the Android app, the app for iPhone and iPad, the browser extension, the server software, the public demo and this website. Last updated on {day(updated)}.</p>
     </div>
   </section>
 
@@ -24,8 +24,19 @@ const day = (s: string) => new Date(`${s}T00:00:00Z`).toLocaleDateString('en-GB'
         <li><strong>Collected by the developer:</strong> nothing. The app contains no analytics, no crash reporting, no advertising and no third-party SDKs.</li>
         <li><strong>Stored on the phone:</strong> the server address; the next seven days of reminders (their titles only when you allow it and your account is not end-to-end encrypted); what the Today widget last showed; and, if you turn on fingerprint unlock, your account key, encrypted with a key in the phone's secure hardware that needs your fingerprint or face for every use. All of it is in the app's private storage, excluded from Android backup and device transfer.</li>
         <li><strong>In transit:</strong> https. Plain http is accepted only for addresses on the phone or your local network, after a warning.</li>
-        <li><strong>Permissions:</strong> network access to reach your server, notifications and exact alarms for reminders, starting after a restart to set reminders again, and biometrics for the optional fingerprint unlock.</li>
+        <li><strong>Permissions:</strong> network access to reach your server, notifications and exact alarms for reminders, starting after a restart to set reminders again, biometrics for the optional fingerprint unlock, the microphone to dictate a task, and, in the app from GitHub, location for the optional location reminders. The phone itself checks those places: your position is never sent to your server or to anyone else.</li>
         <li><strong>Deleting your data:</strong> signing out, "Change server" or uninstalling removes everything the app stored on the phone. Your tasks and account live on your server, where you or its owner can delete them.</li>
+      </ul>
+
+      <h2>The app for iPhone and iPad</h2>
+      <ul>
+        <li><strong>Where your data goes:</strong> only to the OpenTodo server whose address you enter when you first open the app. That server is run by you or by your organisation, not by the developer.</li>
+        <li><strong>Collected by the developer:</strong> nothing. The app contains no analytics, no crash reporting, no advertising, no tracking and no third-party SDKs.</li>
+        <li><strong>Stored on the device:</strong> the server address; the next seven days of reminders; what the widgets last showed; something you shared to OpenTodo, until the app has taken it over; and, if you turn on Face ID unlock, your account key, in the Keychain behind Face ID or Touch ID.</li>
+        <li><strong>Apple Watch:</strong> the watch app gets today's tasks from your iPhone and never talks to your server itself. While an encrypted account is locked, it gets only their number.</li>
+        <li><strong>In transit:</strong> https. Plain http is accepted only for addresses on the device or your local network.</li>
+        <li><strong>Permissions:</strong> each is asked for when you first use what needs it: notifications and alarms for reminders, the local network to reach a server at home, the camera and the microphone for photos and voice notes you add, adding to your photo library the images you save, and Face ID for the optional unlock. Your location is asked for only when you choose "Use my location" for a task, and goes only to your own server, as that task's location.</li>
+        <li><strong>Deleting your data:</strong> "Change server" removes what the app stored on the device. Your tasks and account live on your server, where you or its owner can delete them.</li>
       </ul>
 
       <h2>The browser extension</h2>
@@ -46,7 +57,13 @@ const day = (s: string) => new Date(`${s}T00:00:00Z`).toLocaleDateString('en-GB'
       <p>The demo at <a href="https://demo.open-todo.app">demo.open-todo.app</a> gives each visitor a private, short-lived sandbox with sample tasks. It needs no sign-up. A session cookie keeps you in your sandbox, and sandboxes are deleted every night. Please don't enter personal information there.</p>
 
       <h2>This website</h2>
-      <p>open-todo.app counts page views with a self-hosted instance of Umami. It sets no cookies and stores no personal data or IP addresses, and the counts never leave the developer's own server. The site loads no other third-party scripts.</p>
+      <p>open-todo.app measures how it is used with a self-hosted instance of Umami. It sets no cookies and stores no names, email addresses or IP addresses, and what it records never leaves the developer's own server. The site loads no other third-party scripts. It records:</p>
+      <ul>
+        <li><strong>Visits:</strong> the page, the site you came from, and your browser, system, kind of device, screen size, language and country.</li>
+        <li><strong>What you use on a page:</strong> the links and buttons you press, the sections you reach, how far you scroll, how long the page is in view, and that you used the interactive examples, searched the documentation or copied text. Never what you type or copy, only roughly how long it is.</li>
+        <li><strong>Display settings:</strong> light or dark, reduced motion, touch, and whether the window is the size of a phone, a tablet or a computer.</li>
+        <li><strong>Errors:</strong> the message of a script that fails on a page, to repair it.</li>
+      </ul>
       <p>On the <a href="/themes/">theme pages</a>, the address of your OpenTodo, if you give it or arrive from the app's Browse themes link, is kept in this browser's local storage only, to offer Open in. It is never sent to this site, and a theme you open or copy travels in the link's fragment, which browsers do not send to servers.</p>
 
       <h2>Changes and contact</h2>
