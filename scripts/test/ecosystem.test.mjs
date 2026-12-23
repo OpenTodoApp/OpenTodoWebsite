@@ -13,9 +13,9 @@ const skip = !built && 'no dist/ (run npm run build first)';
 
 test('the bar names the three apps before the header, OpenTodo current', { skip }, () => {
   for (const [page, home, family, label] of [
-    ['index.html', '/', '/get/family/', 'The OpenTodo ecosystem'],
-    ['de/index.html', '/de/', null, 'Das OpenTodo-Ökosystem'],
-    ['about/index.html', '/', '/get/family/', 'The OpenTodo ecosystem'],
+    ['index.html', '/', 'https://family.open-todo.app', 'The OpenTodo ecosystem'],
+    ['de/index.html', '/de/', 'https://family.open-todo.app', 'Das OpenTodo-Ökosystem'],
+    ['about/index.html', '/', 'https://family.open-todo.app', 'The OpenTodo ecosystem'],
   ]) {
     const root = load(path.join(dist, page));
     const bar = root.querySelector('nav.eco-bar');
@@ -27,7 +27,7 @@ test('the bar names the three apps before the header, OpenTodo current', { skip 
     const links = bar.querySelectorAll('li a');
     assert.deepEqual(links.map((a) => a.text.trim()), ['OpenTodo', 'Family', 'Read'], `${page}: the three apps in order`);
     assert.equal(links[0].getAttribute('href'), home, `${page}: OpenTodo leads home`);
-    if (family) assert.equal(links[1].getAttribute('href'), family, `${page}: Family leads to its page`);
+    assert.equal(links[1].getAttribute('href'), family, `${page}: Family leads to its site`);
     assert.equal(links[2].getAttribute('href'), 'https://read.open-todo.app', `${page}: Read leads to its site`);
     assert.deepEqual(links.map((a) => a.getAttribute('aria-current') ?? null), ['page', null, null], `${page}: OpenTodo is current`);
     assert.equal(bar.querySelector('.eco-bar-more')?.getAttribute('href'), 'https://read.open-todo.app/ecosystem/', `${page}: links how they fit`);

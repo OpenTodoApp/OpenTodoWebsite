@@ -20,7 +20,7 @@ const to = hrefIn(lang as 'en' | 'de');
 // Blog appears once a post is published (website-blog spec "Blog in navigation").
 const blog = (await publishedPosts()).length > 0;
 const here = currentHub(path)?.id;
-// The one announcement link (family-page): not a destination, never current; English page only.
+// The one announcement link (family-page): not a destination, never current; it leads to Family's own site, in English.
 const news = { href: to(FAMILY.href), hreflang: hreflangOf(to(FAMILY.href), lang), tag: t('New'), name: FAMILY.name };
 const links = HUBS.filter((h) => h.id !== 'blog' || blog).map((h) => ({ href: to(h.href), label: t(h.label), hreflang: hreflangOf(to(h.href), lang), current: (h.id === here ? 'page' : undefined) as 'page' | undefined }));
 ---

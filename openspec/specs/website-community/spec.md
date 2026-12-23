@@ -147,11 +147,11 @@ The Get OpenTodo page, in English and German, SHALL show the featured projects a
 - **THEN** the project's page shows its screenshots in a gallery that scrolls sideways, its links, the other projects of its category and a way back to the directory, and its breadcrumbs read OpenTodo, Community and the project
 
 ### Requirement: OpenTodoFamily in the community directory
-Before its categories, `/get/community/` SHALL show a group "From the OpenTodo project", saying it is made by the people who make OpenTodo, with one OpenTodoFamily card (icon, name, "New", a short line, "by OpenTodo", its platforms) that opens `/get/family/`. Its chip SHALL come first among the category links. It SHALL NOT be counted among the community projects and SHALL have no page under `/get/community/`.
+Before its categories, `/get/community/` SHALL show a group "From the OpenTodo project", saying it is made by the people who make OpenTodo, with one OpenTodoFamily card (icon, name, "New", a short line, "by OpenTodo", its platforms) that opens `https://family.open-todo.app`. Its chip SHALL come first among the category links. It SHALL NOT be counted among the community projects and SHALL have no page under `/get/community/`.
 
 #### Scenario: Opening the directory
 - **WHEN** a visitor opens `/get/community/` at 360 px wide without JavaScript
-- **THEN** the first group is "From the OpenTodo project" with the OpenTodoFamily card, which opens `/get/family/`, and the intro's count names only the community projects
+- **THEN** the first group is "From the OpenTodo project" with the OpenTodoFamily card, which opens `https://family.open-todo.app`, and the intro's count names only the community projects
 
 ### Requirement: Merch shop link
 Every page, in every language, SHALL link to the OpenTodo merch shop from the footer's Community list, as a text item named "Merch" after the Sponsor item. The Support page's "If you'd like to help" callout SHALL link the shop in one line that says buying there supports the project. Both SHALL be plain anchors that load nothing from the shop until followed: no script, image, frame or request to a Spreadshop address appears in any built page. The address SHALL be defined once in the site-wide constants so that a changed shop address is one edit that updates every page. The links SHALL read at 360 px wide and without JavaScript, reachable by keyboard with a visible focus state, in light and dark.

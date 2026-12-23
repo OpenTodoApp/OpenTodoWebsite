@@ -13,7 +13,7 @@ related: [invite-people-to-your-server, update-the-server]
 ## What you need
 
 - A computer that stays on, with Docker. Everything OpenTodoFamily shows is kept in a [workspace](/docs/workspaces/) of an OpenTodo server, version 1.18 or later. [Install OpenTodoFamily](https://github.com/OpenTodoApp/OpenTodoFamily/blob/main/docs/install.md)
-- Five minutes to look at it first? The [demo](https://demo-family.open-todo.app) keeps everything in your browser. [OpenTodoFamily](/get/family/)
+- Five minutes to look at it first? The [demo](https://demo-family.open-todo.app) keeps everything in your browser. [OpenTodoFamily](https://family.open-todo.app)
 
 ## No OpenTodo yet
 
