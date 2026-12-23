@@ -29,11 +29,11 @@ export const SITE = {
 };
 
 // The OpenTodo ecosystem (ecosystem-bar): the project's three apps, named in the bar above the
-// header on every page, as on OpenTodo Read's website. OpenTodo and Family live on this site; Read
-// has its own, which also explains how the three fit together.
+// header on every page, as on OpenTodo Read's website. Family and Read have websites of
+// their own; Read's also explains how the three fit together.
 export const ECOSYSTEM = [
   { id: 'opentodo', name: 'OpenTodo', href: '/' },
-  { id: 'family', name: 'Family', href: '/get/family/' },
+  { id: 'family', name: 'Family', href: 'https://family.open-todo.app' },
   { id: 'read', name: 'Read', href: 'https://read.open-todo.app' },
 ] as const;
 export type AppId = (typeof ECOSYSTEM)[number]['id'];

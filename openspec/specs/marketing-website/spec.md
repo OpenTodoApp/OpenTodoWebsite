@@ -199,7 +199,7 @@ A page whose address belongs to a destination SHALL mark that destination as cur
 
 When two destinations own an address, the one with the longer prefix is current. Any other page SHALL mark none. The language switch, the Star link and community links SHALL be in the footer, not the header. The header SHALL NOT link PikaPods or another host.
 
-The header SHALL carry one announcement link, "New: OpenTodoFamily" ("Neu: OpenTodoFamily" on German pages), leading to `/get/family/`, styled as a soft accent pill so that it stands out a little from the destinations. From 1200 px wide it SHALL sit between the destinations and Try the demo; below 768 px it SHALL be the first entry of the phone menu; between 768 and 1199 px, where the destinations and Try the demo fill the line, it SHALL NOT be shown. It is not a destination: it SHALL NOT be marked current, and the five-to-seven-destination limit does not count it. Removing or replacing it is a change to this requirement.
+The header SHALL carry one announcement link, "New: OpenTodoFamily" ("Neu: OpenTodoFamily" on German pages), leading to `https://family.open-todo.app`, styled as a soft accent pill so that it stands out a little from the destinations. From 1200 px wide it SHALL sit between the destinations and Try the demo; below 768 px it SHALL be the first entry of the phone menu; between 768 and 1199 px, where the destinations and Try the demo fill the line, it SHALL NOT be shown. It is not a destination: it SHALL NOT be marked current, and the five-to-seven-destination limit does not count it. Removing or replacing it is a change to this requirement.
 
 #### Scenario: Learn without JavaScript on a laptop
 - **WHEN** a visitor at 1280 px wide with JavaScript disabled activates Learn with the keyboard
@@ -239,7 +239,7 @@ The header SHALL carry one announcement link, "New: OpenTodoFamily" ("Neu: OpenT
 
 #### Scenario: The announcement on a laptop
 - **WHEN** a visitor opens `/` or `/de/` at 1280 px wide with JavaScript disabled
-- **THEN** the header shows the destinations, then the pill "New: OpenTodoFamily" (or "Neu: OpenTodoFamily"), then Try the demo, on one line, and the pill opens `/get/family/`
+- **THEN** the header shows the destinations, then the pill "New: OpenTodoFamily" (or "Neu: OpenTodoFamily"), then Try the demo, on one line, and the pill opens `https://family.open-todo.app`
 
 #### Scenario: No announcement where it does not fit
 - **WHEN** the header is shown at 1024 px wide in German
@@ -475,43 +475,16 @@ The home page in every language SHALL have exactly the five parts the outcome-fi
 - **WHEN** the home page at 390 px wide is taller than 4,220 px
 - **THEN** the browser test fails naming the language and the height
 
-### Requirement: OpenTodoFamily page
-The site SHALL have an English page at `/get/family/`, titled "OpenTodoFamily", owned by Get OpenTodo and opened by the header's announcement link, that shows in this order:
-1. its icon, name and one line in the app's own words, a "New" mark, and links to the demo, the install guide and the source code;
-2. its screenshots, each with a caption, in a gallery that scrolls sideways;
-3. what it is: a separate, optional app for people who live together, with Today, Lists (shopping first), Meals and Home;
-4. why it was made, in the words of the project's plan (the home belongs to everyone, and so does remembering it; things are taken, not handed out; no blame);
-5. how it relates to OpenTodo: everything stays in a workspace of the visitor's own OpenTodo server, linked to the workspaces documentation of the pinned release, so a chore taken in one app is in the other; it runs as its own server beside OpenTodo (Docker), on Unraid from Apps (Community Applications) with OpenTodo beside it, linked to its platform guide, needs OpenTodo 1.18 or later, and leaving it keeps all the data readable in OpenTodo;
-6. that it is early work, made by the OpenTodo project, under AGPL-3.0, and the date its facts were last checked against its repository, at most 180 days before the build.
-
-The facts SHALL be defined once in `src/lib/family.ts` and come from its repository (README, install guide, plan); the screenshots SHALL be taken from its demo and stored in `src/assets/family/`, so that the page requests nothing from the demo or GitHub. The page SHALL read at 360 px wide and without JavaScript, in light and dark, the gallery reachable by keyboard, with no serious or critical accessibility violation. Its breadcrumbs SHALL read OpenTodo, Get OpenTodo, OpenTodoFamily.
-
-#### Scenario: Reading the page on a phone
-- **WHEN** a visitor opens `/get/family/` at 360 px wide with JavaScript disabled
-- **THEN** they see the name with the New mark, the Try the demo link, the screenshots scrolling sideways, and the sections on what it is, why, how it relates to OpenTodo and that it is early work, without the page scrolling sideways
-
-#### Scenario: Hosted on its own
-- **WHEN** a visitor reads how OpenTodoFamily relates to OpenTodo
-- **THEN** the page says it needs an OpenTodo server of version 1.18 or later and runs as a server of its own, and links the install guide in its repository
-
-#### Scenario: Facts get old
-- **WHEN** the date in `src/lib/family.ts` is more than 180 days before the build
-- **THEN** the build fails, naming the file
-
-#### Scenario: Installing on Unraid
-- **WHEN** a visitor with an Unraid server reads how OpenTodoFamily relates to OpenTodo
-- **THEN** the page says that both OpenTodoFamily and OpenTodo are in Unraid's Apps, and links the platform guide in its repository for other platforms
-
 ### Requirement: OpenTodoFamily on the home page
-From 640 px wide, the home page in every language SHALL show one quiet bordered row for OpenTodoFamily after the Use it and Run it cards: its icon, name, a "New" mark and one sentence in the page's language, linking `/get/family/`, with no screenshot or button. Below 640 px the closing line SHALL link it after the community apps instead.
+From 640 px wide, the home page in every language SHALL show one quiet bordered row for OpenTodoFamily after the Use it and Run it cards: its icon, name, a "New" mark and one sentence in the page's language, linking `https://family.open-todo.app`, with no screenshot or button. Below 640 px the closing line SHALL link it after the community apps instead.
 
 #### Scenario: Italian home page
 - **WHEN** a visitor opens `/it/` at 1280 px wide, with or without JavaScript
-- **THEN** after the two cards one line shows the OpenTodoFamily icon, name and "Nuovo", and opens `/get/family/`
+- **THEN** after the two cards one line shows the OpenTodoFamily icon, name and "Nuovo", and opens `https://family.open-todo.app`
 
 #### Scenario: On a phone
 - **WHEN** a visitor opens `/it/` at 390 px wide
-- **THEN** the closing line ends with "Fatto dalla community · OpenTodoFamily", the second opening `/get/family/`
+- **THEN** the closing line ends with "Fatto dalla community · OpenTodoFamily", the second opening `https://family.open-todo.app`
 
 #### Scenario: Height on a phone
 - **WHEN** any home page is shown at 390 px wide
@@ -537,3 +510,10 @@ The integrations SHALL be defined once in `src/lib/integrations.ts` with a Germa
 #### Scenario: A guide is renamed
 - **WHEN** an entry's documentation page no longer exists in the pinned bundle
 - **THEN** the build fails naming the entry and the missing page
+
+### Requirement: OpenTodoFamily has its own website
+OpenTodoFamily SHALL be described on its own website, `https://family.open-todo.app`, and not on this one: this site SHALL only name it, with its icon and at most one sentence, and link there. Its former page, `/get/family/`, SHALL redirect there permanently.
+
+#### Scenario: An old link
+- **WHEN** a visitor opens `/get/family/` or `/get/family`
+- **THEN** they are sent to `https://family.open-todo.app`

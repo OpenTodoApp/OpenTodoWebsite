@@ -376,7 +376,7 @@ Every page, in every language, SHALL open with one line above the header naming 
 
 #### Scenario: Family
 - **WHEN** a visitor follows Family in the bar
-- **THEN** they land on `/get/family/`
+- **THEN** they land on `https://family.open-todo.app`
 
 ### Requirement: Ecosystem bar at phone width
 The ecosystem bar SHALL be plain links that work without JavaScript and by keyboard, readable in light and dark. Below 640 px it SHALL show only the three apps, centred, and fit at 360 px without horizontal scrolling.

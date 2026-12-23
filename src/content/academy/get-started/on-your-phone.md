@@ -46,7 +46,7 @@ A task added on your phone appears on your laptop within seconds when both are o
 - On an iPhone or iPad, push needs iOS 16.4 or later and works only in the app opened from the home screen, not in a Safari tab. [On iPhone and iPad](/docs/push-notifications/#on-iphone-and-ipad)
 - Each device decides for itself whether it gets push notifications: turn them on on your laptop too if you want reminders there. [Get reminders when the app is closed](/docs/push-notifications/#get-reminders-when-the-app-is-closed)
 - In a list, swipe a task right to complete it and left to choose a date; hold it for its menu. [The task lists](/docs/phone-screens/#the-task-lists)
-- There is no app store involved: when your server is updated, the app fetches the new version by itself. [Updates](/docs/install-app/#updates)
+- The app installed from the browser needs no app store: when your server is updated, it fetches the new version by itself. [Updates](/docs/install-app/#updates)
 
 ## Next level
 
