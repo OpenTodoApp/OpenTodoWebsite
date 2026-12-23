@@ -998,6 +998,7 @@ a.article-step:hover { background: var(--sel); color: var(--strong); }
 .cost-card tbody th { font-weight: 500; color: var(--text); }
 .cost-card td, .cost-card thead th:last-child { text-align: right; }
 .cost-card td { white-space: nowrap; font-weight: 650; color: var(--strong); font-variant-numeric: tabular-nums; }
+.support-monthly { margin: 0.75rem 0 0; }
 .support-more { text-align: center; margin: 0 0 1.5rem; }
 .help-grid { list-style: none; margin: 0 auto; padding: 0; max-width: 64rem; display: grid; gap: 0.75rem; }
 .help-grid li { display: flex; gap: 0.75rem; align-items: flex-start; padding: 1rem 1.25rem; border-radius: var(--radius); background: var(--band); border: 1px solid var(--border); }
