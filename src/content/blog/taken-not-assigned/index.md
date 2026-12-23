@@ -15,7 +15,7 @@ Most homes have one person who does all of that. Nobody chose them. They noticed
 ## Assigning is work too
 
 <!-- no-claim -->
-The sociologist Allison Daminger gave this work a name. In [a study from 2019](https://inequality.hks.harvard.edu/publications/cognitive-dimension-household-labor), based on interviews with 35 couples, she calls it cognitive labour: anticipating what is needed, finding the options, deciding, and keeping an eye on how it goes. It is tiring, it is often invisible, and couples argue about it. In her study women did more of it, above all the anticipating and the keeping an eye.
+The sociologist Allison Daminger has studied this work. In [a study from 2019](https://inequality.hks.harvard.edu/publications/cognitive-dimension-household-labor), based on interviews with 35 couples, she calls it cognitive labour: anticipating what is needed, finding the options, deciding, and keeping an eye on how it goes. It is tiring, it is often invisible, and couples argue about it. In her study women did more of it, above all the anticipating and the keeping an eye.
 
 <!-- no-claim -->
 Now give that home an app where tasks are assigned. Somebody has to open it, write down what is missing, choose a name for each thing, and follow up when it is still there on Thursday. It will be the same person as before. The chores may be split evenly, but one person has become the manager of the home, and everyone else is waiting for instructions.
