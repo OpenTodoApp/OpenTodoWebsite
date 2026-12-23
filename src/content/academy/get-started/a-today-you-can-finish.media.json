@@ -1,6 +1,6 @@
 {
-  "release": "1.26.0",
-  "recordedOn": "2026-12-22",
+  "release": "1.27.0",
+  "recordedOn": "2026-12-23",
   "files": [
     {
       "name": "settings-light.webp",
@@ -19,23 +19,23 @@
     {
       "name": "today-light.webp",
       "kind": "screenshot",
-      "bytes": 56072,
-      "sha256": "0c3139debcdf5c04b578c9d2d2a0c151dd387be9da7bf9d68d0734cf7ce55d4a",
+      "bytes": 56054,
+      "sha256": "d2a9d88783eeef322c79d38306e570ecf9265886118be662af0a36a6fbde2f14",
       "alt": "Today, Monday 3 March, reading \"5 of 5 · 0 done\" under the title. Five tasks have a slot: Send the invoice to Jordan at 14:00, Reply to the landlord, Pay the electricity bill, Buy a birthday card and Book the dentist. Below them the folded group reads \"Waiting for a slot 4 — next: Send the school form, 16:00\", with that task and Take a slot under it, and then a folded Done today group with 0."
     },
     {
       "name": "today-dark.webp",
       "kind": "screenshot",
-      "bytes": 55808,
-      "sha256": "41d0dd5039e2996e1a47003fa7618149e1245f65ea6116cf0b10ba327998907d",
+      "bytes": 55800,
+      "sha256": "0b61e90f9ecf908996b4d5b7be547b53afed90613d1ac1fbae20dc549eb15d4d",
       "alt": "Today, Monday 3 March, reading \"5 of 5 · 0 done\" under the title. Five tasks have a slot: Send the invoice to Jordan at 14:00, Reply to the landlord, Pay the electricity bill, Buy a birthday card and Book the dentist. Below them the folded group reads \"Waiting for a slot 4 — next: Send the school form, 16:00\", with that task and Take a slot under it, and then a folded Done today group with 0."
     },
     {
       "name": "finish-one.mp4",
       "kind": "clip",
-      "bytes": 179834,
-      "sha256": "74d394682c74adc500a101ce07cb8dcfbff531fb69b73004021f21ee253488ef",
-      "duration": 18.5,
+      "bytes": 179204,
+      "sha256": "6f65de3799c4f7421c8225a92ec19ae8ff47908c9efe8f519fbfc3cdec1faaa4",
+      "duration": 18.3,
       "cues": [
         {
           "start": 0.4,
@@ -54,7 +54,7 @@
         },
         {
           "start": 12.4,
-          "end": 18.48,
+          "end": 18.32,
           "text": "Take a slot: the school form comes in, and Call the bank waits again"
         }
       ],
@@ -63,20 +63,20 @@
     {
       "name": "finish-one-poster.jpg",
       "kind": "poster",
-      "bytes": 39661,
-      "sha256": "6f00db4bad58612018e0489878ee77cf0a6f53b2080f1a6905fab02810c57793"
+      "bytes": 39349,
+      "sha256": "2a0a2643446f418dc5990273079c3eca8f66357f61f4f13beefd5d7580dde72a"
     },
     {
       "name": "finish-one.en.vtt",
       "kind": "captions",
       "bytes": 391,
-      "sha256": "39d83c9bf4f8e8908bb32665cdd378db787aaa33f5d61361e5ca81d0d85f9cd2"
+      "sha256": "fe5b67799b8276c08984288167005b56de9f8819c50e8ffdf0033c3acacacf94"
     },
     {
       "name": "finish-one.webm",
       "kind": "webm",
-      "bytes": 181045,
-      "sha256": "4e3473df4fe64211e9a444e403f909f5bf623390e2c47ecb8772f2f337a5feb6"
+      "bytes": 196799,
+      "sha256": "6714db84cf22bd77d9274d58e43e025c7e4119c96128472796fd148d69cf7fd9"
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
-  "release": "1.26.0",
-  "recordedOn": "2026-12-22",
+  "release": "1.27.0",
+  "recordedOn": "2026-12-23",
   "files": [
     {
       "name": "connect-token.mp4",
       "kind": "clip",
-      "bytes": 353919,
-      "sha256": "860f8a960b35ae614fc5888deb9ac7e820722c7e02bb3a1c30c88bf4d77c9dfe",
-      "duration": 17,
+      "bytes": 393050,
+      "sha256": "0fe39d79b7f7bd14b8dc7d382889ff60f44a748e66f8a5844e878a2aa2408920",
+      "duration": 17.2,
       "cues": [
         {
           "start": 0.4,
@@ -26,17 +26,17 @@
         },
         {
           "start": 6.9,
-          "end": 9.44,
+          "end": 9.43,
           "text": "Keep Read only and select Create token"
         },
         {
-          "start": 9.44,
+          "start": 9.43,
           "end": 12.17,
           "text": "Copy the token now: it is shown only once"
         },
         {
           "start": 12.17,
-          "end": 17,
+          "end": 17.2,
           "text": "Then paste the entry into your app, token included"
         }
       ],
@@ -45,47 +45,47 @@
     {
       "name": "connect-token-poster.jpg",
       "kind": "poster",
-      "bytes": 52858,
-      "sha256": "bd33741edcd9845319c7e551f4be2cfa8a0c1c2af081f2414604aafee5348ff3"
+      "bytes": 53614,
+      "sha256": "2368425c18f16395ee5b9fc9e233609dc63f40433e5584f55b3f5e3f9459df93"
     },
     {
       "name": "connect-token.en.vtt",
       "kind": "captions",
       "bytes": 438,
-      "sha256": "9aa3aa483846bbe7bd950230c20557ac0af0a0874cb63478f4d6ac6fa4826701"
+      "sha256": "c5003d65fc0d836b919e996e25b1b35cc5e8d3ffc2f4ea525955a1cc75916618"
     },
     {
       "name": "connect-token.webm",
       "kind": "webm",
-      "bytes": 376981,
-      "sha256": "3d2d806b479491c487b8885d427024dcdecb6a9e8f4f4577e7c63185318d35e5"
+      "bytes": 413499,
+      "sha256": "1c680778e5f02e11e11201423c5418ddf5cf4c9dd5eae8b538c0c0f0001e73a7"
     },
     {
       "name": "changes-allowed-light.webp",
       "kind": "screenshot",
-      "bytes": 93802,
-      "sha256": "7427f2ff73c0986bd628491060ac79baed41a76d4295ff67e2365437524ff831",
+      "bytes": 93736,
+      "sha256": "6683eb1599d1f1ea6166283e4e0f016db3d04925489a38d6342217508eef4372",
       "alt": "Settings, AI, AI apps: What AI may do reads Read and change your tasks, with the switch Let AI apps and agents change my tasks on, and Connect an app below it. Under For everyone on this server, the owner's switches AI apps may connect and AI may change tasks are both on."
     },
     {
       "name": "changes-allowed-dark.webp",
       "kind": "screenshot",
-      "bytes": 91754,
-      "sha256": "94bc3728a21ea5bb65b5e017c5bb1d6c6ba7461c719802ac3e85ceb52d7d2cc8",
+      "bytes": 91698,
+      "sha256": "852fdea5e39f3559337469f284f4e2828988f4ec580d094e610896f2bbdfb754",
       "alt": "Settings, AI, AI apps: What AI may do reads Read and change your tasks, with the switch Let AI apps and agents change my tasks on, and Connect an app below it. Under For everyone on this server, the owner's switches AI apps may connect and AI may change tasks are both on."
     },
     {
       "name": "history-light.webp",
       "kind": "screenshot",
-      "bytes": 48616,
-      "sha256": "5ebd97231823ffbf0e8aceef17413415a39dc31339f3fe0649670d21dc128604",
+      "bytes": 48650,
+      "sha256": "acc538ecd9f627a25102d2292325ad9c5b54952eda03fe9132b2a9c23fc82952",
       "alt": "The task Water the tomatoes, now due Friday, with Version history open from its ⋯ menu: the newest version, Rescheduled, made by You through AI assistant (Test script), opened to show Due date 3 Mar struck through, then 7 Mar, with Restore this value and Restore this version; below it the version Created, through the API."
     },
     {
       "name": "history-dark.webp",
       "kind": "screenshot",
-      "bytes": 43004,
-      "sha256": "f80787c6f53f65061dcf269d63f6686350b1fe89fbdbea90001cbef30390d6d1",
+      "bytes": 43012,
+      "sha256": "0d3cce989f3bd6848f2748f9e054bdc8de020d550c23fbe2a8a3986fc3848182",
       "alt": "The task Water the tomatoes, now due Friday, with Version history open from its ⋯ menu: the newest version, Rescheduled, made by You through AI assistant (Test script), opened to show Due date 3 Mar struck through, then 7 Mar, with Restore this value and Restore this version; below it the version Created, through the API."
     }
   ]

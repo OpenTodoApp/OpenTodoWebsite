@@ -1,6 +1,6 @@
 {
-  "release": "1.26.0",
-  "recordedOn": "2026-12-22",
+  "release": "1.27.0",
+  "recordedOn": "2026-12-23",
   "files": [
     {
       "name": "search-light.webp",
@@ -33,9 +33,9 @@
     {
       "name": "search-and-save.mp4",
       "kind": "clip",
-      "bytes": 396556,
-      "sha256": "ef10de82cc3e749535bd87131d792209282c22404608c5d0bb250e05b91ce793",
-      "duration": 16.2,
+      "bytes": 387858,
+      "sha256": "6340f2bdec5d93e35173ce9607cd7adf9cc6e1154275201d3ac67074e0ae4c46",
+      "duration": 16.4,
       "cues": [
         {
           "start": 0.4,
@@ -44,16 +44,16 @@
         },
         {
           "start": 2.47,
-          "end": 5.74,
+          "end": 5.73,
           "text": "Type a word you remember, even one from the notes"
         },
         {
-          "start": 5.74,
-          "end": 7.24,
+          "start": 5.73,
+          "end": 7.23,
           "text": "Enter opens the task"
         },
         {
-          "start": 7.24,
+          "start": 7.23,
           "end": 9.64,
           "text": "A filter query works in the same box"
         },
@@ -64,7 +64,7 @@
         },
         {
           "start": 11.14,
-          "end": 16.2,
+          "end": 16.44,
           "text": "Save it with a name: it is pinned in the sidebar"
         }
       ],
@@ -73,20 +73,20 @@
     {
       "name": "search-and-save-poster.jpg",
       "kind": "poster",
-      "bytes": 33651,
-      "sha256": "934af61da65b9b9d53d00b7c59ac347378dd037e8c495bef134122b9ca0c6c69"
+      "bytes": 33454,
+      "sha256": "7fd807bca6473df53acf376f4233c0c8107009dded53efa5d6178cbb776d469a"
     },
     {
       "name": "search-and-save.en.vtt",
       "kind": "captions",
       "bytes": 416,
-      "sha256": "888c378ef49dc32397960605f5e8978022c8151723d9783b9c03b34be9902599"
+      "sha256": "80d874cfb300ff27661f6dda27347e9fce564193b7691d711a12e4ba6ce54195"
     },
     {
       "name": "search-and-save.webm",
       "kind": "webm",
-      "bytes": 441645,
-      "sha256": "78ed7baeba7625de3d274d3a8b4a1c395930be1e3114a1eaaf05f426cfc76636"
+      "bytes": 449496,
+      "sha256": "a09b0f61745d291ac67d40147534ece7b928dac2b59de30de24937b5eff80858"
     }
   ]
 }

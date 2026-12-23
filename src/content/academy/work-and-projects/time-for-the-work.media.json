@@ -1,13 +1,13 @@
 {
-  "release": "1.26.0",
-  "recordedOn": "2026-12-22",
+  "release": "1.27.0",
+  "recordedOn": "2026-12-23",
   "files": [
     {
       "name": "time-block.mp4",
       "kind": "clip",
-      "bytes": 264710,
-      "sha256": "5ae3b8713585906ad31e1d1cea447c510e1bf760a746dee934aa85f9329dabb0",
-      "duration": 17.2,
+      "bytes": 239839,
+      "sha256": "5cd4790e4efc92d2f700d3666ca97772c3b0c17a832b22fa5e15b1113bfd2141",
+      "duration": 16.2,
       "cues": [
         {
           "start": 0.4,
@@ -16,22 +16,22 @@
         },
         {
           "start": 3.4,
-          "end": 6.59,
+          "end": 5.74,
           "text": "Drag it from Unscheduled onto 14:00"
         },
         {
-          "start": 6.59,
-          "end": 9.93,
+          "start": 5.74,
+          "end": 9.07,
           "text": "It is a block as long as its estimate: 14:00–16:00"
         },
         {
-          "start": 9.93,
-          "end": 12.73,
+          "start": 9.07,
+          "end": 11.87,
           "text": "Need longer? Drag its bottom edge to 16:30"
         },
         {
-          "start": 12.73,
-          "end": 17.16,
+          "start": 11.87,
+          "end": 16.16,
           "text": "Open it: Do now reads Today 14:00–16:30"
         }
       ],
@@ -40,33 +40,33 @@
     {
       "name": "time-block-poster.jpg",
       "kind": "poster",
-      "bytes": 49517,
-      "sha256": "284e55b62aa3a5a5c51cf73c9075abb588574b82aae75213e185154db1f087f0"
+      "bytes": 49320,
+      "sha256": "02fef242063175467e5a0010c2566839c2ae4954f7b2944f55d949855fd97b99"
     },
     {
       "name": "time-block.en.vtt",
       "kind": "captions",
       "bytes": 392,
-      "sha256": "2640dfa5241ef3189eaad7e5d5c233c2b5d3e52bfb46e2db9deb2c2cb9d3bc03"
+      "sha256": "4dd4e92351d5072b1010ddb70910f078a2ea82e3a05c4df234bd3c316a2ab3b0"
     },
     {
       "name": "time-block.webm",
       "kind": "webm",
-      "bytes": 318111,
-      "sha256": "7e86dc3c285974cc6409f484f25e7e5ad9acf882365fedf24a95e10a3928b758"
+      "bytes": 312753,
+      "sha256": "773234011de91033a9327505c22c8472a35bdb3ccdd358c5294baccc1ad6469b"
     },
     {
       "name": "day-plan-light.webp",
       "kind": "screenshot",
-      "bytes": 55886,
-      "sha256": "f6dd96b356afbcab1a181f818bd690be4b24c2f89f7b629c3685990b0d6622cf",
+      "bytes": 55798,
+      "sha256": "594eb287fe24e3a7c02effee0f8f348073bbf7e819c93041458df5d61985f10f",
       "alt": "The Day calendar for Monday 3 March: Answer the office survey waits in the Unscheduled lane; Call Priya about the contract at 10:00, Review the slides for Thursday at 11:00 and Finish the quarterly report as a block from 14:00 to 16:30; the header reads 4h / 8h, the planned time against an 8-hour day."
     },
     {
       "name": "day-plan-dark.webp",
       "kind": "screenshot",
-      "bytes": 54516,
-      "sha256": "225b7f8e97e96ade7fc23fbd67ec4cb163a6eaaa3e12d18a51e46876db7ac50e",
+      "bytes": 54520,
+      "sha256": "ddfdde6b492f858d6b8019ecc7dc363d19224d446d88b4af5b3e876f65179912",
       "alt": "The Day calendar for Monday 3 March: Answer the office survey waits in the Unscheduled lane; Call Priya about the contract at 10:00, Review the slides for Thursday at 11:00 and Finish the quarterly report as a block from 14:00 to 16:30; the header reads 4h / 8h, the planned time against an 8-hour day."
     }
   ]

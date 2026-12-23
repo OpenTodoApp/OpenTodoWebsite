@@ -1,6 +1,6 @@
 {
-  "release": "1.26.0",
-  "recordedOn": "2026-12-22",
+  "release": "1.27.0",
+  "recordedOn": "2026-12-23",
   "files": [
     {
       "name": "this-week-light.webp",
@@ -19,9 +19,9 @@
     {
       "name": "friday-review.mp4",
       "kind": "clip",
-      "bytes": 184284,
-      "sha256": "018e17b5ef59c20ecd1e119295a32eda993e7eca95960364fa91ffe1fa961d1b",
-      "duration": 17.3,
+      "bytes": 192237,
+      "sha256": "c89cf650db9caa290fb46fb9841128ae5940f64c739994e4fcc7ea3145fe057d",
+      "duration": 17.6,
       "cues": [
         {
           "start": 0.4,
@@ -40,17 +40,17 @@
         },
         {
           "start": 8.47,
-          "end": 11.29,
+          "end": 11.27,
           "text": "One project at a time: r marks it reviewed"
         },
         {
-          "start": 11.29,
-          "end": 13.96,
+          "start": 11.27,
+          "end": 13.94,
           "text": "Look ahead: what is due in the next days"
         },
         {
-          "start": 13.96,
-          "end": 17.28,
+          "start": 13.94,
+          "end": 17.56,
           "text": "Finish review records the time"
         }
       ],
@@ -59,20 +59,20 @@
     {
       "name": "friday-review-poster.jpg",
       "kind": "poster",
-      "bytes": 29318,
-      "sha256": "d48ab1a4ab2b8d96bc84f1c68ab8981ae9c487ae28aa3ed15860f83052e795f0"
+      "bytes": 29294,
+      "sha256": "390dfd27480baa368a280f01fccc52cd991ee1d97a4ec9b53a3827ff38dac57e"
     },
     {
       "name": "friday-review.en.vtt",
       "kind": "captions",
       "bytes": 444,
-      "sha256": "6101992eabbb765779d965e5d2fce3cb245ea1af4c11bf179b90bcbf3ae6206f"
+      "sha256": "a107e7c420554977452871cd1ad49a35309eba501860d401728855af09ab5ac6"
     },
     {
       "name": "friday-review.webm",
       "kind": "webm",
-      "bytes": 192772,
-      "sha256": "6b30ce7bc7c606d9ee586e577486a73620cc38711c2ac21ba6f9dc3473cd5449"
+      "bytes": 190560,
+      "sha256": "b36338f227f56378a1870502c9b1e648826b20d25d93a822301e56e9dc8db3a7"
     }
   ]
 }
