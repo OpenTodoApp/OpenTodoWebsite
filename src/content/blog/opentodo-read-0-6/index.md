@@ -1,5 +1,5 @@
 ---
-title: "OpenTodo Read 0.6: podcasts you can read, articles you can listen to"
+title: "Read 0.6: podcasts to read, articles to hear"
 summary: Read also follows sites without a feed now, and works with other RSS apps. What is new in 0.5 and 0.6, and what is still missing.
 publishedAt: 2026-12-23T18:00:00Z
 author: raffaele
