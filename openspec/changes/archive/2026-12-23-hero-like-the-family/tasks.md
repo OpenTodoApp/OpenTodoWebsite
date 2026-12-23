@@ -1,0 +1,2 @@
+- [x] Hero, headline and band
+- [x] Specs and checks

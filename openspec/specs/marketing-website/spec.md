@@ -49,7 +49,7 @@ The site SHALL have a page at `/about/` that says who maintains OpenTodo, when i
 
 ### Requirement: Outcome-first home page
 The home page SHALL open with the outcome for people who use a task app, not with implementation details. Its parts, in this order:
-1. The hero: a headline about the person's day, home and team; a one-sentence promise; Try the demo (primary) and Get OpenTodo (secondary). Nothing else: no store badges, no notes, no label above the headline.
+1. The hero, over the quiet glow and grid of Family's and Read's websites: a headline about the person's day, home and team, its second half in the accent colour as on those two; a one-sentence promise; Try the demo (primary) and Get OpenTodo (secondary). Nothing else: no store badges, no notes, no label above the headline.
 2. The real app of the pinned release: a stage that crossfades the Today, quick-add and board screenshots with their captions (only Today when the visitor prefers reduced motion), with the phone app beside it from 1024 px wide.
 3. Three everyday pillars, each linked to its documentation.
 4. The promises in one compact row, as the differentiators requirement lists them.

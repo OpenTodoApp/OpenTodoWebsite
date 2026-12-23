@@ -16,7 +16,7 @@ export default {
       late: '有两项任务已逾期，',
       soft: '周一的日程已经排满，Mia 回复了你关于旅行的问题。',
       caption: '这就是 OpenTodo 中“今天”的开始方式：用一句话总结最重要的事情，并且完全在你的设备上本地计算生成。',
-      ledeStrong: '为你的一天、你的家和你的团队准备的从容任务清单。',
+      ledeStrongHtml: '为你的一天、你的家和你的团队准备的<span class="accent">从容任务清单。</span>',
       lede: '规划你的一天，让项目井井有条，并与你生活和工作中的伙伴共享列表。',
       tryDemo: '体验演示',
       getStarted: '获取 OpenTodo',

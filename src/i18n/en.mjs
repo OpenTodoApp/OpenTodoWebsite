@@ -15,7 +15,7 @@ export default {
       late: 'Two tasks are late,',
       soft: 'Monday is already full, and Mia answered your question about the trip.',
       caption: 'That\'s how Today starts in OpenTodo: one sentence on what stands out, worked out on your device.',
-      ledeStrong: 'A calm task list for your day, your home and your team.',
+      ledeStrongHtml: 'A calm task list <span class="accent">for your day, your home and your team.</span>',
       lede: 'Plan your day, keep projects in order and share lists with the people you live and work with.',
       tryDemo: 'Try the demo',
       getStarted: 'Get OpenTodo',

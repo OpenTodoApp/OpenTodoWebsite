@@ -15,7 +15,7 @@ export default {
       late: 'Due attività sono in ritardo,',
       soft: 'lunedì è già pieno e Mia ha risposto alla tua domanda sul viaggio.',
       caption: 'Così si apre Oggi in OpenTodo: una frase su ciò che conta, calcolata sul tuo dispositivo.',
-      ledeStrong: 'Una lista di attività tranquilla per la tua giornata, la tua casa e il tuo team.',
+      ledeStrongHtml: 'Una lista di attività tranquilla <span class="accent">per la tua giornata, la tua casa e il tuo team.</span>',
       lede: 'Pianifica la giornata, tieni in ordine i progetti e condividi le liste con le persone con cui vivi e lavori.',
       tryDemo: 'Prova la demo',
       getStarted: 'Ottieni OpenTodo',

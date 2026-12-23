@@ -16,7 +16,7 @@ export default {
       late: 'Twee taken zijn te laat,',
       soft: 'maandag zit al vol, en Mia heeft je vraag over de reis beantwoord.',
       caption: 'Zo begint Vandaag in OpenTodo: één zin over wat opvalt, berekend op je eigen apparaat.',
-      ledeStrong: 'Een rustige takenlijst voor je dag, je huis en je team.',
+      ledeStrongHtml: 'Een rustige takenlijst <span class="accent">voor je dag, je huis en je team.</span>',
       lede: 'Plan je dag, houd projecten op orde en deel lijsten met de mensen met wie je woont en werkt.',
       tryDemo: 'Probeer de demo',
       getStarted: 'OpenTodo gebruiken',

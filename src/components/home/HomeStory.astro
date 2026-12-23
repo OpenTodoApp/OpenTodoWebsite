@@ -55,7 +55,7 @@ const enLink = translated ? 'en' : undefined;
 ---
 <section class="lp-hero" aria-labelledby="hero-title">
   <div class="wrap lp-hero-text" data-home-part="hero">
-    <h1 id="hero-title">{s.hero.ledeStrong}</h1>
+    <h1 id="hero-title" set:html={s.hero.ledeStrongHtml} />
     <p class="lp-lede">{s.hero.lede}</p>
     <div class="cta-row lp-ctas">
       <a class="btn btn-primary btn-large" href={SITE.demo} data-demo>{s.hero.tryDemo} <Icon name="arrow-right" size={18} /></a>
@@ -81,7 +81,7 @@ const enLink = translated ? 'en' : undefined;
 
 {translated && <LangNote lang={lang as any} />}
 
-<section class="lp-sec" id="day" aria-labelledby="day-title" data-home-part="pillars">
+<section class="lp-sec lp-band" id="day" aria-labelledby="day-title" data-home-part="pillars">
   <div class="wrap">
     <h2 id="day-title">{s.day.h2}</h2>
     <ul class="lp-trio">
