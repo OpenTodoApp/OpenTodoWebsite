@@ -16,6 +16,7 @@ import { platforms } from '../../lib/platforms';
 import { SITE } from '../../lib/site';
 import { deployTargets } from '../../lib/start';
 import { msTodoActive } from '../../lib/mstodo';
+import { cheapestPrice } from '../../lib/hosting';
 import { p as strings, href as hrefIn } from '../../i18n/path/index.mjs';
 import { fill } from '../../i18n/dict.mjs';
 
@@ -24,6 +25,9 @@ const { lang = 'en' } = Astro.props;
 const s = strings(lang).start;
 const to = hrefIn(lang);
 const targets = deployTargets(lang);
+// The first question (layered-home): do you have an address? Then the three ways in.
+const price = cheapestPrice();
+const askLinks = [{ href: '#use' }, { href: '/get/run/', hreflang: lang !== 'en' ? 'en' : undefined }, { href: SITE.demo }];
 // Microsoft To Do first until its end date (site-hubs "Microsoft To Do notice").
 const switches = (await getCollection('switch', (e) => e.data.lang === 'en'))
   .sort((a, b) => (msTodoActive() ? Number(b.id === 'microsoft-todo') - Number(a.id === 'microsoft-todo') : 0) || a.data.order - b.data.order);
@@ -36,6 +40,21 @@ const switches = (await getCollection('switch', (e) => e.data.lang === 'en'))
     </div>
   </section>
   {lang !== 'en' && <LangNote lang={lang} />}
+
+  <section class="section start-block get-ask-block" id="ask" aria-labelledby="ask-title">
+    <div class="wrap">
+      <h2 id="ask-title">{s.askH2}</h2>
+      <ul class="lp-ways get-ask">
+        {s.ask.map((a, i) => (
+          <li>
+            <h3>{a.title}</h3>
+            <p>{fill(a.text, { price })}</p>
+            <a class="btn btn-secondary" href={askLinks[i].href} hreflang={askLinks[i].hreflang}>{a.cta}</a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
 
   <section class="section start-block" id="use" aria-labelledby="use-title">
     <div class="wrap split" style="align-items: start">
@@ -83,5 +102,8 @@ const switches = (await getCollection('switch', (e) => e.data.lang === 'en'))
   <EndCta lang={lang} />
 </Base>
 <style>
+  .get-ask-block { padding-top: 0.5rem; }
+  .get-ask { margin-top: 1rem; }
+  @media (min-width: 768px) { .lp-ways.get-ask { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
   .get-community { grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); margin: 1.5rem 0; padding: 0; list-style: none; }
 </style>

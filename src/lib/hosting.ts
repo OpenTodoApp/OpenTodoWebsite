@@ -3,6 +3,14 @@
 export { PIKAPODS_NOTE_DE } from './install.de';
 export const PIKAPODS_NOTE = 'PikaPods shares part of its revenue with the OpenTodo project. You get the same open-source OpenTodo, and you can export your data and move to your own server at any time.';
 
+// The cheapest managed host's monthly price ("$2"), for the pages that name a price but never a
+// host: the home page and /get/ (layered-home). Read from MANAGED_HOSTS, so it follows the hosts.
+export function cheapestPrice(): string {
+  const prices = MANAGED_HOSTS.map((h) => h.price.match(/\$(\d+(?:\.\d+)?)/)).filter((m): m is RegExpMatchArray => !!m).map((m) => Number(m[1]));
+  if (!prices.length) throw new Error('hosting: no managed host has a price in dollars');
+  return `$${Math.min(...prices)}`;
+}
+
 // The facts every option on /get/run/ shows, in this order (hosting-choice-page).
 export const FACTS = ['Cost', 'Setup', 'Updates', 'Backups', 'HTTPS and domain', 'Leaving'] as const;
 export type Facts = Record<(typeof FACTS)[number], string>;

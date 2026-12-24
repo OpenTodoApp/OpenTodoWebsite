@@ -98,12 +98,12 @@ test('the survey strip reads without JavaScript', async ({ page }) => {
 });
 
 // The Microsoft To Do notice (site-hubs) reads without JavaScript, in the page's language, until its end
-// date: one line in the home page's Use it card, never in the header.
+// date: one line in the home page's invited card, never in the header.
 test('the Microsoft To Do notice reads without JavaScript', async ({ page }) => {
   test.skip(!fs.readFileSync('dist/index.html', 'utf8').includes('ms-todo-line'), 'notice ended');
   const post = '/blog/leaving-microsoft-to-do/';
   await page.goto('/de/');
-  const line = page.locator('#get-it .ms-todo-line a');
+  const line = page.locator('#how .ms-todo-line a');
   await expect(line).toHaveText('Von Microsoft To Do wechseln?');
   await expect(line).toHaveAttribute('href', post);
   await expect(line).toHaveAttribute('hreflang', 'en');

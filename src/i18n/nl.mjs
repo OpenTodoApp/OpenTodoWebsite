@@ -17,9 +17,9 @@ export default {
       soft: 'maandag zit al vol, en Mia heeft je vraag over de reis beantwoord.',
       caption: 'Zo begint Vandaag in OpenTodo: één zin over wat opvalt, berekend op je eigen apparaat.',
       ledeStrongHtml: 'Een rustige takenlijst <span class="accent">voor je dag, je huis en je team.</span>',
-      lede: 'Plan je dag, houd projecten op orde en deel lijsten met de mensen met wie je woont en werkt.',
+      lede: "Gratis en open source. Je telefoon en computer blijven gesynchroniseerd via een server die je thuis draait, of huurt vanaf {price} per maand.",
       tryDemo: 'Probeer de demo',
-      getStarted: 'OpenTodo gebruiken',
+      getStarted: "Aan de slag",
       alt: 'Vandaag in OpenTodo: de zin over de dag onder de titel, daaronder de taken op één regel elk, met hun datum, project en labels in uitgelijnde kolommen.',
     },
     day: {
@@ -36,8 +36,6 @@ export default {
     },
     themes: { title: "Maak het van jou.", text: "Kies een thema uit de bibliotheek, of maak je eigen thema in Instellingen › Weergave.", link: "Thema's bekijken" },
     yours: {
-      h2: 'Van jou, voorgoed.',
-      intro: 'Geen OpenTodo-account en geen OpenTodo-cloud. Eén server voor iedereen met wie je <a href="/docs/sharing/">lijsten deelt</a>, en je kunt <a href="/docs/import-export/">met alles vertrekken</a> wanneer je wilt.',
       rows: [
         { title: 'Gratis, helemaal', text: 'Geen niveaus, geen licenties per persoon, geen proefperiode: elke functie voor iedereen op je server, het hele huishouden inbegrepen.', link: 'Wat het kost' },
         { title: 'Op je eigen server', text: 'Eén container en één map met gegevens. Een Raspberry Pi of de kleinste gehuurde server is genoeg.', link: 'Zelf hosten' },
@@ -46,11 +44,77 @@ export default {
         { title: 'AI op jouw voorwaarden', text: 'Uit tenzij je het aanzet. Jouw model, ook lokale; de assistent stelt wijzigingen voor die jij goedkeurt, en elke wijziging kun je ongedaan maken. Je eigen AI-hulpmiddelen koppel je via MCP of de plugin voor Claude Code, met een agenttoken.', link: 'Hoe het werkt' },
       ],
     },
+    how: {
+      "h2": "Zo werkt OpenTodo.",
+      "intro": "Elk apparaat bewaart een volledige kopie van je taken en werkt offline. Een server houdt ze gelijk en bewaart de back-up. Er is geen OpenTodo-cloud: de server is van jou.",
+      "mapLabel": "Je telefoon, computer en browser hebben elk een kopie en synchroniseren via je server.",
+      "devices": [
+        {
+          "title": "Telefoon",
+          "text": "Werkt offline"
+        },
+        {
+          "title": "Computer",
+          "text": "Werkt offline"
+        },
+        {
+          "title": "Browser",
+          "text": "Overal waar je inlogt"
+        }
+      ],
+      "sync": "sync",
+      "server": {
+        "title": "Jouw server",
+        "text": "Houdt elk apparaat bij, maakt back-ups en bewaart de lijsten die je deelt."
+      },
+      "whereTitle": "Waar je server draait",
+      "home": {
+        "price": "Gratis",
+        "title": "Thuis",
+        "text": "Docker, een Raspberry Pi, een NAS of de computer waar je nu achter zit. De eerste keer ongeveer twintig minuten.",
+        "cta": "Zelf draaien"
+      },
+      "hosted": {
+        "price": "Vanaf {price} per maand",
+        "title": "Voor je gehost",
+        "text": "Een aanbieder draait hem voor je, met HTTPS en updates geregeld.",
+        "cta": "Aanbieders vergelijken"
+      },
+      "invited": {
+        "price": "Gratis voor jou",
+        "title": "Je bent uitgenodigd",
+        "text": "Draait iemand een server voor je huishouden of team? Open de link die je kreeg en neem de app voor je telefoon, Windows of Mac, of gebruik de browser.",
+        "cta": "De apps"
+      },
+      "faqTitle": "Veelgestelde vragen",
+      "faq": [
+        {
+          "q": "Is het echt gratis? Heb ik een account nodig?",
+          "a": "Ja, alles, open source onder de AGPL. Er is geen OpenTodo-account en geen OpenTodo-cloud: je logt in op je eigen server, en je kunt altijd <a href=\"/docs/import-export/\">met alles vertrekken</a>."
+        },
+        {
+          "q": "Heb ik een server nodig? Kan het op één computer?",
+          "a": "De apps synchroniseren via een server, en OpenTodo is één klein programma. Het draait op de computer die je gebruikt, op een Raspberry Pi of NAS thuis, of bij een aanbieder vanaf {price} per maand. <a href=\"/get/run/\">Waar het kan draaien</a>"
+        },
+        {
+          "q": "Synchroniseert het tussen mijn telefoon en computer?",
+          "a": "Ja, via je server, zonder cloudopslag om in te stellen. Een taak die je op je telefoon toevoegt, staat binnen seconden op je laptop als beide online zijn. <a href=\"/docs/offline-and-sync/\">Offline en synchronisatie</a>"
+        },
+        {
+          "q": "Werkt het offline?",
+          "a": "Ja. Toevoegen, afvinken en bewerken gaat zonder bereik; wijzigingen gaan mee zodra je weer online bent. Een paar dingen hebben de server nodig, zoals mensen uitnodigen. <a href=\"/docs/offline-and-sync/#working-offline\">Offline werken</a>"
+        },
+        {
+          "q": "Waarom installeert het niet of werkt het niet offline op mijn thuisnetwerk?",
+          "a": "Browsers installeren een app en houden hem offline alleen op een veilig adres: https://, of localhost op de computer van de server. Een gewoon http://-adres op je netwerk werkt alleen online. Geef de server een https-adres, bijvoorbeeld met Tailscale. <a href=\"/docs/self-hosting/docker/#one-address-at-home-and-over-tailscale\">Eén adres thuis en via Tailscale</a>"
+        },
+        {
+          "q": "Kan ik lijsten delen met mijn gezin of team?",
+          "a": "Ja. Nodig mensen uit op je server, deel een project en wijs de taken toe; iedereen gebruikt dezelfde server. <a href=\"/docs/sharing/\">Delen</a>"
+        }
+      ]
+    },
     ways: {
-      h2: 'Gebruik het, of draai het zelf.',
-      intro: 'OpenTodo heeft geen eigen cloud, dus je hoeft je hier nergens voor aan te melden. Je kunt later wisselen; je gegevens gaan mee.',
-      use: { title: 'Gebruik het', text: 'Op je telefoon en computer: App Store, Google Play, Windows, Mac of de browser. Draait iemand een server voor je? Open de uitnodigingslink die je kreeg.', cta: 'Apps downloaden' },
-      run: { title: 'Draai het zelf', text: 'Je eigen server met Docker, op een Raspberry Pi of een NAS, de eerste keer in ongeveer twintig minuten, of een host die het voor je draait.', cta: 'Een server draaien' },
       family: { tag: "Nieuw", text: "Een app voor het huishouden en iedereen die er woont, op je eigen OpenTodo.", link: "Bekijken" },
       community: { title: 'Gemaakt door de community', text: 'Apps die mensen die OpenTodo gebruiken ervoor hebben gebouwd.', cta: 'Bekijk ze allemaal', by: 'door' },
     },

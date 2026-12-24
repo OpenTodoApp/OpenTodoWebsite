@@ -133,18 +133,22 @@ test('the search index and the sitemap list /get/run/', { skip }, () => {
   assert.ok(maps.includes('<loc>https://open-todo.app/get/run/</loc>'), 'sitemap');
 });
 
-// The home page's ways in (landing-hosted-card): four equal cards in every language, the hosted
-// one second, and no PikaPods link in the header or navigation.
-test('every home page ends with two equal paths, Use it and Run it, naming no host (site-hubs)', { skip }, () => {
+// The home page's ways in (layered-home): How OpenTodo works shows three equal cards in every
+// language, at home, hosted and invited, with the cheapest host's price but no host's name, and
+// no PikaPods link in the header or navigation.
+test('every home page shows where the server runs, in three equal cards naming no host (layered-home)', { skip }, () => {
   for (const page of ['index.html', ...['de', 'fr', 'it', 'es', 'pt', 'zh', 'nl'].map((l) => `${l}/index.html`)]) {
     const root = load(path.join(dist, page));
-    const cards = root.querySelectorAll('#get-it .lp-ways > li');
-    assert.equal(cards.length, 2, `${page}: two cards`);
+    const cards = root.querySelectorAll('#how .lp-ways > li');
+    assert.equal(cards.length, 3, `${page}: three cards`);
     const classes = cards.map((li) => li.querySelector('a.btn').getAttribute('class'));
-    assert.equal(classes[0], classes[1], `${page}: equal weight`);
-    assert.match(cards[0].querySelector('a.btn').getAttribute('href'), /\/get\/apps\/$/, `${page}: Use it leads to the apps`);
-    assert.equal(cards[1].querySelector('a.btn').getAttribute('href'), '/get/run/', `${page}: Run it leads to /get/run/`);
-    assert.doesNotMatch(text(root.querySelector('#get-it')), /PikaPods|InstaPods/, `${page}: no host named`);
+    assert.ok(classes.every((c) => c === classes[0]), `${page}: equal weight`);
+    assert.match(cards[0].querySelector('a.btn').getAttribute('href'), /\/get\/run\/self-host\/$/, `${page}: at home leads to self-host`);
+    assert.equal(cards[1].querySelector('a.btn').getAttribute('href'), '/get/run/', `${page}: hosted leads to /get/run/`);
+    assert.match(cards[2].querySelector('a.btn').getAttribute('href'), /\/get\/apps\/$/, `${page}: invited leads to the apps`);
+    assert.match(text(cards[1]), /\$\d/, `${page}: a price`);
+    assert.doesNotMatch(text(root.querySelector('#how')), /PikaPods|InstaPods/, `${page}: no host named`);
+    assert.equal(root.querySelectorAll('#how .how-faq details').length, 6, `${page}: six common questions`);
     assert.equal(root.querySelectorAll('[data-home-part]').length, 5, `${page}: five parts`);
     assert.equal(root.querySelectorAll(`header a[href*="pikapods"], nav a[href*="pikapods"]`).length, 0, `${page}: no PikaPods link in the header or navigation`);
   }

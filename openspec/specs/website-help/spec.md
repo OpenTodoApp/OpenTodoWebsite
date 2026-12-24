@@ -121,10 +121,10 @@ Every App Store or Google Play badge or link on the site outside `/get/apps/` SH
 - **THEN** the Mac steps already bind to `127.0.0.1:8080`, the Windows paragraph gives the PowerShell form, and the section links `/docs/self-hosting/configuration/#server-and-network`
 
 ### Requirement: Desktop links lead to the apps page
-When the pinned release has desktop downloads, the Use it card on the home page in every language SHALL name Windows and Mac among the devices. Its "Get the apps" link SHALL lead to `/get/apps/` in the page's language. The Use it part of `/get/` SHALL link "Windows and Mac" to `/get/apps/#computer`. Neither SHALL say that nothing needs installing, since the downloads are installed programs.
+When the pinned release has desktop downloads, the invited card on the home page in every language SHALL name Windows and Mac among the devices. Its "Get the apps" link SHALL lead to `/get/apps/` in the page's language. The Use it part of `/get/` SHALL link "Windows and Mac" to `/get/apps/#computer`. Neither SHALL say that nothing needs installing, since the downloads are installed programs.
 
 #### Scenario: Home hero
-- **WHEN** a visitor on `/it/` follows "Get the apps" in the Use it card, which took over the hero's store badges
+- **WHEN** a visitor on `/it/` follows "Get the apps" in the invited card, which took over the hero's store badges
 - **THEN** `/it/get/apps/` opens
 
 #### Scenario: Desktop from Get OpenTodo
