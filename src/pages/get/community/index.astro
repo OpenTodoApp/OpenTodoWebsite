@@ -39,10 +39,10 @@ const categories = byCategory().map((c) => ({ ...c, projects: [...c.projects].so
       </header>
       <ul class="community-grid plain">
         <li>
-          <a class="dir-card" href={FAMILY.href} aria-labelledby="family-name">
+          <a class="dir-card" href={FAMILY.href}>
             <Picture src={FAMILY.icon} formats={['avif', 'webp']} widths={[56, 112]} sizes="56px" alt="" class="dir-icon" loading="lazy" />
             <span class="dir-text">
-              <span class="dir-name-row"><h3 id="family-name" class="dir-name">{FAMILY.name}</h3><span class="dir-badge">New</span></span>
+              <span class="dir-name-row"><h3 class="dir-name">{FAMILY.name}</h3><span class="dir-badge">New</span></span>
               <span class="dir-tagline">A home app for the people you live with: chores, shopping and meals</span>
               <span class="dir-meta"><span>by OpenTodo</span><span aria-hidden="true">·</span><span>Phone, tablet</span></span>
             </span>
@@ -63,10 +63,10 @@ const categories = byCategory().map((c) => ({ ...c, projects: [...c.projects].so
         <ul class="community-grid plain">
           {c.projects.map((p) => (
             <li>
-              <a class="dir-card" href={projectHref(p)} aria-labelledby={`${p.slug}-name`}>
+              <a class="dir-card" href={projectHref(p)}>
                 <Picture src={p.icon} formats={['avif', 'webp']} widths={[56, 112]} sizes="56px" alt="" class="dir-icon" loading="lazy" />
                 <span class="dir-text">
-                  <span class="dir-name-row"><h3 id={`${p.slug}-name`} class="dir-name">{p.name}</h3>{p.featured && <span class="dir-badge">Featured</span>}</span>
+                  <span class="dir-name-row"><h3 class="dir-name">{p.name}</h3>{p.featured && <span class="dir-badge">Featured</span>}</span>
                   <span class="dir-tagline">{p.tagline}</span>
                   <span class="dir-meta"><span>by {p.author.name}</span><span aria-hidden="true">·</span><span>{p.platforms.join(', ')}</span></span>
                 </span>

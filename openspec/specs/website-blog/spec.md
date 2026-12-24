@@ -50,6 +50,10 @@ Every post SHALL belong to exactly one category: News, Releases, Development, Ow
 - **WHEN** a visitor opens `/blog/category/read/`
 - **THEN** a page lists only the posts about OpenTodo Read, newest first, those moved from its former blog included
 
+#### Scenario: Two posts that became one
+- **WHEN** someone follows `/blog/opentodo-stays-a-task-manager/`, or its older address on Read's website
+- **THEN** they land on `/blog/opentodo-read/`
+
 #### Scenario: Post without a valid category
 - **WHEN** a post's category is missing or not one of the seven
 - **THEN** the build fails and names the post and the field

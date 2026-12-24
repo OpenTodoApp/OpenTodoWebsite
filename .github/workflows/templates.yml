@@ -86,7 +86,7 @@ jobs:
           name: template-shots
           path: src/assets/template-shots/
       - name: Open a pull request with changed screenshots
-        uses: peter-evans/create-pull-request@84ae59a2cdc2258d6fa0732dd66352dddae2a412 # v7.0.9
+        uses: peter-evans/create-pull-request@197560e40247a4a511e4a792e6dbcfbcabd37b03 # v8.1.4
         with:
           branch: bot/template-screenshots
           commit-message: Refresh template screenshots against the pinned release
