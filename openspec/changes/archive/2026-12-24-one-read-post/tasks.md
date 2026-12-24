@@ -1,0 +1,2 @@
+- [x] One post, its pictures and the redirect
+- [x] Specs and checks
