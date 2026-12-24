@@ -1,12 +1,12 @@
 ---
 title: "Read 0.6: podcasts to read, articles to hear"
 summary: Read also follows sites without a feed now, and works with other RSS apps. What is new in 0.5 and 0.6, and what is still missing.
-publishedAt: 2026-12-23T18:00:00Z
+publishedAt: 2026-12-24T11:00:00Z
 author: raffaele
 category: read
 ---
 
-[The post about 0.4](/blog/opentodo-stays-a-task-manager/) ended with a list of what was missing in Read: podcasts were basic, there was no text to speech, a site without a feed couldn't be followed, and no other reader app could connect to it. Those four are done. Some came with 0.5, which I didn't write about, so this post is about both versions.
+[The post about 0.4](/blog/opentodo-read/) ended with a list of what was missing in Read: podcasts were basic, there was no text to speech, a site without a feed couldn't be followed, and no other reader app could connect to it. Those four are done. Some came with 0.5, which I didn't write about, so this post is about both versions.
 
 As before, Read is a separate app from OpenTodo, and everything here works without AI unless I say otherwise.
 
@@ -64,6 +64,10 @@ When everyone writes about the same thing, you can [mute it](https://read.open-t
   <figcaption>Muting a street for a week.</figcaption>
 </figure>
 
+## On a phone
+
+Read now looks like OpenTodo on a phone: large titles, cards with the first lines of the article, and a few buttons instead of a row of small icons. Hold a card to see what you can do with it, and pull a list down to look for new articles. On a computer the layout is the same as before.
+
 ## Smaller things
 
 - Any web page can go into the memory, also from a site you don't follow.
@@ -79,6 +83,7 @@ When everyone writes about the same thing, you can [mute it](https://read.open-t
 - A [collection](https://read.open-todo.app/docs/guide/collections/) can be shared as a feed.
 - It has the same themes as OpenTodo.
 - If you forget your password, one command on your server gives you a new one.
+- If you keep a lot of articles, Read needs less memory on the server.
 
 The [changelog](https://github.com/OpenTodoApp/OpenTodoRead/blob/main/CHANGELOG.md) has everything.
 
