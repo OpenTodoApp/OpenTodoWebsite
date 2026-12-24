@@ -16,9 +16,9 @@ export default {
       soft: 'lundi est déjà complet, et Mia a répondu à votre question sur le voyage.',
       caption: 'C\'est ainsi que commence Aujourd\'hui dans OpenTodo : une phrase sur ce qui compte, calculée sur votre appareil.',
       ledeStrongHtml: 'Une liste de tâches sereine <span class="accent">pour votre journée, votre foyer et votre équipe.</span>',
-      lede: 'Planifiez votre journée, gardez vos projets en ordre et partagez des listes avec les personnes avec qui vous vivez et travaillez.',
+      lede: "Gratuit et open source. Téléphone et ordinateur restent synchronisés via un serveur chez vous, ou loué dès {price} par mois.",
       tryDemo: 'Essayer la démo',
-      getStarted: 'Obtenir OpenTodo',
+      getStarted: "Commencer",
       alt: 'La vue Aujourd’hui d’OpenTodo : la phrase sur la journée sous le titre, puis les tâches, une par ligne, avec leurs dates, projets et étiquettes en colonnes alignées.',
     },
     day: {
@@ -35,8 +35,6 @@ export default {
     },
     themes: { title: "À votre image.", text: "Choisissez un thème dans la bibliothèque, ou créez le vôtre dans Réglages › Apparence.", link: "Voir les thèmes" },
     yours: {
-      h2: 'À vous, pour de bon.',
-      intro: 'Pas de compte OpenTodo ni de cloud OpenTodo. Un seul serveur pour toutes les personnes avec qui vous <a href="/docs/sharing/">partagez des listes</a>, et vous pouvez <a href="/docs/import-export/">partir avec tout</a> quand vous le souhaitez.',
       rows: [
         { title: 'Gratuit, en entier', text: 'Pas de paliers, pas de sièges, pas d’essai : chaque fonctionnalité pour toutes les personnes de votre serveur, toute la maison comprise.', link: 'Ce que ça coûte' },
         { title: 'Sur votre serveur', text: 'Un conteneur et un dossier de données. Un Raspberry Pi ou le plus petit serveur loué suffit.', link: 'Auto-hébergement' },
@@ -45,11 +43,77 @@ export default {
         { title: 'L’IA à vos conditions', text: 'Désactivée tant que vous ne l’activez pas. Votre modèle, local aussi ; l’assistant propose des changements que vous approuvez, et chaque changement peut être annulé. Vos propres outils d’IA se connectent via MCP ou le plugin Claude Code avec un jeton d’agent.', link: 'Comment ça marche' },
       ],
     },
+    how: {
+      "h2": "Comment marche OpenTodo.",
+      "intro": "Chaque appareil garde une copie complète de vos tâches et marche hors ligne. Un serveur les tient à jour et garde la sauvegarde. Pas de cloud OpenTodo : le serveur est à vous.",
+      "mapLabel": "Votre téléphone, votre ordinateur et votre navigateur gardent chacun une copie et se synchronisent via votre serveur.",
+      "devices": [
+        {
+          "title": "Téléphone",
+          "text": "Fonctionne hors ligne"
+        },
+        {
+          "title": "Ordinateur",
+          "text": "Fonctionne hors ligne"
+        },
+        {
+          "title": "Navigateur",
+          "text": "Partout où vous vous connectez"
+        }
+      ],
+      "sync": "sync",
+      "server": {
+        "title": "Votre serveur",
+        "text": "Tient chaque appareil à jour, sauvegarde et garde les listes que vous partagez."
+      },
+      "whereTitle": "Où tourne votre serveur",
+      "home": {
+        "price": "Gratuit",
+        "title": "Chez vous",
+        "text": "Docker, un Raspberry Pi, un NAS ou l’ordinateur que vous utilisez. Une vingtaine de minutes la première fois.",
+        "cta": "L’héberger vous-même"
+      },
+      "hosted": {
+        "price": "Dès {price} par mois",
+        "title": "Hébergé pour vous",
+        "text": "Un hébergeur le fait tourner pour vous, HTTPS et mises à jour compris.",
+        "cta": "Comparer les hébergeurs"
+      },
+      "invited": {
+        "price": "Gratuit pour vous",
+        "title": "On vous a invité",
+        "text": "Quelqu’un fait tourner un serveur pour votre foyer ou votre équipe ? Ouvrez le lien reçu, puis prenez l’app pour téléphone, Windows ou Mac, ou le navigateur.",
+        "cta": "Obtenir les apps"
+      },
+      "faqTitle": "Questions fréquentes",
+      "faq": [
+        {
+          "q": "C’est vraiment gratuit ? Faut-il un compte ?",
+          "a": "Oui, tout, en open source sous licence AGPL. Il n’y a ni compte ni cloud OpenTodo : vous vous connectez à votre propre serveur, et vous pouvez <a href=\"/docs/import-export/\">partir avec tout</a> quand vous voulez."
+        },
+        {
+          "q": "Faut-il un serveur ? Et sur un seul ordinateur ?",
+          "a": "Les apps se synchronisent via un serveur, et OpenTodo est un seul petit programme. Il peut tourner sur l’ordinateur que vous utilisez, sur un Raspberry Pi ou un NAS chez vous, ou chez un hébergeur dès {price} par mois. <a href=\"/get/run/\">Où le faire tourner</a>"
+        },
+        {
+          "q": "Se synchronise-t-il entre téléphone et ordinateur ?",
+          "a": "Oui, via votre serveur, sans stockage cloud à configurer. Une tâche ajoutée sur le téléphone apparaît sur l’ordinateur en quelques secondes quand les deux sont en ligne. <a href=\"/docs/offline-and-sync/\">Hors ligne et synchronisation</a>"
+        },
+        {
+          "q": "Fonctionne-t-il hors ligne ?",
+          "a": "Oui. Ajoutez, cochez et modifiez sans réseau ; les changements partent dès que vous êtes de nouveau en ligne. Quelques actions demandent le serveur, comme inviter quelqu’un. <a href=\"/docs/offline-and-sync/#working-offline\">Travailler hors ligne</a>"
+        },
+        {
+          "q": "Pourquoi ni installation ni hors-ligne sur mon réseau local ?",
+          "a": "Les navigateurs n’installent une app et ne la gardent hors ligne que sur une adresse sécurisée : https://, ou localhost sur l’ordinateur du serveur. Une simple adresse http:// sur votre réseau ne marche qu’en ligne. Donnez au serveur une adresse https, par exemple avec Tailscale. <a href=\"/docs/self-hosting/docker/#one-address-at-home-and-over-tailscale\">Une adresse chez soi et via Tailscale</a>"
+        },
+        {
+          "q": "Puis-je partager des listes avec famille ou équipe ?",
+          "a": "Oui. Invitez des personnes sur votre serveur, partagez un projet et attribuez ses tâches ; tout le monde utilise le même serveur. <a href=\"/docs/sharing/\">Partage</a>"
+        }
+      ]
+    },
     ways: {
-      h2: 'L’utiliser, ou l’héberger.',
-      intro: 'OpenTodo n’a pas de cloud à lui : il n’y a donc rien à quoi s’inscrire ici. Vous pourrez changer plus tard ; vos données vous suivent.',
-      use: { title: 'L’utiliser', text: 'Sur votre téléphone et votre ordinateur : App Store, Google Play, Windows, Mac ou le navigateur. Quelqu’un héberge un serveur pour vous ? Ouvrez le lien d’invitation reçu.', cta: 'Obtenir les apps' },
-      run: { title: 'L’héberger', text: 'Votre propre serveur avec Docker, sur un Raspberry Pi ou un NAS, en une vingtaine de minutes la première fois, ou un hébergeur qui s’en charge pour vous.', cta: 'Héberger un serveur' },
       family: { tag: "Nouveau", text: "Une app pour la maison et celles et ceux qui y vivent, sur votre OpenTodo.", link: "La découvrir" },
       community: { title: 'Fait par la communauté', text: 'Des apps créées pour OpenTodo par celles et ceux qui l’utilisent.', cta: 'Tout voir', by: 'par' },
     },

@@ -16,9 +16,9 @@ export default {
       soft: 'el lunes ya está completo y Mia ha respondido a tu pregunta sobre el viaje.',
       caption: 'Así empieza Hoy en OpenTodo: una frase sobre lo que destaca, calculada en tu dispositivo.',
       ledeStrongHtml: 'Una lista de tareas tranquila <span class="accent">para tu día, tu casa y tu equipo.</span>',
-      lede: 'Planifica tu día, mantén tus proyectos en orden y comparte listas con las personas con las que vives y trabajas.',
+      lede: "Gratis y de código abierto. Tu móvil y tu ordenador se mantienen sincronizados a través de un servidor que tienes en casa, o que alquilas desde {price} al mes.",
       tryDemo: 'Probar la demo',
-      getStarted: 'Consigue OpenTodo',
+      getStarted: "Empezar",
       alt: 'La vista Hoy de OpenTodo: la frase sobre el día bajo el título y, debajo, las tareas en una línea cada una, con sus fechas, proyectos y etiquetas en columnas alineadas.',
     },
     day: {
@@ -35,8 +35,6 @@ export default {
     },
     themes: { title: "Hazlo tuyo.", text: "Elige un tema de la biblioteca o crea el tuyo en Ajustes › Apariencia.", link: "Ver los temas" },
     yours: {
-      h2: 'Tuyo, para siempre.',
-      intro: 'Sin cuenta de OpenTodo y sin nube de OpenTodo. Un solo servidor para todas las personas con las que <a href="/docs/sharing/">compartes listas</a>, y puedes <a href="/docs/import-export/">irte con todo</a> cuando quieras.',
       rows: [
         { title: 'Gratis, todo', text: 'Sin planes, sin licencias por usuario, sin periodo de prueba: todas las funciones para todas las personas de tu servidor, toda la casa incluida.', link: 'Lo que cuesta' },
         { title: 'En tu servidor', text: 'Un contenedor y una carpeta de datos. Basta una Raspberry Pi o el servidor de alquiler más pequeño.', link: 'Alojarlo tú' },
@@ -45,11 +43,77 @@ export default {
         { title: 'La IA en tus términos', text: 'Apagada hasta que tú la enciendas. Tu modelo, también local; el asistente propone cambios que tú apruebas, y cada cambio se puede deshacer. Tus propias herramientas de IA se conectan por MCP o con el plugin de Claude Code con un token de agente.', link: 'Cómo funciona' },
       ],
     },
+    how: {
+      "h2": "Cómo funciona OpenTodo.",
+      "intro": "Cada uno de tus dispositivos guarda una copia completa de tus tareas y funciona sin conexión. Un servidor los mantiene al día y guarda la copia de seguridad. No hay nube de OpenTodo: el servidor es tuyo.",
+      "mapLabel": "Tu móvil, tu ordenador y tu navegador guardan cada uno una copia y se sincronizan a través de tu servidor.",
+      "devices": [
+        {
+          "title": "Móvil",
+          "text": "Funciona sin conexión"
+        },
+        {
+          "title": "Ordenador",
+          "text": "Funciona sin conexión"
+        },
+        {
+          "title": "Navegador",
+          "text": "Donde inicies sesión"
+        }
+      ],
+      "sync": "sync",
+      "server": {
+        "title": "Tu servidor",
+        "text": "Mantiene al día cada dispositivo, hace copias de seguridad y guarda las listas que compartes."
+      },
+      "whereTitle": "Dónde funciona tu servidor",
+      "home": {
+        "price": "Gratis",
+        "title": "En casa",
+        "text": "Docker, una Raspberry Pi, un NAS o el ordenador que usas. Unos veinte minutos la primera vez.",
+        "cta": "Gestiónalo tú"
+      },
+      "hosted": {
+        "price": "Desde {price} al mes",
+        "title": "Alojado para ti",
+        "text": "Un proveedor lo gestiona por ti, con HTTPS y actualizaciones incluidas.",
+        "cta": "Comparar proveedores"
+      },
+      "invited": {
+        "price": "Gratis para ti",
+        "title": "Te han invitado",
+        "text": "¿Alguien gestiona un servidor para tu casa o tu equipo? Abre el enlace que te envió y luego instala la app en el móvil, Windows o Mac, o usa el navegador.",
+        "cta": "Obtener las apps"
+      },
+      "faqTitle": "Preguntas frecuentes",
+      "faq": [
+        {
+          "q": "¿De verdad es gratis? ¿Necesito una cuenta?",
+          "a": "Sí, todo, de código abierto con licencia AGPL. No hay cuenta ni nube de OpenTodo: inicias sesión en tu propio servidor y puedes <a href=\"/docs/import-export/\">irte con todo</a> cuando quieras."
+        },
+        {
+          "q": "¿Necesito un servidor? ¿Puedo usarlo en un solo ordenador?",
+          "a": "Las apps se sincronizan a través de un servidor, y OpenTodo es un único programa pequeño. Puede funcionar en el ordenador que usas, en una Raspberry Pi o un NAS en casa, o en un proveedor desde {price} al mes. <a href=\"/get/run/\">Dónde ejecutarlo</a>"
+        },
+        {
+          "q": "¿Se sincroniza entre mi móvil y mi ordenador?",
+          "a": "Sí, a través de tu servidor, sin almacenamiento en la nube que configurar. Una tarea añadida en el móvil aparece en el portátil en segundos si ambos están conectados. <a href=\"/docs/offline-and-sync/\">Sin conexión y sincronización</a>"
+        },
+        {
+          "q": "¿Funciona sin conexión?",
+          "a": "Sí. Añade, completa y edita sin cobertura; los cambios se envían cuando vuelves a tener conexión. Algunas cosas necesitan el servidor, como invitar a personas. <a href=\"/docs/offline-and-sync/#working-offline\">Trabajar sin conexión</a>"
+        },
+        {
+          "q": "¿Por qué no se instala ni funciona sin conexión en mi red de casa?",
+          "a": "Los navegadores solo instalan una app y la mantienen sin conexión en una dirección segura: https://, o localhost en el ordenador del servidor. Una dirección http:// normal en tu red solo funciona con conexión. Dale al servidor una dirección https, por ejemplo con Tailscale. <a href=\"/docs/self-hosting/docker/#one-address-at-home-and-over-tailscale\">Una dirección en casa y con Tailscale</a>"
+        },
+        {
+          "q": "¿Puedo compartir listas con mi familia o mi equipo?",
+          "a": "Sí. Invita a personas a tu servidor, comparte un proyecto y asigna sus tareas; todos usan el mismo servidor. <a href=\"/docs/sharing/\">Compartir</a>"
+        }
+      ]
+    },
     ways: {
-      h2: 'Úsalo, o alójalo.',
-      intro: 'OpenTodo no tiene una nube propia, así que aquí no hay nada en lo que registrarse. Más adelante puedes cambiar; tus datos van contigo.',
-      use: { title: 'Úsalo', text: 'En tu móvil y tu ordenador: App Store, Google Play, Windows, Mac o el navegador. ¿Alguien tiene un servidor para ti? Abre el enlace de invitación que te envió.', cta: 'Consigue las apps' },
-      run: { title: 'Alójalo', text: 'Tu propio servidor con Docker, en una Raspberry Pi o un NAS, en unos veinte minutos la primera vez, o un proveedor que lo aloja por ti.', cta: 'Aloja un servidor' },
       family: { tag: "Nuevo", text: "Una app para la casa y quienes viven en ella, en tu OpenTodo.", link: "Descúbrela" },
       community: { title: 'Hecho por la comunidad', text: 'Apps que crearon para OpenTodo las personas que lo usan.', cta: 'Verlas todas', by: 'de' },
     },

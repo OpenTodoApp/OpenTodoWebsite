@@ -186,6 +186,12 @@ export default {
     description: 'OpenTodo {version} holen: die Apps für Handy und Computer, ein Server, den jemand für dich betreibt, die Demo oder dein eigener Server mit Docker, Umbrel, Unraid, TrueNAS und {more} weiteren.',
     h1: 'OpenTodo holen',
     lede: 'Nutze es auf deinen Geräten oder betreib den Server, über den es synchronisiert. OpenTodo hat keine eigene Cloud, hier gibt es also nichts zu registrieren.',
+    askH2: 'Hast du schon eine OpenTodo-Adresse?',
+    ask: [
+      { title: 'Ja, ich habe eine bekommen', text: 'Installiere die App auf Handy und Computer und melde dich unter dieser Adresse an.', cta: 'Apps holen' },
+      { title: 'Nein, ich brauche einen Server', text: 'Betreib deinen eigenen kostenlos oder miete einen ab {price} im Monat. Die App synchronisiert darüber.', cta: 'Wo er laufen kann' },
+      { title: 'Ich schaue nur', text: 'Die Demo braucht kein Konto und keine Installation.', cta: 'Demo ausprobieren' },
+    ],
     useH2: 'Nutzen',
     useLede: 'Die ganze App auf jedem Gerät, offline und mit Erinnerungen.',
     apps: 'App Store, Google Play, Windows und Mac',

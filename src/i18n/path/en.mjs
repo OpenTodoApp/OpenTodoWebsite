@@ -186,6 +186,12 @@ export default {
     description: 'Get OpenTodo {version}: the apps for your phone and computer, a server someone runs for you, the demo, or your own server on Docker, Umbrel, Unraid, TrueNAS and {more} more.',
     h1: 'Get OpenTodo',
     lede: 'Use it on your devices, or run the server it syncs through. OpenTodo has no cloud of its own, so there is nothing to sign up for here.',
+    askH2: 'Do you have an OpenTodo address?',
+    ask: [
+      { title: 'Yes, someone sent me one', text: 'Install the app on your phone and computer, and sign in at that address.', cta: 'Get the apps' },
+      { title: 'No, I need a server', text: 'Run your own for free, or rent one from {price} a month. The app syncs through it.', cta: 'Where to run it' },
+      { title: 'Just looking', text: 'The demo needs no account and nothing to install.', cta: 'Try the demo' },
+    ],
     useH2: 'Use it',
     useLede: 'The full app on every device, offline, with reminders.',
     apps: 'App Store, Google Play, Windows and Mac',

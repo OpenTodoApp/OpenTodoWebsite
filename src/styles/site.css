@@ -168,7 +168,7 @@ pre code { background: none; border: 0; padding: 0; font-size: 0.875rem; }
 .header-tools > .header-new { display: none; }
 .header-new-menu { margin: 0.5rem 0; font-size: 1rem; min-height: 44px; padding-right: 1rem; }
 @media (min-width: 1200px) { .header-tools > .header-new { display: inline-flex; } }
-/* The Microsoft To Do notice: one line in the home page's Use it card (site-hubs). */
+/* The Microsoft To Do notice: one line in the home page's invited card (site-hubs, layered-home). */
 .ms-todo-line { margin: 0.5rem 0 0; font-size: 0.9375rem; }
 .get-aside { display: grid; gap: 0.75rem; align-content: start; }
 .get-aside p { margin: 0; }
@@ -780,6 +780,7 @@ a.btn-discord, a.btn-discord:hover, a.btn-discord:visited { color: #fff; text-de
    same order, the steps folded. Other hosts follow in one quiet line each. */
 .hosting-options-block { padding-top: 0.5rem; }
 .hosting-order { color: var(--muted); font-size: 1.0625rem; margin: 0.75rem 0 0; }
+.hosting-need { max-width: 44rem; margin: 0.5rem 0 0; color: var(--text); }
 .hosting-options { display: grid; gap: 1rem; }
 .hosting-option { display: flex; flex-direction: column; min-width: 0; padding: 1.5rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--raised); }
 .hosting-top { display: flex; flex-direction: column; align-items: flex-start; padding-bottom: 1.25rem; margin-bottom: 1.25rem; border-bottom: 1px solid var(--line); }
@@ -1329,18 +1330,73 @@ h2.as-h3 { font-size: 1.0625rem; letter-spacing: -0.01em; font-weight: 600; }
   .api-rail-list { display: grid !important; }
 }
 
-/* Home page in five parts (site-hubs): the promises as one row of links, then two equal paths. */
+/* How OpenTodo works (layered-home): devices and your server, the promises, where the server runs
+   with its price, then common questions as <details> that open without JavaScript. */
+.how-map { display: grid; grid-template-columns: minmax(0, 1.2fr) auto minmax(0, 1fr); align-items: center; gap: 1rem; margin: 1.75rem 0 0; }
+.how-devs { display: grid; gap: 0.6rem; }
+.how-devs li, .how-server { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 0.75rem; align-items: center; padding: 0.85rem 1rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+.how-devs .icon, .how-server .icon { grid-row: span 2; color: var(--accent-text); }
+.how-devs strong, .how-server strong { color: var(--strong); }
+.how-devs span, .how-server span { color: var(--muted); font-size: 0.9375rem; }
+.how-server { padding: 1.5rem; border: 2px solid var(--accent); }
+.how-server strong { font-size: 1.125rem; }
+.how-link { position: relative; display: flex; align-items: center; justify-content: center; align-self: stretch; min-width: 6rem; }
+.how-link::before { content: ""; position: absolute; inset-inline: 0; top: 50%; border-top: 2px dashed var(--accent); }
+.how-link span { position: relative; padding: 0 0.5rem; background: var(--band); color: var(--accent-text); font-size: 0.875rem; font-weight: 600; }
+.how-sub { margin: 2.5rem 0 0; font-size: 1.25rem; }
+.lp-ways.how-ways { grid-template-columns: minmax(0, 1fr); margin-top: 1rem; }
+@media (min-width: 768px) { .lp-ways.how-ways { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.how-price { font-size: 1.5rem; font-weight: 700; letter-spacing: -0.02em; color: var(--strong); }
+.how-ways h4 { margin: 0; font-size: 1rem; color: var(--muted); }
+.how-ways .ms-todo-line { margin-top: 0.75rem; }
+#how .lp-family { margin-top: 1rem; }
+.how-faq { max-width: 48rem; margin-top: 0.75rem; border-top: 1px solid var(--line); }
+.how-faq details { border-bottom: 1px solid var(--line); }
+.how-faq summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; list-style: none; min-height: 44px; padding: 0.6rem 0; cursor: pointer; font-weight: 600; color: var(--strong); }
+.how-faq summary::-webkit-details-marker { display: none; }
+.how-faq summary .icon { flex: none; color: var(--muted); transition: transform 0.15s; }
+.how-faq details[open] summary .icon { transform: rotate(180deg); }
+@media (prefers-reduced-motion: reduce) { .how-faq summary .icon { transition: none; } }
+.how-faq p { max-width: 42rem; margin: 0 0 1rem; }
+@media (max-width: 767px) {
+  .how-map { grid-template-columns: minmax(0, 1fr); gap: 0; margin-top: 1rem; }
+  .how-devs { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.5rem; }
+  .how-devs li { grid-template-columns: minmax(0, 1fr); justify-items: center; row-gap: 0.15rem; padding: 0.6rem 0.35rem; text-align: center; }
+  .how-devs .icon { grid-row: auto; }
+  .how-devs span { font-size: 0.8125rem; line-height: 1.3; }
+  .how-link { min-width: 0; min-height: 2.25rem; }
+  .how-link::before { inset-inline: auto; left: 50%; top: 0; bottom: 0; border-top: 0; border-left: 2px dashed var(--accent); }
+  .how-server { padding: 1rem; }
+  .how-sub { margin-top: 1.75rem; font-size: 1.125rem; }
+  .how-ways li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; column-gap: 0.75rem; row-gap: 0.1rem; padding: 0.85rem 1rem; }
+  .how-ways .how-price { grid-column: 1; font-size: 1.125rem; }
+  .how-ways h4 { grid-column: 1; }
+  .how-ways p { grid-column: 1 / -1; margin: 0.35rem 0 0; font-size: 0.875rem; }
+  .how-ways li:not(:last-child) p { display: none; }
+  .how-ways .btn { grid-column: 2; grid-row: 1 / span 2; }
+  .how-ways .ms-todo-line { grid-column: 1 / -1; margin-top: 0.4rem; }
+  .lp-ways.how-ways { gap: 0.5rem; margin-top: 0.75rem; }
+  .how-ways li { padding: 0.7rem 0.9rem; }
+  .how-link { min-height: 1.75rem; }
+  .how-sub { margin-top: 1.5rem; }
+  #how .lp-promises { flex-wrap: nowrap; overflow-x: auto; margin-top: 1rem; padding-bottom: 0.25rem; scrollbar-width: none; }
+  #how .lp-promises li { flex: none; }
+  .how-faq summary { padding: 0.45rem 0; font-size: 0.9375rem; line-height: 1.35; }
+}
+
+/* Home page in five parts (site-hubs): the promises as one row of links. */
 .lp-promises { list-style: none; margin: 1.25rem 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.5rem; }
 .lp-promises a { display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.5rem 0.85rem; border: 1px solid var(--line); border-radius: 999px; color: var(--strong); text-decoration: none; font-weight: 500; min-height: 24px; }
 .lp-promises a:hover { border-color: var(--accent); }
-.lp-ways.lp-ways-2 { grid-template-columns: minmax(0, 1fr); }
-@media (min-width: 768px) { .lp-ways.lp-ways-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-.lp-ways-2 .ms-todo-line { margin-top: 0.75rem; }
 .lp-sec#get-it .lp-news { margin-top: 2.5rem; }
 /* Phones: tighter rhythm, so the five parts stay within five screens in every language (site-hubs "Home page length"). */
 @media (max-width: 767px) {
   .lp-sec { padding-block: 1.5rem; }
-  .lp-trio { gap: 1rem; }
+  /* layered-home: on phones the pillars are three linked titles; the stage above shows them at work. */
+  .lp-trio { gap: 0.75rem; margin-top: 1.25rem; }
+  .lp-trio li { display: flex; align-items: center; gap: 0.6rem; }
+  .lp-trio h3 { margin: 0; font-size: 1rem; }
+  .lp-trio p { display: none; }
   .lp-ways li { padding: 1.1rem; }
   .lp-sec#get-it .lp-news { margin-top: 1.25rem; }
   .lp-news .post-rows > li:nth-child(n + 3) { display: none; }
