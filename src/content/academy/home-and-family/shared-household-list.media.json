@@ -1,12 +1,12 @@
 {
-  "release": "1.28.0",
-  "recordedOn": "2026-12-23",
+  "release": "1.29.0",
+  "recordedOn": "2026-12-25",
   "files": [
     {
       "name": "share-home.mp4",
       "kind": "clip",
-      "bytes": 266681,
-      "sha256": "68f864b663bd56435503a951e004a9a99c5f2eb75284954bb51f46bec4abb1a5",
+      "bytes": 250781,
+      "sha256": "cb25836e5e803acbabc22dfebeed2b7f38746dc504ce81b73b8f8d92959f587b",
       "duration": 17.5,
       "cues": [
         {
@@ -26,11 +26,11 @@
         },
         {
           "start": 8.07,
-          "end": 10.2,
+          "end": 10.21,
           "text": "Alex signs in: a dot on the bell"
         },
         {
-          "start": 10.2,
+          "start": 10.21,
           "end": 12.74,
           "text": "Alex opens the bell and selects Accept"
         },
@@ -45,20 +45,20 @@
     {
       "name": "share-home-poster.jpg",
       "kind": "poster",
-      "bytes": 26261,
-      "sha256": "55b915634ac6900caf0d5f8c978cdb22e4618257b93d4e374f0055c516b152d3"
+      "bytes": 26699,
+      "sha256": "41271dfa15c00111dd66f446bace3718bedf467b839846f1846a2b81e3f313d7"
     },
     {
       "name": "share-home.en.vtt",
       "kind": "captions",
       "bytes": 442,
-      "sha256": "a0463df944a8dbe418e0be0a68ed3540d71b67f84f4ce9fbbb9fa4cbc14131c2"
+      "sha256": "3358dd924178d78ae0da4e4e136ec673a25763458b78a7c784948710d5d6363f"
     },
     {
       "name": "share-home.webm",
       "kind": "webm",
-      "bytes": 264578,
-      "sha256": "a9050e62501886955d9ddb03725289beb36fd2db0033d9cb96cdb2c46b9d8220"
+      "bytes": 262077,
+      "sha256": "21856c72acb13d2afef0bef42d60d0326a5f31b07f47f323b4265c56ef587f22"
     },
     {
       "name": "members-light.webp",
@@ -77,15 +77,15 @@
     {
       "name": "shared-list-light.webp",
       "kind": "screenshot",
-      "bytes": 37734,
-      "sha256": "925c5014bb2e5b144d775b16417305a7da92718be2b6c577a8241d8073d5e55e",
+      "bytes": 38088,
+      "sha256": "3406879c99264851cbcd4f894efbf4fb75a90d4e673d6274853b8ae7ba369d3b",
       "alt": "The Home project with five household jobs, from Book the boiler service on Thursday to Take the old sofa to the tip; in the sidebar Home has the people icon of a shared project."
     },
     {
       "name": "shared-list-dark.webp",
       "kind": "screenshot",
-      "bytes": 36782,
-      "sha256": "a3e10e1d5ee6814f9f028c70f4677e1bd2551418d76db2d8f662f600f3e121ac",
+      "bytes": 37098,
+      "sha256": "4886c36c198ecfa70a9d6b61963a04e779c56beb6153de7c6be0f0066fde2b20",
       "alt": "The Home project with five household jobs, from Book the boiler service on Thursday to Take the old sofa to the tip; in the sidebar Home has the people icon of a shared project."
     }
   ]

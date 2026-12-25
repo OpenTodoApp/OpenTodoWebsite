@@ -1,6 +1,6 @@
 {
-  "release": "1.28.0",
-  "recordedOn": "2026-12-23",
+  "release": "1.29.0",
+  "recordedOn": "2026-12-25",
   "files": [
     {
       "name": "list-settings-light.webp",
@@ -19,9 +19,9 @@
     {
       "name": "bring-it-back.mp4",
       "kind": "clip",
-      "bytes": 132422,
-      "sha256": "7a6beb4b4c73119245e5bded9863e3eaacd992ab9b25d5d7044dc91dadb008d1",
-      "duration": 16.6,
+      "bytes": 134373,
+      "sha256": "e6af298a1a59234eca539c129ac6b8c898235ceaf6d8701aa252ee9bc65d973b",
+      "duration": 16.7,
       "cues": [
         {
           "start": 0.4,
@@ -45,7 +45,7 @@
         },
         {
           "start": 11.8,
-          "end": 16.64,
+          "end": 16.72,
           "text": "Something new, Greek yoghurt, finds its own aisle"
         }
       ],
@@ -54,33 +54,33 @@
     {
       "name": "bring-it-back-poster.jpg",
       "kind": "poster",
-      "bytes": 31172,
-      "sha256": "484c382fa6dfb86565b4a6bd7abf1b193f848442b163c4d631cd06f938e0836d"
+      "bytes": 31888,
+      "sha256": "b305ec327edff2d1bea3d413656d97dace56c38768eecd925336dbbe53baa210"
     },
     {
       "name": "bring-it-back.en.vtt",
       "kind": "captions",
       "bytes": 401,
-      "sha256": "bcb6e07995b63dd529c3914665c5eada5785a6110ba6dae2609721c750bb4fd6"
+      "sha256": "b61b0ecc7b33cd04d10eb575328721b9ec5f876b202657cfc6725708271e4577"
     },
     {
       "name": "bring-it-back.webm",
       "kind": "webm",
-      "bytes": 143585,
-      "sha256": "784a3ea3d26955d7c8e5b4f65e0aad04b82cb5935b06c3699ff204e3e8f8c00c"
+      "bytes": 158883,
+      "sha256": "8a54d628ec65470d6c3eb1f53561ab066ab426be716d281a9ef0b036a8a9de09"
     },
     {
       "name": "groceries-light.webp",
       "kind": "screenshot",
-      "bytes": 31146,
-      "sha256": "29723c731c8a25ee0c3ddb2e10779c503eb10f6a5961a6d96d9b97a0da2e26a9",
+      "bytes": 30332,
+      "sha256": "cfc0d4c152463b8dd5b003e15e66d160b5af7996d7a45412416de936834b1dc1",
       "alt": "The Groceries list in aisle order: Produce with Spinach, Bakery empty, Dairy and eggs with Milk, Eggs and Greek yoghurt, Pantry with Porridge oats, and the Completed group at the end with Sourdough bread, Butter and Bananas crossed out, ready for next week."
     },
     {
       "name": "groceries-dark.webp",
       "kind": "screenshot",
-      "bytes": 31418,
-      "sha256": "09b73d18685d937068abe9ee82a2f95ab02f2f51c76f72e6c47e3e5986f243b3",
+      "bytes": 29314,
+      "sha256": "0bdac9c0b254fb9ebaf5bf738a6618dc14663f8c67dd2a3900911dc19a37e2c6",
       "alt": "The Groceries list in aisle order: Produce with Spinach, Bakery empty, Dairy and eggs with Milk, Eggs and Greek yoghurt, Pantry with Porridge oats, and the Completed group at the end with Sourdough bread, Butter and Bananas crossed out, ready for next week."
     }
   ]

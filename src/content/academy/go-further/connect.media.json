@@ -1,21 +1,21 @@
 {
-  "release": "1.28.0",
-  "recordedOn": "2026-12-23",
+  "release": "1.29.0",
+  "recordedOn": "2026-12-25",
   "files": [
     {
       "name": "webhook.mp4",
       "kind": "clip",
-      "bytes": 286167,
-      "sha256": "6c34f5cde8ea98efef1e300c1ffa628bf37b35b6c8a75977d0a59674743a2a8c",
-      "duration": 18.3,
+      "bytes": 268453,
+      "sha256": "5165511063e7c7b2aa9886ef362f96d847a1f022c8b35519ac4bdafec0003e0c",
+      "duration": 18.4,
       "cues": [
         {
           "start": 0.4,
-          "end": 3.14,
+          "end": 3.13,
           "text": "In Settings → Integrations, open Webhooks"
         },
         {
-          "start": 3.14,
+          "start": 3.13,
           "end": 7,
           "text": "The receiver is on your own network: allow private targets"
         },
@@ -31,7 +31,7 @@
         },
         {
           "start": 14.2,
-          "end": 18.32,
+          "end": 18.36,
           "text": "Send test: the receiver answers HTTP 200"
         }
       ],
@@ -40,33 +40,33 @@
     {
       "name": "webhook-poster.jpg",
       "kind": "poster",
-      "bytes": 44490,
-      "sha256": "2e6524ced094b9c7cc91a3245d6f505c8824b515d1b76319c10f3ab1b1265e34"
+      "bytes": 45021,
+      "sha256": "a12d2f2679650ac0d270204c9746bc4d5d73e15fe577e182d4a391d6acd0e2f0"
     },
     {
       "name": "webhook.en.vtt",
       "kind": "captions",
       "bytes": 426,
-      "sha256": "a88c1611ea2d7ccfc6734203fcac601a4ede26bfb9c38fb7c0ebdba10d39c649"
+      "sha256": "33358734117dcb6b7369b99dc7d984e0333a8d2d5ab276f728af672ec854cca0"
     },
     {
       "name": "webhook.webm",
       "kind": "webm",
-      "bytes": 349278,
-      "sha256": "f59b3036be9aa05dd194a2a785c0fb1f96fb3db4872c08d73ce8d0d58e6d8b4a"
+      "bytes": 334001,
+      "sha256": "5f9de14e8c0da3cf68c68bdde13420d447bb636d84ee960e71bb8441de1be0a2"
     },
     {
       "name": "delivery-log-light.webp",
       "kind": "screenshot",
-      "bytes": 26512,
-      "sha256": "4bdc75a41f7c355ae9d57be4b9baa4764edd4485206ad1f53c25e1df4e69310b",
+      "bytes": 26382,
+      "sha256": "b8f1ea7c3d7449cecbf7ea493c564c2bb6bd87179583f03997a15234acf82bba",
       "alt": "The webhook to the receiver, for task.completed in all projects, Active. Its delivery log lists two deliveries, both delivered at the first attempt with HTTP 200: task.completed, whose response reads \"Received task.completed: Hang the laundry\", and the test ping below it."
     },
     {
       "name": "delivery-log-dark.webp",
       "kind": "screenshot",
-      "bytes": 25912,
-      "sha256": "a10e30b79d03044518354ec1706bc68df2dcb8dcab34e66d04cc06cbe787e4b2",
+      "bytes": 25870,
+      "sha256": "c3292e7e51ebb988336c3857d77439b8ed401c56f113d2f1ea09fba02ff0c9b8",
       "alt": "The webhook to the receiver, for task.completed in all projects, Active. Its delivery log lists two deliveries, both delivered at the first attempt with HTTP 200: task.completed, whose response reads \"Received task.completed: Hang the laundry\", and the test ping below it."
     },
     {

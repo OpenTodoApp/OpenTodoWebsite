@@ -10,6 +10,8 @@ const ALEX = { name: 'Alex', email: 'alex@example.com', password: 'another long 
 const LINE = 'Put the bins out every tuesday';
 
 export async function seed(api, { day }) {
+  // Since 1.29 a task opens in the side panel by default; this lesson shows the task page.
+  await api('POST', '/api/v1/sync', { device: 'academy', cursor: 0, ops: [{ id: 'academy-task-open', entity: 'user_prefs', entityId: 'me', field: 'task_open', value: 'page', ts: Date.now(), device: 'academy' }] });
   // Alex gets an account and accepts Home as an editor; the api helper then signs Sam back in.
   const { link } = await api('POST', '/api/v1/invitations', { email: ALEX.email });
   await api('POST', '/api/v1/auth/register', { ...ALEX, invitation: link.split('/').pop() });

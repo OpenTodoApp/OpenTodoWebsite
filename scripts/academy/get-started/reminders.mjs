@@ -1,7 +1,7 @@
 // Get started, lesson 4: "Don't miss the ones that matter". Sam's Home project with a dentist
 // appointment today at 10:00. The clip adds a reminder 30 minutes before; the recorder's clock
-// starts at 09:30, so the reminder is due at once and shows in the corner with Snooze and
-// Dismiss. The shots: a reminder typed in quick add, and the reminder back after a snooze.
+// starts at 09:30, so the reminder is due at once and shows as a line at the foot of the page
+// with Done, 1 hour, the other snoozes in its menu, and Dismiss (1.29, calm-precise-desktop). The shots: a reminder typed in quick add, and the reminder back after a snooze.
 // Example data only.
 let home;
 
@@ -40,11 +40,12 @@ export async function scenes({ page, shot, clip, base }) {
     await step('Pick 30 minutes before', async () => {
       await p.getByText('30 minutes before').first().click();
     });
-    await step('It is 09:30, so the reminder shows in the corner at once', async () => {
+    await step('It is 09:30, so the reminder shows at the foot of the page at once', async () => {
       await p.getByRole('button', { name: 'Dismiss' }).waitFor();
     });
-    await step('Snooze it for 10 minutes, or Dismiss it', async () => {
-      await p.getByRole('button', { name: 'Snooze 10 min' }).click();
+    await step('Snooze it for 10 minutes from its menu, or Dismiss it', async () => {
+      await p.getByRole('button', { name: 'Snooze' }).click();
+      await p.getByRole('menuitem', { name: 'Snooze 10 min' }).click();
       await p.getByRole('button', { name: 'Dismiss' }).waitFor({ state: 'hidden' });
     });
   });
@@ -63,5 +64,5 @@ export async function scenes({ page, shot, clip, base }) {
   await page.clock.fastForward('15:00');
   await page.getByRole('button', { name: 'Dismiss' }).waitFor();
   await page.waitForTimeout(800);
-  await shot('in-app', { alt: 'The Today list with Dentist check-up at 10:00; in the bottom right corner the reminder for Dentist check-up, back at 9:40 after a snooze, with the buttons Snooze 10 min, 1 hour, Tomorrow 09:00 and Dismiss.' });
+  await shot('in-app', { alt: 'The Today list with Dentist check-up at 10:00; at the foot of the page the reminder for Dentist check-up, back at 9:40 after a snooze, as one line with Done, 1 hour, a menu with the other snoozes, and Dismiss.' });
 }

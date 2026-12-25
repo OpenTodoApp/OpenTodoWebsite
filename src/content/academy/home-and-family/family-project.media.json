@@ -1,35 +1,35 @@
 {
-  "release": "1.28.0",
-  "recordedOn": "2026-12-23",
+  "release": "1.29.0",
+  "recordedOn": "2026-12-25",
   "files": [
     {
       "name": "template-preview-light.webp",
       "kind": "screenshot",
-      "bytes": 84640,
-      "sha256": "5d1beca9c5cc9e37cb5b8fc45a822e1ce8f63263312d9dab6f2ed417b5395268",
+      "bytes": 84540,
+      "sha256": "6391532091e3d220e2f66ccf3e3e1b0197de4e07e8b2a356855c55e0c3640dde",
       "alt": "The From a template dialog on Moving house: a short description of the template, then How to use it and Make it yours side by side, and the line \"1 project, 4 sections, 15 tasks, 2 labels (2 new, 0 already yours)\"."
     },
     {
       "name": "template-preview-dark.webp",
       "kind": "screenshot",
-      "bytes": 83684,
-      "sha256": "4533ed1a8d9e8a67b6400e9ce7de68f1f72b7b88c4fd2e832add9888148bb077",
+      "bytes": 83724,
+      "sha256": "4a05a481241df077dc7de99484d643a1830dd868c1d6730255c45714041b8610",
       "alt": "The From a template dialog on Moving house: a short description of the template, then How to use it and Make it yours side by side, and the line \"1 project, 4 sections, 15 tasks, 2 labels (2 new, 0 already yours)\"."
     },
     {
       "name": "moving-board.mp4",
       "kind": "clip",
-      "bytes": 389607,
-      "sha256": "4f7318ec392ad79142c4b11ba0ffad9b19591de2e865e49bd01861d0aa99cf80",
+      "bytes": 462763,
+      "sha256": "3da3c99d0188e5188b1653397fe463e85deb438fb9e31d871d2d1ac15ab991b2",
       "duration": 16.6,
       "cues": [
         {
           "start": 0.4,
-          "end": 3.54,
+          "end": 3.53,
           "text": "Select + next to Projects, then From a template"
         },
         {
-          "start": 3.54,
+          "start": 3.53,
           "end": 5.74,
           "text": "Type moving and open Moving house"
         },
@@ -54,33 +54,33 @@
     {
       "name": "moving-board-poster.jpg",
       "kind": "poster",
-      "bytes": 45244,
-      "sha256": "42308acfdc46f5c3d3382c220f04caf8f9da1281dd1cd03feac08b67ff5a7303"
+      "bytes": 45579,
+      "sha256": "029753f1d575958a41951c669e67386ccab7926bcc9a9f7493a04bd05c556f14"
     },
     {
       "name": "moving-board.en.vtt",
       "kind": "captions",
       "bytes": 391,
-      "sha256": "87868219d3e32b3920cc9616103e8d14fceb1e4da5696acd59e1b02c6c8caac6"
+      "sha256": "55646043321fe6adbe4983ff5accd284e5921928d8c839ff606ee255217a2b8b"
     },
     {
       "name": "moving-board.webm",
       "kind": "webm",
-      "bytes": 460176,
-      "sha256": "550175755cd7f1ce14908e3d66ec3fc358bdfbd92a03951e2510bdb340209abe"
+      "bytes": 494152,
+      "sha256": "95d288ae0726aff2f7f36fb660e87cc0eda5e86199e1f73968388ffa87b85d6f"
     },
     {
       "name": "board-light.webp",
       "kind": "screenshot",
-      "bytes": 72360,
-      "sha256": "e1ff88455743db2d7e526113b7921cfa64be1b863158c7311f0a935c42c6a33a",
+      "bytes": 71700,
+      "sha256": "12b161507fd358bfec0da75cb98ba9c1ea8b4772ef8bf71768f5a459e0d4e2ce",
       "alt": "The Moving house project as a board with four columns: Six weeks before (Give notice to the landlord, Book the removal company, Declutter one room per weekend, Order boxes and tape), Two weeks before (Redirect post; Tell the bank, doctor and employer), Moving day (Read the meters and take photos, Pack an open-first box) and After the move (Register at the new address, Update the address everywhere online). Cards show their dates and the labels admin or packing."
     },
     {
       "name": "board-dark.webp",
       "kind": "screenshot",
-      "bytes": 73090,
-      "sha256": "9a88d192e4fee8236f2cdc3ca56045c2c1267420fc18fc5cdb516c62ee0435dd",
+      "bytes": 72414,
+      "sha256": "1dc808dcf17df544306c940c16ca58609438cc7e22b45265398116f8161382bf",
       "alt": "The Moving house project as a board with four columns: Six weeks before (Give notice to the landlord, Book the removal company, Declutter one room per weekend, Order boxes and tape), Two weeks before (Redirect post; Tell the bank, doctor and employer), Moving day (Read the meters and take photos, Pack an open-first box) and After the move (Register at the new address, Update the address everywhere online). Cards show their dates and the labels admin or packing."
     }
   ]

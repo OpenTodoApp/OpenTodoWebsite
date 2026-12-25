@@ -1,6 +1,6 @@
 {
-  "release": "1.28.0",
-  "recordedOn": "2026-12-23",
+  "release": "1.29.0",
+  "recordedOn": "2026-12-25",
   "files": [
     {
       "name": "inbox-light.webp",
@@ -33,8 +33,8 @@
     {
       "name": "process-the-inbox.mp4",
       "kind": "clip",
-      "bytes": 236453,
-      "sha256": "aa5111a36db9d44f98636a2cf04ad2da44af63a4d3afa4ac5ba357d855df03c1",
+      "bytes": 248468,
+      "sha256": "22a0ee93b4aae87868d970a069329fc9ec91e9b90aece15f0e5f297ee7389e7b",
       "duration": 16,
       "cues": [
         {
@@ -59,12 +59,12 @@
         },
         {
           "start": 10.14,
-          "end": 11.99,
+          "end": 12.02,
           "text": "S: the ticket is for Friday"
         },
         {
-          "start": 11.99,
-          "end": 16,
+          "start": 12.02,
+          "end": 15.96,
           "text": "Inbox zero: every task has a place"
         }
       ],
@@ -73,20 +73,20 @@
     {
       "name": "process-the-inbox-poster.jpg",
       "kind": "poster",
-      "bytes": 34212,
-      "sha256": "57604bb00a2bf34fa9afd33bd979fb444b2415683f4841190d586c14acf30fd6"
+      "bytes": 34916,
+      "sha256": "0c307d1705d096717198057adc8faf4ba98e12c968b8ab720274256f52baf176"
     },
     {
       "name": "process-the-inbox.en.vtt",
       "kind": "captions",
       "bytes": 418,
-      "sha256": "179c186788ce3ac5d7bae6068983b4f51e534855a8ab390bc671dec87086132b"
+      "sha256": "61d58060a1468af940a23e74d9d5817308b01240d132bebdc371ef65d7f327f3"
     },
     {
       "name": "process-the-inbox.webm",
       "kind": "webm",
-      "bytes": 248962,
-      "sha256": "8c49b12da74258c60a5bf5a42258aabe47e7406e59061143305053b1f6c942c6"
+      "bytes": 257647,
+      "sha256": "e4609e8705d4b1f70f30f98eabdd93d01f19a0ee95fabd0148b89557430499bd"
     }
   ]
 }

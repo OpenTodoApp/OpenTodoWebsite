@@ -1,49 +1,49 @@
 {
-  "release": "1.28.0",
-  "recordedOn": "2026-12-23",
+  "release": "1.29.0",
+  "recordedOn": "2026-12-25",
   "files": [
     {
       "name": "commands-light.webp",
       "kind": "screenshot",
-      "bytes": 58626,
-      "sha256": "2987f5a6e20c66296e0c2d532e52560975752f45be1105bcf0a62217d33750bd",
+      "bytes": 58670,
+      "sha256": "426fd047431efd3468b8c1e69e6953b0e3d55bdd8ba93dd47e90b7447cc6d7a1",
       "alt": "The command box in Commands mode, with the selected task Send the invoice to Client A named at the top: Open it (Enter), Complete it (C), Set priority 1, 2 or 3 and Remove the priority (1 to 4), Edit the estimate (E), Set the deadline (D), Choose what it waits for (B), Set the location and Defer it (Shift+N), each with its key."
     },
     {
       "name": "commands-dark.webp",
       "kind": "screenshot",
-      "bytes": 57736,
-      "sha256": "a5ade964db3014dd831e6ed827245c7fef81b13ae492715ff0f8c4decdf10bc5",
+      "bytes": 57838,
+      "sha256": "abafe78452f1c86c6dfbeda119a070dc6c47587bbd0d911fb5be324c7c0e173a",
       "alt": "The command box in Commands mode, with the selected task Send the invoice to Client A named at the top: Open it (Enter), Complete it (C), Set priority 1, 2 or 3 and Remove the priority (1 to 4), Edit the estimate (E), Set the deadline (D), Choose what it waits for (B), Set the location and Defer it (Shift+N), each with its key."
     },
     {
       "name": "shortcuts-light.webp",
       "kind": "screenshot",
-      "bytes": 92164,
-      "sha256": "4242ccd45230b8e84f9261bbfe490a1816151c0e3d172ac859952b5629573adb",
+      "bytes": 92312,
+      "sha256": "7a81ba15fd979bdc87b57082c238b8f6e3353a9fdc35dcb222c0c3fc171c46b6",
       "alt": "The Keyboard shortcuts sheet with a search box at the top. Tasks in a list, marked here, comes first: j or down moves the selection down, k or up moves it up, Enter opens the task, c completes or reopens it, a adds a subtask; then Go to a view, g then i for the Inbox, g then t for Today, g then u for Upcoming, and Process the Inbox."
     },
     {
       "name": "shortcuts-dark.webp",
       "kind": "screenshot",
-      "bytes": 90744,
-      "sha256": "886ffaf136259baaf673550566a5187e28bae76a9872ca1b6c24e4b120a906d3",
+      "bytes": 90888,
+      "sha256": "7cba89558811cc7ae7777ac6eb2e021ffc0cd752609572c134c9f43884f9e980",
       "alt": "The Keyboard shortcuts sheet with a search box at the top. Tasks in a list, marked here, comes first: j or down moves the selection down, k or up moves it up, Enter opens the task, c completes or reopens it, a adds a subtask; then Go to a view, g then i for the Inbox, g then t for Today, g then u for Upcoming, and Process the Inbox."
     },
     {
       "name": "keyboard.mp4",
       "kind": "clip",
-      "bytes": 541353,
-      "sha256": "fc5e75568407fbdd3e3249ba3582252a1b7cc540025f2530f64185d763ce9e20",
-      "duration": 16.8,
+      "bytes": 611090,
+      "sha256": "713fb41069afb058055e2b084af6502ce0b4cffbf9fd06e0fa9fd15922ba0d9a",
+      "duration": 17,
       "cues": [
         {
           "start": 0.4,
-          "end": 2.94,
+          "end": 2.93,
           "text": "J and K move the selection down and up"
         },
         {
-          "start": 2.94,
+          "start": 2.93,
           "end": 5.27,
           "text": "Enter opens the task; Esc closes it"
         },
@@ -64,7 +64,7 @@
         },
         {
           "start": 12.47,
-          "end": 16.84,
+          "end": 17.04,
           "text": "? lists every shortcut, with a search box"
         }
       ],
@@ -73,20 +73,20 @@
     {
       "name": "keyboard-poster.jpg",
       "kind": "poster",
-      "bytes": 26566,
-      "sha256": "61f56d6966e8598d7796950440220200dcfc29c646fdc4770d12100440920506"
+      "bytes": 32302,
+      "sha256": "24fc6e667fda6f2c221dafa27a389c86bad71b56e7e54063416c5549b3eecce3"
     },
     {
       "name": "keyboard.en.vtt",
       "kind": "captions",
       "bytes": 433,
-      "sha256": "ed8daab16f598a8c811a00acf2096d7c5e40b6aef2ff590ad8324ba9e857882b"
+      "sha256": "b161b1300344acf3fc6bdf47d029c02e36b958a0fd8f72cf5a67c072bfe99ac5"
     },
     {
       "name": "keyboard.webm",
       "kind": "webm",
-      "bytes": 528042,
-      "sha256": "e5c03b848a0cc768f4dad348119bccb1658813747453a488e20456403300b4ff"
+      "bytes": 600528,
+      "sha256": "c328c9d567149e73b421ef9dbcb925c089701efa40f188e6072a5c0e38f8c02d"
     }
   ]
 }

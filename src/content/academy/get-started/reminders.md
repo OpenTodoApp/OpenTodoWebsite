@@ -9,13 +9,13 @@ sources: [/docs/task-reminders/, /docs/reminders/, /docs/default-reminders/, /do
 reuses: { howto: [set-a-reminder] }
 clips:
   - name: reminder-fires
-    caption: A reminder 30 minutes before the dentist, added at 09:30, shows in the corner at once and is snoozed for 10 minutes.
+    caption: A reminder 30 minutes before the dentist, added at 09:30, shows at the foot of the page at once and is snoozed for 10 minutes.
 shots:
   - name: remind-me
     caption: A reminder typed in quick add gets its own chip, next to the date, and leaves the title.
   - name: in-app
-    caption: The snoozed reminder back in the corner ten minutes later, with Snooze and Dismiss.
-lastReviewed: 2026-12-02
+    caption: The snoozed reminder back at the foot of the page ten minutes later, with Done, 1 hour and Dismiss.
+lastReviewed: 2026-12-25
 ---
 <!-- no-claim -->
 Most of what you forget is not lost. It is on the list, at the right time, and you simply were not looking at the list. For the few things that have a time and a cost when missed, like the dentist, a train or a bill, you want a nudge before it happens. In this lesson you add one, see it go off, and decide what to do with it.
@@ -31,7 +31,7 @@ Most of what you forget is not lost. It is on the list, at the right time, and y
 1. Open the task. Under **Schedule**, next to **Reminder**, select **Add a reminder**; the **Reminders** tab opens with **+ Add reminder**. [Add a reminder](/docs/task-reminders/#add-a-reminder)
 2. Pick **30 minutes before**. The reminder is listed with its day and time, and it moves with the task if you change the time. Every other choice, from **At due time** to a fixed moment, is in the how-to [Set a reminder](/learn/library/how-tos/set-a-reminder/). [Add a reminder](/docs/task-reminders/#add-a-reminder)
 3. Or say it in quick add: `Pay the gas bill friday remind me 1 day before`. The reminder gets its own chip and stays out of the title; a task with a date and no time counts from 09:00. [Repeat and remind](/docs/quick-add/#repeat-and-remind)
-4. When the time comes and OpenTodo is open, the reminder shows in the corner of the screen with **Snooze 10 min**, **1 hour**, **Tomorrow 09:00** and **Dismiss**. It needs no connection and no permission. [When a reminder goes off](/docs/task-reminders/#when-a-reminder-goes-off)
+4. When the time comes and OpenTodo is open, the reminder shows on a computer as one line at the foot of the page with **Done** (D), **1 hour** (H), its menu for **Snooze 10 min** and **Tomorrow 09:00**, and **Dismiss**; on a phone or tablet it shows in the corner. It needs no connection and no permission. [When a reminder goes off](/docs/task-reminders/#when-a-reminder-goes-off)
 5. Snooze it if you cannot act yet: it comes back at the new time. Dismiss it, or press <kbd>Esc</kbd>, once you are on your way. Either choice reaches all your devices. [Snooze and dismiss](/docs/reminders/#snooze-and-dismiss)
 
 In the clip the clock says 09:30, so a reminder 30 minutes before a 10:00 appointment is due at once and shows straight away. [Delivery](/docs/reminders/#delivery)
