@@ -1,41 +1,41 @@
 {
-  "release": "1.28.0",
-  "recordedOn": "2026-12-23",
+  "release": "1.29.0",
+  "recordedOn": "2026-12-25",
   "files": [
     {
       "name": "builder-light.webp",
       "kind": "screenshot",
-      "bytes": 55040,
-      "sha256": "56256e57f8183eb592bf2cd2889d8cde1d4281ddad122683637643eb5ce31717",
+      "bytes": 54862,
+      "sha256": "de678d613b660eda3ec4ae816ea73996add011028b57105215d37734fdc14762",
       "alt": "The New view page with the query @home & (due = this week | no date) & !@waiting. The builder above it reads All of these: Label is home; a group Any of these: Due this week, No due date; and Not Label is waiting. 4 tasks match: Fix the bathroom light, Renew the car insurance online and Sort the photos from the summer in Home, and Write up the meeting notes in Work."
     },
     {
       "name": "builder-dark.webp",
       "kind": "screenshot",
-      "bytes": 54164,
-      "sha256": "69f51930f93564a20efc39d03316a281ae7b3f27e6a23bdfcb3fd07a73b24a44",
+      "bytes": 54628,
+      "sha256": "d7cf1ae1556311756a1231da65f2bc1de49f3d94564198a0c4e2d6b35fff1633",
       "alt": "The New view page with the query @home & (due = this week | no date) & !@waiting. The builder above it reads All of these: Label is home; a group Any of these: Due this week, No due date; and Not Label is waiting. 4 tasks match: Fix the bathroom light, Renew the car insurance online and Sort the photos from the summer in Home, and Write up the meeting notes in Work."
     },
     {
       "name": "dashboard-light.webp",
       "kind": "screenshot",
-      "bytes": 58538,
-      "sha256": "5ee4f0149495c03d0796a5a09a1c1551dba38242ed5f29def43b1a0ff1e8de61",
+      "bytes": 58398,
+      "sha256": "af6ae058411e959164893a47294e92e453b8b7abc5a2185c0efe1b914b2a6407",
       "alt": "The dashboard Morning, 3 of 6 panels, with three saved views side by side: Due this week with six tasks from Home and Work, Errands with Buy light bulbs and Pick up the dry cleaning, and Waiting for with Council: date for the new bins and Priya: signed contract."
     },
     {
       "name": "dashboard-dark.webp",
       "kind": "screenshot",
-      "bytes": 56856,
-      "sha256": "d5b6ea012a2fdbcda7cbe4f0789e0439a43e6721476f912f2aa97116494f251b",
+      "bytes": 57262,
+      "sha256": "cca2c469556f5af282d424bf9e5970d52e59163f452cb81f0f34844d4c306006",
       "alt": "The dashboard Morning, 3 of 6 panels, with three saved views side by side: Due this week with six tasks from Home and Work, Errands with Buy light bulbs and Pick up the dry cleaning, and Waiting for with Council: date for the new bins and Priya: signed contract."
     },
     {
       "name": "build-a-filter.mp4",
       "kind": "clip",
-      "bytes": 247790,
-      "sha256": "87b3d55a2b995fa438b8543577eb6d2a820249ed54c71e89e2839046f43d41a0",
-      "duration": 16.8,
+      "bytes": 300553,
+      "sha256": "038e1a7b4dd79d1ff374bf4e7dbfb3c1a50a4d36cdd76228ee6bfc14505be8c5",
+      "duration": 16.9,
       "cues": [
         {
           "start": 0.4,
@@ -59,12 +59,12 @@
         },
         {
           "start": 9.6,
-          "end": 12.21,
+          "end": 12.2,
           "text": "Enter goes to the results; S saves them"
         },
         {
-          "start": 12.21,
-          "end": 16.76,
+          "start": 12.2,
+          "end": 16.88,
           "text": "Name it: the view is pinned in the sidebar"
         }
       ],
@@ -73,20 +73,20 @@
     {
       "name": "build-a-filter-poster.jpg",
       "kind": "poster",
-      "bytes": 45671,
-      "sha256": "f4fe63eeecc80230997bcb675c4c6899234741c584dc10b4b9b58a38bf6ff79d"
+      "bytes": 45779,
+      "sha256": "4f016e7c3c629b9b4b41692c6c2b28858af67c29fefb6a9b51e00ab9eb835343"
     },
     {
       "name": "build-a-filter.en.vtt",
       "kind": "captions",
       "bytes": 430,
-      "sha256": "ebcda8e738824ccdeeb3ee75df77c989175dc18fcc016eb187d1489c8a8217ae"
+      "sha256": "4afa6030bf0c202c854cb51fece2a9588cd7f78b8cd03e046e3dc76f08103dce"
     },
     {
       "name": "build-a-filter.webm",
       "kind": "webm",
-      "bytes": 266021,
-      "sha256": "cf7cfd9e78a34b03eb49ef1ca1f36b7054e99e3e09403476d1c7f589bc86b418"
+      "bytes": 316476,
+      "sha256": "2dfa17ca45eb794859b4985cac22a9573e134dda0ab904aadec0356da0e66cb0"
     }
   ]
 }

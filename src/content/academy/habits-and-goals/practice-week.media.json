@@ -1,13 +1,13 @@
 {
-  "release": "1.28.0",
-  "recordedOn": "2026-12-23",
+  "release": "1.29.0",
+  "recordedOn": "2026-12-25",
   "files": [
     {
       "name": "paste-the-lesson.mp4",
       "kind": "clip",
-      "bytes": 105192,
-      "sha256": "3a189e0efc3d6c7cca88dde95f714327dbb9393e0128b6e727c32a59db44fd23",
-      "duration": 11.9,
+      "bytes": 111640,
+      "sha256": "fe43d0dcb699c55cf00a857f97afc5e03733186a2e2d5431fb674147c9268527",
+      "duration": 12,
       "cues": [
         {
           "start": 0.4,
@@ -21,7 +21,7 @@
         },
         {
           "start": 8,
-          "end": 11.92,
+          "end": 11.96,
           "text": "Add 4 tasks: the week of piano is planned"
         }
       ],
@@ -30,26 +30,26 @@
     {
       "name": "paste-the-lesson-poster.jpg",
       "kind": "poster",
-      "bytes": 34711,
-      "sha256": "8a26ffaa0cf1505bfb9fb8f2b448b2ff9270ad6f4faca72918b2ede3bdf72510"
+      "bytes": 36212,
+      "sha256": "963e24b916f0cdca186a0a6c1cac4ae300e90acd887eb3fe8879ec7b684e8ac5"
     },
     {
       "name": "paste-the-lesson.en.vtt",
       "kind": "captions",
       "bytes": 264,
-      "sha256": "12f6a9e53117dce1e7791a39f076606d7fb778c81e7d1ff9a6d200696e30c648"
+      "sha256": "0e65083371930df3cd6fe3555fe2680caac19cefac6e3b0524000b354769e3ce"
     },
     {
       "name": "paste-the-lesson.webm",
       "kind": "webm",
-      "bytes": 118384,
-      "sha256": "c02ba2e714856f185ab29ea47ff469e7b83357653c88bb3fe58fe1be10119d86"
+      "bytes": 117544,
+      "sha256": "a2da54bfde085878beee41871475ed0210ed250185231d8f606e0d751d6b116a"
     },
     {
       "name": "mia-ticks-them.mp4",
       "kind": "clip",
-      "bytes": 115978,
-      "sha256": "69503512c3dba58f0d129331428911f9ce5f4e5315b90d1573dd7f5c97b0f070",
+      "bytes": 100345,
+      "sha256": "1883712708d0996199557f9ca423b666c51b3f09a27543feca835348fd30d9da",
       "duration": 11.4,
       "phone": true,
       "cues": [
@@ -60,11 +60,11 @@
         },
         {
           "start": 4,
-          "end": 6.29,
+          "end": 6.34,
           "text": "She ticks what she has played"
         },
         {
-          "start": 6.29,
+          "start": 6.34,
           "end": 11.36,
           "text": "They are done for today, and back tomorrow, until Sunday"
         }
@@ -74,33 +74,33 @@
     {
       "name": "mia-ticks-them-poster.jpg",
       "kind": "poster",
-      "bytes": 23528,
-      "sha256": "651faca7f98fa7b7973f8f145f94bd2f271dd0a6bce2af03509d36b402862069"
+      "bytes": 23520,
+      "sha256": "a15b165cb76d3aec443d6381b77f464cf5beda574c6c26e359d041f87e309929"
     },
     {
       "name": "mia-ticks-them.en.vtt",
       "kind": "captions",
       "bytes": 250,
-      "sha256": "f18d1b3389600b4fa0f63e0a7ff0596fc2f83290b2e102eeab6104f7661bb9c6"
+      "sha256": "8c0dbdbc4909990dd4e2d9ba73c89eada6ac15431a2a2b1fe18e9a9b616835a3"
     },
     {
       "name": "mia-ticks-them.webm",
       "kind": "webm",
-      "bytes": 99294,
-      "sha256": "910a0b1f3c841332cb9653aa7d6eff39e7f6eb5d49c472a123d1a00a04285556"
+      "bytes": 99318,
+      "sha256": "dee9110575e4bd0191188b003e62375421fb8b9fa644d759284f3dea96375106"
     },
     {
       "name": "completed-days-light.webp",
       "kind": "screenshot",
-      "bytes": 27322,
-      "sha256": "038e66db1bd81105475576f8934f5324ba2e6f661396320da5828508aa0c7379",
+      "bytes": 45064,
+      "sha256": "02085d17a4a9f77dd5575921bcab7e2d2786e124294a7151787272d00e74692d",
       "alt": "Piano: Piece 1 open on Sam's laptop: due tomorrow, repeating every day until 9 Mar, assigned to Mia, in Practice, and under Completed one day so far, Mon 3 Mar."
     },
     {
       "name": "completed-days-dark.webp",
       "kind": "screenshot",
-      "bytes": 26816,
-      "sha256": "0cdafb6384abb990ba3d3173485540355e69fa0c0d477cb39706ca5adfc5d8ca",
+      "bytes": 43936,
+      "sha256": "83b6c13052a882be263c6fb54a82211dd7f92fc1fbb9c7a8969b9cf6c3fb048b",
       "alt": "Piano: Piece 1 open on Sam's laptop: due tomorrow, repeating every day until 9 Mar, assigned to Mia, in Practice, and under Completed one day so far, Mon 3 Mar."
     }
   ]

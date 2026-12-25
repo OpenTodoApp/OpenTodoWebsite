@@ -1,19 +1,19 @@
 {
-  "release": "1.28.0",
-  "recordedOn": "2026-12-23",
+  "release": "1.29.0",
+  "recordedOn": "2026-12-25",
   "files": [
     {
       "name": "note-to-project-light.webp",
       "kind": "screenshot",
-      "bytes": 83796,
-      "sha256": "68295a9a1f2ac72a6c60c4dae3578c79f5469a639727e0e80cf6a3400e7a9b6e",
+      "bytes": 83106,
+      "sha256": "1631d94c65fdc84317cd9dc3eb7583d6df929a153075bb7dc81272d76e4d0436",
       "alt": "The note Bathroom refresh after Make a project: the lines under Before the plumber and Painting now have task circles, ready to tick."
     },
     {
       "name": "note-to-project-dark.webp",
       "kind": "screenshot",
-      "bytes": 82494,
-      "sha256": "16c55f9a01e4649be67f97e36d30272797c9d7ef62901f6ddb707f98888501ee",
+      "bytes": 81820,
+      "sha256": "fa8cf8faa98cf55a90eeef0b27f3cdd4f98ed0f853e790004fb05046da510a96",
       "alt": "The note Bathroom refresh after Make a project: the lines under Before the plumber and Painting now have task circles, ready to tick."
     }
   ]

@@ -1,19 +1,19 @@
 {
-  "release": "1.28.0",
-  "recordedOn": "2026-12-23",
+  "release": "1.29.0",
+  "recordedOn": "2026-12-25",
   "files": [
     {
       "name": "bottom-bar-light.webp",
       "kind": "screenshot",
-      "bytes": 54374,
-      "sha256": "0d08da3e675f89030ed1fe81dfabd4bb0cd622291b5aa1a1dcc085d4f30f276b",
+      "bytes": 54578,
+      "sha256": "2384c31ee500d116f7e1ae62c80c3ce47268de9a9933858f6c7001ff8a5bbe80",
       "alt": "OpenTodo on a phone: Today for Monday 3 March with an Up next card for Pick up the parcel at 17:00, a Done today count of 0 of 4, and the tasks Pick up the parcel, Milk, Bread and Washing-up liquid. At the bottom, a bar with Inbox, Today, Upcoming and Search, and a round green + button beside it."
     },
     {
       "name": "bottom-bar-dark.webp",
       "kind": "screenshot",
-      "bytes": 53022,
-      "sha256": "bb681828e63e37a82229924acfe9a32363d2df55bb272dbfd1bc2fc7e26f01ad",
+      "bytes": 53146,
+      "sha256": "77947ace50d17154d4bb7b4f62bb1af0b8a2ebdada557cb5023bb3143f853e09",
       "alt": "OpenTodo on a phone: Today for Monday 3 March with an Up next card for Pick up the parcel at 17:00, a Done today count of 0 of 4, and the tasks Pick up the parcel, Milk, Bread and Washing-up liquid. At the bottom, a bar with Inbox, Today, Upcoming and Search, and a round green + button beside it."
     },
     {
@@ -33,9 +33,9 @@
     {
       "name": "phone-add.mp4",
       "kind": "clip",
-      "bytes": 121187,
-      "sha256": "a6542f3fc415df71e2a510e6ba755f766c2dc9e7a1e167547986a54abfc3a440",
-      "duration": 14.6,
+      "bytes": 121473,
+      "sha256": "b29bf011982e1bafe6ec22b9003c7d3b72f9e842813d79dfa04f63bf90ed737c",
+      "duration": 14.7,
       "phone": true,
       "cues": [
         {
@@ -50,17 +50,17 @@
         },
         {
           "start": 4.8,
-          "end": 7.76,
+          "end": 7.81,
           "text": "Type the task; \"tomorrow\" becomes a chip"
         },
         {
-          "start": 7.76,
-          "end": 10.1,
+          "start": 7.81,
+          "end": 10.15,
           "text": "Tap the arrow; the sheet stays open"
         },
         {
-          "start": 10.1,
-          "end": 14.6,
+          "start": 10.15,
+          "end": 14.68,
           "text": "Close it, open Upcoming: there for tomorrow"
         }
       ],
@@ -69,20 +69,20 @@
     {
       "name": "phone-add-poster.jpg",
       "kind": "poster",
-      "bytes": 15161,
-      "sha256": "8cf098586dda6820d18afbbfe8f4c57238ce5c969d69513101a81e97c0b839e2"
+      "bytes": 15168,
+      "sha256": "f840d4f9aa91f554ad9dbced6c208fd72697a54e88137376bb4f345440d4be1b"
     },
     {
       "name": "phone-add.en.vtt",
       "kind": "captions",
       "bytes": 361,
-      "sha256": "678fcd6afdf543082d8c313cb41b4f3241a6b775bc7541633a26f0bb79b5b1a8"
+      "sha256": "07d26bc2cadf17f1a1b68389356dd8e55675335cda421c73fa2fb149dc2b87ef"
     },
     {
       "name": "phone-add.webm",
       "kind": "webm",
-      "bytes": 105729,
-      "sha256": "b7e4b425895107aec567c00088f162f59b0a6e8ffd164454a38045af18ca1516"
+      "bytes": 104240,
+      "sha256": "eb960355cc378f55de8ab7fca7c5ee8a347a6c5ed2f3bbfce4d8a822961231e6"
     }
   ]
 }

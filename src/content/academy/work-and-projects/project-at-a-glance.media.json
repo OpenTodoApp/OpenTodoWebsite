@@ -1,12 +1,12 @@
 {
-  "release": "1.28.0",
-  "recordedOn": "2026-12-23",
+  "release": "1.29.0",
+  "recordedOn": "2026-12-25",
   "files": [
     {
       "name": "launch-board.mp4",
       "kind": "clip",
-      "bytes": 291267,
-      "sha256": "f83648300e46cb8b1aa87bfaadd9fbc4b2d02d8fcf6272604e03c5d82978b4e5",
+      "bytes": 372752,
+      "sha256": "16a47be54cf8bf64ae4a982aa2c793197d60617b79dcd0c38f25273d8ab3c564",
       "duration": 18.8,
       "cues": [
         {
@@ -16,21 +16,21 @@
         },
         {
           "start": 3.2,
-          "end": 5.73,
+          "end": 5.74,
           "text": "Press V: each section becomes a column"
         },
         {
-          "start": 5.73,
+          "start": 5.74,
           "end": 8.47,
           "text": "Select the new card, Shift + →: into Plan"
         },
         {
           "start": 8.47,
-          "end": 11.01,
+          "end": 11,
           "text": "Ctrl + K, Set project flow: Sequential"
         },
         {
-          "start": 11.01,
+          "start": 11,
           "end": 13.94,
           "text": "One step at a time: the rest wait their turn"
         },
@@ -45,47 +45,47 @@
     {
       "name": "launch-board-poster.jpg",
       "kind": "poster",
-      "bytes": 36215,
-      "sha256": "f70fbdaf850fee68778e3a5e49f6e8cd09799cb5be3a204559ef4178fa8bcaa3"
+      "bytes": 38888,
+      "sha256": "3e6246f4e7f748fd3471c1bd7bff3ed35a9ecdd7b33aa365c25c14e7107890df"
     },
     {
       "name": "launch-board.en.vtt",
       "kind": "captions",
       "bytes": 458,
-      "sha256": "178287ad58c158a3692b5aa2270d08e8752832f064008a68014f37f499a4953d"
+      "sha256": "e0353ea904daef20523b638972d5d76c0ffc48309cfd4bedfb8c6166668fba15"
     },
     {
       "name": "launch-board.webm",
       "kind": "webm",
-      "bytes": 328336,
-      "sha256": "eb210abe18b9327a5f0c53bc96f37ff50c788393f1e5f401b9404cbec03d7120"
+      "bytes": 381637,
+      "sha256": "6e3eb8a6fad382d4c07613d3db89f149d13cc7fb0b5f9ef9a2fb90858cecdc4d"
     },
     {
       "name": "board-light.webp",
       "kind": "screenshot",
-      "bytes": 42524,
-      "sha256": "63c98b078b496b3d031a1647d615478840313dfc68eb884b929d8d710c2ead2b",
+      "bytes": 42258,
+      "sha256": "8568befaef1d0928ae0a597b7990587328f1acbe15dc9f9b5e5835e94994f3d0",
       "alt": "Spring launch as a board, sequential, with a column per phase: Plan holds Write the one-page brief and Book the room for the launch call; Build, Announce and After launch hold their tasks, each marked After Plan."
     },
     {
       "name": "board-dark.webp",
       "kind": "screenshot",
-      "bytes": 42256,
-      "sha256": "c4fdd3320afd49abbd6b21eed538d2f892b723362b0cb396d3b07eefafea54d8",
+      "bytes": 41904,
+      "sha256": "0012ccae9156dc255986639fe2fc9ea239bfded70094a003f778d430edc799ad",
       "alt": "Spring launch as a board, sequential, with a column per phase: Plan holds Write the one-page brief and Book the room for the launch call; Build, Announce and After launch hold their tasks, each marked After Plan."
     },
     {
       "name": "steps-light.webp",
       "kind": "screenshot",
-      "bytes": 32556,
-      "sha256": "5da75dfa2142d52696df68c75aa4cdcda89fb6ffe55103bd458eee075e73e82c",
+      "bytes": 32092,
+      "sha256": "b39d693bb4ffb6dad4a20a095d8ed4447c655ba488f884fc60f7c362911a04f7",
       "alt": "Spring launch as a list with the headings Plan and Build: Write the one-page brief is the current step; Book the room for the launch call reads After Write the one-page brief, and the Build tasks read After Plan."
     },
     {
       "name": "steps-dark.webp",
       "kind": "screenshot",
-      "bytes": 32012,
-      "sha256": "d7d72e98220757d19c067123c83906d83223e44f1de7c6d797207ed270c982c5",
+      "bytes": 31128,
+      "sha256": "62dcec4209f1a4dd4064a206976153695055fae9e95b1bb70c4729cf45708d01",
       "alt": "Spring launch as a list with the headings Plan and Build: Write the one-page brief is the current step; Book the room for the launch call reads After Write the one-page brief, and the Build tasks read After Plan."
     }
   ]

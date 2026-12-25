@@ -1,19 +1,19 @@
 {
-  "release": "1.28.0",
-  "recordedOn": "2026-12-23",
+  "release": "1.29.0",
+  "recordedOn": "2026-12-25",
   "files": [
     {
       "name": "search-light.webp",
       "kind": "screenshot",
-      "bytes": 56060,
-      "sha256": "ac2a31afe3a79757883e7b476fe7c0dc0334f12ddd79e73e081671a0c77e7dd9",
+      "bytes": 54810,
+      "sha256": "24914808226974fe8d23ee20c4608667a34e578661bc0a65778b74534d82f9e3",
       "alt": "The search box over Today with \"engineer\" typed; the one task found is Book the boiler service, with the matching word highlighted in its notes, followed by Search Help and Add \"engineer\" as a task."
     },
     {
       "name": "search-dark.webp",
       "kind": "screenshot",
-      "bytes": 54336,
-      "sha256": "ca3d128bb4021b772ee072d50dd6a94f6da644365ae123bbc9c18f22d7b7d5c7",
+      "bytes": 52558,
+      "sha256": "a9c5eac52fadbc0689a02e0febecad4529b01bd297223a40445e3745458916e5",
       "alt": "The search box over Today with \"engineer\" typed; the one task found is Book the boiler service, with the matching word highlighted in its notes, followed by Search Help and Add \"engineer\" as a task."
     },
     {
@@ -33,9 +33,9 @@
     {
       "name": "search-and-save.mp4",
       "kind": "clip",
-      "bytes": 425013,
-      "sha256": "0c52a1ba5e52e51b7ec808b70d18edf5eb9d59738a3fa0159aa82d20e69005ea",
-      "duration": 16.4,
+      "bytes": 407079,
+      "sha256": "42f626a1064458b3f4e26e0d5482a5fe2ecefff9afe8984f98c095ad8881c3b0",
+      "duration": 16.3,
       "cues": [
         {
           "start": 0.4,
@@ -49,22 +49,22 @@
         },
         {
           "start": 5.73,
-          "end": 7.23,
+          "end": 7.24,
           "text": "Enter opens the task"
         },
         {
-          "start": 7.23,
-          "end": 9.63,
+          "start": 7.24,
+          "end": 9.64,
           "text": "A filter query works in the same box"
         },
         {
-          "start": 9.63,
+          "start": 9.64,
           "end": 11.14,
           "text": "Open it as a new view"
         },
         {
           "start": 11.14,
-          "end": 16.44,
+          "end": 16.32,
           "text": "Save it with a name: it is pinned in the sidebar"
         }
       ],
@@ -73,20 +73,20 @@
     {
       "name": "search-and-save-poster.jpg",
       "kind": "poster",
-      "bytes": 33569,
-      "sha256": "e0fff64a172d30f9f450b32754b84156015ce9b4e304d47d6781aca56e01a69d"
+      "bytes": 34893,
+      "sha256": "c216e3abed90680551e2c5c4222a060a1ca6ac995e6db0e814a0e091440d7e5e"
     },
     {
       "name": "search-and-save.en.vtt",
       "kind": "captions",
       "bytes": 416,
-      "sha256": "8a69676776df8fbf6890b836a8a9e0c513aa03d03b6e239bf5a61c62b465d1ad"
+      "sha256": "6453477a42d712ca5dfc3436dd071df0cb490c3c29caed3449083c058ff2c688"
     },
     {
       "name": "search-and-save.webm",
       "kind": "webm",
-      "bytes": 494502,
-      "sha256": "d5404eae3967b38f62eceed129bbc4f24b0849760fb9383970deccccb70e08c5"
+      "bytes": 478849,
+      "sha256": "641da994628631b5e08af6dc0a6348876fc6d4da2e8a0a80c70ff5ed271691d2"
     }
   ]
 }

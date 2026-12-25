@@ -1,13 +1,13 @@
 {
-  "release": "1.28.0",
-  "recordedOn": "2026-12-23",
+  "release": "1.29.0",
+  "recordedOn": "2026-12-25",
   "files": [
     {
       "name": "new-goal.mp4",
       "kind": "clip",
-      "bytes": 134266,
-      "sha256": "b9bf92c44e8d8f75b0a862030df4bf632233ca330dd1eacb89e428dd3db26648",
-      "duration": 13.7,
+      "bytes": 153906,
+      "sha256": "285ab9937a13ae615d7574f1672d89ca6267170ad3acaeb2833fba3a96bbcd77",
+      "duration": 13.8,
       "cues": [
         {
           "start": 0.4,
@@ -31,7 +31,7 @@
         },
         {
           "start": 9.74,
-          "end": 13.72,
+          "end": 13.76,
           "text": "And the project: its progress fills in"
         }
       ],
@@ -40,47 +40,47 @@
     {
       "name": "new-goal-poster.jpg",
       "kind": "poster",
-      "bytes": 29338,
-      "sha256": "97abae8151eae9940f113b638b5786ffe3ecdd3fe65ee8f076aa09b128e6c787"
+      "bytes": 30172,
+      "sha256": "6172f3ad845947a014caabd44709632d57a319966f47b1c08c21229f831a2c64"
     },
     {
       "name": "new-goal.en.vtt",
       "kind": "captions",
       "bytes": 355,
-      "sha256": "f85d3d465ea75e2fd9b9a2789dbb00bffbba5464ae521ef773fd6f958c14c254"
+      "sha256": "18a4a04f6bf054256ec824fd7fab0a4c379ff370a8338a6b960f66904a8d5ef1"
     },
     {
       "name": "new-goal.webm",
       "kind": "webm",
-      "bytes": 156185,
-      "sha256": "077d0138beb228b7dc8c043a175032c9b2f942e4ba84843836f88e02967f47f9"
+      "bytes": 157109,
+      "sha256": "cf0d252f4e54a86c37d2296e527a487a40d81a5a7ebf2158569b1ef57fffcbbd"
     },
     {
       "name": "goal-light.webp",
       "kind": "screenshot",
-      "bytes": 49442,
-      "sha256": "2efead469e6f35a42909dae24ea37b1c83fb599dddd5284065a5ead678b7fabc",
+      "bytes": 50640,
+      "sha256": "d409081f83dce37beae53a7a172727c6f34dc1f54efa5994dac8e14b4d0964a0",
       "alt": "The goal Run a half marathon, from 3 February to 5 May: Progress 75%, Pace On pace with 31% expected, 2 linked items, and a chart of progress against pace. Under Breakdown, the Race prep project at 3 of 6 tasks, 50%, and the Run habit at 4 of 4, 100%, each with weight 1 and Remove; below, the fields to link another item."
     },
     {
       "name": "goal-dark.webp",
       "kind": "screenshot",
-      "bytes": 49810,
-      "sha256": "1debf48106c01c310dc4d86da872c70af8352ba6c2e2a94c93b9b763068b19f8",
+      "bytes": 51022,
+      "sha256": "c2210872e14ee1d99e571cc89a6ac90ba3c2accaddb7f1ddd6d0f4a7a0c15041",
       "alt": "The goal Run a half marathon, from 3 February to 5 May: Progress 75%, Pace On pace with 31% expected, 2 linked items, and a chart of progress against pace. Under Breakdown, the Race prep project at 3 of 6 tasks, 50%, and the Run habit at 4 of 4, 100%, each with weight 1 and Remove; below, the fields to link another item."
     },
     {
       "name": "today-light.webp",
       "kind": "screenshot",
-      "bytes": 45926,
-      "sha256": "cd609cb47bc8ed7d352fd7d7667682f16bb34d227dba912e0f9f98ed2ffa46ca",
+      "bytes": 43672,
+      "sha256": "07fa9a3171f85ca94ff920fa1b82e3bce271f59500a6e603e871d7dc9ab8dad8",
       "alt": "Today with the Run habit card, 0 of 3 this week, and under Goals the tracker Run a half marathon at 75%, with a dot for on pace."
     },
     {
       "name": "today-dark.webp",
       "kind": "screenshot",
-      "bytes": 45270,
-      "sha256": "dffc946173e1e34546f69ce0175f590ba61a18c58169537ad627bea614e7fa32",
+      "bytes": 43008,
+      "sha256": "ae3d8c96ecd35e58f613f8a9fe24045f7eccdab9162bd1f3a860e0fdd540af63",
       "alt": "Today with the Run habit card, 0 of 3 this week, and under Goals the tracker Run a half marathon at 75%, with a dot for on pace."
     }
   ]

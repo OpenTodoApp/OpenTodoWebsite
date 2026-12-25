@@ -1,13 +1,13 @@
 {
-  "release": "1.28.0",
-  "recordedOn": "2026-12-23",
+  "release": "1.29.0",
+  "recordedOn": "2026-12-25",
   "files": [
     {
       "name": "launch-view.mp4",
       "kind": "clip",
-      "bytes": 243715,
-      "sha256": "a53bd341ce1074e6f5616a2bfb6337c61af517d75343136de91107dbd920123a",
-      "duration": 18,
+      "bytes": 246641,
+      "sha256": "7c8d29bd0c98443bab1aebfa7182c7ce4b60ee555170d6e02854d86c0d783118",
+      "duration": 17.9,
       "cues": [
         {
           "start": 0.4,
@@ -21,22 +21,22 @@
         },
         {
           "start": 5.6,
-          "end": 8.34,
+          "end": 8.33,
           "text": "Group by Due date: Today, Tomorrow, later"
         },
         {
-          "start": 8.34,
+          "start": 8.33,
           "end": 10.94,
           "text": "Order by Priority, Descending: P1 first"
         },
         {
           "start": 10.94,
-          "end": 14.2,
+          "end": 14.21,
           "text": "Detailed rows: the details on a line of their own"
         },
         {
-          "start": 14.2,
-          "end": 17.96,
+          "start": 14.21,
+          "end": 17.92,
           "text": "Close it: Channel stays on its rows"
         }
       ],
@@ -45,47 +45,47 @@
     {
       "name": "launch-view-poster.jpg",
       "kind": "poster",
-      "bytes": 37315,
-      "sha256": "e55bbe6c6a7328f167b9e743ebc55a4064a3860cbbec350760185beb0ff8ebf1"
+      "bytes": 37794,
+      "sha256": "c402a5fb5a62d05a269212008c8a60c4b4fa84741ea37d3108ea7590cb319ac6"
     },
     {
       "name": "launch-view.en.vtt",
       "kind": "captions",
       "bytes": 453,
-      "sha256": "bcbc8c4136843f8f790ce0b48af74fafab545b55c553485c20b8fda990cd9b12"
+      "sha256": "cbb458b120217d1cf8c31a756a416d2d764ac0fb88b6f5715d75bae4d38e3b4f"
     },
     {
       "name": "launch-view.webm",
       "kind": "webm",
-      "bytes": 230963,
-      "sha256": "38d269256d309bb9d01ac8797675b48de0c9ad354d1052d0b469f17a63ce0564"
+      "bytes": 264236,
+      "sha256": "23c192675d48bfdfa97f9157926aafe95a5d886498e9c29168fbc739b0de3df5"
     },
     {
       "name": "fields-light.webp",
       "kind": "screenshot",
-      "bytes": 28072,
-      "sha256": "d3c2e2b559eeab3e6d69de047b1f5c1b1f2e9f53949a0bde7ca4593d257d7b31",
+      "bytes": 28494,
+      "sha256": "f907e09ddeb3b32a4b999dd5eb8638ee1c7b7bc9cc6c094f59602a1bc0d97311",
       "alt": "The dialog Fields of Spring launch: one field, Channel, of type Choice, with buttons to edit, reorder and delete it; below it a Name box, a Type list set to Text and the button Add field."
     },
     {
       "name": "fields-dark.webp",
       "kind": "screenshot",
-      "bytes": 26802,
-      "sha256": "006d5b0ae2e5fb6118eb3388b69a16bc9854e2959a7f74dd4c5678d8dd6ab515",
+      "bytes": 26680,
+      "sha256": "7f6e7a0979c3f97226d13fee6ed9428d30c890bcb9958cb96fc766ec562d776c",
       "alt": "The dialog Fields of Spring launch: one field, Channel, of type Choice, with buttons to edit, reorder and delete it; below it a Name box, a Type list set to Text and the button Add field."
     },
     {
       "name": "columns-light.webp",
       "kind": "screenshot",
-      "bytes": 50402,
-      "sha256": "00b7ae664b1ea658fa1d1bb78c2aef3b99c1a9d6e62dc3073df1678acb08b946",
+      "bytes": 49738,
+      "sha256": "923b160797064a8997a72ad47dfc0c469a5c402d9b60e5c48d7f09c651bb8cd6",
       "alt": "Spring launch in the Columns layout, grouped by due date with detailed rows: a Task column and a Channel column, which reads Newsletter for Draft the newsletter, Social for Share the demo video and Blog for Post on the blog."
     },
     {
       "name": "columns-dark.webp",
       "kind": "screenshot",
-      "bytes": 50552,
-      "sha256": "c1198c3ae51fd4fa7ff8e91a03a252228967ca418ab99fbd4e1188c15127c084",
+      "bytes": 48806,
+      "sha256": "08888b5bc810358f2a17a758ffaf9ce1c101f02c3a1d2e2a60efd61c04f7ff7b",
       "alt": "Spring launch in the Columns layout, grouped by due date with detailed rows: a Task column and a Channel column, which reads Newsletter for Draft the newsletter, Social for Share the demo video and Blog for Post on the blog."
     }
   ]

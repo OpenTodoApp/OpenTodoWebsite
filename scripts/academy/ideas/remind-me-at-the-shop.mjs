@@ -5,6 +5,8 @@
 let errands;
 
 export async function seed(api, { day }) {
+  // Since 1.29 a task opens in the side panel by default; this lesson shows the task page.
+  await api('POST', '/api/v1/sync', { device: 'academy', cursor: 0, ops: [{ id: 'academy-task-open', entity: 'user_prefs', entityId: 'me', field: 'task_open', value: 'page', ts: Date.now(), device: 'academy' }] });
   ({ id: errands } = await api('POST', '/api/v1/projects', { name: 'Errands', color: '#ea580c' }));
   const shop = { name: 'Hardware shop', lat: 51.5226, lon: -0.1571 };
   const { id } = await api('POST', '/api/v1/tasks', { title: 'Batteries for the smoke alarm', project_id: errands, location: shop });
