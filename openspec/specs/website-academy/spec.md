@@ -120,7 +120,7 @@ Each published path SHALL be downloadable at `/learn/<path>.json` as a template 
 - **THEN** no cookie, `localStorage` entry or request records it
 
 ### Requirement: Generated lesson media
-Every screenshot, clip, poster and caption file of a lesson or idea SHALL be produced by the repository's recorder from a scene file kept beside the content, against a server of the pinned release, with a fixed clock, a fixed locale and example people only. Screenshots SHALL be taken in light and in dark. Clips SHALL have no audio track, last at most 20 seconds, never autoplay, show the pointer and the keys pressed, be offered as MP4 (H.264) and WebM (VP9), and show their length before they play. Each entry's media manifest SHALL name the release recorded, and the media test SHALL fail when that release differs from `bundle.json`, when a file exceeds its budget, or when a screenshot has no alt text. A lesson's first load at 360 px wide before its clip plays SHALL stay within 350 KB.
+Every screenshot, clip, poster and caption file of a lesson or idea SHALL be produced by the repository's recorder from a scene file kept beside the content, against a server of the pinned release, with a fixed clock, a fixed locale and example people only. A scene of something the server works out on its own day, such as a habit partner's week, MAY keep the real clock and SHALL say so in its scene file. Screenshots SHALL be taken in light and in dark. Clips SHALL have no audio track, last at most 20 seconds, never autoplay, show the pointer and the keys pressed, be offered as MP4 (H.264) and WebM (VP9), and show their length before they play. Each entry's media manifest SHALL name the release recorded, and the media test SHALL fail when that release differs from `bundle.json`, when a file exceeds its budget, or when a screenshot has no alt text. A lesson's first load at 360 px wide before its clip plays SHALL stay within 350 KB.
 
 #### Scenario: A release bump
 - **WHEN** `bundle.json` moves to a new release and the media has not been recorded again
@@ -141,6 +141,10 @@ Every screenshot, clip, poster and caption file of a lesson or idea SHALL be pro
 #### Scenario: Same release, same pictures
 - **WHEN** the media of an entry is recorded twice against the same release
 - **THEN** the screenshot files are identical and the recorder reports no change
+
+#### Scenario: A partner's week
+- **WHEN** a scene exports `realClock = true`
+- **THEN** the recorder leaves the browser's clock alone, and the picture shows the week it was recorded in
 
 ### Requirement: Captions and transcripts
 Every clip SHALL have an English WebVTT captions track marked as default, written by the recorder from the scene's named steps with their recorded times. Each cue SHALL be at most two lines of at most 42 characters and shown for at least 1.2 seconds. The same text SHALL be shown under the clip as a transcript in a disclosure that opens without JavaScript, and SHALL be the transcript of the clip's structured data. A step text that cannot fit a cue SHALL fail the recording.

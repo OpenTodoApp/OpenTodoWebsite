@@ -1,0 +1,20 @@
+{
+  "release": "1.31.0-main.7873f4c1",
+  "recordedOn": "2026-12-26",
+  "files": [
+    {
+      "name": "partner-page-light.webp",
+      "kind": "screenshot",
+      "bytes": 35132,
+      "sha256": "fc338ea9df81190e53525097e84a6417333271d93fa9818436d3d4a75d8f1d4e",
+      "alt": "Evening stretch, with Mia: two rings joined with a check, 1 day together, both done today; the last seven days of Sam and of Mia, with each day both kept drawn as one shape; five emoji and a field to write to her; a note from Mia that opens after 3 more days; and her message, Touched my toes today."
+    },
+    {
+      "name": "partner-page-dark.webp",
+      "kind": "screenshot",
+      "bytes": 34442,
+      "sha256": "4c71bf925c224b185786afa2bd45659b55a0f774a7d8df966b599fe8e2fb387a",
+      "alt": "Evening stretch, with Mia: two rings joined with a check, 1 day together, both done today; the last seven days of Sam and of Mia, with each day both kept drawn as one shape; five emoji and a field to write to her; a note from Mia that opens after 3 more days; and her message, Touched my toes today."
+    }
+  ]
+}

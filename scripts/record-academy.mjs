@@ -11,6 +11,8 @@
 //   src/assets/academy/<entry>/<shot>-light.webp and -dark.webp
 //   public/media/academy/<entry>/<clip>.mp4, <clip>-poster.jpg, <clip>.en.vtt
 //   the manifest, src/content/academy/<path>/<lesson>.media.json or src/content/ideas/<idea>.media.json
+// A scene that exports `realClock = true` keeps the real clock: for what the server works out on its
+// own day, such as a habit partner's week. Its pictures show the day they were recorded.
 // A fresh data folder per run keeps every recording of a release the same.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -71,9 +73,9 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     const server = process.env.OPENTODO_URL ? { url: process.env.OPENTODO_URL, stop: () => {} } : await freshServer(pinnedRelease());
     let recorder;
     try {
-      recorder = await createRecorder({ base: server.url, images: where.images, media: where.media, manifest: where.manifest, requireRelease: true, clock: true });
-      console.log(`${id} on OpenTodo ${recorder.version}`);
       const scene = await import(where.scene);
+      recorder = await createRecorder({ base: server.url, images: where.images, media: where.media, manifest: where.manifest, requireRelease: true, clock: scene.realClock !== true });
+      console.log(`${id} on OpenTodo ${recorder.version}`);
       await recorder.record(scene, { phone: scene.phone === true });
     } catch (err) {
       failed++;
