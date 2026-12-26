@@ -1,6 +1,6 @@
 ---
 title: Your first server, if you have never run one
-summary: What "self-hosting" actually asks of you, the three places a server can live, the path with the least to learn, and what a month of upkeep looks like.
+summary: What "self-hosting" actually asks of you, the places a server can live, the path with the least to learn, and what a month of upkeep looks like.
 lastReviewed: 2026-10-15
 sources: [/docs/self-hosting/coolify/, /docs/self-hosting/docker/, /docs/backups/, /docs/install-app/]
 templates: []
@@ -19,6 +19,7 @@ A server is a computer that stays on and that your phone can reach. OpenTodo on 
 <!-- no-claim -->
 Cheapest first:
 
+- **The Mac you already use:** enough for one person on one computer, with nothing to buy. [OpenTodo on your own Mac](/learn/library/setup/opentodo-on-your-mac/)
 - **A machine already at home:** a NAS, a mini PC, an old laptop. Costs nothing more than it does today; reaching it from outside the house is the part to learn.
 - **A Raspberry Pi:** a one-off purchase and a few watts. OpenTodo ships for its processor. [Running OpenTodo on a Raspberry Pi](/learn/library/setup/raspberry-pi/)
 - **A small rented server (a VPS):** a provider gives you a computer in their data centre with a public address, for a monthly fee for the whole household. The smallest plan of any provider is more than enough; OpenTodo idles at about 20 MB of memory. [Resource usage](/docs/self-hosting/docker/#resource-usage)
