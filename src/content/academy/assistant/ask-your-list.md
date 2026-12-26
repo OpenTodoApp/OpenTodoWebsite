@@ -47,4 +47,4 @@ It also helps to name the person and the thing in the title, as in *Return Alex'
 ## Next level
 
 <!-- no-claim -->
-If you already talk to an AI tool all day, it can read the same list: lesson 4, [Your own AI tool, with your list](/learn/assistant/claude-and-mcp/), connects it.
+If you already talk to an AI tool all day, it can read the same list: lesson 5, [Your own AI tool, with your list](/learn/assistant/claude-and-mcp/), connects it.
