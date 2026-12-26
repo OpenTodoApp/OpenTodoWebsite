@@ -2,14 +2,15 @@
 // The home page in every language (site-hubs "Outcome-first home page", layered-home), in five
 // parts, each marked data-home-part: the hero with what OpenTodo is and two actions, the real app
 // moving through Today, quick add and a board, How OpenTodo works (devices and your server, the
-// promises, where the server runs, common questions), three everyday pillars, then the community
-// apps and the latest posts. Plain HTML and CSS: the
+// promises, where the server runs, common questions), three everyday pillars, then what to sort
+// out (Learn by need), the community apps and the latest posts. Plain HTML and CSS: the
 // product stage is a CSS crossfade of the pinned release's screenshots that stays on Today when
 // the visitor prefers reduced motion. Strings come from src/i18n/<lang>.mjs; feature names,
 // integrations, app names and posts stay English (lang="en").
 import Icon from '../Icon.astro';
 import ScreenshotFrame from '../ScreenshotFrame.astro';
 import LangNote from '../LangNote.astro';
+import NeedLinks from '../learn/NeedLinks.astro';
 import PostRow from '../blog/PostRow.astro';
 import { NAV, SITE } from '../../lib/site';
 import { manifest } from '../../lib/bundle';
@@ -24,7 +25,7 @@ import { tokenStyle } from '../../../scripts/lib/themes.mjs';
 const quickAdd = manifest.facts.quickAddLanguages?.length;
 if (!quickAdd) throw new Error('home: the pinned bundle does not list quickAddLanguages');
 import { publishedPosts } from '../../lib/blog';
-import { DEFAULT_LANG, localePath, localHref } from '../../i18n/index.mjs';
+import { DEFAULT_LANG, localHref } from '../../i18n/index.mjs';
 import { fill } from '../../i18n/dict.mjs';
 import type en from '../../i18n/en.mjs';
 import { cheapestPrice } from '../../lib/hosting';
@@ -152,6 +153,7 @@ const devIcons = ['smartphone', 'laptop', 'globe'];
 
 <section class="lp-sec lp-band" id="get-it" aria-labelledby="community-title" data-home-part="paths">
   <div class="wrap">
+    <NeedLinks title={s.end.needs} headingLevel={3} lang={enLink} />
     <div class="lp-community" id="community-apps">
       <div class="lp-community-head">
         <h3 id="community-title"><Icon name="users-round" size={18} />{s.ways.community.title}</h3>

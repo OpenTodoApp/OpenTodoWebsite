@@ -6,6 +6,7 @@ import type { CollectionEntry } from 'astro:content';
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import EndCta from '../EndCta.astro';
+import MoreForNeed from '../learn/MoreForNeed.astro';
 import Icon from '../Icon.astro';
 import LangNote from '../LangNote.astro';
 import { canImport, docExists, versionTag } from '../../lib/bundle';
@@ -81,6 +82,8 @@ const [checkedBefore, checkedAfter] = s.checked.split('{date}').map((t) => fill(
       <ul class="checks">{d.sources.map((src) => <li><Icon name="book-open" size={16} /><a href={src}>{src}</a></li>)}</ul>
     </div>
   </section>
+
+  {lang === 'en' && <MoreForNeed href={`/learn/library/switch/${id}/`} />}
 
   <EndCta kind="import" lang={lang} />
 </Base>

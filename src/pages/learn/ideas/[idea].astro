@@ -7,7 +7,7 @@ import JsonLd from '../../../components/JsonLd.astro';
 import EndCta from '../../../components/EndCta.astro';
 import Icon from '../../../components/Icon.astro';
 import LessonShot from '../../../components/academy/LessonShot.astro';
-import IdeaCard from '../../../components/academy/IdeaCard.astro';
+import MoreForNeed from '../../../components/learn/MoreForNeed.astro';
 import { SITE } from '../../../lib/site';
 import { docTitle } from '../../../lib/bundle';
 import authors from '../../../content/authors.json';
@@ -23,7 +23,6 @@ const { Content } = await render(idea);
 const start = await startFrom(idea);
 const label = newIn(idea);
 const href = ideaHref(idea.id);
-const more = (await ideas()).filter((i) => i.id !== idea.id && i.data.topic === d.topic).slice(0, 3);
 const PLAYGROUND: Record<string, string> = { 'quick-add': 'Try the line here, without an account', filter: 'Try the query here, without an account' };
 ---
 <Base title={lessonTitle(d.seoTitle)} description={d.description} ogType="article" crumbs={[{ name: 'Learn', href: '/learn/' }, { name: 'Ideas', href: '/learn/ideas/' }, { name: d.title, href }]}>
@@ -60,12 +59,7 @@ const PLAYGROUND: Record<string, string> = { 'quick-add': 'Try the line here, wi
         <LessonShot id={`ideas/${idea.id}`} name={d.shot.name} caption={d.shot.caption} eager />
       </div>
     </div>
-    {more.length > 0 && (
-      <section class="idea-more" aria-labelledby="more-ideas">
-        <h2 id="more-ideas">More {d.topic.toLowerCase()} ideas</h2>
-        <div class="idea-grid">{more.map((i) => <IdeaCard idea={i} showTopic={false} />)}</div>
-      </section>
-    )}
   </article>
+  <MoreForNeed href={href} />
   <EndCta title="Try it in the real app." />
 </Base>

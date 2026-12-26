@@ -38,7 +38,7 @@ test('Learn opens the Learn page from the phone menu without JavaScript', async 
   await page.goto('/');
   await page.locator('details.nav-menu > summary').click();
   await page.locator('details.nav-menu nav').getByRole('link', { name: 'Learn', exact: true }).click();
-  await expect(page.locator('main h1')).toHaveText('Learn OpenTodo');
+  await expect(page.locator('main h1')).toHaveText('What would you like to sort out?');
   // The menu is closed on the new page; the Learn link in it is marked current.
   await expect(page.locator('details.nav-menu a.nav-link', { hasText: /^Learn$/ })).toHaveAttribute('aria-current', 'page');
 });

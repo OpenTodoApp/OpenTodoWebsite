@@ -29,8 +29,9 @@ The public website of [OpenTodo](https://github.com/OpenTodoApp/OpenTodo), live 
 ## Content workflow
 1. Pick the top item of `content/BACKLOG.md`.
 2. Draft it following `content/VOICE.md`: every product claim links to a docs page of the pinned release; a paragraph that only looks like a claim gets `<!-- no-claim -->` on the line above. Set `lastReviewed` to today.
-3. A new template also needs its screenshots: run `npm run templates:check` against the pinned release.
-4. Run the checks, open a pull request, and link the preview. Merge it once every check passes. A post is published when it merges (no `draft`); use `draft: true` only for a post that should wait.
+3. A new lesson, idea, template, method, how-to, setup or switch guide goes under one need in `scripts/lib/learn-needs.mjs` (the build fails until it does): that puts it on its page under `/learn/for/`, and at the end of its neighbours.
+4. A new template also needs its screenshots: run `npm run templates:check` against the pinned release.
+5. Run the checks, open a pull request, and link the preview. Merge it once every check passes. A post is published when it merges (no `draft`); use `draft: true` only for a post that should wait.
 
 ## Blog posts
 - One folder per post: `src/content/blog/<slug>/index.md` with its images beside it; the folder name is the URL. Front matter and an example are in the README ("Writing a blog post"); the schema is `blogSchema` in `src/content/schemas.mjs`.

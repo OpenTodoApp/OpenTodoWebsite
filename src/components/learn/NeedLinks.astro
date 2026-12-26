@@ -1,0 +1,12 @@
+---
+// The needs of everyday life as one row of links (learn-by-need D5), for the pages outside Learn
+// that people read before they know what to look for: the home page, the blog and the Docs home.
+import { NEEDS, needHref } from '../../lib/needs';
+interface Props { title: string; id?: string; headingLevel?: 2 | 3; lang?: string }
+const { title, id = 'learn-needs', headingLevel = 2, lang } = Astro.props;
+const H = `h${headingLevel}` as 'h2' | 'h3';
+---
+<nav class="need-links" aria-labelledby={id}>
+  <H id={id}>{title}</H>
+  <ul>{NEEDS.filter((n) => n.group === 'life').map((n) => <li><a href={needHref(n)} hreflang={lang ? 'en' : undefined} lang={lang ? 'en' : undefined}>{n.title}</a></li>)}</ul>
+</nav>

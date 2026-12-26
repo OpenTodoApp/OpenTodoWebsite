@@ -4,6 +4,7 @@
 import { getCollection, render } from 'astro:content';
 import Base from '../../../../layouts/Base.astro';
 import ArticleLayout from '../../../../components/ArticleLayout.astro';
+import MoreForNeed from '../../../../components/learn/MoreForNeed.astro';
 import EndCta from '../../../../components/EndCta.astro';
 import ScreenshotFrame from '../../../../components/ScreenshotFrame.astro';
 import JsonLd from '../../../../components/JsonLd.astro';
@@ -57,5 +58,6 @@ const reviewed = d.lastReviewed.toLocaleDateString('en-GB', { day: 'numeric', mo
     <p class="meta">The docs are also inside the app: select Help at the bottom of the sidebar. <a href="/docs/getting-started/#help-inside-the-app">Help inside the app</a></p>
   </ArticleLayout>
 
+  <MoreForNeed href={href} />
   <EndCta title="Put it into practice." />
 </Base>

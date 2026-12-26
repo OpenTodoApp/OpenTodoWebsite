@@ -1,0 +1,18 @@
+---
+// The end of every page of Learn (learn-by-need D4): three other entries for the same need, of
+// any kind, and the way to all of them.
+import EntryCard from './EntryCard.astro';
+import Icon from '../Icon.astro';
+import { moreFor, needHref } from '../../lib/needs';
+interface Props { href: string }
+const more = await moreFor(Astro.props.href);
+---
+{more && (
+  <section class="wrap need-more" aria-labelledby="more-for-need">
+    <div class="need-head">
+      <h2 id="more-for-need">{more.need.title}</h2>
+      <a href={needHref(more.need)}>All {more.need.entries.length}<span class="visually-hidden"> in {more.need.title}</span> <Icon name="arrow-right" size={14} /></a>
+    </div>
+    <div class="need-cards need-rail">{more.entries.map((e) => <EntryCard entry={e} />)}</div>
+  </section>
+)}
