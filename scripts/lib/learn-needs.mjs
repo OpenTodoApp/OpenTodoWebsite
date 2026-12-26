@@ -157,6 +157,7 @@ export const NEEDS = [
     slug: 'server', title: 'Run your server', line: 'Install, invite, back up, update', group: 'setup',
     entries: [
       'setup:your-first-server',
+      'setup:opentodo-on-your-mac',
       'setup:raspberry-pi',
       'setup:keeping-your-server-healthy',
       'how-to:invite-people-to-your-server',
