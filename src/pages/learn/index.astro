@@ -1,90 +1,68 @@
 ---
-// /learn/ (academy D1): the Academy home. The search, the map of the stages (only paths whose
-// lessons are all published), then the library and "Something is wrong", which /learn/ showed
-// before. Ideas join between the map and the library when the first ones are published.
+// /learn/ (learn-by-need D2): the search, then what a person may want to sort out: six needs of
+// everyday life with a picture and their first entries, the three jobs of setting up, entries to
+// start with, and the fixes. Everything is also listed by kind at the end.
 import Base from '../../layouts/Base.astro';
 import CatalogSearch from '../../components/catalog/CatalogSearch.astro';
 import CatalogRows from '../../components/catalog/CatalogRows.astro';
-import EndCta from '../../components/EndCta.astro';
 import DiscordButton from '../../components/DiscordButton.astro';
-import Icon from '../../components/Icon.astro';
+import EndCta from '../../components/EndCta.astro';
 import JsonLd from '../../components/JsonLd.astro';
+import NeedShot from '../../components/learn/NeedShot.astro';
 import { SITE } from '../../lib/site';
-import { LEARN_TYPES, LIBRARY, learnEntries, libraryType } from '../../lib/learn';
-import { STAGE_TITLES, lessonsOf, livePaths, minutesOf, pathHref } from '../../lib/academy';
-import IdeaCard from '../../components/academy/IdeaCard.astro';
-import { ideas } from '../../lib/ideas';
+import { LEARN_TYPES, LIBRARY, libraryType } from '../../lib/learn';
+import { livePaths, pathHref } from '../../lib/academy';
+import { NEEDS, entriesOf, entry, firstReads, needHref } from '../../lib/needs';
 
-const all = await learnEntries();
-const fixes = all.filter((e) => e.group === 'Fix it');
-const types = LEARN_TYPES.map((t) => ({ title: t.title, href: libraryType(t.key), line: t.lede, meta: `${all.filter((e) => e.type === t.key).length}` }));
-const live = await livePaths();
-const stages = [...new Set(live.map((p) => p.data.stage))].sort();
-// Six ideas, one per life area first, so the home shows their range (academy D1).
-const allIdeas = await ideas();
-const featured = [...new Map(allIdeas.map((i) => [i.data.topic, i])).values(), ...allIdeas].filter((i, n, a) => a.indexOf(i) === n).slice(0, 6);
-const cards = await Promise.all(live.map(async (p) => { const ls = await lessonsOf(p); return { p, lessons: ls.length, minutes: minutesOf(ls) }; }));
+const life = await Promise.all(NEEDS.filter((n) => n.group === 'life').map(async (n) => ({ n, cover: await entry(n.cover!), first: (await entriesOf(n)).slice(0, 3) })));
+const setup = NEEDS.filter((n) => n.group === 'setup');
+const problems = NEEDS.find((n) => n.group === 'fix')!;
+const fixes = (await entriesOf(problems)).slice(0, 6);
+const reads = await firstReads();
+const paths = await livePaths();
 ---
-<Base title="Learn OpenTodo" description="Learn OpenTodo one need at a time, in the real app: short lessons with captioned video, ideas, setup guides, methods, how-tos and fixes for common problems." schemaType="CollectionPage">
-  {live.length > 0 && <JsonLd slot="head" data={{ '@type': 'ItemList', name: 'Learn OpenTodo: paths', itemListElement: live.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.data.title, url: `${SITE.url}${pathHref(p.id)}` })) }} />}
-  <section class="page-head academy-head">
+<Base title="Learn OpenTodo" description="Learn OpenTodo from what you want to sort out: a home, work, your days, habits or notes. Lessons with video, ideas, templates and answers in one place." schemaType="CollectionPage">
+  <JsonLd slot="head" data={{ '@type': 'ItemList', name: 'Learn OpenTodo by need', itemListElement: NEEDS.map((n, i) => ({ '@type': 'ListItem', position: i + 1, name: n.title, url: `${SITE.url}${needHref(n)}` })) }} />
+  <section class="page-head learn-head">
     <div class="wrap">
-      <h1>Learn OpenTodo</h1>
-      <p class="lede">Learn OpenTodo one need at a time, in the real app. The OpenTodo Academy now lives here.</p>
+      <h1>What would you like to sort out?</h1>
       <CatalogSearch />
     </div>
   </section>
-  <div class="wrap academy-main" data-catalog-main>
-    {stages.length > 0 && (
-      <section class="academy-map" aria-labelledby="map-title">
-        <h2 id="map-title" class="visually-hidden">Paths</h2>
-        <ol class="map-stages">
-          {stages.map((s) => {
-            const here = cards.filter((c) => c.p.data.stage === s);
-            return (
-              <li class="map-stage">
-                <span class="map-num" aria-hidden="true">{s}</span>
-                <div class="map-stage-body">
-                  <p class="map-stage-title">{STAGE_TITLES[s]}</p>
-                  <ul class:list={['map-paths', { 'map-paths-two': here.length > 1 }]}>
-                    {here.map((c) => (
-                      <li>
-                        <a class="map-path" href={pathHref(c.p.id)}>
-                          <span class="map-path-title">{c.p.data.title}</span>
-                          <span class="map-path-line">{c.p.data.summary}</span>
-                          <span class="map-path-meta"><Icon name="clock" size={14} /> {c.lessons} lessons · {c.minutes} min</span>
-                        </a>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              </li>
-            );
-          })}
-        </ol>
-      </section>
-    )}
-    {featured.length > 0 && (
-      <section class="academy-ideas" aria-labelledby="ideas-title">
-        <div class="academy-ideas-head">
-          <h2 id="ideas-title">Ideas you may not have thought of</h2>
-          <a href="/learn/ideas/">All {allIdeas.length} ideas <Icon name="arrow-right" size={14} /></a>
-        </div>
-        <div class="idea-grid">{featured.map((i) => <IdeaCard idea={i} />)}</div>
-      </section>
-    )}
+  <div class="wrap learn-main" data-catalog-main>
+    <section id="needs" aria-label="Needs">
+      <ul class="needs plain">
+        {life.map(({ n, cover, first }) => (
+          <li class="need">
+            <a class="need-open" href={needHref(n)}>
+              <NeedShot entry={cover} sizes={[['(min-width: 860px)', '23rem'], ['', '46vw']]} />
+              <h2>{n.title}</h2>
+              <span class="need-line">{n.line}</span>
+            </a>
+            <ul class="need-first plain">{first.map((e) => <li><a href={e.href}>{e.title}</a></li>)}</ul>
+          </li>
+        ))}
+      </ul>
+    </section>
+    <section id="setting-up" aria-label="Setting up">
+      <ul class="need-jobs plain">
+        {setup.map((n) => <li><a href={needHref(n)}><strong>{n.title}</strong><span>{n.line}</span></a></li>)}
+      </ul>
+    </section>
     <div class="academy-lower">
-      <CatalogRows id="library" title="Library" icon="book-open" total={all.length} more={LIBRARY} items={[...types, { title: 'Which method fits you?', href: '/learn/library/methods/', line: 'Two questions lead to a method, its guide and a template.', meta: 'Quiz' }]} />
-      <section class="catalog-rows" id="fix" aria-labelledby="fix-title">
-        <h2 id="fix-title" class="catalog-rows-title"><span>Something is wrong</span><span class="count">{fixes.length}</span></h2>
-        <ul>
-          {fixes.map((e) => <li><a href={e.href}>{e.title}</a><p>{e.summary}</p></li>)}
-          <li><a href="/docs/troubleshooting/">Everything else, in the docs</a></li>
-        </ul>
+      <CatalogRows id="first-reads" title="Good places to start" items={reads.map((e) => ({ title: e.title, href: e.href, meta: e.meta }))} />
+      <CatalogRows id="fix" title="Something is wrong" items={fixes.map((e) => ({ title: e.title, href: e.href, meta: e.meta }))} total={problems.entries.length} more={needHref(problems)}>
         <p class="meta catalog-help">Still stuck? <a href={SITE.discord}>Ask on Discord</a> or <a href={`${SITE.appRepo}/issues`}>open an issue</a>.</p>
         <div class="cta-row"><DiscordButton small /></div>
-      </section>
+      </CatalogRows>
     </div>
+    <section class="learn-kinds" id="by-kind" aria-labelledby="by-kind-title">
+      <h2 id="by-kind-title">Everything, by kind</h2>
+      <dl>
+        <div><dt>Lesson paths</dt><dd>{paths.map((p) => <a href={pathHref(p.id)}>{p.data.title}</a>)}</dd></div>
+        <div><dt><a href={LIBRARY}>Library</a></dt><dd><a href="/learn/ideas/">Ideas</a>{LEARN_TYPES.map((t) => <a href={libraryType(t.key)}>{t.key === 'setup' ? 'Setup guides' : t.title}</a>)}</dd></div>
+      </dl>
+    </section>
   </div>
   <EndCta title="Put it into practice." />
 </Base>

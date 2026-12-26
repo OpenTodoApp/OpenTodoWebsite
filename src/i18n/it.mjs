@@ -118,6 +118,7 @@ export default {
       community: { title: 'Fatto dalla community', text: 'App create per OpenTodo da chi lo usa ogni giorno.', cta: 'Vedile tutte', by: 'di' },
     },
     end: {
+      needs: 'Che cosa vorresti sistemare?',
       news: 'Novità, versioni e come è fatto',
       allPosts: 'Tutti gli articoli',
       star: 'Metti una stella a OpenTodo su GitHub',

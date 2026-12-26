@@ -1,0 +1,26 @@
+---
+// The readable part of an entry's recorded screenshot, in light and dark (learn-by-need D3). The
+// picture is enlarged inside a 16:10 frame, so the app's words can be read at card size.
+import { getImage } from 'astro:assets';
+import { cardShot, type NeedEntry } from '../../lib/needs';
+interface Props { entry: NeedEntry; /** The frame's width at each breakpoint, in CSS px or vw. */ sizes: [string, string][]; eager?: boolean }
+const { entry, sizes, eager = false } = Astro.props;
+const s = await cardShot(entry);
+if (!s) throw new Error(`${entry.key} has no screenshot`);
+const [x, y, w] = s.crop;
+const ratio = s.light.height / s.light.width;
+const pct = (n: number) => `${Math.round(n * 1000) / 10}%`;
+const style = `width:${pct(1 / w)};left:${pct(-x / w)};top:${pct((-y * ratio) / w / 0.625)}`;
+const widths = [480, 800, 1200, 1600].filter((n) => n <= s.light.width);
+if (!widths.length) widths.push(s.light.width);
+const slot = sizes.map(([media, size]) => `${media ? `${media} ` : ''}calc(${size} * ${(1 / w).toFixed(2)})`).join(', ');
+const set = async (src: typeof s.light, format: 'avif' | 'webp') => (await getImage({ src, widths, format, quality: format === 'avif' ? 55 : 70 })).srcSet.attribute;
+const fallback = await getImage({ src: s.light, width: widths[Math.min(1, widths.length - 1)], format: 'webp' });
+---
+<picture class="need-shot">
+  <source type="image/avif" media="(prefers-color-scheme: dark)" srcset={await set(s.dark, 'avif')} sizes={slot} />
+  <source type="image/webp" media="(prefers-color-scheme: dark)" srcset={await set(s.dark, 'webp')} sizes={slot} />
+  <source type="image/avif" srcset={await set(s.light, 'avif')} sizes={slot} />
+  <source type="image/webp" srcset={await set(s.light, 'webp')} sizes={slot} />
+  <img src={fallback.src} width={s.light.width} height={s.light.height} alt="" loading={eager ? 'eager' : 'lazy'} decoding="async" style={style} />
+</picture>

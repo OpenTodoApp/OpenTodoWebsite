@@ -2,6 +2,7 @@
 // Runs before every build: the claim-and-source lint over guides, toolkit,
 // templates (website-content-hub D3) and blog posts (website-blog D5).
 // Fails naming file and line.
+import { NEEDS, needHref } from './lib/learn-needs.mjs';
 import { entryHref } from './lib/moves.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -43,6 +44,7 @@ for (const l of TEMPLATE_LAYOUTS) pages.add(`/features/templates/layout/${l}/`);
 for (const t of ['setup', 'switch', 'methods', 'how-tos', 'templates']) pages.add(`/learn/library/${t}/`);
 for (const t of TOPICS) pages.add(`/learn/library/topic/${t.slug}/`);
 pages.add('/learn/library/methods/');
+for (const n of NEEDS) pages.add(needHref(n)); // Learn by need
 // The German path (german-pages): its pages, so German content may link them.
 for (const p of (await import('../src/i18n/index.mjs')).GERMAN_PAGES) pages.add(`/de${p}`);
 for (const p of ['/get/apps/', '/get/run/self-host/', '/features/capture/', '/accessibility/', '/privacy/', '/status/', '/features/playground/', '/get/run/plan/', '/support/', '/get/run/']) pages.add(p);

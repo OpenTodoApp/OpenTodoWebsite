@@ -71,7 +71,7 @@ const href = pathHref(p.id);
   </div>
   {nextStage.length > 0 && (
     <section class="wrap path-next" aria-labelledby="next-stage">
-      <h2 id="next-stage">Next on the map: {STAGE_TITLES[nextStage[0].data.stage]}</h2>
+      <h2 id="next-stage">Next: {STAGE_TITLES[nextStage[0].data.stage]}</h2>
       <ul>{nextStage.map((x) => <li><a href={pathHref(x.id)}><strong>{x.data.title}</strong><span>{x.data.summary}</span></a></li>)}</ul>
     </section>
   )}

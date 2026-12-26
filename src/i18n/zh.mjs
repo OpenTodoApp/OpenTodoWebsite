@@ -119,6 +119,7 @@ export default {
       community: { title: '社区作品', text: '由 OpenTodo 用户为它打造的应用。', cta: '查看全部', by: '作者' },
     },
     end: {
+      needs: '你想先理清哪件事？',
       news: '新闻、发布说明以及它是如何构建的',
       allPosts: '所有文章',
       star: '在 GitHub 上为 OpenTodo 点亮星标',

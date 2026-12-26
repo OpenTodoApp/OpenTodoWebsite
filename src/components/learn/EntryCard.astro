@@ -1,0 +1,16 @@
+---
+// An entry of Learn as a card (learn-by-need D3): the picture where it has one, the title, its line, its kind.
+import NeedShot from './NeedShot.astro';
+import { hasShot, type NeedEntry } from '../../lib/needs';
+interface Props { entry: NeedEntry; headingLevel?: 3 }
+const { entry: e, headingLevel } = Astro.props;
+const T = headingLevel ? 'h3' : 'span';
+---
+<a class="idea-card" href={e.href}>
+  {hasShot(e) && <NeedShot entry={e} sizes={[['(min-width: 720px)', '22rem'], ['', '80vw']]} />}
+  <span class="idea-card-body">
+    <T class="idea-card-title">{e.title}</T>
+    <span class="idea-card-line">{e.line}</span>
+    <span class="need-meta">{e.meta}</span>
+  </span>
+</a>

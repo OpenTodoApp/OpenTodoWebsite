@@ -4,6 +4,7 @@
 // per user help page. Pages for developers are built under /developers/docs/. Nothing is built
 // here while the bundle has no docs-content/: astro.config.mjs then copies the shipped Docs.
 import DocsLayout from '../../components/docs/DocsLayout.astro';
+import NeedLinks from '../../components/learn/NeedLinks.astro';
 import Icon from '../../components/Icon.astro';
 import { docs, tree, hrefOf, bodyOf, sideOf } from '../../lib/docs';
 
@@ -69,6 +70,7 @@ const current = page ? hrefOf(page.slug) : entry ? entry.href : '/docs/';
         </section>
       ))}
     </div>
+    <NeedLinks title="Looking for ideas? Start from what you want to sort out" />
     <p class="docs-lede">Building on OpenTodo or contributing to it? The <a href="/developers/docs/">developer docs</a> hold the HTTP API guide, the architecture and how to contribute.</p>
   </DocsLayout>
 )}

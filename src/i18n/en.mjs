@@ -118,6 +118,7 @@ export default {
       community: { title: 'Made by the community', text: 'Apps that people who use OpenTodo built for it.', cta: 'See them all', by: 'by' },
     },
     end: {
+      needs: 'What would you like to sort out?',
       news: 'News, releases and how it\'s built',
       allPosts: 'All posts',
       star: 'Star OpenTodo on GitHub',

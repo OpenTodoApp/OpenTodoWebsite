@@ -118,6 +118,7 @@ export default {
       community: { title: 'Fait par la communauté', text: 'Des apps créées pour OpenTodo par celles et ceux qui l’utilisent.', cta: 'Tout voir', by: 'par' },
     },
     end: {
+      needs: 'Qu\'aimerais-tu organiser ?',
       news: 'Nouvelles, versions et coulisses',
       allPosts: 'Tous les articles',
       star: 'Mettre une étoile à OpenTodo sur GitHub',

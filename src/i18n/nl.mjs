@@ -119,6 +119,7 @@ export default {
       community: { title: 'Gemaakt door de community', text: 'Apps die mensen die OpenTodo gebruiken ervoor hebben gebouwd.', cta: 'Bekijk ze allemaal', by: 'door' },
     },
     end: {
+      needs: 'Wat wil je op orde krijgen?',
       news: 'Nieuws, releases en hoe het gemaakt wordt',
       allPosts: 'Alle berichten',
       star: 'Geef OpenTodo een ster op GitHub',

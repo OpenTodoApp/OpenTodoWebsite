@@ -118,6 +118,7 @@ export default {
       community: { title: 'Hecho por la comunidad', text: 'Apps que crearon para OpenTodo las personas que lo usan.', cta: 'Verlas todas', by: 'de' },
     },
     end: {
+      needs: '¿Qué te gustaría poner en orden?',
       news: 'Noticias, versiones y cómo se hace',
       allPosts: 'Todas las entradas',
       star: 'Dale una estrella a OpenTodo en GitHub',

@@ -7,6 +7,7 @@ import { render } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
 import ArticleLayout from '../../../components/ArticleLayout.astro';
 import JsonLd from '../../../components/JsonLd.astro';
+import MoreForNeed from '../../../components/learn/MoreForNeed.astro';
 import EndCta from '../../../components/EndCta.astro';
 import Icon from '../../../components/Icon.astro';
 import LessonClip from '../../../components/academy/LessonClip.astro';
@@ -83,5 +84,6 @@ const playground = d.playground ? { href: '/features/playground/', label: d.play
       {next ? <a class="btn btn-primary" href={lessonHref(next.id)}>Next: {next.data.title} <Icon name="arrow-right" size={16} /></a> : <a class="btn btn-primary" href={pathHref(p.id)}>Back to {p.data.title} <Icon name="arrow-right" size={16} /></a>}
     </nav>
   </ArticleLayout>
+  <MoreForNeed href={href} />
   <EndCta title="Try it in the real app." />
 </Base>

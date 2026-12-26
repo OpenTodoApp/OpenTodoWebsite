@@ -1,0 +1,62 @@
+---
+// /learn/for/<need>/ (learn-by-need D2): everything for one need, whatever its kind. The first
+// lesson opens the page with the sentence a person would say; then ideas, lessons, templates,
+// methods and short answers, each part only when it has entries.
+import Base from '../../../layouts/Base.astro';
+import EndCta from '../../../components/EndCta.astro';
+import Icon from '../../../components/Icon.astro';
+import JsonLd from '../../../components/JsonLd.astro';
+import EntryCard from '../../../components/learn/EntryCard.astro';
+import NeedShot from '../../../components/learn/NeedShot.astro';
+import CatalogRows from '../../../components/catalog/CatalogRows.astro';
+import { SITE } from '../../../lib/site';
+import { NEEDS, entriesOf, needHref, type EntryKind, type NeedEntry } from '../../../lib/needs';
+import type { Need } from '../../../../scripts/lib/learn-needs.mjs';
+
+export function getStaticPaths() {
+  return NEEDS.filter((n) => !n.href).map((need) => ({ params: { need: need.slug }, props: { need } }));
+}
+const { need } = Astro.props as { need: Need };
+const all = await entriesOf(need);
+const of = (...kinds: EntryKind[]) => all.filter((e) => kinds.includes(e.kind));
+const [first, ...lessons] = of('lesson');
+const row = (e: NeedEntry) => ({ title: e.title, href: e.href, line: e.line, meta: e.meta });
+const life = NEEDS.filter((n) => n.group === 'life');
+const next = life[(life.indexOf(need) + 1) % life.length];
+const href = needHref(need);
+const answers = of('how-to', 'setup');
+---
+<Base title={`${need.title} · Learn OpenTodo`} description={`${need.title} with OpenTodo: ${need.line.charAt(0).toLowerCase()}${need.line.slice(1)}. ${all.length} lessons, ideas, templates and answers in one place.`} crumbs={[{ name: 'Learn', href: '/learn/' }, { name: need.title, href }]} schemaType="CollectionPage">
+  <JsonLd slot="head" data={{ '@type': 'ItemList', name: need.title, url: `${SITE.url}${href}`, numberOfItems: all.length, itemListElement: all.map((e, i) => ({ '@type': 'ListItem', position: i + 1, name: e.title, url: `${SITE.url}${e.href}` })) }} />
+  <section class="page-head learn-head">
+    <div class="wrap">
+      <p class="catalog-crumb"><a href="/learn/">Learn</a></p>
+      <h1>{need.title}</h1>
+      <p class="lede">{need.line}.</p>
+    </div>
+  </section>
+  <div class="wrap learn-main">
+    {first && (
+      <a class="need-start" href={first.href}>
+        <NeedShot entry={first} sizes={[['(min-width: 860px)', '38rem'], ['', '94vw']]} eager />
+        <span class="need-say">
+          <span class="need-meta">Start here · {first.minutes} min</span>
+          <strong>“{first.line}”</strong>
+          <span>{first.title}</span>
+        </span>
+      </a>
+    )}
+    {of('idea').length > 0 && (
+      <section aria-labelledby="ideas"><h2 id="ideas">Ideas to try</h2><div class="need-cards need-rail">{of('idea').map((e) => <EntryCard entry={e} />)}</div></section>
+    )}
+    {lessons.length > 0 && <CatalogRows id="lessons" title="Learn it step by step" items={lessons.map(row)} />}
+    {of('template').length > 0 && (
+      <section aria-labelledby="templates"><h2 id="templates">Ready-made lists</h2><div class="need-cards need-rail">{of('template').map((e) => <EntryCard entry={e} />)}</div></section>
+    )}
+    {of('method').length > 0 && <CatalogRows id="methods" title="Ways of working" items={of('method').map(row)} />}
+    {answers.length > 0 && <CatalogRows id="answers" title={need.group === 'fix' ? 'What is wrong?' : first ? 'Short answers' : 'Guides'} items={answers.map(row)} />}
+    {need.group === 'fix' && <p class="meta">Not here? <a href="/docs/troubleshooting/">Search the docs</a>, <a href={SITE.discord}>ask on Discord</a> or <a href={`${SITE.appRepo}/issues`}>open an issue</a>.</p>}
+    <a class="need-next" href={needHref(next)}><span><strong>Next: {next.title}</strong><span>{next.line}</span></span><Icon name="arrow-right" size={18} /></a>
+  </div>
+  <EndCta title="Put it into practice." />
+</Base>
