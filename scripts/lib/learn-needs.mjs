@@ -105,6 +105,7 @@ export const NEEDS = [
       'lesson:habits-and-goals/measured-goals',
       'lesson:habits-and-goals/practice-week',
       'idea:running-habit',
+      'idea:habit-with-a-friend',
       'idea:quarterly-goals',
       'template:study-plan',
       'method:smart-goals',
