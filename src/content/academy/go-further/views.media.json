@@ -1,12 +1,12 @@
 {
-  "release": "1.29.0",
-  "recordedOn": "2026-12-25",
+  "release": "1.31.0",
+  "recordedOn": "2026-12-27",
   "files": [
     {
       "name": "launch-view.mp4",
       "kind": "clip",
-      "bytes": 246641,
-      "sha256": "7c8d29bd0c98443bab1aebfa7182c7ce4b60ee555170d6e02854d86c0d783118",
+      "bytes": 214980,
+      "sha256": "ed175577a1c6a2ea89dafbb59531acb4c9cba82ee2fc62b665f7f531d4f7b006",
       "duration": 17.9,
       "cues": [
         {
@@ -21,21 +21,21 @@
         },
         {
           "start": 5.6,
-          "end": 8.33,
+          "end": 8.34,
           "text": "Group by Due date: Today, Tomorrow, later"
         },
         {
-          "start": 8.33,
+          "start": 8.34,
           "end": 10.94,
           "text": "Order by Priority, Descending: P1 first"
         },
         {
           "start": 10.94,
-          "end": 14.21,
+          "end": 14.2,
           "text": "Detailed rows: the details on a line of their own"
         },
         {
-          "start": 14.21,
+          "start": 14.2,
           "end": 17.92,
           "text": "Close it: Channel stays on its rows"
         }
@@ -45,20 +45,20 @@
     {
       "name": "launch-view-poster.jpg",
       "kind": "poster",
-      "bytes": 37794,
-      "sha256": "c402a5fb5a62d05a269212008c8a60c4b4fa84741ea37d3108ea7590cb319ac6"
+      "bytes": 38012,
+      "sha256": "90bd07401e68645d0f0659ade0f66591dddee29cdeabf575165b4bdc18b47494"
     },
     {
       "name": "launch-view.en.vtt",
       "kind": "captions",
       "bytes": 453,
-      "sha256": "cbb458b120217d1cf8c31a756a416d2d764ac0fb88b6f5715d75bae4d38e3b4f"
+      "sha256": "6234b0089938b6184b1401490999cbaa2e0c6bf2e68fee3d543991591781c980"
     },
     {
       "name": "launch-view.webm",
       "kind": "webm",
-      "bytes": 264236,
-      "sha256": "23c192675d48bfdfa97f9157926aafe95a5d886498e9c29168fbc739b0de3df5"
+      "bytes": 226319,
+      "sha256": "0594b096fdc03ae681df01197a4597fc4137df88c63d38e4def75c4b41679257"
     },
     {
       "name": "fields-light.webp",

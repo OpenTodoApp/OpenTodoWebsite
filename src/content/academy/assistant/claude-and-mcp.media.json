@@ -1,13 +1,13 @@
 {
-  "release": "1.29.0",
-  "recordedOn": "2026-12-25",
+  "release": "1.31.0",
+  "recordedOn": "2026-12-27",
   "files": [
     {
       "name": "connect-token.mp4",
       "kind": "clip",
-      "bytes": 419665,
-      "sha256": "c252df84de4fb92bd159f15b4a38958ae02f26a842fd20cd63f98d05f8efdfd7",
-      "duration": 17.1,
+      "bytes": 378394,
+      "sha256": "35cfaa175147949fcb101428cde3c48b2c8e159a4548ca6c83ed43044532272f",
+      "duration": 17,
       "cues": [
         {
           "start": 0.4,
@@ -36,7 +36,7 @@
         },
         {
           "start": 12.17,
-          "end": 17.12,
+          "end": 17,
           "text": "Then paste the entry into your app, token included"
         }
       ],
@@ -45,47 +45,47 @@
     {
       "name": "connect-token-poster.jpg",
       "kind": "poster",
-      "bytes": 54225,
-      "sha256": "82aa656e54cb86854d0ca11c19f364653bc0b1eaa8f653d2b2f8093a12b3d1c6"
+      "bytes": 54357,
+      "sha256": "536ffe347c2d44fdcf7e14bfdcc5fe7993c3b1dac70f998ae7cd992971bc9099"
     },
     {
       "name": "connect-token.en.vtt",
       "kind": "captions",
       "bytes": 438,
-      "sha256": "65c784cc6b7e9195c37f92dad75fe349076f9399149c86593e29a2e7591bf5ab"
+      "sha256": "d4a1c6835703ec7589285a7b29f29791a29e050fac1f7d7523afc6d1e78dad5e"
     },
     {
       "name": "connect-token.webm",
       "kind": "webm",
-      "bytes": 426210,
-      "sha256": "3ce138eabc5da5f1482fed944a825b6a28580c2866756b989590009c23c5f22a"
+      "bytes": 389180,
+      "sha256": "3779788f49150c1341c5fecb508a5a86544fbdba0e76602a65bcd0951bda0c14"
     },
     {
       "name": "changes-allowed-light.webp",
       "kind": "screenshot",
-      "bytes": 95070,
-      "sha256": "c75130ea544d0e56be9a0e32b863f1fdad3e80ed291361ce27428d960f4440f0",
+      "bytes": 95076,
+      "sha256": "2e3967844651a1cec8aa8341eb03177eaa4e24350b0a32ec9b5d93a7767b448c",
       "alt": "Settings, AI, AI apps: What AI may do reads Read and change your tasks, with the switch Let AI apps and agents change my tasks on, and Connect an app below it. Under For everyone on this server, the owner's switches AI apps may connect and AI may change tasks are both on."
     },
     {
       "name": "changes-allowed-dark.webp",
       "kind": "screenshot",
-      "bytes": 92860,
-      "sha256": "a85d0bc60626de8c43dc96598358784a333a219ba3560853f653b2b35c5cfad4",
+      "bytes": 92996,
+      "sha256": "9ae8308240fe43fd425759eeec1d0fbcfb3fd85591fae8e6ce0f551a8db3c197",
       "alt": "Settings, AI, AI apps: What AI may do reads Read and change your tasks, with the switch Let AI apps and agents change my tasks on, and Connect an app below it. Under For everyone on this server, the owner's switches AI apps may connect and AI may change tasks are both on."
     },
     {
       "name": "history-light.webp",
       "kind": "screenshot",
-      "bytes": 49700,
-      "sha256": "55ee2ce6b9d3171cb515779789300d7e257f9ee00b3fff120148878b9f5cb852",
+      "bytes": 50070,
+      "sha256": "2e95366cd137dd218dac5e7b6c57dbb436e86d66c5fa8e114c2548e669c7bd07",
       "alt": "The task Water the tomatoes, now due Friday, with Version history open from its ⋯ menu: the newest version, Rescheduled, made by You through AI assistant (Test script), opened to show Due date 3 Mar struck through, then 7 Mar, with Restore this value and Restore this version; below it the version Created, through the API."
     },
     {
       "name": "history-dark.webp",
       "kind": "screenshot",
-      "bytes": 43614,
-      "sha256": "e58afce26c2752e5b04d0ca113ee7ad15291272f30d1bb0de7b699f463ec5634",
+      "bytes": 43854,
+      "sha256": "87ebff2d9ed9e7405daaef93b4ba21d1216fe4b18803e405958607200fd7ec19",
       "alt": "The task Water the tomatoes, now due Friday, with Version history open from its ⋯ menu: the newest version, Rescheduled, made by You through AI assistant (Test script), opened to show Due date 3 Mar struck through, then 7 Mar, with Restore this value and Restore this version; below it the version Created, through the API."
     }
   ]

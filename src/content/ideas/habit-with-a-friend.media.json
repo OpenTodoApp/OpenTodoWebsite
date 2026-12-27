@@ -1,68 +1,20 @@
 {
-  "release": "1.30.1",
+  "release": "1.31.0",
   "recordedOn": "2026-12-27",
   "files": [
     {
       "name": "habit-together-light.webp",
       "kind": "screenshot",
-      "bytes": 50494,
-      "sha256": "46266a1b2d790bef839627483fb045cb66ebd0dd6e613dad912958485c8afe52",
+      "bytes": 49208,
+      "sha256": "291a82a65b101c7f80f7f1252318d02f034e9767fbe21a4d6b3c7daf032dc6ce",
       "alt": "Run, done with Bob Okafor: two blue rings joined with a check, both done today, the week of both of them, emoji and a field to write to him, a sealed note that opens after 3 more days and his message \"Rain and you still went. Hero\"."
     },
     {
       "name": "habit-together-dark.webp",
       "kind": "screenshot",
-      "bytes": 49308,
-      "sha256": "131e8fdabea0e092ef820fb487b81c5266cbca1082566724bf7ee638b93de2af",
+      "bytes": 47658,
+      "sha256": "e3cff4c41740bbba0e5dde8d19a1a1eea9689cad68cb8bb4fa5f4734a3ee1d8c",
       "alt": "Run, done with Bob Okafor: two blue rings joined with a check, both done today, the week of both of them, emoji and a field to write to him, a sealed note that opens after 3 more days and his message \"Rain and you still went. Hero\"."
-    },
-    {
-      "name": "invite-a-partner.mp4",
-      "kind": "clip",
-      "bytes": 217203,
-      "sha256": "cddf70ec8f0b548c675bfdbe869fe75aaf8681ff5d8691f3dbc50732e4ccd7af",
-      "duration": 11.9,
-      "cues": [
-        {
-          "start": 0.4,
-          "end": 3.2,
-          "text": "Open the habit and choose Invite a partner"
-        },
-        {
-          "start": 3.2,
-          "end": 5.47,
-          "text": "Type the address they sign in with"
-        },
-        {
-          "start": 5.47,
-          "end": 7.67,
-          "text": "Choose Both of us: you each do it"
-        },
-        {
-          "start": 7.67,
-          "end": 11.88,
-          "text": "Send it: they find it on their Habits screen"
-        }
-      ],
-      "transcript": "Open the habit and choose Invite a partner. Type the address they sign in with. Choose Both of us: you each do it. Send it: they find it on their Habits screen."
-    },
-    {
-      "name": "invite-a-partner-poster.jpg",
-      "kind": "poster",
-      "bytes": 41263,
-      "sha256": "dbbb6e6ee010bb6d72e92515312f0741cb65391820c5fed6786707c3280b5ec2"
-    },
-    {
-      "name": "invite-a-partner.en.vtt",
-      "kind": "captions",
-      "bytes": 296,
-      "sha256": "c87455ea07fa1dabde869ee6ed9776f148691f8fb2bff87dd1c03bcac2d78213"
-    },
-    {
-      "name": "invite-a-partner.webm",
-      "kind": "webm",
-      "bytes": 226367,
-      "sha256": "8849189c6706bfcd2886571f32911582b93eaf488d59137876a7a923b83822f9"
     }
   ]
 }

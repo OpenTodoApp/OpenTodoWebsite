@@ -1,6 +1,6 @@
 ---
 title: "OpenTodo 1.31: do a habit with someone"
-summary: "Invite someone on your server to cheer you on or to do a habit with you. Also new: your own tab bar on the phone, a calmer calendar, and alerts when someone changes a shared project."
+summary: "Invite someone on your server to cheer you on or to do a habit with you. Also new: several people on one task, Nearby, now in quick add, habits to avoid and a calmer calendar."
 publishedAt: 2026-12-27
 author: raffaele
 category: releases
@@ -8,7 +8,7 @@ release: 1.31.0
 tags: [habits, task-management]
 ---
 <!-- no-claim -->
-OpenTodo 1.31.0 is out, released on 27 December 2026. Habits are easier to keep with someone beside you, so this release lets you bring someone in.
+OpenTodo 1.31.0 is out, released on 27 December 2026. Habits are easier to keep with someone beside you, so this release lets you bring someone in, and it gathers everything built since 1.29.
 
 ## Do a habit with someone
 
@@ -37,9 +37,16 @@ The switch holds Day, Week and Month; Quarter and Plan moved to the More actions
 
 ## Also new
 
-- **Your own tab bar on the phone.** Settings → Appearance → Layout → Tab bar picks its four places: Calendar, Notes, Habits, a saved view or a project can sit beside Inbox and Today. See [Tab bar](/docs/tab-bar/).
-- **Notify me of changes** in a shared project's menu tells you when someone else adds, edits, completes or deletes a task there, in one entry per project. See [Changes to a shared project](/docs/assignment-notifications/#changes-to-a-shared-project).
+- **Several people on one task.** In a shared project, check more than one person under Assignee: the row reads "Ben +1", and one tick completes it for everyone. See [Assign tasks](/docs/roles-and-assignments/#assign-tasks).
+- **Nearby** lists the open tasks within 500 m, 2 km or 5 km of you, nearest first; your position stays on the device. See [Nearby](/docs/nearby/).
+- **`now` in quick add.** End a line with `now`, as in "Call Anna now", and the task is due today at this minute. See [Dates and times](/docs/quick-add/#dates-and-times).
+- **Habits to avoid.** Set a habit to Avoid: a day you don't log counts as clean, and a slip is logged on purpose. See [Start a habit](/docs/habits/#start-a-habit).
+- **Tasks that follow a calendar event**, such as "Prepare the slides" for a meeting, move by themselves when the meeting moves. See [Tasks for events](/docs/tasks-for-events/).
+- **One task, several time blocks** in Day or Week, each counted on its own day. See [Several time blocks](/docs/several-time-blocks/).
+- **Your own tab bar on the phone.** Settings → Appearance → Layout → Tab bar picks its four places. See [Tab bar](/docs/tab-bar/).
+- **Notify me of changes** in a shared project's menu tells you when someone else changes a task there, in one entry per project. See [Changes to a shared project](/docs/assignment-notifications/#changes-to-a-shared-project).
 - **Task names in the Calendar widget**, which now comes to the iPhone too. See [Widgets](/docs/ios-app/#widgets) on the iPhone and [Widgets](/docs/android-app/#widgets) on Android.
+- **Ukrainian** joins the interface languages, and quick add reads Ukrainian dates. See [Languages](/docs/quick-add/#languages).
 
 ## Fixed
 
@@ -48,4 +55,4 @@ The switch holds Day, Week and Month; Quarter and Plan moved to the More actions
 
 ## Upgrading
 
-Back up first, then replace the image or the binary and restart. One database migration (habit partners and their cheers) runs on start, and there is no new setting. Upgrade the server before your phones. 1.30 was never published on its own, so its changes are all in 1.31.0. The full list is in the [release notes](/changelog/#v1-31-0) and on [GitHub](https://github.com/OpenTodoApp/OpenTodo/releases/tag/v1.31.0).
+Back up first, then replace the image or the binary and restart. Three database migrations run on start, and there is no new server setting. Upgrade the server before your phones. 1.30 was never published on its own, so its changes are all in 1.31.0. The full list is in the [release notes](/changelog/#v1-31-0) and on [GitHub](https://github.com/OpenTodoApp/OpenTodo/releases/tag/v1.31.0).
