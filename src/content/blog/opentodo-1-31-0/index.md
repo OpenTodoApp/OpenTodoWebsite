@@ -14,7 +14,7 @@ OpenTodo 1.31.0 is out, released on 27 December 2026. Habits are easier to keep 
 <!-- no-claim -->
 
 <figure>
-<video controls muted playsinline preload="none" poster="/media/blog/opentodo-1-31-0/shared-habits-poster.jpg" width="1920" height="1080">
+<video controls muted playsinline preload="none" poster="/media/blog/opentodo-1-31-0/shared-habits-poster.jpg" width="1280" height="720">
 <source src="/media/blog/opentodo-1-31-0/shared-habits.mp4" type="video/mp4">
 </video>
 <figcaption>Sam invites Robin to a habit and chooses who does it: Both of us, or Only me. With Only me, Robin accepts on a phone, sees Sam's days and cheers. With Both of us, each does their own Morning run and the two rings join when both are done; the page counts the days together and holds a sealed note that opens later. About 30 seconds, no sound.</figcaption>
