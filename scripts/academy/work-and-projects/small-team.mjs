@@ -67,6 +67,8 @@ export async function scenes({ page, shot, clip, base }) {
     await step('Enter assigns it, and Alex gets a notification', async () => {
       await p.keyboard.press('Enter');
       await p.getByText('Assigned to Alex').first().waitFor();
+      // Since 1.31 a task can have several people, so the picker stays open after a pick.
+      if (await p.getByRole('listbox', { name: 'Assignee' }).isVisible()) await p.keyboard.press('Escape');
     });
     await step('Open the task to leave a comment', async () => {
       await p.keyboard.press('Enter');

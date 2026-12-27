@@ -1,12 +1,12 @@
 {
-  "release": "1.29.0",
-  "recordedOn": "2026-12-25",
+  "release": "1.31.0",
+  "recordedOn": "2026-12-27",
   "files": [
     {
       "name": "urgency-order.mp4",
       "kind": "clip",
-      "bytes": 208823,
-      "sha256": "f16e208417b63de92c59707793bde1cda5585ca0bbe930a29ba5d4ec03eca53b",
+      "bytes": 229915,
+      "sha256": "2428dc57111a9ddd8abbdfeabf2cdb75c5f66dd1c8421d144acd638145193945",
       "duration": 15.6,
       "cues": [
         {
@@ -16,16 +16,16 @@
         },
         {
           "start": 3.73,
-          "end": 5.24,
+          "end": 5.23,
           "text": "Give it priority 1"
         },
         {
-          "start": 5.24,
-          "end": 8.24,
+          "start": 5.23,
+          "end": 8.23,
           "text": "In Display options, order the list by Urgency"
         },
         {
-          "start": 8.24,
+          "start": 8.23,
           "end": 11.3,
           "text": "What needs you first is on top, with its score"
         },
@@ -40,33 +40,33 @@
     {
       "name": "urgency-order-poster.jpg",
       "kind": "poster",
-      "bytes": 36028,
-      "sha256": "54602e117d8aced0c30ae4883c986913ba6c4bf32d83bbafc082108ac0954697"
+      "bytes": 35950,
+      "sha256": "03684349249fa1cddfcbbea34add86ff0982a49c016514154ffb2bd668e35685"
     },
     {
       "name": "urgency-order.en.vtt",
       "kind": "captions",
       "bytes": 373,
-      "sha256": "81c59d6ab2433f7609da607148b89230b8160d4e7a443b46cb4a7cafe8978c55"
+      "sha256": "4dbfd89fda6654e02f92fe63cc80496970cdbb57c9f1b9478f842edd041552a9"
     },
     {
       "name": "urgency-order.webm",
       "kind": "webm",
-      "bytes": 229060,
-      "sha256": "30a6edddb06cdb44f15567cc9085eab6eab56906f916d9a85d92b8494afae21d"
+      "bytes": 273807,
+      "sha256": "ac988b4e9d2f3c370409cb35d3f857f63ad8e177ea682871df996823811ca318"
     },
     {
       "name": "scores-light.webp",
       "kind": "screenshot",
-      "bytes": 53688,
-      "sha256": "2caa9fccaf59bfb5eb98274ab6772ec2475c77d1a8685faa29f05dd9c9947224",
+      "bytes": 53656,
+      "sha256": "0a4badb85cbaf392d0b3a3becd46d90b8402ac2378a79691c8cbbd6291c1494d",
       "alt": "The Work project ordered by urgency: Finish the quarterly report on top with the score 13.9, then Reply to Priya about the contract, Prepare the slides for Thursday, Update the expenses sheet and the rest, each with its score at the end of the row; the Why here? popover lists Due in 2 d +7.89, Priority 1 +6.00 and Age 7 d +0.04, an urgency of 13.93."
     },
     {
       "name": "scores-dark.webp",
       "kind": "screenshot",
-      "bytes": 51752,
-      "sha256": "25e94d5006b3c1f5944e992b593f9581606319a49b9b8911a4202cd071f2dd84",
+      "bytes": 51770,
+      "sha256": "c267442a9c6592ba798d03904568eeade4b48332b3a2d96809717eea00c59319",
       "alt": "The Work project ordered by urgency: Finish the quarterly report on top with the score 13.9, then Reply to Priya about the contract, Prepare the slides for Thursday, Update the expenses sheet and the rest, each with its score at the end of the row; the Why here? popover lists Due in 2 d +7.89, Priority 1 +6.00 and Age 7 d +0.04, an urgency of 13.93."
     },
     {

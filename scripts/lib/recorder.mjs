@@ -164,10 +164,13 @@ export async function createRecorder({ base, images, media, manifest = null, req
   const fakeMic = ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream'];
   const browser = await chromium.launch({ args: fakeMic, ...(process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH } : {}) });
   const [cookieName, cookieValue] = cookie.split('=');
+  // The fixed clock: CLOCK, or for a scene that exports `clock = 'server'` the server's own time when
+  // its recording starts (partners and cheers are dated by the server, which a browser clock can't move).
+  let clockAt = CLOCK;
   const context = async ({ phone = false, ...opts } = {}) => {
     const ctx = await browser.newContext({ viewport: phone ? PHONE : LAPTOP, deviceScaleFactor: phone ? 3 : 2, isMobile: phone, hasTouch: phone, colorScheme: 'light', timezoneId: 'Europe/London', locale: 'en-GB', ...opts });
     await ctx.grantPermissions(['microphone'], { origin: base });
-    if (clock) await ctx.clock.install({ time: CLOCK });
+    if (clock) await ctx.clock.install({ time: clockAt });
     await ctx.addCookies([{ name: cookieName, value: cookieValue, domain: new URL(base).hostname, path: '/' }]);
     return ctx;
   };
@@ -178,6 +181,7 @@ export async function createRecorder({ base, images, media, manifest = null, req
 
   /** Runs the scene module with the tools, then writes the manifest. */
   async function record(scene, { phone = false } = {}) {
+    clockAt = scene.clock === 'server' ? new Date() : CLOCK;
     const ctx = await context({ phone });
     const page = await ctx.newPage();
     try {

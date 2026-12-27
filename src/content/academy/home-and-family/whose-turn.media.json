@@ -1,13 +1,13 @@
 {
-  "release": "1.29.0",
-  "recordedOn": "2026-12-25",
+  "release": "1.31.0",
+  "recordedOn": "2026-12-27",
   "files": [
     {
       "name": "take-turns.mp4",
       "kind": "clip",
-      "bytes": 193429,
-      "sha256": "87a8a0081aaacdc505a8dab75efa9f18e44056ec2f065001741afa0fed2f35db",
-      "duration": 16.5,
+      "bytes": 180646,
+      "sha256": "4724738522b18f0970ba1265cd6b4ed6fd47b7e1b47780e277b94d83e2aa2582",
+      "duration": 16.6,
       "cues": [
         {
           "start": 0.4,
@@ -16,22 +16,22 @@
         },
         {
           "start": 4.13,
-          "end": 6.54,
+          "end": 6.53,
           "text": "Next to Assignee, choose Take turns…"
         },
         {
-          "start": 6.54,
+          "start": 6.53,
           "end": 9.4,
           "text": "Pick yourself, then Alex: that is the order"
         },
         {
           "start": 9.4,
-          "end": 12.34,
+          "end": 12.33,
           "text": "Close it, and tick the chore when it is done"
         },
         {
-          "start": 12.34,
-          "end": 16.48,
+          "start": 12.33,
+          "end": 16.64,
           "text": "Tomorrow’s dishwasher is Alex’s turn"
         }
       ],
@@ -40,47 +40,47 @@
     {
       "name": "take-turns-poster.jpg",
       "kind": "poster",
-      "bytes": 35740,
-      "sha256": "cead8c8e070d038d02ffc31489be7cb7f75f5af7999b9b1b11f97639b35334e0"
+      "bytes": 35846,
+      "sha256": "8a49d30903e10c90cb3d877b0c586471fc85cb304f422e0637d304274ae13aff"
     },
     {
       "name": "take-turns.en.vtt",
       "kind": "captions",
       "bytes": 398,
-      "sha256": "c9aab097e1c760a276b91df3eda52e303e96ad41009e172533ecb95e0af9f2bd"
+      "sha256": "a66765c275d9c7bf42e62f0098b9ad063c291917b75fed8b823b607bc950258a"
     },
     {
       "name": "take-turns.webm",
       "kind": "webm",
-      "bytes": 232899,
-      "sha256": "7787c1fc09c00ef162e3a07c0abf183ea82fda53c7e5abc181e2145e2a115f81"
+      "bytes": 219787,
+      "sha256": "8b8d88575220b94c24fabb66a5cbf3ba26ec63dcd34c8ddf3528a195ce139eec"
     },
     {
       "name": "turn-order-light.webp",
       "kind": "screenshot",
-      "bytes": 21154,
-      "sha256": "467f3697035434c7da48abdc71ce2d4b659ea0057abadfbddd5026f574b3aed9",
+      "bytes": 21104,
+      "sha256": "424c128be917774c97292bd9e011b172b68e38aab09fb5463cc2da2e68f57437",
       "alt": "The Clean the bathroom task with Assignee You and, under it, the Take turns dialog: Completing the task assigns it to the next person in this order; 1 You (now), 2 Alex, each with a drag handle and a remove button; Everyone in the project takes turns; Assignee, Stop taking turns and Close."
     },
     {
       "name": "turn-order-dark.webp",
       "kind": "screenshot",
-      "bytes": 20332,
-      "sha256": "215e8f5a8d25c1b0e35ba303d70016be9f3c46ac330abdc5150dc4d30cd13d84",
+      "bytes": 20374,
+      "sha256": "aa524a1466c8809cbeeda40c2137df5bfa0d318ecb0e4e2c6c9b0c5ad0edcb90",
       "alt": "The Clean the bathroom task with Assignee You and, under it, the Take turns dialog: Completing the task assigns it to the next person in this order; 1 You (now), 2 Alex, each with a drag handle and a remove button; Everyone in the project takes turns; Assignee, Stop taking turns and Close."
     },
     {
       "name": "chores-light.webp",
       "kind": "screenshot",
-      "bytes": 27790,
-      "sha256": "ef0f5cbff4226ea25948d4f6ce032ac1c76d76896af1747183122ddd38a8eeba",
+      "bytes": 27712,
+      "sha256": "3d2fcd5bdcb2f878b8ea8b87cae6ce4716db649df66047db4a631fc29ec445df",
       "alt": "The Home project, shared by Sam and Alex, with four repeating chores: Empty the dishwasher, tomorrow, Alex; Put the bins out, tomorrow, Alex; Clean the bathroom, Saturday, You; Water the plants, Wednesday, Alex. The first three have a small rotate sign next to the avatar."
     },
     {
       "name": "chores-dark.webp",
       "kind": "screenshot",
-      "bytes": 26940,
-      "sha256": "17c31c1bd688d0043cb40a3905d41b0ce44653be18c6390f174fddcd52092e7e",
+      "bytes": 27030,
+      "sha256": "454ffe6a4557d1c7024e66d90cd22ac7f66478957b07ed5e816ccf02cb24d1f8",
       "alt": "The Home project, shared by Sam and Alex, with four repeating chores: Empty the dishwasher, tomorrow, Alex; Put the bins out, tomorrow, Alex; Clean the bathroom, Saturday, You; Water the plants, Wednesday, Alex. The first three have a small rotate sign next to the avatar."
     }
   ]
