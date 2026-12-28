@@ -1,13 +1,13 @@
 {
-  "release": "1.31.0",
-  "recordedOn": "2026-12-27",
+  "release": "1.32.0",
+  "recordedOn": "2026-12-28",
   "files": [
     {
       "name": "turn-on.mp4",
       "kind": "clip",
-      "bytes": 484102,
-      "sha256": "da238084ad7f73e054cc68bbc8b244a11a772a43190cdf595defb8d1b0298d1b",
-      "duration": 14.5,
+      "bytes": 479408,
+      "sha256": "f0d1fa910a497bc71fb4665b7be95202fe3ba5673d201bb25af7beaf2f500209",
+      "duration": 14.8,
       "cues": [
         {
           "start": 0.4,
@@ -36,7 +36,7 @@
         },
         {
           "start": 11.54,
-          "end": 14.48,
+          "end": 14.76,
           "text": "Save: on for everyone"
         }
       ],
@@ -45,33 +45,33 @@
     {
       "name": "turn-on-poster.jpg",
       "kind": "poster",
-      "bytes": 60948,
-      "sha256": "a61d2705590862fc7127da22b9929e9846a18ec61572b2c2858f8a5c2f98beae"
+      "bytes": 62760,
+      "sha256": "f08118a15af7e5533ef62e4a48930dbd61b1921a058b18f5e617442830f6fc1d"
     },
     {
       "name": "turn-on.en.vtt",
       "kind": "captions",
       "bytes": 399,
-      "sha256": "43a7cc1d6a7d2644fc7d7be48c18d580afb26cf67ace7444d3cd3d98e1a12824"
+      "sha256": "da4d458116836994b583af3a14ba19717395cb3c1c6245c30c16c683be8fc963"
     },
     {
       "name": "turn-on.webm",
       "kind": "webm",
-      "bytes": 492373,
-      "sha256": "c29d0c856c9a523fa5ff618b035167c486ba13dffc56a888e2d099c19aa8d5ec"
+      "bytes": 460201,
+      "sha256": "0657d750ce61cba5d0b83780ad6c2ad5f490567f096c93a586b4569bb02ca276"
     },
     {
       "name": "before-you-start-light.webp",
       "kind": "screenshot",
-      "bytes": 114034,
-      "sha256": "816c409b9047478bceda55ce11c6d02438831172b84038e92c9d0cfb562be69f",
+      "bytes": 112900,
+      "sha256": "dd04dbe9f1e52cf2d8eefa4191fde17348171c2bbf1ebec7762f3d150ff69b87",
       "alt": "Today with the assistant panel open on the right under the heading Before you start: the assistant sends what you type and the task data it needs to the model server your server owner set up (model qwen2.5:3b-16k), and nothing is sent before you accept. Below, What may be sent lists task titles and descriptions, dates, comments, attachment names (never the files), notes, project and label names, names of members of shared projects, your memory items, the messages you type and photos you add."
     },
     {
       "name": "before-you-start-dark.webp",
       "kind": "screenshot",
-      "bytes": 107916,
-      "sha256": "cd21e0e5fd6191a5bce7d484c251b5dcf2036229e6ac6521d083aba14eb12cba",
+      "bytes": 106970,
+      "sha256": "f4e42d741cc68e1f3a4f0af3aa5a722c5be3effe1beb0c0a1b33ae8b055a5210",
       "alt": "Today with the assistant panel open on the right under the heading Before you start: the assistant sends what you type and the task data it needs to the model server your server owner set up (model qwen2.5:3b-16k), and nothing is sent before you accept. Below, What may be sent lists task titles and descriptions, dates, comments, attachment names (never the files), notes, project and label names, names of members of shared projects, your memory items, the messages you type and photos you add."
     },
     {

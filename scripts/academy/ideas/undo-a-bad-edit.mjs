@@ -32,7 +32,14 @@ export async function scenes({ page, shot, base }) {
   await page.keyboard.press('Backspace');
   await page.locator('[data-note-title-field]').first().click();
   await page.waitForTimeout(2500);
-  await page.locator('[data-margin-versions], [data-note-versions]').first().click();
+  // Since 1.32 the open note keeps its versions under Details; older notes had a button.
+  const direct = page.locator('[data-margin-versions], [data-note-versions]').first();
+  if (await direct.isVisible()) await direct.click();
+  else {
+    await page.locator('[data-note-details-open]').first().click();
+    await page.locator('[data-details-tabs]').getByText('Versions', { exact: true }).click();
+    await page.locator('[data-details-version]').first().click();
+  }
   await page.locator('[data-version]').nth(1).click();
   await page.locator('[data-version-diff] del').first().waitFor();
   await page.waitForTimeout(800);

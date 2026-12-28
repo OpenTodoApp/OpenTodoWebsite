@@ -1,19 +1,19 @@
 {
-  "release": "1.31.0",
-  "recordedOn": "2026-12-27",
+  "release": "1.32.0",
+  "recordedOn": "2026-12-28",
   "files": [
     {
       "name": "inbox-light.webp",
       "kind": "screenshot",
-      "bytes": 28336,
-      "sha256": "3403ca790ddc5833489c3afccc7485da448e5404cc3ce327d391cdbe3e6d1434",
+      "bytes": 28334,
+      "sha256": "0c5a940d804f00909b9141e6048159adfc292495a2d6efd0426715541d7d1c3d",
       "alt": "The Inbox, \"4 to sort\", with a green Process button and its key P in the header. The first task, Venue for the team day: two dates to choose from, reads From email · 3 d ago under its title; the other three read Added and their age: Send Priya the slides from the planning meeting (3 d ago), Idea: a FAQ page for the new prices (2 d ago), Renew the conference ticket (1 h ago)."
     },
     {
       "name": "inbox-dark.webp",
       "kind": "screenshot",
-      "bytes": 27468,
-      "sha256": "db407773f5036ec8ce408026d152f717ca974973bcea5d9399c17f3d7f5dd6a4",
+      "bytes": 27508,
+      "sha256": "8062d03f8e15bb5bda5739448dc929e59dbdc8adc069ea27944936242f74c0e9",
       "alt": "The Inbox, \"4 to sort\", with a green Process button and its key P in the header. The first task, Venue for the team day: two dates to choose from, reads From email · 3 d ago under its title; the other three read Added and their age: Send Priya the slides from the planning meeting (3 d ago), Idea: a FAQ page for the new prices (2 d ago), Renew the conference ticket (1 h ago)."
     },
     {
@@ -33,17 +33,17 @@
     {
       "name": "process-the-inbox.mp4",
       "kind": "clip",
-      "bytes": 256002,
-      "sha256": "87b8e73b4ac17c4097b098d88bd84a625ca897cfb03320c70d1662db5fc4dc83",
-      "duration": 15.9,
+      "bytes": 263649,
+      "sha256": "9a7294c6c93022fa73cbf0590a2a1eb2ab8ffc9d2155612c83a56de8dfb8afd9",
+      "duration": 16,
       "cues": [
         {
           "start": 0.4,
-          "end": 3.34,
+          "end": 3.33,
           "text": "Four things to sort. Press P to process them"
         },
         {
-          "start": 3.34,
+          "start": 3.33,
           "end": 5.87,
           "text": "T: the reply to the venue is due today"
         },
@@ -59,12 +59,12 @@
         },
         {
           "start": 10.14,
-          "end": 11.97,
+          "end": 11.95,
           "text": "S: the ticket is for Friday"
         },
         {
-          "start": 11.97,
-          "end": 15.92,
+          "start": 11.95,
+          "end": 16.04,
           "text": "Inbox zero: every task has a place"
         }
       ],
@@ -73,20 +73,20 @@
     {
       "name": "process-the-inbox-poster.jpg",
       "kind": "poster",
-      "bytes": 34763,
-      "sha256": "78454819f6ce64dff00321ec3fc2d70837aeab3d25791584b7af78927500c744"
+      "bytes": 34205,
+      "sha256": "0f0b7dc531c266dae14aedf6b0fec5af61675fa2ed760e01956f67892535f618"
     },
     {
       "name": "process-the-inbox.en.vtt",
       "kind": "captions",
       "bytes": 418,
-      "sha256": "7f692a80ecdf0da4c5feef8a601254af3c814609f35b7629b9ca6eb46a8debf1"
+      "sha256": "843614d06bdea554c0415081e0d4041669a570cdd339140d5ca6226bcb821d6b"
     },
     {
       "name": "process-the-inbox.webm",
       "kind": "webm",
-      "bytes": 271280,
-      "sha256": "90c1d0650502e5b928708c7717dd988196908801079606932f90b058ce1e806b"
+      "bytes": 264354,
+      "sha256": "517860d2b8761b45c3e9b8843b4faebf456543ff050834f34654ffc847217775"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "release": "1.31.0",
-  "recordedOn": "2026-12-27",
+  "release": "1.32.0",
+  "recordedOn": "2026-12-28",
   "files": [
     {
       "name": "start-guide-light.webp",
@@ -19,9 +19,9 @@
     {
       "name": "empty-your-head.mp4",
       "kind": "clip",
-      "bytes": 103339,
-      "sha256": "d564059b8a76e7b0079e254e359c7c68d73f03b1866588113e70608d723d694d",
-      "duration": 12.2,
+      "bytes": 97601,
+      "sha256": "f6db9c8b3060602dad3b188ab0f7804a54a4daac7e86ed67a3e36f479a36557a",
+      "duration": 12.1,
       "cues": [
         {
           "start": 0.4,
@@ -30,17 +30,17 @@
         },
         {
           "start": 2.4,
-          "end": 6.51,
+          "end": 6.48,
           "text": "The box stays open: type the next"
         },
         {
-          "start": 6.51,
-          "end": 8.51,
+          "start": 6.48,
+          "end": 8.48,
           "text": "Done already? Click its circle"
         },
         {
-          "start": 8.51,
-          "end": 12.16,
+          "start": 8.48,
+          "end": 12.12,
           "text": "It moves to Completed, under More"
         }
       ],
@@ -49,33 +49,33 @@
     {
       "name": "empty-your-head-poster.jpg",
       "kind": "poster",
-      "bytes": 24497,
-      "sha256": "0161a4518f8e530b3466a00b6f88a59c11b13b379e144ccbaf35ca81a978a055"
+      "bytes": 24735,
+      "sha256": "419792f94e6c2cc818b3110904ea2d379bf48d8997cf0875027ca661e15d1e1a"
     },
     {
       "name": "empty-your-head.en.vtt",
       "kind": "captions",
       "bytes": 269,
-      "sha256": "4ad2c4b3fa2e17deba64280d43bf93f9bdee191253e7d76dc534c9ac4ec50a3d"
+      "sha256": "c8a360fb89bef60869d610b95f20310d02f6bd17818b7f341af40d989d9732fd"
     },
     {
       "name": "empty-your-head.webm",
       "kind": "webm",
-      "bytes": 106853,
-      "sha256": "828c74238fa4b49709e93314d2a3460baad51211cf801809df12f612a5f11ecf"
+      "bytes": 101528,
+      "sha256": "2f0450deb92794e7e319b95ae8470decad394e02369dcca39c0aa0206e1feb5b"
     },
     {
       "name": "completed-light.webp",
       "kind": "screenshot",
-      "bytes": 26352,
-      "sha256": "bb6eff5b757cbb1bf0e058611d6236444a0f535559201eb2c454b0afc136dbf1",
+      "bytes": 24644,
+      "sha256": "aba1e6acbb586621c3b92adf45a962a66c7f6887ab86b2582deeca178da8a727",
       "alt": "The Completed view: under the heading Today, \"1 done\", Buy light bulbs with a ticked circle; the Inbox in the sidebar counts three open tasks."
     },
     {
       "name": "completed-dark.webp",
       "kind": "screenshot",
-      "bytes": 26306,
-      "sha256": "ffd6cd6119f4313d2724164cab405f9ba000b6a60bb0a1549d958a7cde33bb94",
+      "bytes": 24884,
+      "sha256": "aae97910aa8f542d86bc221485b1fbd3071027a8c906ac20364f30a7761bed6a",
       "alt": "The Completed view: under the heading Today, \"1 done\", Buy light bulbs with a ticked circle; the Inbox in the sidebar counts three open tasks."
     }
   ]

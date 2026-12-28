@@ -1,37 +1,37 @@
 {
-  "release": "1.31.0",
-  "recordedOn": "2026-12-27",
+  "release": "1.32.0",
+  "recordedOn": "2026-12-28",
   "files": [
     {
       "name": "bins-every-tuesday.mp4",
       "kind": "clip",
-      "bytes": 131109,
-      "sha256": "69288e61ef7dffeeea84e8b91ac9f8b0740dec151d57d60d0e789ef355e5c349",
-      "duration": 16.3,
+      "bytes": 119304,
+      "sha256": "7a53e3ab83938753066745f140194db8d1e8c9483e8c42b6e02f15ff0e5492a6",
+      "duration": 16.2,
       "cues": [
         {
           "start": 0.4,
-          "end": 3.37,
+          "end": 3.35,
           "text": "Type the chore with its rule in quick add"
         },
         {
-          "start": 3.37,
-          "end": 7.04,
+          "start": 3.35,
+          "end": 7.02,
           "text": "Quick add reads it: every week on Tuesday, from 4 March"
         },
         {
-          "start": 7.04,
-          "end": 10.04,
+          "start": 7.02,
+          "end": 10.02,
           "text": "Enter: the bins are on the list, due tomorrow"
         },
         {
-          "start": 10.04,
-          "end": 11.54,
+          "start": 10.02,
+          "end": 11.52,
           "text": "Bins out? Tick them"
         },
         {
-          "start": 11.54,
-          "end": 16.28,
+          "start": 11.52,
+          "end": 16.16,
           "text": "They are back on Tuesday 11 March, by themselves"
         }
       ],
@@ -40,47 +40,47 @@
     {
       "name": "bins-every-tuesday-poster.jpg",
       "kind": "poster",
-      "bytes": 29791,
-      "sha256": "41118d8fe376051df3ba07284fa62203ca3be9d2044f4f9e916bb3b46f812fcc"
+      "bytes": 27517,
+      "sha256": "2b6898d33642bf7e74116d3b81adeafa070862597da6a6fd83f0dbc5d4b288bb"
     },
     {
       "name": "bins-every-tuesday.en.vtt",
       "kind": "captions",
       "bytes": 385,
-      "sha256": "a9f8f03813747ae00f93db684092e822d63e5f1ad5b0d3909081cb860942e9d2"
+      "sha256": "47b3ee6b3c724092fa0f25b236e18ec0bb774319fa62e6da65e3af4ee186d200"
     },
     {
       "name": "bins-every-tuesday.webm",
       "kind": "webm",
-      "bytes": 158289,
-      "sha256": "71513b6ba23970950175663b58ab97e55ba1541dd2cee008ae01a2e9000bcecd"
+      "bytes": 143296,
+      "sha256": "ef8370ff9e39241fa3fd33fffc6eded020bc4ccf5d67cef9a6622b7a0f532bd1"
     },
     {
       "name": "chores-light.webp",
       "kind": "screenshot",
-      "bytes": 38886,
-      "sha256": "19979f4a25e9e388cd78e180004da6299c01fa44b679cb1e24ca408ad8cace5c",
+      "bytes": 35906,
+      "sha256": "a4b3d324426901f2e64ccd6c8468ff613a5f6f2f2f67009a6757b06c9161cd1f",
       "alt": "The shared Home project with five chores, each with the repeat symbol: Water the plants today, Change the beds on Saturday, Descale the kettle on 27 Mar, Pay the rent on 1 Apr and Put the bins out on 11 Mar; in the sidebar Home has the people icon of a shared project."
     },
     {
       "name": "chores-dark.webp",
       "kind": "screenshot",
-      "bytes": 37800,
-      "sha256": "c1b6c82a2b10a323089dd02a7f46659e21c3ca7c1204d6f44320f263a5d53f01",
+      "bytes": 34996,
+      "sha256": "e383d0872758b6d83174338e87779ca1492607a2fae4be660d358f05904c4b2a",
       "alt": "The shared Home project with five chores, each with the repeat symbol: Water the plants today, Change the beds on Saturday, Descale the kettle on 27 Mar, Pay the rent on 1 Apr and Put the bins out on 11 Mar; in the sidebar Home has the people icon of a shared project."
     },
     {
       "name": "repeat-tab-light.webp",
       "kind": "screenshot",
-      "bytes": 57844,
-      "sha256": "a61ec17a528c16ded48b957e7e55bec549d24db16bc8ae7db2eba6a58723b6eb",
+      "bytes": 57954,
+      "sha256": "0526dfeaf69dea90deece0fbd0cf60d5c479bf493d1289cbf8f3bbfadcbdf32d",
       "alt": "Water the plants open, with the Repeat tab: Every 3 days after completion, the common rules from Every day to Custom…, the rule field, the next dates Thu 6 Mar, Sun 9 Mar and Wed 12 Mar, and the buttons Skip and This occurrence only."
     },
     {
       "name": "repeat-tab-dark.webp",
       "kind": "screenshot",
-      "bytes": 56758,
-      "sha256": "3685f9434200bef7c71a2546bcbebed10ffb206b9b06ae7a74faf3075d7a1ad7",
+      "bytes": 56790,
+      "sha256": "ab3d4c6ca62ffdf9ec87bd4b1f516bb9e6ad213a2a7988bad70c1dd5b261a951",
       "alt": "Water the plants open, with the Repeat tab: Every 3 days after completion, the common rules from Every day to Custom…, the rule field, the next dates Thu 6 Mar, Sun 9 Mar and Wed 12 Mar, and the buttons Skip and This occurrence only."
     }
   ]
