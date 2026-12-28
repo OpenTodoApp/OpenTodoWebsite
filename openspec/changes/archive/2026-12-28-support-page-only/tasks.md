@@ -1,0 +1,3 @@
+- [x] Support page without costs (`npm test`: the support page test finds no `#costs` and no euro amount)
+- [x] Footer, blog ends and About without asks (`npm test`: no page but `/support/` links Sponsors, Buy Me a Coffee or the shop)
+- [x] Specs and checks (`openspec validate --all --strict`, `npm run check`, `npm run build`, `npm test`)

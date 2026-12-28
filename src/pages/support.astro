@@ -1,9 +1,8 @@
 ---
 // /support (website-support-page): why OpenTodo stays free, what the maintainer
-// promises, what it costs to run, and how to help. The words are the maintainer's,
-// approved as written; only the markup is the site's. English only, like every page
-// but the home page (website-languages). The costs are the project's own, in euros
-// on purpose (design D4); the voice guide's "no currency" rule is about other apps.
+// promises, and how to help. The words are the maintainer's, approved as written;
+// only the markup is the site's. English only, like every page but the home page
+// (website-languages). The one place the site asks for support (support-page-only).
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
 import CoffeeButton from '../components/CoffeeButton.astro';
@@ -22,28 +21,21 @@ const promises = [
   { icon: 'door-open', title: 'Always an open door.', open: true },
 ];
 
-const costs: [string, string][] = [
-  ['Claude, the AI that helps me build and maintain OpenTodo', 'about €200 a month'],
-  ['The server for the website, the demo and testing', '€15 a month'],
-  ['The domain, open-todo.app', '€15 a year'],
-  ['Google Play developer account', '€25, once'],
-  ['Apple developer account, for the iOS app', '€100 a year'],
-];
 ---
-<Base title="Support OpenTodo" description="OpenTodo is free, and it will stay free. What I promise, what it costs to keep OpenTodo running, and how you can help if you'd like to.">
+<Base title="Support OpenTodo" description="OpenTodo is free, and it will stay free. What I promise, and how you can help if you'd like to.">
   <section class="support-hero" aria-labelledby="support-title">
     <div class="wrap split">
       <div>
         <h1 id="support-title">Support OpenTodo</h1>
         <p class="lede"><strong>OpenTodo is free, and it will stay free.</strong> That means the server, the web app, the Android and iOS apps, and everything that grows out of them. No paid tier, no "pro" features, no ads.</p>
         <div class="cta-row"><CoffeeButton /><SponsorButton /></div>
-        <p class="meta support-monthly">Both take a one-off amount or a monthly membership. <a href="#costs">What it costs to run</a></p>
+        <p class="meta support-monthly">Both take a one-off amount or a monthly membership.</p>
       </div>
       <figure class="support-note">
         <span class="support-note-icon"><Icon name="heart" size={22} /></span>
         <blockquote>
           <p>I've been building on other people's open-source work for years: their tools, their answers, their evenings and weekends. OpenTodo is my way of giving some of that back.</p>
-          <p>It's free, and nothing is locked behind a donation. If it's useful to you and you'd like to chip in, your support helps pay for the servers, the demos and the app store fees, and it buys me a few more evenings to work on it. If you can't, that's completely fine. Enjoy the app.</p>
+          <p>It's free, and nothing is locked behind a donation. If it's useful to you and you'd like to chip in, it buys me a few more evenings to work on it. If you can't, that's completely fine. Enjoy the app.</p>
         </blockquote>
         <figcaption><span class="support-avatar" aria-hidden="true">R</span> <a href={maintainer.url}>Raffaele</a></figcaption>
       </figure>
@@ -70,23 +62,6 @@ const costs: [string, string][] = [
     </div>
   </section>
 
-  <section class="section section-alt" id="costs" aria-labelledby="costs-title">
-    <div class="wrap split support-costs">
-      <div>
-        <h2 id="costs-title">What it costs</h2>
-        <p class="lede">I think it's fair to be open about what it takes to keep OpenTodo running:</p>
-        <p class="support-soft"><Icon name="clock" size={18} /> <span>That doesn't count the time, which I give gladly.</span></p>
-      </div>
-      <div class="card cost-card">
-        <table aria-labelledby="costs-title">
-          <thead><tr><th scope="col">What</th><th scope="col">Cost</th></tr></thead>
-          <tbody>
-            {costs.map(([what, cost]) => <tr><th scope="row">{what}</th><td>{cost}</td></tr>)}
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </section>
 
   <section class="section" id="help" aria-labelledby="help-title">
     <div class="wrap">

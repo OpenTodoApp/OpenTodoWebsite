@@ -566,7 +566,6 @@ a.card h3 { color: var(--strong); }
 .end-cta { padding-block: clamp(2.5rem, 2rem + 2vw, 4rem); border-top: 1px solid var(--line); }
 .end-cta-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem; }
 .end-cta h2 { margin: 0; font-size: clamp(1.35rem, 1.1rem + 1vw, 1.75rem); }
-.end-cta-support { flex: 1 1 100%; margin: 0; font-size: 0.9375rem; color: var(--muted); }
 /* ------------------------------------------------------------------ footer */
 .site-footer { background: var(--band); border-top: 1px solid var(--line); padding-block: 3rem 2rem; font-size: 0.9375rem; color: var(--muted); }
 .footer-top { display: grid; gap: 2rem 1.5rem; }
@@ -1005,15 +1004,6 @@ a.article-step:hover { background: var(--sel); color: var(--strong); }
 .promise-grid strong { display: block; color: var(--strong); font-size: 1.0625rem; margin-bottom: 0.3rem; padding-right: 1.5rem; }
 @media (min-width: 640px) { .promise-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (min-width: 1024px) { .promise-grid { grid-template-columns: repeat(6, 1fr); } .promise-grid > :nth-child(-n+3) { grid-column: span 2; } .promise-grid > :nth-child(n+4) { grid-column: span 3; } }
-.support-soft { display: flex; gap: 0.5rem; align-items: flex-start; color: var(--muted); font-style: italic; margin: 0; }
-.support-soft .icon { flex: none; margin-top: 0.25em; color: var(--faint); }
-.cost-card { padding: 0.25rem 0; }
-.cost-card table { width: 100%; border-collapse: collapse; font-size: 0.9688rem; }
-.cost-card th, .cost-card td { text-align: left; padding: 0.85rem 1.5rem; border-top: 1px solid var(--border); vertical-align: top; }
-.cost-card thead th { border-top: 0; font-size: 0.8125rem; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
-.cost-card tbody th { font-weight: 500; color: var(--text); }
-.cost-card td, .cost-card thead th:last-child { text-align: right; }
-.cost-card td { white-space: nowrap; font-weight: 650; color: var(--strong); font-variant-numeric: tabular-nums; }
 .support-monthly { margin: 0.75rem 0 0; }
 .support-more { text-align: center; margin: 0 0 1.5rem; }
 .help-grid { list-style: none; margin: 0 auto; padding: 0; max-width: 64rem; display: grid; gap: 0.75rem; }
@@ -1026,8 +1016,7 @@ a.article-step:hover { background: var(--sel); color: var(--strong); }
 .support-thanks { margin: 0; font-size: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem); font-weight: 600; color: var(--strong); }
 .support-name { margin: 0.15rem 0 0; font-weight: 600; }
 @media (max-width: 639px) {
-  .cost-card th, .cost-card td { padding-inline: 1rem; }
-  .support-hero .cta-row .btn { flex: 1 1 100%; }
+    .support-hero .cta-row .btn { flex: 1 1 100%; }
 }
 .page-head.blog-head { padding-block: clamp(2rem, 1.5rem + 2vw, 3rem) 0; }
 .series-head .lede { font-size: 1.0625rem; margin-bottom: 0.5rem; }

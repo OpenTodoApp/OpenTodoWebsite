@@ -1,7 +1,7 @@
 ---
 // The one next step a page ends with (website-restyle-cta D1): a short title and one action
 // that fits the page, instead of a band of eight. `kind` picks the action; `title` may
-// replace the kind's title. Blog pages add one quiet line of ways to support the project.
+// replace the kind's title. Support is asked for only on /support/ (support-page-only).
 import Icon from './Icon.astro';
 import { NAV, SITE } from '../lib/site';
 import { p as strings, href as hrefIn } from '../i18n/path/index.mjs';
@@ -25,8 +25,5 @@ const k = KINDS[kind];
   <div class="wrap end-cta-inner">
     <h2 id="end-cta-title">{title ?? k.title}</h2>
     <a class:list={['btn', kind === 'demo' || kind === 'start' ? 'btn-primary' : 'btn-secondary']} href={k.href} {...(k.data ? { [k.data]: '' } : {})}>{k.label} <Icon name={k.icon} size={18} /></a>
-    {kind === 'follow' && (
-      <p class="end-cta-support">OpenTodo is free and always will be. If it helps you: <a href={SITE.appRepo} data-star>star it</a>, <a href={SITE.coffee} data-coffee>buy a coffee</a>, <a href={SITE.sponsor} data-sponsor>sponsor</a> or <a href="/support/" data-support>see how else to help</a>.</p>
-    )}
   </div>
 </section>
