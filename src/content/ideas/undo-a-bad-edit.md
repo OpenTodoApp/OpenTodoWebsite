@@ -10,11 +10,11 @@ feature: /docs/note-versions/
 shot:
   name: note-version-restore
   caption: The Versions window of the note Party for Ana, with the lines removed since the older version in red and Restore this version below.
-lastReviewed: 2026-12-20
+lastReviewed: 2026-12-28
 ---
 ## Set it up
 
-1. Open the note and choose Version history in the margin beside the text. [Versions of a note](/docs/note-versions/)
+1. Open the note, then its version history, in the note's details. [Versions of a note](/docs/note-versions/)
 2. Pick a version from before the mistake: removed lines are red, added lines green. [Versions of a note](/docs/note-versions/)
 3. Choose Restore this version. It reaches your other devices as an ordinary edit. [Versions of a note](/docs/note-versions/)
 

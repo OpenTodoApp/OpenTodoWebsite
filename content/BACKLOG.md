@@ -21,6 +21,13 @@ When a piece ships, remove its row in the same pull request. New templates need 
 
 Rows 2, 4, 7 and 11 shipped as Academy lessons and ideas (the shopping list, the inbox with email, an assistant on your own model, the packing list). A new piece that teaches a way of working in the app is a lesson or an idea, not a post: an idea when it fits one screen (at most three steps, one picture), a lesson when it needs steps, a clip and "Good to know" (`openspec/changes/academy/design.md`, D3 and D4). Each declares the search phrase it is written for; `npm run check:intent` refuses a phrase another page already has.
 
+Waiting for the OpenTodo release after 1.31 (the notes as Sheets, OpenTodo pull request 3800; write it in the pull request that pins that release):
+
+- Idea "Your notes, readable at a glance" (needs entry `notes` in `scripts/lib/learn-needs.mjs`): open Notes, choose a project above the sheets, pin what you open most. Docs: /docs/notes/, /docs/notes-home/. One picture of the Sheets.
+- `ideas/undo-a-bad-edit`, step 1: name **Details**, then **Versions**.
+- `academy/go-further/notes-and-tasks`, "Notes of their own": one sentence on the Sheets.
+- Take again the pictures that show the Notes page or an open note: `daily-journal`, `quick-notes-tasks-later`, `moving-day-diagram`, `undo-a-bad-edit`, `scan-a-receipt`, `plan-from-a-note`.
+
 ## Blog
 
 Blog posts are planned in the private repository `OpenTodoApp/social` (`blog/PLAN.md`), together with the social channels; the next post there is the next one to draft. "OpenTodo in practice" ended when its posts became lessons; ideas of that kind go to the Academy. Posts still ship from here as draft pull requests (`src/content/blog/<slug>/index.md`, `draft: true`), and release posts follow every release as before.

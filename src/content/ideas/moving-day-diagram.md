@@ -10,13 +10,13 @@ feature: /docs/formulas-and-diagrams/
 shot:
   name: moving-day-diagram
   caption: The note Moving day with a four-step flowchart drawn under its source, and the checklist of what to do before the van comes.
-lastReviewed: 2026-12-20
+lastReviewed: 2026-12-28
 ---
 ## Set it up
 
 1. In a note, type / and choose Diagram. [Formulas and diagrams](/docs/formulas-and-diagrams/)
 2. Write one step per line, such as `A[Pack the kitchen] --> B[Van at 9:00]`. The drawing follows under the source after a short pause. [Formulas and diagrams](/docs/formulas-and-diagrams/)
-3. Add the checklist of what to do under it, so the picture and the tasks stay in one place. [The toolbar and Insert](/docs/note-insert-and-details/#the-toolbar-and-insert)
+3. Add the checklist of what to do under it, so the picture and the tasks stay in one place. [The note page](/docs/note-insert-and-details/)
 
 ## Good to know
 
