@@ -22,6 +22,27 @@
   },
   {
     "pages": [
+      "/blog/",
+      "/blog/page/4/"
+    ],
+    "reason": "Pagination: page 4 of the blog index keeps the index's heading."
+  },
+  {
+    "pages": [
+      "/blog/page/2/",
+      "/blog/page/4/"
+    ],
+    "reason": "Pagination: pages 2 and 4 of the blog index both keep the index's heading."
+  },
+  {
+    "pages": [
+      "/blog/page/3/",
+      "/blog/page/4/"
+    ],
+    "reason": "Pagination: pages 3 and 4 of the blog index both keep the index's heading."
+  },
+  {
+    "pages": [
       "/blog/category/releases/",
       "/blog/category/releases/page/2/"
     ],
