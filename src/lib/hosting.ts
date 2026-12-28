@@ -15,9 +15,15 @@ export function cheapestPrice(): string {
 export const FACTS = ['Cost', 'Setup', 'Updates', 'Backups', 'HTTPS and domain', 'Leaving'] as const;
 export type Facts = Record<(typeof FACTS)[number], string>;
 
+// The line beside a paid link on /get/run/ (hosting-paid-links), in the owner's words.
+export const paidNote = (host: { name: string; paysProject: boolean }) =>
+  host.paysProject ? `${host.name} shares part of its revenue with OpenTodo.` : undefined;
+
 export interface Host {
   name: string;
   url: string;
+  /** Whether the host pays the project a share of what it earns: the page says so beside its link. */
+  paysProject: boolean;
   button: string;
   /** The host's own deploy button, a copy served by the site (hosting-deploy-buttons). */
   badge: { src: string; width: number; height: number };
@@ -43,6 +49,7 @@ export const MANAGED_HOSTS: Host[] = [
     // Revenue share. Facts from https://www.pikapods.com/apps/opentodo.
     name: 'PikaPods',
     url: 'https://www.pikapods.com/apps/opentodo',
+    paysProject: true,
     button: 'Run on PikaPods',
     badge: { src: '/badges/pikapods-run.svg', width: 165, height: 36 },
     who: 'The least to look after',
@@ -69,6 +76,7 @@ export const MANAGED_HOSTS: Host[] = [
     // page says nothing about updates.
     name: 'InstaPods',
     url: 'https://app.instapods.com/signup?r=opentodo',
+    paysProject: true,
     button: 'Deploy on InstaPods',
     badge: { src: '/badges/instapods-deploy.svg', width: 180, height: 36 },
     who: 'Your own small server, with SSH',
@@ -94,11 +102,12 @@ export const MANAGED_HOSTS: Host[] = [
 // Other hosts (hosting-cards): listed under the options in one line each, with a text link and
 // no deploy button or facts. Added on the owner's word. Werkstatt (2026-12-17): its address carries
 // the project's partner code. Facts from https://opentodo.werkstatt.site/ on `checkedOn`.
-export interface OtherHost { name: string; url: string; line: string; checkedOn: string }
+export interface OtherHost { name: string; url: string; paysProject: boolean; line: string; checkedOn: string }
 export const OTHER_HOSTS: OtherHost[] = [
   {
     name: 'Werkstatt',
     url: 'https://opentodo.werkstatt.site/?ref=opentodo',
+    paysProject: true,
     line: 'Your own OpenTodo that you change by asking in plain words. 48 hours free, then $9.90 a month.',
     checkedOn: '2026-12-17',
   },

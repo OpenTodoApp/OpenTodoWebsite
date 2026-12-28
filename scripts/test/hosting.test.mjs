@@ -15,7 +15,6 @@ const built = fs.existsSync(path.join(dist, 'index.html'));
 const skip = !built && 'no dist/ (run npm run build first)';
 const PIKAPODS = 'https://www.pikapods.com/apps/opentodo';
 const INSTAPODS = 'https://app.instapods.com/signup?r=opentodo';
-const NOTE = 'PikaPods shares part of its revenue with the OpenTodo project. You get the same open-source OpenTodo, and you can export your data and move to your own server at any time.';
 const text = (el) => el.text.replace(/\s+/g, ' ').trim();
 
 test('/get/ offers own hardware first, then managed hosting, naming no host (site-hubs)', { skip }, () => {
@@ -90,10 +89,15 @@ test('/get/run/ helps a person choose: the options side by side with the same fa
   assert.ok(!text(main).includes('Railway'), 'Railway is no longer listed');
 });
 
-test('/get/run/ says nothing about the arrangement, and shows no logo but the deploy buttons', { skip }, () => {
+test('/get/run/ marks each paid link, beside it, and shows no logo but the deploy buttons (hosting-paid-links)', { skip }, () => {
   const main = load(path.join(dist, 'get/run/index.html')).querySelector('main');
-  assert.ok(!/receives a share|listed without one/.test(text(main)), 'no sentence about the arrangement (the owner, 2026-12-03)');
-  assert.ok(!text(main).includes(NOTE), 'no PikaPods note here either');
+  const note = (name) => `${name} shares part of its revenue with OpenTodo.`;
+  for (const [id, name] of [['pikapods', 'PikaPods'], ['instapods', 'InstaPods']]) {
+    assert.equal(text(main.querySelector(`#${id} .hosting-top .hosting-share`)), note(name), `${name}: beside its button`);
+  }
+  assert.ok(text(main.querySelector('.hosting-other #werkstatt')).endsWith(note('Werkstatt')), 'Werkstatt: at the end of its line');
+  assert.equal(main.querySelector('#own .hosting-share'), null, 'the own server has no such line');
+  assert.equal(text(main).match(/shares part of its revenue/g).length, 3, 'one note for each paid link');
   assert.deepEqual(main.querySelectorAll('img').map((i) => i.getAttribute('src')), ['/badges/pikapods-run.svg', '/badges/instapods-deploy.svg'], 'no logos but the hosts’ deploy buttons, served by the site');
   assert.equal(main.querySelectorAll('.hosting-other a.hosting-badge, .hosting-other img').length, 0, 'other hosts have a text link, no button');
   assert.doesNotMatch(text(main), /\bbest\b|cheapest|recommended|easiest/i);
@@ -106,7 +110,7 @@ test('/get/run/ lists the other hosts under the options, one line each (hosting-
   assert.equal(text(other.querySelector('h2')), 'Also hosted by');
   const items = other.querySelectorAll('li');
   assert.deepEqual(items.map((li) => li.querySelector('a').getAttribute('href')), ['https://opentodo.werkstatt.site/?ref=opentodo']);
-  assert.match(text(items[0]), /^Werkstatt: .*\$9\.90 a month\.$/);
+  assert.match(text(items[0]), /^Werkstatt: .*\$9\.90 a month\. Werkstatt shares /);
   assert.ok(main.querySelectorAll('.hosting-option').every((o) => !text(o).includes('Werkstatt')), 'not among the options');
 });
 

@@ -7,14 +7,14 @@
 // every page but the home page (website-languages). Plain HTML, so it reads without JavaScript.
 import Base from '../../../layouts/Base.astro';
 import { docExists } from '../../../lib/bundle';
-import { FACTS, MANAGED_HOSTS, OTHER_HOSTS, OWN_SERVER, OWN_SERVER_PRICE, OWN_SERVER_WHO, type Facts } from '../../../lib/hosting';
+import { FACTS, MANAGED_HOSTS, OTHER_HOSTS, OWN_SERVER, OWN_SERVER_PRICE, OWN_SERVER_WHO, paidNote, type Facts } from '../../../lib/hosting';
 
 const slug = (name: string) => name.toLowerCase().replace(/[^a-z0-9]+/g, '-');
 
-interface Option { id: string; name: string; who: string; price: string; facts: Facts; steps: string[]; button: { label: string; href: string; badge?: { src: string; width: number; height: number } }; guide?: string }
+interface Option { id: string; name: string; who: string; price: string; facts: Facts; steps: string[]; button: { label: string; href: string; badge?: { src: string; width: number; height: number } }; note?: string; guide?: string }
 const options: Option[] = [
   ...MANAGED_HOSTS.map((h) => ({
-    id: slug(h.name), name: h.name, who: h.who, price: h.price, facts: h.facts, steps: h.steps, button: { label: h.button, href: h.url, badge: h.badge },
+    id: slug(h.name), name: h.name, who: h.who, price: h.price, facts: h.facts, steps: h.steps, button: { label: h.button, href: h.url, badge: h.badge }, note: paidNote(h),
     guide: docExists(h.guide) ? h.guide : undefined,
   })),
   {
@@ -49,6 +49,7 @@ const description = `${[...MANAGED_HOSTS.map((h) => h.name), 'your own server'].
               {o.button.badge
                 ? <a class="hosting-badge" href={o.button.href}><img src={o.button.badge.src} alt={o.button.label} width={o.button.badge.width} height={o.button.badge.height} /></a>
                 : <a class="btn btn-primary" href={o.button.href}>{o.button.label}</a>}
+              {o.note && <p class="hosting-share">{o.note}</p>}
             </div>
             <dl class="hosting-facts">
               {FACTS.map((f) => (<><dt>{f}</dt><dd set:html={o.facts[f]} /></>))}
@@ -66,7 +67,7 @@ const description = `${[...MANAGED_HOSTS.map((h) => h.name), 'your own server'].
         <section class="hosting-other" aria-labelledby="other-hosts-title">
           <h2 id="other-hosts-title">Also hosted by</h2>
           <ul>
-            {OTHER_HOSTS.map((h) => <li id={slug(h.name)}><a href={h.url}>{h.name}</a>: {h.line}</li>)}
+            {OTHER_HOSTS.map((h) => <li id={slug(h.name)}><a href={h.url}>{h.name}</a>: {h.line} {paidNote(h)}</li>)}
           </ul>
         </section>
       )}
