@@ -65,6 +65,10 @@ test('the Impressum is linked in the footer and shows its address without JavaSc
     await expect(page.locator('main')).toContainText('53757 Sankt Augustin');
     await expect(page.locator('main').getByRole('link', { name: 'info@open-todo.app' })).toHaveAttribute('href', 'mailto:info@open-todo.app');
   }
+  // The privacy policy names the same person (GDPR, article 13).
+  await page.goto('/privacy/');
+  await expect(page.locator('main')).toContainText('53757 Sankt Augustin');
+  await expect(page.locator('main a[href="/impressum/"]')).toBeVisible();
 });
 
 // The translated home pages tell the English page's story in the same order (website-home-languages).
