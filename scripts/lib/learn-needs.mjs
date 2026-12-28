@@ -39,6 +39,7 @@ export const NEEDS = [
       'idea:babysitter-list',
       'idea:birthdays-with-time-to-buy-a-present',
       'idea:whats-open-with-someone',
+      'idea:keep-in-touch',
       'idea:remind-me-at-the-shop',
       'idea:washing-machine-done',
       'idea:printed-shopping-list',
