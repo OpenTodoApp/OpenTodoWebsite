@@ -16,7 +16,7 @@ OpenTodo 1.4.0 is out, with 1.4.1 right behind it on the same day. It is the rel
 
 A **Tasks | Notes** control under the workspace name switches the sidebar to your notes: All notes, your pinned notes and the ones you changed last. Opening a note shows that side, opening a task shows Tasks again, and <kbd>g</kbd> <kbd>e</kbd> still opens Notes. See [Tasks and Notes in the sidebar](/docs/notes/#spaces-in-the-sidebar).
 
-The Notes page is one line per note: its kind, title, project, labels and when it last changed. Pinned notes come first, the rest under Recent. A standalone note gets a project and labels below its text, and there are no folders: projects and labels organise notes. See [The list](/docs/notes/#the-list) and [Writing a note](/docs/notes/#writing-a-note).
+The Notes page is one line per note: its kind, title, project, labels and when it last changed. Pinned notes come first, the rest under Recent. A standalone note gets a project and labels below its text, and there are no folders: projects and labels organise notes. See [The list](/docs/notes/#sheets-list-stream-and-graph) and [Writing a note](/docs/notes/#writing-a-note).
 
 The search field takes tokens that turn into chips: `in:Renovation`, `@errand`, `kind:note`, `linked:Trip`, `orphan` for the notes nothing links to, `pinned`, and `changed:<7d`. They replace the old Source, Project and Label filters. When nothing matches what you typed, Enter creates a note with that title, in the project of an `in:` chip. See [Narrow notes with tokens](/docs/note-tokens/) and [Start a note from the search field](/docs/notes-home/#start-a-note-from-the-search-field).
 

@@ -5,7 +5,7 @@ publishedAt: 2026-12-28
 author: raffaele
 category: releases
 release: 1.32.0
-tags: [task-management, self-hosting]
+tags: [task-management, ownership]
 ---
 <!-- no-claim -->
 OpenTodo 1.32.0 is out, released on 28 December 2026, a day after [1.31](/blog/opentodo-1-31-0/). Much of what we do waits on other people, or is for them, so this release gives them a place.

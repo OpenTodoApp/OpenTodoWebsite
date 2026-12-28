@@ -51,7 +51,7 @@ export async function scenes({ page, shot, clip, base }) {
       await d.getByRole('button', { name: 'Save assistant settings' }).click();
       await p.getByText(/^Everyone uses/).waitFor();
     });
-  }, { poster: 5 });
+  }, { poster: 6 });
 
   // The first time Sam opens the panel: what is sent, to which model, before anything goes out.
   await page.goto(`${base}/today`);
