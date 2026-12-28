@@ -1,13 +1,13 @@
 {
-  "release": "1.31.0",
-  "recordedOn": "2026-12-27",
+  "release": "1.32.0",
+  "recordedOn": "2026-12-28",
   "files": [
     {
       "name": "turn-on.mp4",
       "kind": "clip",
-      "bytes": 484102,
-      "sha256": "da238084ad7f73e054cc68bbc8b244a11a772a43190cdf595defb8d1b0298d1b",
-      "duration": 14.5,
+      "bytes": 528077,
+      "sha256": "8a80d58c6c0fef426c019f2c0778a135df332b2620f64c7d1e274416b08ac040",
+      "duration": 14.7,
       "cues": [
         {
           "start": 0.4,
@@ -21,11 +21,11 @@
         },
         {
           "start": 4.87,
-          "end": 6.94,
+          "end": 6.93,
           "text": "Provider: a compatible endpoint"
         },
         {
-          "start": 6.94,
+          "start": 6.93,
           "end": 9.67,
           "text": "Allow it; enter the model and its address"
         },
@@ -36,7 +36,7 @@
         },
         {
           "start": 11.54,
-          "end": 14.48,
+          "end": 14.68,
           "text": "Save: on for everyone"
         }
       ],
@@ -45,33 +45,33 @@
     {
       "name": "turn-on-poster.jpg",
       "kind": "poster",
-      "bytes": 60948,
-      "sha256": "a61d2705590862fc7127da22b9929e9846a18ec61572b2c2858f8a5c2f98beae"
+      "bytes": 53758,
+      "sha256": "71a09911206fa13b5e9947c78bdf27f51bb892da11cfbc1b09387dd9558cb7e7"
     },
     {
       "name": "turn-on.en.vtt",
       "kind": "captions",
       "bytes": 399,
-      "sha256": "43a7cc1d6a7d2644fc7d7be48c18d580afb26cf67ace7444d3cd3d98e1a12824"
+      "sha256": "50119dc7a7c83f85021e0b0d78b5278f215b87de1dc1b2a2f5037827048037d8"
     },
     {
       "name": "turn-on.webm",
       "kind": "webm",
-      "bytes": 492373,
-      "sha256": "c29d0c856c9a523fa5ff618b035167c486ba13dffc56a888e2d099c19aa8d5ec"
+      "bytes": 549934,
+      "sha256": "8c7a590641b222e74eeb33a02025d4007896bd26bee898be812c68307e37ac35"
     },
     {
       "name": "before-you-start-light.webp",
       "kind": "screenshot",
-      "bytes": 114034,
-      "sha256": "816c409b9047478bceda55ce11c6d02438831172b84038e92c9d0cfb562be69f",
+      "bytes": 112946,
+      "sha256": "d31eb0fe06333d20d97d928002bab622f3b7437c4e128b289bc3cd3a609bdafe",
       "alt": "Today with the assistant panel open on the right under the heading Before you start: the assistant sends what you type and the task data it needs to the model server your server owner set up (model qwen2.5:3b-16k), and nothing is sent before you accept. Below, What may be sent lists task titles and descriptions, dates, comments, attachment names (never the files), notes, project and label names, names of members of shared projects, your memory items, the messages you type and photos you add."
     },
     {
       "name": "before-you-start-dark.webp",
       "kind": "screenshot",
-      "bytes": 107916,
-      "sha256": "cd21e0e5fd6191a5bce7d484c251b5dcf2036229e6ac6521d083aba14eb12cba",
+      "bytes": 106946,
+      "sha256": "f9e97ecbecb8bbc0b04e42f0421fa6e2a0134fe1c36e2419d92af7cf6f9a7bcf",
       "alt": "Today with the assistant panel open on the right under the heading Before you start: the assistant sends what you type and the task data it needs to the model server your server owner set up (model qwen2.5:3b-16k), and nothing is sent before you accept. Below, What may be sent lists task titles and descriptions, dates, comments, attachment names (never the files), notes, project and label names, names of members of shared projects, your memory items, the messages you type and photos you add."
     },
     {

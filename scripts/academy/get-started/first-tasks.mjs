@@ -49,7 +49,7 @@ export async function scenes({ page, shot, clip, base }) {
     });
     await step('It moves to Completed, under More', async () => {
       await p.getByRole('button', { name: 'More', exact: true }).click();
-      await p.getByText('Completed', { exact: true }).click();
+      await p.getByRole('menu').getByText('Completed', { exact: true }).click();
       await p.getByText(TASKS[3]).first().waitFor();
     });
   });
@@ -57,7 +57,7 @@ export async function scenes({ page, shot, clip, base }) {
   // Completed, with the task ticked off in the clip.
   await page.goto(`${base}/inbox`);
   await page.getByRole('button', { name: 'More', exact: true }).click();
-  await page.getByText('Completed', { exact: true }).click();
+  await page.getByRole('menu').getByText('Completed', { exact: true }).click();
   await page.getByText(TASKS[3]).first().waitFor();
   await page.waitForTimeout(600);
   await shot('completed', { alt: 'The Completed view: under the heading Today, "1 done", Buy light bulbs with a ticked circle; the Inbox in the sidebar counts three open tasks.' });

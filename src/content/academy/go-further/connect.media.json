@@ -1,21 +1,21 @@
 {
-  "release": "1.31.0",
-  "recordedOn": "2026-12-27",
+  "release": "1.32.0",
+  "recordedOn": "2026-12-28",
   "files": [
     {
       "name": "webhook.mp4",
       "kind": "clip",
-      "bytes": 264705,
-      "sha256": "2617fc187f75f5c7b8ad70aaf9cc892430d863f8151ec99e92ffe8f9567abb0e",
-      "duration": 18.4,
+      "bytes": 267377,
+      "sha256": "435cce288f2b654f44201e15e6d25f12de389269c2f0c5be89cebe7809c56e7e",
+      "duration": 18.3,
       "cues": [
         {
           "start": 0.4,
-          "end": 3.13,
+          "end": 3.14,
           "text": "In Settings → Integrations, open Webhooks"
         },
         {
-          "start": 3.13,
+          "start": 3.14,
           "end": 7,
           "text": "The receiver is on your own network: allow private targets"
         },
@@ -31,7 +31,7 @@
         },
         {
           "start": 14.2,
-          "end": 18.36,
+          "end": 18.32,
           "text": "Send test: the receiver answers HTTP 200"
         }
       ],
@@ -40,47 +40,47 @@
     {
       "name": "webhook-poster.jpg",
       "kind": "poster",
-      "bytes": 44823,
-      "sha256": "7874452aae9e53a49189f0e3c675c51db94657361507671c805c1437d7cff20a"
+      "bytes": 44296,
+      "sha256": "91ff5cfa30fd96c91d31cbcfdd893ed26628141d6ae8de96cc473bb86de2c541"
     },
     {
       "name": "webhook.en.vtt",
       "kind": "captions",
       "bytes": 426,
-      "sha256": "9d5fbc5469d33f4cca7725d31db920730dac6c40d1dfb3f1dfa312cbbcc0417d"
+      "sha256": "a88c1611ea2d7ccfc6734203fcac601a4ede26bfb9c38fb7c0ebdba10d39c649"
     },
     {
       "name": "webhook.webm",
       "kind": "webm",
-      "bytes": 328281,
-      "sha256": "3bee32f9091f1e378db4b157aee443c6d89ab154849b2be2c5485ccd3bc99481"
+      "bytes": 332111,
+      "sha256": "6effe9c551f41d69d5867a8d3256551e4014c35ed9aefd41187a5db1d4b46470"
     },
     {
       "name": "delivery-log-light.webp",
       "kind": "screenshot",
-      "bytes": 26270,
-      "sha256": "a51b1bc72a24e11a78367b3e31b54db456d409c15b983a1fcbbff73294e2de0f",
+      "bytes": 26318,
+      "sha256": "b759ef80f84f514463e1346d5701149336e9bad53aad5b9487b539ecf69cefc5",
       "alt": "The webhook to the receiver, for task.completed in all projects, Active. Its delivery log lists two deliveries, both delivered at the first attempt with HTTP 200: task.completed, whose response reads \"Received task.completed: Hang the laundry\", and the test ping below it."
     },
     {
       "name": "delivery-log-dark.webp",
       "kind": "screenshot",
-      "bytes": 25684,
-      "sha256": "7ccf302796d67e803f4ba796c751ffb9f384a5478c8ccc91e379d51f2e11b63f",
+      "bytes": 25772,
+      "sha256": "c225ff45d9112394f95c194535c56ec68f14c47510551473db16531fe7426757",
       "alt": "The webhook to the receiver, for task.completed in all projects, Active. Its delivery log lists two deliveries, both delivered at the first attempt with HTTP 200: task.completed, whose response reads \"Received task.completed: Hang the laundry\", and the test ping below it."
     },
     {
       "name": "new-token-light.webp",
       "kind": "screenshot",
-      "bytes": 44710,
-      "sha256": "9edab7deb86753ec0b2b13b8380fc608fdc70b840a8b6e51ce60fae314974e0e",
+      "bytes": 44498,
+      "sha256": "472fd6b73e889966a3c745680c7b834cbf7078e8cf4a1df64a077371f78e0a1d",
       "alt": "The New API token dialog with the name Home Assistant and four kinds of access: Full access, selected, then Read only, Assistant and Admin, each with one line saying what it allows; Cancel and Create token at the bottom."
     },
     {
       "name": "new-token-dark.webp",
       "kind": "screenshot",
-      "bytes": 43888,
-      "sha256": "36f329ac440c66af00bb7c5aaf824d427a33a87e38438f762d9df98d4b0e2af9",
+      "bytes": 42666,
+      "sha256": "58cda0558f0464fbca96a5a6897155313867700c87f4eeb532a5de32f2ebd479",
       "alt": "The New API token dialog with the name Home Assistant and four kinds of access: Full access, selected, then Read only, Assistant and Admin, each with one line saying what it allows; Cancel and Create token at the bottom."
     }
   ]

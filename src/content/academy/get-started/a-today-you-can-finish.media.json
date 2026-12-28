@@ -1,40 +1,40 @@
 {
-  "release": "1.31.0",
-  "recordedOn": "2026-12-27",
+  "release": "1.32.0",
+  "recordedOn": "2026-12-28",
   "files": [
     {
       "name": "settings-light.webp",
       "kind": "screenshot",
-      "bytes": 15022,
-      "sha256": "2d25ac2bb2424d19970368ad6058047312d6c3082a7f13b73ee6736c6b30eea9",
+      "bytes": 14770,
+      "sha256": "95c7767a5a55ce0432f4d9dd7ce60b6b79778db1f60f9efc50bae2de44e08fee",
       "alt": "The Today limit section of the Start view and briefing settings: Today holds is set to 5 tasks, with the note \"The rest wait for a slot and come in, first come, first served, when you finish one\", and Show done today is switched on."
     },
     {
       "name": "settings-dark.webp",
       "kind": "screenshot",
-      "bytes": 14646,
-      "sha256": "7304948242f3344734aed887effdd2ab9e987f22223b951375a6014d8f24911a",
+      "bytes": 14606,
+      "sha256": "ecc0c8b92f0f9c632936337cc0281f2fc4248b8b5a6bb5b7cdd016d6d0d64e52",
       "alt": "The Today limit section of the Start view and briefing settings: Today holds is set to 5 tasks, with the note \"The rest wait for a slot and come in, first come, first served, when you finish one\", and Show done today is switched on."
     },
     {
       "name": "today-light.webp",
       "kind": "screenshot",
-      "bytes": 55608,
-      "sha256": "634a0d412fbafc5387d9bc84247fb166b805cfa34cb848f8ce97624ffe4e78af",
+      "bytes": 51656,
+      "sha256": "2a19981704e0e07b303f9664ef47995308e2d0358269cdb7b3ccb32967380db6",
       "alt": "Today, Monday 3 March, reading \"5 of 5 · 0 done\" under the title. Five tasks have a slot: Send the invoice to Jordan at 14:00, Reply to the landlord, Pay the electricity bill, Buy a birthday card and Book the dentist. Below them the folded group reads \"Waiting for a slot 4 — next: Send the school form, 16:00\", with that task and Take a slot under it, and then a folded Done today group with 0."
     },
     {
       "name": "today-dark.webp",
       "kind": "screenshot",
-      "bytes": 54620,
-      "sha256": "cf5c9a11198980be9df42362ee90fca30612b16db38d8741f23e524a5777bfd3",
+      "bytes": 50614,
+      "sha256": "6f094edba44e47139350291e8ea7d877d24c668099e6bd076b81ff856cd1a276",
       "alt": "Today, Monday 3 March, reading \"5 of 5 · 0 done\" under the title. Five tasks have a slot: Send the invoice to Jordan at 14:00, Reply to the landlord, Pay the electricity bill, Buy a birthday card and Book the dentist. Below them the folded group reads \"Waiting for a slot 4 — next: Send the school form, 16:00\", with that task and Take a slot under it, and then a folded Done today group with 0."
     },
     {
       "name": "finish-one.mp4",
       "kind": "clip",
-      "bytes": 169939,
-      "sha256": "8cc2e8cecfd2f41d096edf23bf211d7f42e1077fc4de1c5a26013ff31920e597",
+      "bytes": 152741,
+      "sha256": "43fa8ba8e6fb25d9ad4bb96d9dd2608e1741db3788281819bffd18789e88e702",
       "duration": 18.5,
       "cues": [
         {
@@ -54,7 +54,7 @@
         },
         {
           "start": 12.4,
-          "end": 18.48,
+          "end": 18.52,
           "text": "Take a slot: the school form comes in, and Call the bank waits again"
         }
       ],
@@ -63,20 +63,20 @@
     {
       "name": "finish-one-poster.jpg",
       "kind": "poster",
-      "bytes": 40736,
-      "sha256": "7e509c55016d2c5c12689472ebbb6559885e1b0278c70778cf74299ef87eac20"
+      "bytes": 38053,
+      "sha256": "f84823bf10ca700028420d74f627aff8e9da1eb7c8a003d4c880930d9b58eeed"
     },
     {
       "name": "finish-one.en.vtt",
       "kind": "captions",
       "bytes": 391,
-      "sha256": "cc2d2c31e97a23ef1ab15ffd832fbc392bf0c79421e21d66d9360ce73c135b24"
+      "sha256": "6e4efffa7b20caa2867e10dc66bfd79027dd35ec059df764a8a94ddc445c042a"
     },
     {
       "name": "finish-one.webm",
       "kind": "webm",
-      "bytes": 190562,
-      "sha256": "65e444828c2234d7816d972d21e0b3cbeb440a220c4d90a091c93bfdabfecd04"
+      "bytes": 175399,
+      "sha256": "86ab249288d47f9de15c9c3236c8b6cdfe44c877de6b30dd25638112bed9f0d3"
     }
   ]
 }

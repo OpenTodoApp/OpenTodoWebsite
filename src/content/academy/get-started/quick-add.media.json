@@ -1,46 +1,46 @@
 {
-  "release": "1.31.0",
-  "recordedOn": "2026-12-27",
+  "release": "1.32.0",
+  "recordedOn": "2026-12-28",
   "files": [
     {
       "name": "chips-light.webp",
       "kind": "screenshot",
-      "bytes": 28046,
-      "sha256": "a5ceb569e1f02f402970ddaa482eb074dc1d50e0171cb8b6c8322fe40d41411c",
+      "bytes": 26740,
+      "sha256": "8209d63c81653aebc94fcc5752f5897200d2c140293ae00c292020433ddb438c",
       "alt": "Quick add in Today with the line \"Call Sarah next Wednesday at 3pm #work @call +30m\"; chips under it show the date and time, the project Work, the label call and 30 minutes, and the preview says the title will be Call Sarah."
     },
     {
       "name": "chips-dark.webp",
       "kind": "screenshot",
-      "bytes": 27294,
-      "sha256": "1def6d79aa69aa1a98a7e65ba32ae951a416985fb16b782198d80372e4ea8d46",
+      "bytes": 27270,
+      "sha256": "8f4673237b8258bc1fd9d9480604e07a9c5ef66f520451d5ef434351e99afcd1",
       "alt": "Quick add in Today with the line \"Call Sarah next Wednesday at 3pm #work @call +30m\"; chips under it show the date and time, the project Work, the label call and 30 minutes, and the preview says the title will be Call Sarah."
     },
     {
       "name": "one-line.mp4",
       "kind": "clip",
-      "bytes": 129296,
-      "sha256": "d70b72e6ed1ff5abd632267a830363d41dc370efd0491095199a71b693531ae2",
-      "duration": 14,
+      "bytes": 109250,
+      "sha256": "f4df30c36bea05ab43de303d8f502568ebb557ea7e67de72d9f73b93640d87f7",
+      "duration": 13.9,
       "cues": [
         {
           "start": 0.4,
-          "end": 2.34,
+          "end": 2.33,
           "text": "Click the add box, or press Q"
         },
         {
-          "start": 2.34,
-          "end": 7.44,
+          "start": 2.33,
+          "end": 7.46,
           "text": "Say it in one line: date, time, project, label, estimate"
         },
         {
-          "start": 7.44,
-          "end": 9.97,
+          "start": 7.46,
+          "end": 10,
           "text": "Each part it understood becomes a chip"
         },
         {
-          "start": 9.97,
-          "end": 13.96,
+          "start": 10,
+          "end": 13.92,
           "text": "Enter: the task goes to Work, on Wednesday at 15:00"
         }
       ],
@@ -49,20 +49,20 @@
     {
       "name": "one-line-poster.jpg",
       "kind": "poster",
-      "bytes": 26181,
-      "sha256": "d6808b0801e8573be8aed2ed96242c71fa268bd5c3e564442965401d3eafdbe5"
+      "bytes": 25365,
+      "sha256": "a456fae01077020549b81939a24c985f030256039d23d506036c05a6ffe6a08d"
     },
     {
       "name": "one-line.en.vtt",
       "kind": "captions",
       "bytes": 317,
-      "sha256": "fff6bd16df72e7973e44f67b296d01ccfa666242dc10f1a908de7a2a8e623e89"
+      "sha256": "60360abe6ec21a881fd77da5c5ac4c59ff3f4f993ea8081761ffbabeedbdce46"
     },
     {
       "name": "one-line.webm",
       "kind": "webm",
-      "bytes": 120246,
-      "sha256": "3bd6e234682778c5b516d5721da479115a662aceac21689450bd62048ee3388e"
+      "bytes": 108664,
+      "sha256": "57e3bb361c292f4134f5855cc43fb1dc2b898bc95b752bc5df8112de75597860"
     }
   ]
 }

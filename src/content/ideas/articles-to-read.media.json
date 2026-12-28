@@ -1,19 +1,19 @@
 {
-  "release": "1.31.0",
-  "recordedOn": "2026-12-27",
+  "release": "1.32.0",
+  "recordedOn": "2026-12-28",
   "files": [
     {
       "name": "reading-light.webp",
       "kind": "screenshot",
-      "bytes": 40650,
-      "sha256": "ab7f029f597bcc630c163863b8307671aedd55926f940226d2c0d40627f82f93",
+      "bytes": 40668,
+      "sha256": "f7609991a556140fd54e63a6f9656af83ac888a42a452748cfb01d8a08831dfc",
       "alt": "The Reading project in OpenTodo with five articles as tasks: one due today, one tomorrow, A loaf that waits for you and Three winters with a heat pump due on Saturday, and one without a date."
     },
     {
       "name": "reading-dark.webp",
       "kind": "screenshot",
-      "bytes": 39498,
-      "sha256": "4c61c16dc6f9aa54ac487460abb4dd434e1880fd91d7aff1112dece84573de2e",
+      "bytes": 39564,
+      "sha256": "54bd4c50b32faa322160586eb098bd085e9af8de4cb6f584fa833d588045ba59",
       "alt": "The Reading project in OpenTodo with five articles as tasks: one due today, one tomorrow, A loaf that waits for you and Three winters with a heat pump due on Saturday, and one without a date."
     }
   ]

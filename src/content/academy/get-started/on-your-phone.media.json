@@ -1,6 +1,6 @@
 {
-  "release": "1.31.0",
-  "recordedOn": "2026-12-27",
+  "release": "1.32.0",
+  "recordedOn": "2026-12-28",
   "files": [
     {
       "name": "bottom-bar-light.webp",
@@ -33,9 +33,9 @@
     {
       "name": "phone-add.mp4",
       "kind": "clip",
-      "bytes": 120406,
-      "sha256": "d30a4e13fc14f0112c7ebdd4de682023ccd5964b94510851ddde95246556c492",
-      "duration": 14.6,
+      "bytes": 121425,
+      "sha256": "cadc16b594c965a078ab47adee180ca33b48de6870a17ef37294bdacd8780112",
+      "duration": 14.5,
       "phone": true,
       "cues": [
         {
@@ -60,7 +60,7 @@
         },
         {
           "start": 10.06,
-          "end": 14.56,
+          "end": 14.52,
           "text": "Close it, open Upcoming: there for tomorrow"
         }
       ],
@@ -69,20 +69,20 @@
     {
       "name": "phone-add-poster.jpg",
       "kind": "poster",
-      "bytes": 15016,
-      "sha256": "de7a70706ba473a230b90c7dbee415201f08a49637756b0d3c5745708daf67c5"
+      "bytes": 15097,
+      "sha256": "77e2f89f921b5830c3b820047c9b2fda7620d4c852872eae6f424005979dbe1f"
     },
     {
       "name": "phone-add.en.vtt",
       "kind": "captions",
       "bytes": 361,
-      "sha256": "86d04170156ec213d8a2f547a57c371d40caadfefcd7cf45c4e8245d6065e0ad"
+      "sha256": "6a26239c681ad5b75f3e5f1869556848a9ae670c1f8483d40f1cca8bd57b6e78"
     },
     {
       "name": "phone-add.webm",
       "kind": "webm",
-      "bytes": 104192,
-      "sha256": "6b2944f30317529ed578c725e4dc4c546e7d3d56823fcc34db42031a6b9ad4d3"
+      "bytes": 107855,
+      "sha256": "e422e6627e988fd9227e8659f9e7fc9a893c3658cf8663b2f134349fc331c551"
     }
   ]
 }
