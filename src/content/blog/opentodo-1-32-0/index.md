@@ -12,11 +12,23 @@ OpenTodo 1.32.0 is out, released on 28 December 2026, a day after [1.31](/blog/o
 
 ## People
 
-![Marco Rossi's page in People: Waiting on, with the quote for the new boiler and the ladder; To talk about, with the summer house in August and the plumber; and To do, with a birthday present for his daughter.](./people.webp)
+![Orbit in People: faces of ten people on rings around you, family on the inner ring, friends further out and old friends on the outer ring, with lines for the ties between them. Beside it, under Furthest away, the same people are listed, the longest over their rhythm first.](./orbit.webp)
 
-Turn on **People** in Settings → Features, add the people you know, and each one gets a page with what is open between you: what you are **waiting on**, what **to talk about** next time, and what **to do** for them. Nobody needs an account, and OpenTodo never contacts them. See [People](/docs/people/#what-is-open-with-someone).
+Turn on **People** in Settings → Features and add the people you know. Nobody needs an account, and OpenTodo never contacts them. See [Turn People on or off](/docs/people/#turn-people-on-or-off).
 
-A task can wait on someone who doesn't use the app: type their name in the assignee picker and the row reads "Marco · 3d". With your calendars in OpenTodo, a meeting shows the saved people in it and the tasks open with each, and you can import contacts from iCloud or any other address book. See [Link a task](/docs/people/#link-a-task) and [Import contacts](/docs/people/#import-contacts).
+**Orbit** puts everyone in a circle with a rhythm around you. Each ring is how often you want to hear from them, and someone you haven't heard from for a while drifts out from theirs. The lines are ties, and the list beside the picture starts with whoever is furthest away. **Circles**, such as Family or Old friends, carry that rhythm, from every week to every year. See [Orbit](/docs/people/#orbit) and [Circles, and whom to hear from](/docs/people/#circles-and-whom-to-hear-from).
+
+![Marco Rossi's page: what you wait on him for, what to talk about and what to do, and beside it when you were last in touch, his circle, his ties (Giulia, his partner, and Lena, who introduced him), Lisbon with the time there, his birthday in nine days with the age he turns, and gift ideas.](./person.webp)
+
+Each person gets a page with what is open between you: what you are **waiting on**, what **to talk about** next time, and what **to do** for them. A task can wait on them straight from the assignee picker. See [What is open with someone](/docs/people/#what-is-open-with-someone) and [Link a task](/docs/people/#link-a-task).
+
+Beside the tasks are the details you'd want before you call. Their **birthday** and other days says how old they turn, and **gift ideas** sits right under it. Where they **live** comes with the time there now, and **Places** lists everyone by town. **Ties** say who is whose partner, sibling or manager, on both pages. See [Dates and gift ideas](/docs/people/#dates-and-gift-ideas), [Places](/docs/people/#places) and [Ties and details of your own](/docs/people/#ties-and-details-of-your-own).
+
+![Today: above the tasks, In touch shows that Ana Lima turns 36 today, then Yuki, Lena and Marco, whom you haven't heard from for longer than their rhythm, each with a check for when you have been in touch.](./people-today.webp)
+
+**Today** shows whose birthday it is, and up to three people you haven't heard from for longer than their rhythm. Tick one when you've been in touch, or choose **Not now** on their page. Nothing is ever sent, to them or to you. See [People in Today](/docs/people/#people-in-today).
+
+With your calendars in OpenTodo, a meeting shows the saved people in it, each with the tasks open between you. **Import contacts** brings people in from iCloud, Fastmail, Nextcloud or any CardDAV address book, or from a vCard file exported from Google or Outlook: nobody is chosen at the start, and one Undo takes the whole import back. See [In your calendar](/docs/people/#in-your-calendar) and [Import contacts](/docs/people/#import-contacts).
 
 ## Won't do
 
