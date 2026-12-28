@@ -1,0 +1,2 @@
+- [x] The section in the privacy policy (`npm run test:browser`: the Impressum test reads it without JavaScript)
+- [x] Specs and checks (`openspec validate --all --strict`, `npm run check`, `npm run build`, `npm run check:dist`)
