@@ -15,9 +15,9 @@ export function cheapestPrice(): string {
 export const FACTS = ['Cost', 'Setup', 'Updates', 'Backups', 'HTTPS and domain', 'Leaving'] as const;
 export type Facts = Record<(typeof FACTS)[number], string>;
 
-// The line beside a paid link on /get/run/ (hosting-paid-links): "Ad" first, so it reads as one.
+// The line beside a paid link on /get/run/ (hosting-paid-links), in the owner's words.
 export const paidNote = (host: { name: string; paysProject: boolean }) =>
-  host.paysProject ? `Ad: ${host.name} shares part of its revenue with OpenTodo.` : undefined;
+  host.paysProject ? `${host.name} shares part of its revenue with OpenTodo.` : undefined;
 
 export interface Host {
   name: string;

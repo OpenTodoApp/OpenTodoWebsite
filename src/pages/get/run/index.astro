@@ -49,7 +49,7 @@ const description = `${[...MANAGED_HOSTS.map((h) => h.name), 'your own server'].
               {o.button.badge
                 ? <a class="hosting-badge" href={o.button.href}><img src={o.button.badge.src} alt={o.button.label} width={o.button.badge.width} height={o.button.badge.height} /></a>
                 : <a class="btn btn-primary" href={o.button.href}>{o.button.label}</a>}
-              {o.note && <p class="hosting-ad">{o.note}</p>}
+              {o.note && <p class="hosting-share">{o.note}</p>}
             </div>
             <dl class="hosting-facts">
               {FACTS.map((f) => (<><dt>{f}</dt><dd set:html={o.facts[f]} /></>))}
