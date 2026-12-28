@@ -31,3 +31,7 @@ Waiting for the OpenTodo release after 1.31 (the notes as Sheets, OpenTodo pull 
 ## Blog
 
 Blog posts are planned in the private repository `OpenTodoApp/social` (`blog/PLAN.md`), together with the social channels; the next post there is the next one to draft. "OpenTodo in practice" ended when its posts became lessons; ideas of that kind go to the Academy. Posts still ship from here as draft pull requests (`src/content/blog/<slug>/index.md`, `draft: true`), and release posts follow every release as before.
+
+Waiting for the OpenTodo release that has People (OpenTodo pull request 3788):
+
+- Idea "Everything to ask someone, before you call" (`ideas/before-you-call-someone`), written with its scene in a draft pull request of its own. In the pull request that pins that release: take its picture with `npm run academy:record -- ideas/before-you-call-someone`, then merge both.

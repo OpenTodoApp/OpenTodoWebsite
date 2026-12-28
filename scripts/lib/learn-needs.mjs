@@ -61,6 +61,7 @@ export const NEEDS = [
       'lesson:work-and-projects/small-team',
       'lesson:work-and-projects/weekly-review',
       'idea:waiting-for-list',
+      'idea:before-you-call-someone',
       'idea:client-time-tracking',
       'idea:client-request-form',
       'idea:email-to-task',
