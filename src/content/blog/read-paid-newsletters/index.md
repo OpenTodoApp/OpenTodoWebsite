@@ -1,7 +1,7 @@
 ---
 title: "Paid newsletters, whole in OpenTodo Read"
 summary: "If you pay for a newsletter, its feed still gives you only the first lines. Two ways to have the whole article in Read: by mail, and with the browser extension."
-publishedAt: 2026-12-28T16:33:00Z
+publishedAt: 2026-12-28T20:39:00Z
 author: raffaele
 category: read
 ---
@@ -41,7 +41,7 @@ The new ones come by themselves, and you can read them on your phone too. Read o
 ## With the browser extension
 
 <!-- no-claim -->
-Some newsletters send only a part by email, or you may not want to connect your mailbox. For this there is something new in the latest version of Read.
+Some newsletters send only a part by email, or you may not want to connect your mailbox. For this there is something new in Read 0.11.0, which is out today.
 
 <!-- no-claim -->
 Follow the site as usual. Then, on a computer where you are signed in there, open one of its articles and press Read's extension. At the bottom there is a new switch: **Whole articles from this site, as I open them**. The browser asks you if the extension may read that site, and you say yes.
@@ -83,3 +83,11 @@ It would be easier for you if Read signed in to the site by itself. But then you
 
 <!-- no-claim -->
 I tried the extension in Chromium, with pages made for the test and with saved pages of a real newsletter. I haven't tried it with a real paid account yet, and not in Firefox. If it doesn't work with a newsletter you pay for, please [open an issue](https://github.com/OpenTodoApp/OpenTodoRead/issues) and tell me which site it is.
+
+## Also in 0.11.0
+
+- If you linked your OpenTodo, the icons of OpenTodo and OpenTodo Family are at the bottom of the sidebar, so you can go from one app to the other. This needs OpenTodo 1.32.0. With an older version you see only OpenTodo.
+- The sign-in page and **Settings › About** say how to contact us.
+
+<!-- no-claim -->
+Updating from 0.10.0 needs nothing special, and you can go back. If you come from 0.9.0 or earlier, make a backup first: [the post on 0.10](/blog/opentodo-read-0-10/) says how.
