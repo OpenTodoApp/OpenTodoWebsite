@@ -1,0 +1,2 @@
+- [x] The page and the footer link (`npm run test:browser`: the Impressum test in `tests/no-js.spec.ts`)
+- [x] Specs and checks (`openspec validate --all --strict`, `npm run check`, `npm run build`, `npm run check:dist`, `npm test`)
