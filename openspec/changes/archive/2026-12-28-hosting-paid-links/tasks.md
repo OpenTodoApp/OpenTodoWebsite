@@ -1,0 +1,2 @@
+- [x] The sentence beside each paid link, from `paysProject` (`npm test`: the hosting test finds one for each paying host and none on the own server)
+- [x] Specs and checks (`openspec validate --all --strict`, `npm run check`, `npm run build`, `npm test`)
