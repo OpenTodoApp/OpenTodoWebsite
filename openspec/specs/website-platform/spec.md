@@ -50,7 +50,7 @@ Every page SHALL share one header and one footer. The header is as "Five-destina
   - **Learn**: Learn, Moving from another app, Docs, Blog;
   - **Developers**: Developers, API reference, Build your own client, Demo status;
   - **Project**: About, Ecosystem, Support OpenTodo, Security, Accessibility, Privacy, Press kit;
-- a Community row of text links: Discord, Sponsor, Buy me a coffee, X, RSS;
+- a Community row of text links: Discord, X, RSS (asking for support stays on `/support/`);
 - one line of version and licence links.
 
 A footer link SHALL be left out while its target is not built. Targets SHALL be defined once in the site constants and checked by the link check. The layout SHALL follow the visitor's colour preference, use the bundle's tokens, typeface and icons, and collapse into a menu below 768 px that works without JavaScript.

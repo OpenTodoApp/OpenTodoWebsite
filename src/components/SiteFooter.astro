@@ -1,6 +1,6 @@
 ---
 // Footer (site-hubs): the brand line with the language switch and Star, four short link
-// groups, one quiet row of ways to support and follow the project, and one line of licences.
+// groups, one quiet row of ways to follow the project, and one line of licences.
 // Below 768 px the four groups show as disclosures that open without JavaScript.
 import { BRAND } from '../lib/brand';
 import { SITE } from '../lib/site';
@@ -25,11 +25,9 @@ const groups: [string, [string, string][]][] = [
   ['Project', [['About', '/about/'], ['Ecosystem', '/ecosystem/'], ['Support OpenTodo', '/support/'], ['Security', '/security/'], ['Accessibility', '/accessibility/'], ['Privacy', '/privacy/'], ['Press kit', '/press-kit/']]],
 ];
 const localGroups = groups.map(([title, items]) => [t(title), items.map(([label, href]) => [t(label), to(href)])] as [string, [string, string][]]);
-// Ways to help and follow (website-restyle-chrome D4): plain text links, nothing loaded from the services.
+// Ways to follow (website-restyle-chrome D4): plain text links, nothing loaded from the services.
+// Asking for support stays on /support/, linked from the Project group (support-page-only).
 const community: { label: string; href: string; icon: string; data: string }[] = [
-  { label: t('Buy me a coffee'), href: SITE.coffee, icon: 'coffee', data: 'data-coffee' },
-  { label: t('Sponsor'), href: SITE.sponsor, icon: 'heart', data: 'data-sponsor' },
-  { label: t('Merch'), href: SITE.merch, icon: 'shopping-cart', data: 'data-merch' },
   { label: 'Discord', href: SITE.discord, icon: 'messages-square', data: 'data-discord' },
   { label: 'X', href: SITE.x, icon: 'at-sign', data: 'data-x' },
   { label: 'RSS', href: '/feed.xml', icon: 'rss', data: 'data-rss' },
