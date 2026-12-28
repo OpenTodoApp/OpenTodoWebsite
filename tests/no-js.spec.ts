@@ -56,6 +56,17 @@ test('the phone footer opens every group without JavaScript', async ({ page }) =
   expect(folded).toEqual(wide);
 });
 
+// The legal notice (impressum) is one visible link away on a phone, from a translated page too.
+test('the Impressum is linked in the footer and shows its address without JavaScript', async ({ page }) => {
+  for (const url of ['/', '/de/', '/docs/']) {
+    await page.goto(url);
+    await page.locator('.footer-legal').getByRole('link', { name: 'Impressum', exact: true }).click();
+    await expect(page).toHaveURL(/\/impressum\/$/);
+    await expect(page.locator('main')).toContainText('53757 Sankt Augustin');
+    await expect(page.locator('main').getByRole('link', { name: 'info@open-todo.app' })).toHaveAttribute('href', 'mailto:info@open-todo.app');
+  }
+});
+
 // The translated home pages tell the English page's story in the same order (website-home-languages).
 test('a translated home page has the English sections in order', async ({ page }) => {
   const ids = async (url: string) => { await page.goto(url); return page.locator('main section[id]').evaluateAll((s) => s.map((e) => e.id)); };

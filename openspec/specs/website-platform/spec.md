@@ -51,7 +51,7 @@ Every page SHALL share one header and one footer. The header is as "Five-destina
   - **Developers**: Developers, API reference, Build your own client, Demo status;
   - **Project**: About, Ecosystem, Support OpenTodo, Security, Accessibility, Privacy, Press kit;
 - a Community row of text links: Discord, X, RSS (asking for support stays on `/support/`);
-- one line of version and licence links.
+- one line of version and licence links, with the Impressum.
 
 A footer link SHALL be left out while its target is not built. Targets SHALL be defined once in the site constants and checked by the link check. The layout SHALL follow the visitor's colour preference, use the bundle's tokens, typeface and icons, and collapse into a menu below 768 px that works without JavaScript.
 
@@ -329,7 +329,7 @@ A page SHALL show at most one notice above the header, such as the survey strip 
 ### Requirement: Structure checks
 `npm run check:dist` SHALL fail, naming the page and the rule, when the built site breaks one of the structure rules below.
 
-1. **Top-level sections.** A built page sits under a first path segment not in this list: `features`, `themes`, `learn`, `get`, `blog`, `changelog`, `docs`, `developers`, `about`, `ecosystem`, `support`, `security`, `privacy`, `accessibility`, `press-kit`, `status`, plus the language prefixes `de`, `fr`, `it`, `es`, `pt`, `zh` and `nl`. The check reads the list from this paragraph, so adding a section is a change to this requirement.
+1. **Top-level sections.** A built page sits under a first path segment not in this list: `features`, `themes`, `learn`, `get`, `blog`, `changelog`, `docs`, `developers`, `about`, `ecosystem`, `support`, `security`, `privacy`, `impressum`, `accessibility`, `press-kit`, `status`, plus the language prefixes `de`, `fr`, `it`, `es`, `pt`, `zh` and `nl`. The check reads the list from this paragraph, so adding a section is a change to this requirement.
 2. **Header.** The header has more than seven links, a page marks more than one as current, or a page under a hub's prefixes marks none.
 3. **Shared chrome.** A page lacks the site's shared header or footer. Docs served as shipped are exempt while the bundle has no `docs-content/`.
 4. **Headings.** Two pages share an `<h1>` and the pair isn't declared, with a reason, in `structure-pairs.json`.

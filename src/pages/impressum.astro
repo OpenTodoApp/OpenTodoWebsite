@@ -1,0 +1,24 @@
+---
+// /impressum (impressum): the legal notice, who is responsible for this website and how to reach them.
+import Base from '../layouts/Base.astro';
+import { IMPRESSUM } from '../lib/site';
+// email_off: Cloudflare, in front of the site, would otherwise replace the address with a script.
+const email = `<!--email_off--><a href="mailto:${IMPRESSUM.email}">${IMPRESSUM.email}</a><!--/email_off-->`;
+---
+<Base title="Impressum" description="The legal notice (Impressum) of open-todo.app: who is responsible for this website, their postal address and the email address to reach them.">
+  <section class="page-head">
+    <div class="wrap narrow">
+      <h1 lang="de">Impressum</h1>
+      <p class="lede">The legal notice of open-todo.app: who is responsible for this website and how to reach them.</p>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top: 0">
+    <div class="wrap narrow prose">
+      <p><strong>{IMPRESSUM.name}</strong></p>
+      <p>{IMPRESSUM.address.map((line, i) => <Fragment>{i > 0 && <br />}{line}</Fragment>)}</p>
+      <p>E-Mail: <Fragment set:html={email} /></p>
+      <p>What this website does with your data is in the <a href="/privacy/">privacy policy</a>.</p>
+    </div>
+  </section>
+</Base>

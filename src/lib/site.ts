@@ -28,6 +28,13 @@ export const SITE = {
   analytics: { src: 'https://analytics.pixari.dev/script.js', websiteId: 'c7bcfbcc-b1cc-4168-b49b-8a4bb5e47f92' },
 };
 
+/** Who is responsible for the site, for /impressum/ (the legal notice), as the maintainer gave it. The project's websites carry the same one. */
+export const IMPRESSUM = {
+  name: 'OpenTodo — Raffaele Pizzari',
+  address: ['c/o Online-Impressum 14658', 'Europaring 90', '53757 Sankt Augustin'],
+  email: 'info@open-todo.app',
+};
+
 // The OpenTodo ecosystem (ecosystem-bar): the project's three apps, named in the bar above the
 // header on every page, as on the websites of Family and Read. /ecosystem/ explains how they fit together.
 export const ECOSYSTEM = [
