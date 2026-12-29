@@ -1,19 +1,19 @@
 {
-  "release": "1.32.0",
-  "recordedOn": "2026-12-28",
+  "release": "1.33.0",
+  "recordedOn": "2026-12-29",
   "files": [
     {
       "name": "outlook-task-light.webp",
       "kind": "screenshot",
-      "bytes": 44282,
-      "sha256": "b1a843dd1cd5790f7927cfd641767c09e006e19d753a3b9d1e3b851820c6a2bd",
+      "bytes": 44236,
+      "sha256": "3c5e35997220c3b232ae6872a8eea993453603fdcf7216b236fc4066751b4bea",
       "alt": "A task opened from the saved view From Outlook: its title is the email's subject, Send the revised quote to Harbour Design, and its notes start with the sender, Priya Shah, and her request. On the right, Project reads Inbox and Origin reads Outlook, a link back to the email."
     },
     {
       "name": "outlook-task-dark.webp",
       "kind": "screenshot",
-      "bytes": 43138,
-      "sha256": "3273e532717aad93c77e2c0d121c5808464c446ac5af25fe6fa26a3a66bba360",
+      "bytes": 43112,
+      "sha256": "271083fcaf9312468b7c1ffa93c7009fc58b601dce84aed73470262be81b6d0e",
       "alt": "A task opened from the saved view From Outlook: its title is the email's subject, Send the revised quote to Harbour Design, and its notes start with the sender, Priya Shah, and her request. On the right, Project reads Inbox and Origin reads Outlook, a link back to the email."
     }
   ]

@@ -16,7 +16,7 @@ shots:
   - name: do-now
     caption: A saved view for the Do now box of the Eisenhower matrix, ordered by urgency.
 playground: filter
-lastReviewed: 2026-12-02
+lastReviewed: 2026-12-29
 ---
 <!-- no-claim -->
 Seven tasks, and each one looks like it should have been done yesterday. When everything is urgent, nothing is: you end up doing the loudest thing, not the one that matters. In this lesson you mark what matters, let OpenTodo put the list in the order that needs you first, and keep a short list of what to do now.
@@ -42,7 +42,7 @@ The [Eisenhower matrix](/learn/library/methods/eisenhower-matrix/) turns this in
 
 ## Good to know
 
-- Give the levels your own words in **Settings → General → Priorities**, such as Must, Should, Could and Won't. The names are yours alone, and `p1` to `p4` keep working in quick add and filters. [Rename a level](/docs/priorities/#rename-a-level)
+- Give the levels your own words in **Settings → Tasks → Priorities**, such as Must, Should, Could and Won't. The names are yours alone, and `p1` to `p4` keep working in quick add and filters. [Rename a level](/docs/priorities/#rename-a-level)
 - A task others wait on rises by 8; a task that is blocked, starts later or is parked in Someday sinks. [Order by urgency](/docs/urgency-order/)
 - The weights are fixed. To rank by a score of your own, such as RICE, keep it in a Number field and order by that field instead. [Order by urgency](/docs/urgency-order/)
 - What other people owe you is not your priority: a waiting label and its own view keep it out of the way, as in the idea [Everything you're waiting on](/learn/ideas/waiting-for-list/). [Filter queries](/docs/filters/#12-waiting-on-others-without-the-parked-ones)

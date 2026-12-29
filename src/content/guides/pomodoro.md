@@ -2,7 +2,7 @@
 title: The Pomodoro technique
 query: pomodoro technique
 summary: Twenty-five minutes on one task, five off, four times, then a longer break. Focus runs the timer from any task; estimates, Quick wins and the Day calendar make the bursts visible.
-lastReviewed: 2026-10-30
+lastReviewed: 2026-12-29
 sources: [/docs/time-blocking/, /docs/views/, /docs/quick-add/, /docs/focus/, /docs/focus-options/]
 templates: [study-plan]
 tags: [focus, procrastination, time-management]
@@ -22,7 +22,7 @@ Big tasks are vague and vagueness breeds delay. A pomodoro is never vague: it is
 2. **Break anything over two pomodoros into subtasks**, each small enough for one burst. The parent shows your progress, like 2/5. [Break a task into subtasks](/docs/tasks-and-projects/#break-a-task-into-subtasks)
 3. **Plan the sets on the Day calendar.** Press <kbd>s</kbd> on a task and place it; the block is as tall as the estimate, so four pomodoros and their breaks fill a visible two hours. [Place a task on the calendar](/docs/time-blocking/#place-a-task-on-the-calendar)
 4. **Fill the gaps with Quick wins.** Above most lists, **Quick wins** shows only tasks of 15 minutes or less, right for the odd ten minutes before a meeting. [Narrow a list by duration](/docs/views/#narrow-a-list-by-duration)
-5. **Start the timer from the task.** Choose **Pomodoro** under **Settings → General → Focus timer**: 25 minutes of work, a 5 minute break, and 15 minutes after every fourth, all four numbers yours to change. Then **Start focus** in a task's menu (<kbd>.</kbd>, the row's **⋯** or a right-click) opens Focus with the session already running. Each stretch of work is logged as time on the task; breaks are not. [The three timers](/docs/focus/#the-three-timers) [Open it](/docs/focus/#open-it)
+5. **Start the timer from the task.** Choose **Pomodoro** under **Settings → Features → Focus timer**: 25 minutes of work, a 5 minute break, and 15 minutes after every fourth, all four numbers yours to change. Then **Start focus** in a task's menu (<kbd>.</kbd>, the row's **⋯** or a right-click) opens Focus with the session already running. Each stretch of work is logged as time on the task; breaks are not. [The three timers](/docs/focus/#the-three-timers) [Open it](/docs/focus/#open-it)
 
 ## Make it stick
 

@@ -14,7 +14,7 @@ shots:
     caption: The week board. Gym's three check-ins sit between rest days, and Drink water shows how much is done today.
   - name: today
     caption: Today's habit cards show the day's amount and the week's count.
-lastReviewed: 2026-12-10
+lastReviewed: 2026-12-29
 ---
 <!-- no-claim -->
 Not every habit fits fixed days. The gym happens three times a week, on whichever days work. Water is not done or not done: it adds up. A habit that counts every day as a miss when you rest is one you stop opening. In this lesson you set up both kinds.
@@ -29,7 +29,7 @@ Not every habit fits fixed days. The gym happens three times a week, on whicheve
 2. The habit is offered every day until the week holds that many check-ins, then rests until the next week. A day without a check-in is a rest day, never a miss.
 3. Its row reads *2 of 3 this week*. Its streak counts weeks met in a row, not days. [Times per week or month](/docs/habit-targets/#times-per-week-or-month)
 
-The week starts on the first day of the week chosen in **Settings → General**; a month starts on the 1st.
+The week starts on the first day of the week chosen in **Settings → Account → Language and region → Date and time**; a month starts on the 1st.
 
 ## Amounts
 

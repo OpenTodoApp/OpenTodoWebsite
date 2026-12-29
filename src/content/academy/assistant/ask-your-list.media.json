@@ -1,13 +1,13 @@
 {
-  "release": "1.32.0",
-  "recordedOn": "2026-12-28",
+  "release": "1.33.0",
+  "recordedOn": "2026-12-29",
   "files": [
     {
       "name": "ask-alex.mp4",
       "kind": "clip",
-      "bytes": 111782,
-      "sha256": "f65bcc99ab20e88de878e93680f1eb645f0369ad796e833ccf68126d858e904e",
-      "duration": 9.8,
+      "bytes": 218456,
+      "sha256": "d99947fde82c8e736b18a40e59c6113e8a0caee381193c86dd8b1ee621ffd73d",
+      "duration": 12.2,
       "cues": [
         {
           "start": 0.4,
@@ -17,7 +17,7 @@
         {
           "start": 3.2,
           "end": 6.27,
-          "text": "Ask in plain words: \"Find my tasks about Alex\""
+          "text": "Ask in plain words: \"Search my tasks for Alex\""
         },
         {
           "start": 6.27,
@@ -26,43 +26,43 @@
         },
         {
           "start": 9.97,
-          "end": 11.17,
+          "end": 12.2,
           "text": "Looked at 3 tasks shows exactly what it read"
         }
       ],
-      "transcript": "On Today, select Ask to open the assistant. Ask in plain words: \"Find my tasks about Alex\". It searches your tasks and answers (waiting cut). Looked at 3 tasks shows exactly what it read."
+      "transcript": "On Today, select Ask to open the assistant. Ask in plain words: \"Search my tasks for Alex\". It searches your tasks and answers (waiting cut). Looked at 3 tasks shows exactly what it read."
     },
     {
       "name": "ask-alex-poster.jpg",
       "kind": "poster",
-      "bytes": 40328,
-      "sha256": "1b4d8021e018236d3065a355d600c388b2b1cc97537b7a76b5ee9b356800a3a3"
+      "bytes": 43204,
+      "sha256": "9feba86ec48c1b4994f85d64c6867e13ab9f471949ea34d6ffba207ecebde386"
     },
     {
       "name": "ask-alex.en.vtt",
       "kind": "captions",
       "bytes": 323,
-      "sha256": "8d0a312dcbc7c63c1757bc035965cbb22146a2badeef7b712e58c29b5d4d84ff"
+      "sha256": "ce7323192dd7ddd01180335814149e593b0844355bb436bb0afc1286ba848d9c"
     },
     {
       "name": "ask-alex.webm",
       "kind": "webm",
-      "bytes": 122465,
-      "sha256": "0207acf8a033ff7a69bb9f900bb0f0e0434dba5e527f1ee37380c9f652e6c77d"
+      "bytes": 183659,
+      "sha256": "9f6288a8d1caeddec9992f4a86efc577266368266983cc3f29f685e6fb2b58bc"
     },
     {
       "name": "answer-light.webp",
       "kind": "screenshot",
-      "bytes": 101054,
-      "sha256": "e004ed3ec88e41acdfd468bfcb81977a3da4847ec4d030e7c44b9d9f575ef002",
-      "alt": "Today with the assistant open on the right. Under the question \"Find my tasks about Alex\", the answer: Looked at 3 tasks, opened to list Return Alex's cake tin, Book a table for Alex's birthday and Help Alex move the sofa; then the answer lists the same three tasks with their due dates; at the bottom the tokens used and the share of the monthly limit, and under the message box Model server with the model's name."
+      "bytes": 86860,
+      "sha256": "08a7870dd4d37a8b6d41971f223025bd50f884c0580f5bc86ce1915391a9a36a",
+      "alt": "Today with the assistant open on the right. Under the question \"Search my tasks for Alex\", the answer: Looked at 3 tasks, opened to list Return Alex's cake tin, Book a table for Alex's birthday and Help Alex move the sofa; then the answer lists the same three tasks with their due dates; at the bottom the tokens used and the share of the monthly limit, and under the message box Model server with the model's name."
     },
     {
       "name": "answer-dark.webp",
       "kind": "screenshot",
-      "bytes": 95526,
-      "sha256": "a8ffc79f3d3034a0f9238911adec965a34b9e5a843008f66c333e2f05a4a1502",
-      "alt": "Today with the assistant open on the right. Under the question \"Find my tasks about Alex\", the answer: Looked at 3 tasks, opened to list Return Alex's cake tin, Book a table for Alex's birthday and Help Alex move the sofa; then the answer lists the same three tasks with their due dates; at the bottom the tokens used and the share of the monthly limit, and under the message box Model server with the model's name."
+      "bytes": 81528,
+      "sha256": "32c07931a17d1d5eaa305ab4ab375dc8d0ba3f97dc56ed2dc7a3478793a20eec",
+      "alt": "Today with the assistant open on the right. Under the question \"Search my tasks for Alex\", the answer: Looked at 3 tasks, opened to list Return Alex's cake tin, Book a table for Alex's birthday and Help Alex move the sofa; then the answer lists the same three tasks with their due dates; at the bottom the tokens used and the share of the monthly limit, and under the message box Model server with the model's name."
     }
   ]
 }

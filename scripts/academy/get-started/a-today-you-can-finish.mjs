@@ -19,15 +19,18 @@ export async function seed(api, { day }) {
 }
 
 export async function scenes({ page, shot, clip, base }) {
-  // 1. The settings, as a person sets them: Today holds 5, Show done today on.
-  await page.goto(`${base}/settings/general/start`);
+  // 1. The settings, as a person sets them: Today holds 5 (Show done today is on already).
+  await page.goto(`${base}/settings/today`);
   const holds = page.getByLabel('Today holds');
   await holds.waitFor();
   await holds.selectOption('5');
-  await page.getByRole('switch', { name: /Show done today/ }).click();
-  await page.getByRole('heading', { name: 'Today limit' }).scrollIntoViewIfNeeded();
+  // Since 1.33 Today has its own settings page: the limit is in its group The list.
+  const list = page.getByRole('heading', { name: 'The list' });
+  await list.scrollIntoViewIfNeeded();
   await page.waitForTimeout(800);
-  await shot('settings', { alt: 'The Today limit section of the Start view and briefing settings: Today holds is set to 5 tasks, with the note "The rest wait for a slot and come in, first come, first served, when you finish one", and Show done today is switched on.', clip: { x: 500, y: 560, width: 760, height: 220 } });
+  const top = (await list.boundingBox()).y - 12;
+  const left = (await list.boundingBox()).x - 12;
+  await shot('settings', { alt: 'The list group of the Today settings: Today holds is set to 5 tasks, so the rest wait for a slot and come in, first come, first served, when you finish one, and Show done today is switched on.', clip: { x: left, y: top, width: 1280 - left - 20, height: 226 } });
 
   // 2. Today: 5 of 5, the other four folded under Waiting for a slot, which names the waiting
   // task with a time and offers Take a slot for it.

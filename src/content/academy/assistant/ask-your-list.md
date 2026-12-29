@@ -12,7 +12,7 @@ clips:
 shots:
   - name: answer
     caption: The answer, with Looked at 3 tasks opened above it. Only the tasks listed there came from your account.
-lastReviewed: 2026-12-02
+lastReviewed: 2026-12-29
 ---
 <!-- no-claim -->
 Some questions about your list have no filter. You said you would do a few things for a friend, you wrote them down somewhere, and now you want them in one place without remembering which project they went into. In this lesson you ask your list in plain words, read the answer, and check where it came from.
@@ -32,7 +32,7 @@ Some questions about your list have no filter. You said you would do a few thing
 
 ## Plain words work best
 
-The clip was recorded with a small model running on a computer at home, and the wait for its answer is cut. "What did I promise Alex last week?" was too much for it; "Find my tasks about Alex" found the three open tasks in most tries, though not the two Sam had already done. Small models answer simple questions well but struggle with longer, multi-step requests, so a server owner who wants more chooses a larger model. [A local model](/docs/assistant-owner-options/#a-local-model)
+The clip was recorded with a small model running on a computer at home, and the wait for its answer is cut. "What did I promise Alex last week?" was too much for it; "Search my tasks for Alex" found the three open tasks in some tries, though not the two Sam had already done. Small models answer simple questions well but struggle with longer, multi-step requests, so a server owner who wants more chooses a larger model. [A local model](/docs/assistant-owner-options/#a-local-model)
 
 <!-- no-claim -->
 It also helps to name the person and the thing in the title, as in *Return Alex's cake tin*: whatever the model, that is the line it names back to you.
