@@ -1,0 +1,20 @@
+{
+  "release": "1.33.0",
+  "recordedOn": "2026-12-29",
+  "files": [
+    {
+      "name": "saved-page-light.webp",
+      "kind": "screenshot",
+      "bytes": 35984,
+      "sha256": "5381510ec2e036dc4afd9f1babe7c9bc48ac0743ca18f18e5bd51fa8a74a0103",
+      "alt": "Pastéis de nata at home opened from Cooking: the recipe's address as a link in its notes, and on the right Do reads Saturday, Project Cooking and Origin thesmallkitchen.example."
+    },
+    {
+      "name": "saved-page-dark.webp",
+      "kind": "screenshot",
+      "bytes": 35364,
+      "sha256": "6e5fe76be71ad4f640d90b6d12cbc47ced48622da9844323dc8fd426b15fecb3",
+      "alt": "Pastéis de nata at home opened from Cooking: the recipe's address as a link in its notes, and on the right Do reads Saturday, Project Cooking and Origin thesmallkitchen.example."
+    }
+  ]
+}

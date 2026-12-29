@@ -139,6 +139,7 @@ export const NEEDS = [
       'lesson:go-further/automations',
       'lesson:go-further/connect',
       'idea:articles-to-read',
+      'idea:save-a-page-from-your-browser',
       'setup:ai-on-your-terms',
     ],
   },
@@ -260,6 +261,7 @@ export const CARD_SHOTS = {
   'lesson:go-further/automations': { crop: [0, 0, 0.659] },
   'lesson:go-further/connect': { crop: [0.04, 0, 0.573] },
   'idea:articles-to-read': { crop: [0, 0, 0.593] },
+  'idea:save-a-page-from-your-browser': { crop: [0, 0, 0.75] },
 };
 
 export const needHref = (need) => need.href ?? `/learn/for/${need.slug}/`;
