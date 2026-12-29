@@ -9,8 +9,8 @@ import { execFileSync } from 'node:child_process';
 // qwen2.5:3b with a 16k context window (an Ollama tag made from it with num_ctx 16384): with
 // Ollama's default window the assistant's tool definitions push the question out of the prompt.
 const MODEL = 'qwen2.5:3b-16k';
-// A small model needs a plain request; this one reliably searches and lists the tasks.
-const QUESTION = 'Find my tasks about Alex';
+// A small model needs a plain request; on 1.33 "Find my tasks about Alex" made qwen2.5:3b invent a workspace, this one searches.
+const QUESTION = 'Search my tasks for Alex';
 
 /** The address the OpenTodo container reaches this machine at: the Docker bridge gateway. */
 function bridgeHost() {
@@ -92,5 +92,5 @@ export async function scenes({ page, shot, clip, base }) {
   }
   await page.getByText(/Looked at \d+ tasks?/).last().click();
   await page.waitForTimeout(800);
-  await shot('answer', { alt: 'Today with the assistant open on the right. Under the question "Find my tasks about Alex", the answer: Looked at 3 tasks, opened to list Return Alex\'s cake tin, Book a table for Alex\'s birthday and Help Alex move the sofa; then the answer lists the same three tasks with their due dates; at the bottom the tokens used and the share of the monthly limit, and under the message box Model server with the model\'s name.' });
+  await shot('answer', { alt: 'Today with the assistant open on the right. Under the question "Search my tasks for Alex", the answer: Looked at 3 tasks, opened to list Return Alex\'s cake tin, Book a table for Alex\'s birthday and Help Alex move the sofa; then the answer lists the same three tasks with their due dates; at the bottom the tokens used and the share of the monthly limit, and under the message box Model server with the model\'s name.' });
 }
