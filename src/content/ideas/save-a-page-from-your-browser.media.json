@@ -5,16 +5,16 @@
     {
       "name": "saved-page-light.webp",
       "kind": "screenshot",
-      "bytes": 35984,
-      "sha256": "5381510ec2e036dc4afd9f1babe7c9bc48ac0743ca18f18e5bd51fa8a74a0103",
-      "alt": "Pastéis de nata at home opened from Cooking: the recipe's address as a link in its notes, and on the right Do reads Saturday, Project Cooking and Origin thesmallkitchen.example."
+      "bytes": 31210,
+      "sha256": "536221c310b24c12be661409aba51d4c529a401d1079e758f24e04637b568954",
+      "alt": "A recipe page, Pastéis de nata at home, with the OpenTodo popup open under its button in the toolbar: the line reads \"Pastéis de nata at home saturday #Cooking\", the chips below show Sat 8 Mar and Cooking, Project reads Cooking, From shows the page's address, and Save."
     },
     {
       "name": "saved-page-dark.webp",
       "kind": "screenshot",
-      "bytes": 35364,
-      "sha256": "6e5fe76be71ad4f640d90b6d12cbc47ced48622da9844323dc8fd426b15fecb3",
-      "alt": "Pastéis de nata at home opened from Cooking: the recipe's address as a link in its notes, and on the right Do reads Saturday, Project Cooking and Origin thesmallkitchen.example."
+      "bytes": 30612,
+      "sha256": "13211e079c3a5a363466095aa0b8f130e28bac0cf212cf35a144d19d77d50303",
+      "alt": "A recipe page, Pastéis de nata at home, with the OpenTodo popup open under its button in the toolbar: the line reads \"Pastéis de nata at home saturday #Cooking\", the chips below show Sat 8 Mar and Cooking, Project reads Cooking, From shows the page's address, and Save."
     }
   ]
 }

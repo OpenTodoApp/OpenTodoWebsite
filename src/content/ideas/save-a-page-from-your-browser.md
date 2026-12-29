@@ -13,7 +13,7 @@ recipe:
   shows: The page's title becomes a task in Cooking, due on Saturday, with the recipe's address as where it came from.
 shot:
   name: saved-page
-  caption: A recipe saved from the browser. The task is in Cooking for Saturday, and both its notes and Origin lead back to the page.
+  caption: The OpenTodo button on a recipe page. The line starts with the page's title, "saturday #Cooking" shows as Sat 8 Mar and Cooking, and the page is kept under From.
 lastReviewed: 2026-12-29
 ---
 ## Set it up
