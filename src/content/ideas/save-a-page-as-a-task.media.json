@@ -1,0 +1,20 @@
+{
+  "release": "1.32.0",
+  "recordedOn": "2026-12-29",
+  "files": [
+    {
+      "name": "popup-light.webp",
+      "kind": "screenshot",
+      "bytes": 65968,
+      "sha256": "ce1a63986c677db432bf8ffcfc615c367597cd561df5eab841ea52ade6861361",
+      "alt": "A campsite's booking page with one sentence selected: Booking for July and August opens on 15 January at 9:00. Over its corner is the extension's popup, with the line Book a pitch by the water 15 jan 9am #Summer, the date and the project read from it as chips, the selected sentence, the project Summer, the page's address after From, and the button Save."
+    },
+    {
+      "name": "popup-dark.webp",
+      "kind": "screenshot",
+      "bytes": 61392,
+      "sha256": "0ea1ee472bb1a0ba74c1fdbfb2fd156d3939351ef238dc5e91aef1991267facd",
+      "alt": "A campsite's booking page with one sentence selected: Booking for July and August opens on 15 January at 9:00. Over its corner is the extension's popup, with the line Book a pitch by the water 15 jan 9am #Summer, the date and the project read from it as chips, the selected sentence, the project Summer, the page's address after From, and the button Save."
+    }
+  ]
+}
