@@ -9,7 +9,7 @@ import { IMPRESSUM, SITE } from '../lib/site';
 const who = [IMPRESSUM.name, ...IMPRESSUM.address].join(', ');
 const email = `<!--email_off--><a href="mailto:${IMPRESSUM.email}">${IMPRESSUM.email}</a><!--/email_off-->`;
 
-const updated = '2026-12-28';
+const updated = '2026-12-30';
 const day = (s: string) => new Date(`${s}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 ---
 <Base title="Privacy policy" description="What the OpenTodo apps, the demo and this website do with your data: the apps talk only to the server you choose, and nothing is sent to the developer or to third parties.">
@@ -67,8 +67,7 @@ const day = (s: string) => new Date(`${s}T00:00:00Z`).toLocaleDateString('en-GB'
       <p>open-todo.app measures how it is used with a self-hosted instance of Umami. It sets no cookies and stores no names, email addresses or IP addresses, and what it records is kept only on the developer's own server. It reaches that server through Cloudflare, which carries the traffic of this site and the demo and, to do so, sees each visitor's IP address. The site loads no other third-party scripts. It records:</p>
       <ul>
         <li><strong>Visits:</strong> the page, the site you came from, and your browser, system, kind of device, screen size, language and country.</li>
-        <li><strong>What you use on a page:</strong> the links and buttons you press, the sections you reach, how far you scroll, how long the page is in view, and that you used the interactive examples, searched the documentation or copied text. Never what you type or copy, only roughly how long it is.</li>
-        <li><strong>Display settings:</strong> light or dark, reduced motion, touch, and whether the window is the size of a phone, a tablet or a computer.</li>
+        <li><strong>Links and buttons:</strong> that you followed a link to the documentation, the demo, GitHub, another of our apps or another site, chose or copied an install command, searched the documentation, or copied an example from it. Never the words you type.</li>
         <li><strong>Errors:</strong> the message of a script that fails on a page, to repair it.</li>
       </ul>
       <p>On the <a href="/themes/">theme pages</a>, the address of your OpenTodo, if you give it or arrive from the app's Browse themes link, is kept in this browser's local storage only, to offer Open in. It is never sent to this site, and a theme you open or copy travels in the link's fragment, which browsers do not send to servers.</p>

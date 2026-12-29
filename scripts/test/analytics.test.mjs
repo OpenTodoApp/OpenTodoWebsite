@@ -29,6 +29,8 @@ function page() {
   vm.runInContext(source, context);
   return {
     sent,
+    events,
+    handlers,
     click: (href) => {
       events.length = 0;
       const a = Object.assign(new Element(), { href, textContent: 'Link', getAttribute: (name) => (name === 'href' ? href : null), hasAttribute: () => false });
@@ -74,4 +76,16 @@ test('a demo is counted with the app it shows, and a visit to a sister website a
   assert.deepEqual(p.click('https://read.open-todo.app/'), [['app-switch', { to: 'read', section: 'page' }]]);
   assert.deepEqual(p.click('https://family.open-todo.app/'), [['app-switch', { to: 'family', section: 'page' }]]);
   assert.equal(p.click('https://github.com/OpenTodoApp/OpenTodo')[0][0], 'cta-github');
+});
+
+test('nothing is sent by itself: no event on opening, scrolling, reading or leaving a page', () => {
+  const p = page();
+  assert.deepEqual(p.events, []);
+  assert.deepEqual(Object.keys(p.handlers).sort(), ['click', 'error', 'unhandledrejection']);
+  assert.deepEqual(p.click('#install'), []);
+});
+
+test('the only events are the links that lead somewhere, the install commands and errors', () => {
+  const names = [...source.matchAll(/send\("([a-z-]+)"/g)].map((m) => m[1]);
+  assert.deepEqual([...new Set(names)].sort(), ['app-switch', 'cta-coffee', 'cta-demo', 'cta-docs', 'cta-github', 'cta-star', 'install-copy', 'install-tab', 'js-error', 'outbound']);
 });
