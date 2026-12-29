@@ -2,7 +2,7 @@
 title: Plan your day with Today and the calendar
 query: plan your day calendar
 summary: Deal with what is overdue, give the big things a time slot, and see whether the day actually fits before it starts.
-lastReviewed: 2026-10-31
+lastReviewed: 2026-12-29
 sources: [/docs/views/, /docs/time-blocking/, /docs/today-limit/, /docs/day-parts/, /docs/replan-the-day/, /docs/place-tasks-on-the-calendar/, /docs/frames/]
 group: Every day
 minutes: 5
@@ -31,7 +31,7 @@ related: [save-a-filter-as-a-view, add-a-task-with-everything-in-one-line]
 - The grid's start, end and your day length are set per device in **Settings → Preferences → Calendar**. [Adjust the grid](/docs/time-blocking/#adjust-the-grid)
 - Meetings take time too: turn on **Count meetings in capacity** in **Settings → Language and region → Calendar grid**, and the busy events of your calendars add to the day's total. [See whether the day fits](/docs/place-tasks-on-the-calendar/#see-whether-the-day-fits)
 - Keep the same hours for the same kind of work with a **frame**, such as *Deep work* from 9 to 11 on weekdays, drawn behind the day's blocks. [Frames](/docs/frames/)
-- Today always longer than your day? Set a **Today limit** of 3, 5, 7 or 10 tasks in **Settings → General → Start view and briefing**. The rest wait in a folded **Waiting for a slot** group, nothing is moved, and **Take a slot** lets one in. [Today limit](/docs/today-limit/#set-a-limit)
+- Today always longer than your day? Set a **Today limit** of 3, 5, 7 or 10 tasks in **Settings → Today**. The rest wait in a folded **Waiting for a slot** group, nothing is moved, and **Take a slot** lets one in. [Today limit](/docs/today-limit/#set-a-limit)
 - **Done today** lists what you finished, and **Log a win** adds work that was never a task, already done. [Done today](/docs/today-limit/#done-today) [Log a win](/docs/today-limit/#log-a-win)
 - Turn on **Group by day part** in the same settings and Today lists the day under **Morning**, **Afternoon** and **This Evening**; drag a task onto a heading to move it there. [Day parts](/docs/day-parts/#turn-them-on)
 - For the week, open **Upcoming** or **Week** (<kbd>g</kbd> then <kbd>w</kbd>). [Plan your week with Upcoming](/docs/views/#plan-your-week-with-upcoming)

@@ -1,6 +1,6 @@
 {
-  "release": "1.32.0",
-  "recordedOn": "2026-12-28",
+  "release": "1.33.0",
+  "recordedOn": "2026-12-29",
   "files": [
     {
       "name": "list-settings-light.webp",
@@ -19,9 +19,9 @@
     {
       "name": "bring-it-back.mp4",
       "kind": "clip",
-      "bytes": 140300,
-      "sha256": "126683b7483e3b820d22bdd6f6df2a673d76fb2eb11094bc70cf6ddbed0b436a",
-      "duration": 16.8,
+      "bytes": 141062,
+      "sha256": "d41ee1a3bbc760b2a2de6f3286aea0d500f265415d82773f2d22eee96d63e722",
+      "duration": 16.6,
       "cues": [
         {
           "start": 0.4,
@@ -35,17 +35,17 @@
         },
         {
           "start": 5.47,
-          "end": 8.74,
+          "end": 8.73,
           "text": "Down, then Enter: Milk is back, in Dairy and eggs"
         },
         {
-          "start": 8.74,
+          "start": 8.73,
           "end": 11.8,
           "text": "Type Eggs in full: back too, not a second Eggs"
         },
         {
           "start": 11.8,
-          "end": 16.76,
+          "end": 16.6,
           "text": "Something new, Greek yoghurt, finds its own aisle"
         }
       ],
@@ -54,20 +54,20 @@
     {
       "name": "bring-it-back-poster.jpg",
       "kind": "poster",
-      "bytes": 31512,
-      "sha256": "a36f4d56ff092c309e064dbef9e429fbb3c436c1e5e0910391e7a8f2eb0e102f"
+      "bytes": 22518,
+      "sha256": "d50163e72b5df6cb54ede7f36f415db10b82417c0bf237909af18e0b5faca93e"
     },
     {
       "name": "bring-it-back.en.vtt",
       "kind": "captions",
       "bytes": 401,
-      "sha256": "593cc1113d4814c5a219870869f6011c1244687ae0b16addd434d0ec02a3a438"
+      "sha256": "7fd86181004238625e503cc7edf57f625c6d91752b3bc263552708bf563be1da"
     },
     {
       "name": "bring-it-back.webm",
       "kind": "webm",
-      "bytes": 143101,
-      "sha256": "d6c1671285c43a97feb686ab70c1789846215da258f4fdb32cfc04e333410055"
+      "bytes": 141143,
+      "sha256": "411fb72c65480a9834f925198ecfebf62c5ef037cb4f29cb0a97c2c8644a1fe2"
     },
     {
       "name": "groceries-light.webp",

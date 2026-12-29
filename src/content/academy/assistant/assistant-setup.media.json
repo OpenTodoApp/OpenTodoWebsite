@@ -1,13 +1,13 @@
 {
-  "release": "1.32.0",
-  "recordedOn": "2026-12-28",
+  "release": "1.33.0",
+  "recordedOn": "2026-12-29",
   "files": [
     {
       "name": "turn-on.mp4",
       "kind": "clip",
-      "bytes": 528077,
-      "sha256": "8a80d58c6c0fef426c019f2c0778a135df332b2620f64c7d1e274416b08ac040",
-      "duration": 14.7,
+      "bytes": 478973,
+      "sha256": "01de84a912f7b7654c442623ec2fe2340b96b4eda7e01ad096142ea91db3868c",
+      "duration": 14.4,
       "cues": [
         {
           "start": 0.4,
@@ -36,7 +36,7 @@
         },
         {
           "start": 11.54,
-          "end": 14.68,
+          "end": 14.44,
           "text": "Save: on for everyone"
         }
       ],
@@ -45,47 +45,47 @@
     {
       "name": "turn-on-poster.jpg",
       "kind": "poster",
-      "bytes": 53758,
-      "sha256": "71a09911206fa13b5e9947c78bdf27f51bb892da11cfbc1b09387dd9558cb7e7"
+      "bytes": 54384,
+      "sha256": "52f22df98291acf3e3cfd1eccdc93c5f3ba4fd2842ab613d2dbda0aed13113a6"
     },
     {
       "name": "turn-on.en.vtt",
       "kind": "captions",
       "bytes": 399,
-      "sha256": "50119dc7a7c83f85021e0b0d78b5278f215b87de1dc1b2a2f5037827048037d8"
+      "sha256": "62c977981e5a5310e7dd5f3226a33afdcae2d17543ed7d4c1929542185c604c4"
     },
     {
       "name": "turn-on.webm",
       "kind": "webm",
-      "bytes": 549934,
-      "sha256": "8c7a590641b222e74eeb33a02025d4007896bd26bee898be812c68307e37ac35"
+      "bytes": 412898,
+      "sha256": "7e74dcffe47864fe5c77ca35ff2b440a2f0cbe5d9340f950b4a0ef868d3d66a6"
     },
     {
       "name": "before-you-start-light.webp",
       "kind": "screenshot",
-      "bytes": 112946,
-      "sha256": "d31eb0fe06333d20d97d928002bab622f3b7437c4e128b289bc3cd3a609bdafe",
+      "bytes": 113112,
+      "sha256": "7091191c6c26c44ee4489ffb3be66bd489ec10e416822f50374c6875b24c609f",
       "alt": "Today with the assistant panel open on the right under the heading Before you start: the assistant sends what you type and the task data it needs to the model server your server owner set up (model qwen2.5:3b-16k), and nothing is sent before you accept. Below, What may be sent lists task titles and descriptions, dates, comments, attachment names (never the files), notes, project and label names, names of members of shared projects, your memory items, the messages you type and photos you add."
     },
     {
       "name": "before-you-start-dark.webp",
       "kind": "screenshot",
-      "bytes": 106946,
-      "sha256": "f9e97ecbecb8bbc0b04e42f0421fa6e2a0134fe1c36e2419d92af7cf6f9a7bcf",
+      "bytes": 107182,
+      "sha256": "95661ff148cbcaf09cca36ed9f8aa3ac2913ee1d6b3ba5a74f0b9d17b6bf2cce",
       "alt": "Today with the assistant panel open on the right under the heading Before you start: the assistant sends what you type and the task data it needs to the model server your server owner set up (model qwen2.5:3b-16k), and nothing is sent before you accept. Below, What may be sent lists task titles and descriptions, dates, comments, attachment names (never the files), notes, project and label names, names of members of shared projects, your memory items, the messages you type and photos you add."
     },
     {
       "name": "member-settings-light.webp",
       "kind": "screenshot",
-      "bytes": 54676,
-      "sha256": "ed2326ee4fd1d11f68444bafbf6d7b9cee124428a0ed1f72926c6c16bf741561",
+      "bytes": 48476,
+      "sha256": "2016843d4ec0d742f7203b21975a5560159275cb9918d7dfdd70b3a876ce3b3e",
       "alt": "Settings, AI, Assistant as Alex, a member. Under For you: On for everyone; Your assistant, with the provider the model server your server owner set up (qwen2.5:3b-16k), marked Not accepted yet, as the assistant asks before your first message; Usage this month at 0 tokens of a 500,000-token limit. Under This device, the switches Small changes without review and Suggest after adding, both off."
     },
     {
       "name": "member-settings-dark.webp",
       "kind": "screenshot",
-      "bytes": 53740,
-      "sha256": "fdca038b6df79b06a0d0a9934ae3216f6f51b234b08979a6f9f3161a23fb309a",
+      "bytes": 47762,
+      "sha256": "d0c9494a4ab47246ac49a7f373f41594c5130594451e12304f74fc097895ac22",
       "alt": "Settings, AI, Assistant as Alex, a member. Under For you: On for everyone; Your assistant, with the provider the model server your server owner set up (qwen2.5:3b-16k), marked Not accepted yet, as the assistant asks before your first message; Usage this month at 0 tokens of a 500,000-token limit. Under This device, the switches Small changes without review and Suggest after adding, both off."
     }
   ]

@@ -1,6 +1,6 @@
 {
-  "release": "1.32.0",
-  "recordedOn": "2026-12-28",
+  "release": "1.33.0",
+  "recordedOn": "2026-12-29",
   "files": [
     {
       "name": "this-week-light.webp",
@@ -19,9 +19,9 @@
     {
       "name": "friday-review.mp4",
       "kind": "clip",
-      "bytes": 182480,
-      "sha256": "8edd0ad4d5593de56212f4bb4e37a5aa80c3b89df041a841ea497ba3d9bb6094",
-      "duration": 17.4,
+      "bytes": 196352,
+      "sha256": "a46cdd17c21ad1c3af9e069a58fb3d9530d0877153067e3080cc9771dae46307",
+      "duration": 17.5,
       "cues": [
         {
           "start": 0.4,
@@ -30,11 +30,11 @@
         },
         {
           "start": 3.4,
-          "end": 6.34,
+          "end": 6.33,
           "text": "Look back: six done this week, one left over"
         },
         {
-          "start": 6.34,
+          "start": 6.33,
           "end": 8.47,
           "text": "Press ] to move on, step by step"
         },
@@ -50,7 +50,7 @@
         },
         {
           "start": 13.94,
-          "end": 17.44,
+          "end": 17.48,
           "text": "Finish review records the time"
         }
       ],
@@ -59,20 +59,20 @@
     {
       "name": "friday-review-poster.jpg",
       "kind": "poster",
-      "bytes": 29092,
-      "sha256": "73fec6e762d645c88bb80c34d3d4d2799aa8aa03396db27e15c87d4dec3955ea"
+      "bytes": 29219,
+      "sha256": "5f559fcc362258dd6e55226c4167017e61ced1aa5e272ec3b24453f1f2fbd097"
     },
     {
       "name": "friday-review.en.vtt",
       "kind": "captions",
       "bytes": 444,
-      "sha256": "5e555622f73edeb335ad5669f1ca934706a2676a3326c6e78549653919349d4e"
+      "sha256": "b262bb06529974e2e9c50f8e525d2016fa4dc44a633bc817d4688b0cde6ce67e"
     },
     {
       "name": "friday-review.webm",
       "kind": "webm",
-      "bytes": 186811,
-      "sha256": "a92df992bbf422626765129a734e2acce9189feb6bf154803d13f236c27b13c7"
+      "bytes": 223398,
+      "sha256": "949387ac37a5f2674d5f090b0a626187c1434bc0805432af03ac680a14e41980"
     }
   ]
 }

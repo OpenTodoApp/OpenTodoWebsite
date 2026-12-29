@@ -1,6 +1,6 @@
 {
-  "release": "1.32.0",
-  "recordedOn": "2026-12-28",
+  "release": "1.33.0",
+  "recordedOn": "2026-12-29",
   "files": [
     {
       "name": "template-preview-light.webp",
@@ -19,9 +19,9 @@
     {
       "name": "moving-board.mp4",
       "kind": "clip",
-      "bytes": 444101,
-      "sha256": "4b0175e0a8fc117dfedcb1a4ff383ea8e09f588653e5200990c01d82b8581ddb",
-      "duration": 16.8,
+      "bytes": 395922,
+      "sha256": "55e3014af629308706afc13759f1f4a6025bbd74fbdf66b4f9f94b11570c1626",
+      "duration": 16.7,
       "cues": [
         {
           "start": 0.4,
@@ -45,7 +45,7 @@
         },
         {
           "start": 11.34,
-          "end": 16.8,
+          "end": 16.72,
           "text": "Boxes needed sooner? Drag them to Six weeks before"
         }
       ],
@@ -54,20 +54,20 @@
     {
       "name": "moving-board-poster.jpg",
       "kind": "poster",
-      "bytes": 44965,
-      "sha256": "37b9e959b9cfdc95d047335198876fc15f6f0f8b231d0ef17788d15c48764f19"
+      "bytes": 44801,
+      "sha256": "8e08da89aa74882d1386e8bf0fd7e7fd61ccd4d42d040ce4865e9dea35dcfd10"
     },
     {
       "name": "moving-board.en.vtt",
       "kind": "captions",
       "bytes": 391,
-      "sha256": "b102cf4839f37628c92a30e1df2077c008575242dc5fea2fc9e649c5b388cae7"
+      "sha256": "9cf29ca1f885a8b90168ea837f7da585edddecc4662e935d962806f4bd1efef9"
     },
     {
       "name": "moving-board.webm",
       "kind": "webm",
-      "bytes": 478575,
-      "sha256": "8ba127498c23e4dc4a18aad3c449517ba9976bf1a4922f75dcbf231adeba2d6b"
+      "bytes": 473573,
+      "sha256": "96c4fe3823a5b3a4bdb493fd3456829a3983eb6f3b7a91ad53d05d23f9eaea1e"
     },
     {
       "name": "board-light.webp",

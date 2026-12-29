@@ -1,6 +1,6 @@
 {
-  "release": "1.32.0",
-  "recordedOn": "2026-12-28",
+  "release": "1.33.0",
+  "recordedOn": "2026-12-29",
   "files": [
     {
       "name": "commands-light.webp",
@@ -19,22 +19,22 @@
     {
       "name": "shortcuts-light.webp",
       "kind": "screenshot",
-      "bytes": 92468,
-      "sha256": "f3ed86f0c9e5f4b942efef6f4c40763b2baef3b007ba343ba51ebe839a2fb60e",
+      "bytes": 92372,
+      "sha256": "964b3c93c642436fa8dd09b5f53a55f136f322a93a96bd3f971d87b9c487063a",
       "alt": "The Keyboard shortcuts sheet with a search box at the top. Tasks in a list, marked here, comes first: j or down moves the selection down, k or up moves it up, Enter opens the task, c completes or reopens it, a adds a subtask; then Go to a view, g then i for the Inbox, g then t for Today, g then u for Upcoming, and Process the Inbox."
     },
     {
       "name": "shortcuts-dark.webp",
       "kind": "screenshot",
-      "bytes": 90150,
-      "sha256": "bb10128b95ac8cb90fd78c71c7e4f1519d74bd5ba3e66fe4c58d5f47f801e3a1",
+      "bytes": 89838,
+      "sha256": "b7ccfee1908a1a6c5b7eab380c26f09ae7ef439b83696c3df83051c3a526cba5",
       "alt": "The Keyboard shortcuts sheet with a search box at the top. Tasks in a list, marked here, comes first: j or down moves the selection down, k or up moves it up, Enter opens the task, c completes or reopens it, a adds a subtask; then Go to a view, g then i for the Inbox, g then t for Today, g then u for Upcoming, and Process the Inbox."
     },
     {
       "name": "keyboard.mp4",
       "kind": "clip",
-      "bytes": 694703,
-      "sha256": "dbf7bfd06762e036cf2d8888d39a6b2707c02bd61d8fac2db0c09f68ae18d305",
+      "bytes": 635080,
+      "sha256": "c750fdd9bec17828dfe77f393a27d071cd4f85b49bb88c0bd0c77d618afde7f8",
       "duration": 17.2,
       "cues": [
         {
@@ -73,20 +73,20 @@
     {
       "name": "keyboard-poster.jpg",
       "kind": "poster",
-      "bytes": 30794,
-      "sha256": "ea775590c656e17803b646d96847c76c46692d6e0d9028bf517188d206c7d0d3"
+      "bytes": 31030,
+      "sha256": "275670f5319bcee872f7db068efcb61d3f1aaaec21e9c6313f07fd4e308c0f6c"
     },
     {
       "name": "keyboard.en.vtt",
       "kind": "captions",
       "bytes": 433,
-      "sha256": "c58da27202d25f86bccea035e97b2a42054cabe4896d1736a50ba64a2b5066fc"
+      "sha256": "03a157d0f0e81d89182fea5e66ca274cabd2cb20a8dc2a847b99d6ca89a1ab31"
     },
     {
       "name": "keyboard.webm",
       "kind": "webm",
-      "bytes": 670101,
-      "sha256": "33f0a5615811b78d74961e7a5f5250903d88219766c090221aff509c7908a0ca"
+      "bytes": 661001,
+      "sha256": "d2798cc9880dce021c729922e71e37d4ef3f07b6c694472010dd3521342c3a89"
     }
   ]
 }

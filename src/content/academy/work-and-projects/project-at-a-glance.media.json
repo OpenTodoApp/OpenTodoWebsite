@@ -1,12 +1,12 @@
 {
-  "release": "1.32.0",
-  "recordedOn": "2026-12-28",
+  "release": "1.33.0",
+  "recordedOn": "2026-12-29",
   "files": [
     {
       "name": "launch-board.mp4",
       "kind": "clip",
-      "bytes": 374254,
-      "sha256": "00bd1fb8ad5f17e2dbdfe07a945b62c2aae7403d5bd212f552b6871af2b4d83c",
+      "bytes": 370305,
+      "sha256": "904aef32d6103561ee7288bfded778e22cc156c8cf29bca91d1b3de16d492a3e",
       "duration": 18.9,
       "cues": [
         {
@@ -16,11 +16,11 @@
         },
         {
           "start": 3.2,
-          "end": 5.73,
+          "end": 5.74,
           "text": "Press V: each section becomes a column"
         },
         {
-          "start": 5.73,
+          "start": 5.74,
           "end": 8.47,
           "text": "Select the new card, Shift + →: into Plan"
         },
@@ -31,12 +31,12 @@
         },
         {
           "start": 11,
-          "end": 13.93,
+          "end": 13.94,
           "text": "One step at a time: the rest wait their turn"
         },
         {
-          "start": 13.93,
-          "end": 18.88,
+          "start": 13.94,
+          "end": 18.92,
           "text": "Tick the first step: the next one is ready"
         }
       ],
@@ -45,20 +45,20 @@
     {
       "name": "launch-board-poster.jpg",
       "kind": "poster",
-      "bytes": 37935,
-      "sha256": "d207b389c3286bfbc7538ee41d44931631cce64464a7586cdb8422db4e6b2418"
+      "bytes": 38017,
+      "sha256": "e319430ca2283a34f55d7e15aceb187d22d495406d6bdd1cf41d49ba184355c8"
     },
     {
       "name": "launch-board.en.vtt",
       "kind": "captions",
       "bytes": 458,
-      "sha256": "60847b9567931abf9f96b37e57e28ab43099b191d7933b50a8a2462a72448c08"
+      "sha256": "33dabb2d1e6176798d2e27f54845c5f3cfda0b818707fb769be9ce4db574ce2b"
     },
     {
       "name": "launch-board.webm",
       "kind": "webm",
-      "bytes": 379803,
-      "sha256": "2b5b4c5ba74ce48531d075742606121c3d87e8eeaf3c37ad1c12c2f9aded00d6"
+      "bytes": 424384,
+      "sha256": "42a52320cb4542c770efa7a509d2fc3060486013034dc8b1fa74c6e24a53cc25"
     },
     {
       "name": "board-light.webp",

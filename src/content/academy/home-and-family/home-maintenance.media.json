@@ -1,13 +1,13 @@
 {
-  "release": "1.32.0",
-  "recordedOn": "2026-12-28",
+  "release": "1.33.0",
+  "recordedOn": "2026-12-29",
   "files": [
     {
       "name": "boiler-every-year.mp4",
       "kind": "clip",
-      "bytes": 234584,
-      "sha256": "9c2182b15c3667e85e2de92a0169970a889119a6291af8db73cbe0f26983ada5",
-      "duration": 18.7,
+      "bytes": 255064,
+      "sha256": "5f20071c076e90ae434c1fa1f47df21bcfc597c965b603b382975fcc3bfd7504",
+      "duration": 18.8,
       "cues": [
         {
           "start": 0.4,
@@ -31,7 +31,7 @@
         },
         {
           "start": 13.6,
-          "end": 18.72,
+          "end": 18.76,
           "text": "Gutters done? Tick them: they come back in three months"
         }
       ],
@@ -40,20 +40,20 @@
     {
       "name": "boiler-every-year-poster.jpg",
       "kind": "poster",
-      "bytes": 34540,
-      "sha256": "d4678111d1fada0ae95f06dbd8c6a70fa53e9a24f216762910630584b0db02d2"
+      "bytes": 34537,
+      "sha256": "b288180524d5b5e1640391b684838ad77cbd39e56f6f3b23087b613786acdd6a"
     },
     {
       "name": "boiler-every-year.en.vtt",
       "kind": "captions",
       "bytes": 430,
-      "sha256": "aaecab47f936cc74c3709286c03427ea300b49e08723194d3b880e16dd26a98c"
+      "sha256": "d98f2c6588e5531fdf366c07b7e9e981c5abe353ea3e0836da04bf1537576e29"
     },
     {
       "name": "boiler-every-year.webm",
       "kind": "webm",
-      "bytes": 264896,
-      "sha256": "085dfee07f3e26367d0ed77f05a268de4543895ef8ed694a655b2dc959e496b0"
+      "bytes": 266312,
+      "sha256": "b3e3b592a6e36e7dd0dacb752c0dae45e3b6a9b300be663b7995205c7d130ba4"
     },
     {
       "name": "maintenance-list-light.webp",

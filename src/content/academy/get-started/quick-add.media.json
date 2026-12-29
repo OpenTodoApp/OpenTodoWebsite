@@ -1,12 +1,12 @@
 {
-  "release": "1.32.0",
-  "recordedOn": "2026-12-28",
+  "release": "1.33.0",
+  "recordedOn": "2026-12-29",
   "files": [
     {
       "name": "chips-light.webp",
       "kind": "screenshot",
-      "bytes": 26740,
-      "sha256": "8209d63c81653aebc94fcc5752f5897200d2c140293ae00c292020433ddb438c",
+      "bytes": 27802,
+      "sha256": "0cb118d59852157a1d5b0178f5c3c22f93bd4de9f5b3734f8df5d99e0cf6bddc",
       "alt": "Quick add in Today with the line \"Call Sarah next Wednesday at 3pm #work @call +30m\"; chips under it show the date and time, the project Work, the label call and 30 minutes, and the preview says the title will be Call Sarah."
     },
     {
@@ -19,9 +19,9 @@
     {
       "name": "one-line.mp4",
       "kind": "clip",
-      "bytes": 109250,
-      "sha256": "f4df30c36bea05ab43de303d8f502568ebb557ea7e67de72d9f73b93640d87f7",
-      "duration": 13.9,
+      "bytes": 116937,
+      "sha256": "05517d7e4149edc797372dc00aae2eacb482441f354e2cac97f92cb935046629",
+      "duration": 14,
       "cues": [
         {
           "start": 0.4,
@@ -30,17 +30,17 @@
         },
         {
           "start": 2.33,
-          "end": 7.46,
+          "end": 7.51,
           "text": "Say it in one line: date, time, project, label, estimate"
         },
         {
-          "start": 7.46,
-          "end": 10,
+          "start": 7.51,
+          "end": 10.04,
           "text": "Each part it understood becomes a chip"
         },
         {
-          "start": 10,
-          "end": 13.92,
+          "start": 10.04,
+          "end": 13.96,
           "text": "Enter: the task goes to Work, on Wednesday at 15:00"
         }
       ],
@@ -49,20 +49,20 @@
     {
       "name": "one-line-poster.jpg",
       "kind": "poster",
-      "bytes": 25365,
-      "sha256": "a456fae01077020549b81939a24c985f030256039d23d506036c05a6ffe6a08d"
+      "bytes": 25549,
+      "sha256": "91751e9c101f3961ec32cc702475d775313068a702238dc9c0195c0c06bcd9bb"
     },
     {
       "name": "one-line.en.vtt",
       "kind": "captions",
       "bytes": 317,
-      "sha256": "60360abe6ec21a881fd77da5c5ac4c59ff3f4f993ea8081761ffbabeedbdce46"
+      "sha256": "952d38cde54118e4a874951198be42e7c3d05ca01491a409b9d8c28cd3f65f82"
     },
     {
       "name": "one-line.webm",
       "kind": "webm",
-      "bytes": 108664,
-      "sha256": "57e3bb361c292f4134f5855cc43fb1dc2b898bc95b752bc5df8112de75597860"
+      "bytes": 113165,
+      "sha256": "6d1db0dfc1de09b8bdf30c3f6e233682fa82668f9ca94fbc6e18ad3a129e961f"
     }
   ]
 }

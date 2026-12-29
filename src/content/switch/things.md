@@ -74,7 +74,7 @@ The file is read on your server from a private copy, read-only, and deleted righ
 
 - Mark each imported Area as an area: **Flow…** in its menu, then **Area**. It shows no progress and is never listed as without a next action in the weekly review. [Areas](/docs/project-flows/#areas)
 - A Things project whose steps go in order can be **Sequential**: only the first open step is available, and the next one comes up when you complete it. [Sequential projects](/docs/project-flows/#sequential-projects)
-- To group Today the way Things does, turn on **Group by day part** in **Settings → General → Start view and briefing**: Today then lists **Morning**, **Afternoon** and **This Evening**. [Day parts](/docs/day-parts/#turn-them-on)
+- To group Today the way Things does, turn on **Group by day part** in **Settings → Today**: Today then lists **Morning**, **Afternoon** and **This Evening**. [Day parts](/docs/day-parts/#turn-them-on)
 - Someday is a list of its own, and <kbd>n</kbd> parks a task there or brings it back. A start date defers a task until its day, like a Things When date in the future. [When a task starts](/docs/deadlines-and-start-dates/#when-a-task-starts)
 - Quick add replaces Things' Magic Plus: `Buy stamps tomorrow #Errands @town`. [Quick add syntax](/docs/quick-add/)
 - On your iPhone, install the app from Safari and turn on notifications in it; Things' native polish is one of the places it stays ahead. [Put OpenTodo on your phone](/learn/library/how-tos/install-on-your-phone/) [On iPhone and iPad](/docs/notifications/#on-iphone-and-ipad)

@@ -14,7 +14,7 @@ shots:
     caption: With a task selected, the command box lists what you can do to it, each command with its key.
   - name: shortcuts
     caption: The shortcut sheet puts the keys for where you are first, with a search box at the top.
-lastReviewed: 2026-12-02
+lastReviewed: 2026-12-29
 ---
 <!-- no-claim -->
 Point, click, scroll, click again. Each trip to the mouse is only a second, but it breaks the thought you were in. In this lesson you learn the handful of keys that cover most of a day, and two places that teach you the rest when you need them.
@@ -36,13 +36,13 @@ Point, click, scroll, click again. Each trip to the mouse is only a second, but 
 
 ## If you know Vim
 
-Turn on **Settings → General → Keyboard → Vim keybindings** on that device. You get counts such as <kbd>3</kbd><kbd>j</kbd>, <kbd>g</kbd><kbd>g</kbd> and <kbd>G</kbd> for the first and last task, <kbd>d</kbd><kbd>d</kbd> to delete, and a command line on <kbd>:</kbd>; every other shortcut keeps working. [Vim keybindings](/docs/keyboard/#vim-keybindings-1)
+Turn on **Settings → Tasks → Keyboard → Vim keybindings** on that device. You get counts such as <kbd>3</kbd><kbd>j</kbd>, <kbd>g</kbd><kbd>g</kbd> and <kbd>G</kbd> for the first and last task, <kbd>d</kbd><kbd>d</kbd> to delete, and a command line on <kbd>:</kbd>; every other shortcut keeps working. [Vim keybindings](/docs/keyboard/#vim-keybindings-1)
 
 ## Good to know
 
 - Shortcuts don't fire while you are typing in a field: press <kbd>Esc</kbd> to leave it first. <kbd>Ctrl</kbd>+<kbd>K</kbd> is the exception and works while typing, except in a task's notes. [Keyboard shortcuts](/docs/keyboard/#keyboard-shortcuts)
 - On a Mac, use <kbd>⌘</kbd> where the app says <kbd>Ctrl</kbd>, and <kbd>Option</kbd> for <kbd>Alt</kbd>. [The ones to learn first](/docs/keyboard/#the-ones-to-learn-first)
-- Want the keys in plain sight while you learn? **Settings → General → Keyboard → Show shortcut hints** prints each action's key in the app. [Keyboard shortcuts](/docs/keyboard/#keyboard-shortcuts)
+- Want the keys in plain sight while you learn? **Settings → Tasks → Keyboard → Show shortcut hints** prints each action's key in the app. [Keyboard shortcuts](/docs/keyboard/#keyboard-shortcuts)
 - With a screen reader, <kbd>j</kbd> and <kbd>k</kbd> move focus to the selected row, so the task is read with its dates and notes. [The ones to learn first](/docs/keyboard/#the-ones-to-learn-first)
 
 ## Next level
