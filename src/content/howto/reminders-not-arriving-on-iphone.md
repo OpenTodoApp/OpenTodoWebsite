@@ -2,13 +2,15 @@
 title: Reminders do not arrive on my iPhone
 query: reminders not arriving iphone
 summary: "Two rules catch most people: iOS 16.4 or later, and the installed app rather than a Safari tab. Then the delivery check tells you the rest."
-lastReviewed: 2026-10-15
-sources: [/docs/notifications/, /docs/install-app/, /docs/troubleshooting/]
+lastReviewed: 2026-12-30
+sources: [/docs/notifications/, /docs/install-app/, /docs/troubleshooting/, /docs/push-relay/]
 group: Fix it
 minutes: 3
 order: 40
-related: [reminders-on-your-phone, install-on-your-phone]
+related: [reminders-on-time-on-iphone, reminders-on-your-phone, install-on-your-phone]
 ---
+**With the app from the App Store,** a reminder you set on another device can come late until you turn on **Deliver on time**: see [reminders on time in the iPhone app](/learn/library/how-tos/reminders-on-time-on-iphone/). The checks below are for OpenTodo added to the home screen from Safari. [Reminders on time on iPhone](/docs/push-relay/)
+
 ## Check these, in order
 
 1. **Is the app installed on the home screen, and did you open it from there?** On an iPhone or iPad, push notifications work only in the installed app, never in a Safari tab. Add it with Share → **Add to Home Screen**, then do everything below from that icon. [On iPhone and iPad](/docs/notifications/#on-iphone-and-ipad)

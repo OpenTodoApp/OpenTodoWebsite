@@ -2,7 +2,7 @@
 title: Set a reminder
 query: set a reminder
 summary: Get a nudge at the due time, an hour before, a day before, or at a moment of your choosing, on every device.
-lastReviewed: 2026-12-25
+lastReviewed: 2026-12-30
 sources: [/docs/recurring-and-reminders/, /docs/notifications/, /docs/default-reminders/]
 group: Every day
 minutes: 1
@@ -25,7 +25,7 @@ related: [reminders-on-your-phone, make-a-task-repeat]
 ## When it goes off
 
 - While OpenTodo is open, a reminder shows on a computer as one line at the foot of the page with **Done** (D), **1 hour** (H), a menu with the other snoozes, and **Dismiss**; on a phone or tablet it pops up in the corner. No permission or connection needed. [When a reminder goes off](/docs/recurring-and-reminders/#when-a-reminder-goes-off)
-- To get it while the app is closed, turn on notifications for each device in **Settings → Notifications**. Snoozing on one device applies to all of them. [Get reminders when the app is closed](/docs/notifications/#get-reminders-when-the-app-is-closed)
+- To get it while the app is closed, turn on notifications for each device in **Settings → Notifications**. Snoozing on one device applies to all of them. In the iPhone app from the App Store, [two switches](/learn/library/how-tos/reminders-on-time-on-iphone/) bring reminders set on another device on time. [Get reminders when the app is closed](/docs/notifications/#get-reminders-when-the-app-is-closed)
 
 ## Good to know
 

@@ -21,6 +21,7 @@ export const NEEDS = [
       'how-to:install-on-your-phone',
       'how-to:set-a-reminder',
       'how-to:reminders-on-your-phone',
+      'how-to:reminders-on-time-on-iphone',
       'how-to:your-day-on-the-lock-screen-and-watch',
     ],
   },
