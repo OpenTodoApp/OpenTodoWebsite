@@ -1,0 +1,2 @@
+- [x] The section in the privacy policy
+- [x] Specs and checks (`openspec validate --all --strict`, `npm run check`, `npm run build`, `npm run check:dist`)
