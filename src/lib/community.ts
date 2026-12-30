@@ -231,7 +231,7 @@ export const PROJECTS: Project[] = [
       { label: 'Download the APK', href: 'https://github.com/titandrive/otterdo/releases/latest', primary: true },
     ],
     repo: 'https://github.com/titandrive/otterdo',
-    note: 'A first release, for Android 10 or later. It needs a server reachable over https:// and a full-access API token, and does not support end-to-end encrypted accounts. Yapper needs your own Anthropic or OpenAI API key, paid per use, and sends that company your words and your project and label names.',
+    note: 'A first release, for Android 10 or later. It needs a server reachable over https:// and a full-access API token, and does not support end-to-end encrypted accounts. Yapper needs your own Anthropic or OpenAI API key, paid per use, and sends that company your words, your project and label names and, with Smart selection, the notes you wrote for it on your projects.',
     checkedOn: '2026-12-30',
   },
   {
