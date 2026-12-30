@@ -1,12 +1,12 @@
 {
-  "release": "1.33.0",
-  "recordedOn": "2026-12-29",
+  "release": "1.34.0",
+  "recordedOn": "2026-12-30",
   "files": [
     {
       "name": "boiler-every-year.mp4",
       "kind": "clip",
-      "bytes": 255064,
-      "sha256": "5f20071c076e90ae434c1fa1f47df21bcfc597c965b603b382975fcc3bfd7504",
+      "bytes": 244406,
+      "sha256": "a4a984939f17e8a818995d11eff4ebe552372e7e33e70d2680c66f9ce0415310",
       "duration": 18.8,
       "cues": [
         {
@@ -40,20 +40,20 @@
     {
       "name": "boiler-every-year-poster.jpg",
       "kind": "poster",
-      "bytes": 34537,
-      "sha256": "b288180524d5b5e1640391b684838ad77cbd39e56f6f3b23087b613786acdd6a"
+      "bytes": 34421,
+      "sha256": "662850486df1d85bce77a4e18b6a810d72fe084ff49b1ec408dc60e6f079dab5"
     },
     {
       "name": "boiler-every-year.en.vtt",
       "kind": "captions",
       "bytes": 430,
-      "sha256": "d98f2c6588e5531fdf366c07b7e9e981c5abe353ea3e0836da04bf1537576e29"
+      "sha256": "51ac5c2795ddf37b6c0fda33888b8a53b55c8478bdfbe0578d8d88f431f00adc"
     },
     {
       "name": "boiler-every-year.webm",
       "kind": "webm",
-      "bytes": 266312,
-      "sha256": "b3e3b592a6e36e7dd0dacb752c0dae45e3b6a9b300be663b7995205c7d130ba4"
+      "bytes": 274870,
+      "sha256": "5f5e18cf9a769577b68bcf31dc573ac9f710f8dfeb3decf3792021902b8d77a1"
     },
     {
       "name": "maintenance-list-light.webp",

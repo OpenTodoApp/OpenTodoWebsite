@@ -1,12 +1,12 @@
 {
-  "release": "1.33.0",
-  "recordedOn": "2026-12-29",
+  "release": "1.34.0",
+  "recordedOn": "2026-12-30",
   "files": [
     {
       "name": "launch-view.mp4",
       "kind": "clip",
-      "bytes": 234630,
-      "sha256": "3ae5edc67ab7036a97c7db1a1f45600e25d21427d1c6aa081783000673da8445",
+      "bytes": 253626,
+      "sha256": "0d2d24070cb90fee3c56b113413abba5700cdc0cd2b5bfbafbdb4c0b52c72363",
       "duration": 18,
       "cues": [
         {
@@ -45,20 +45,20 @@
     {
       "name": "launch-view-poster.jpg",
       "kind": "poster",
-      "bytes": 37624,
-      "sha256": "ef99fb829ce8ffb25812ffe2f0e087456227a46aefc517106f1a1343f7d16b74"
+      "bytes": 37836,
+      "sha256": "bd4f7c0c4cafc63e4e647b1cc7d04b7a8a9b15c513a238cf96b00688b913f345"
     },
     {
       "name": "launch-view.en.vtt",
       "kind": "captions",
       "bytes": 453,
-      "sha256": "5d9a2a897e9c8c0c642ca2332f373f50f36641df28a646ec3c4bd5f47e01acb7"
+      "sha256": "df22683bf7e8d4b41dfc39cd4beef9866f5cb5c090258bd81ec70f208201d07f"
     },
     {
       "name": "launch-view.webm",
       "kind": "webm",
-      "bytes": 238242,
-      "sha256": "da0681416333f5cb41708df8bd538ff1909045fdb6cf19761a773ab33f221f7c"
+      "bytes": 240712,
+      "sha256": "b0051f60f0d766c1daef35c77b51ca109c4f7f8d614b493790e8bf05b1beb730"
     },
     {
       "name": "fields-light.webp",

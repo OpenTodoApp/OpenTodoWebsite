@@ -13,13 +13,13 @@ Turn on the assistant for this server
 Provider: a compatible endpoint
 
 4
-00:00:06.933 --> 00:00:09.668
+00:00:06.933 --> 00:00:09.666
 Allow it; enter the model and its address
 
 5
-00:00:09.668 --> 00:00:11.535
+00:00:09.666 --> 00:00:11.532
 Tick Allow private endpoints
 
 6
-00:00:11.535 --> 00:00:14.440
+00:00:11.532 --> 00:00:14.520
 Save: on for everyone

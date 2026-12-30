@@ -1,6 +1,6 @@
 {
-  "release": "1.33.0",
-  "recordedOn": "2026-12-29",
+  "release": "1.34.0",
+  "recordedOn": "2026-12-30",
   "files": [
     {
       "name": "template-preview-light.webp",
@@ -19,17 +19,17 @@
     {
       "name": "moving-board.mp4",
       "kind": "clip",
-      "bytes": 395922,
-      "sha256": "55e3014af629308706afc13759f1f4a6025bbd74fbdf66b4f9f94b11570c1626",
-      "duration": 16.7,
+      "bytes": 437623,
+      "sha256": "b6f826c955c1242f5ce27e9dd00bcb7c84669430cee1c87d8b010e2a9c9fe9fb",
+      "duration": 16.8,
       "cues": [
         {
           "start": 0.4,
-          "end": 3.53,
+          "end": 3.54,
           "text": "Select + next to Projects, then From a template"
         },
         {
-          "start": 3.53,
+          "start": 3.54,
           "end": 5.74,
           "text": "Type moving and open Moving house"
         },
@@ -45,7 +45,7 @@
         },
         {
           "start": 11.34,
-          "end": 16.72,
+          "end": 16.84,
           "text": "Boxes needed sooner? Drag them to Six weeks before"
         }
       ],
@@ -54,20 +54,20 @@
     {
       "name": "moving-board-poster.jpg",
       "kind": "poster",
-      "bytes": 44801,
-      "sha256": "8e08da89aa74882d1386e8bf0fd7e7fd61ccd4d42d040ce4865e9dea35dcfd10"
+      "bytes": 44785,
+      "sha256": "c913ff56d7c4880bace641a0c5579c0799360800efbc98486daa616d5db3000f"
     },
     {
       "name": "moving-board.en.vtt",
       "kind": "captions",
       "bytes": 391,
-      "sha256": "9cf29ca1f885a8b90168ea837f7da585edddecc4662e935d962806f4bd1efef9"
+      "sha256": "2c6f88f638dfb5c0f87227736e6d03758d044ecdf6ec83dd9586c702423b43f0"
     },
     {
       "name": "moving-board.webm",
       "kind": "webm",
-      "bytes": 473573,
-      "sha256": "96c4fe3823a5b3a4bdb493fd3456829a3983eb6f3b7a91ad53d05d23f9eaea1e"
+      "bytes": 465053,
+      "sha256": "ec9ab95334792b6d5baadd6742752eb1589ecbcde9e6c8c32ad752328dbcd2aa"
     },
     {
       "name": "board-light.webp",

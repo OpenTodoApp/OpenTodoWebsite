@@ -1,13 +1,13 @@
 {
-  "release": "1.33.0",
-  "recordedOn": "2026-12-29",
+  "release": "1.34.0",
+  "recordedOn": "2026-12-30",
   "files": [
     {
       "name": "webhook.mp4",
       "kind": "clip",
-      "bytes": 251120,
-      "sha256": "f8b12d29f9a68d53125fd2deab431cd2e14c36c6d09fd2d05987fa1a33bc02d9",
-      "duration": 18.2,
+      "bytes": 266492,
+      "sha256": "99a5bfb049e2d134b1b0e5c6391b749f4d57c6fce52cc4c09126ad756b507d88",
+      "duration": 18.4,
       "cues": [
         {
           "start": 0.4,
@@ -31,7 +31,7 @@
         },
         {
           "start": 14.2,
-          "end": 18.2,
+          "end": 18.44,
           "text": "Send test: the receiver answers HTTP 200"
         }
       ],
@@ -40,33 +40,33 @@
     {
       "name": "webhook-poster.jpg",
       "kind": "poster",
-      "bytes": 37700,
-      "sha256": "a467483729419661600c1b2766a3026fb9db318fbf0addec8e3217ac129bd7fb"
+      "bytes": 37637,
+      "sha256": "e2e807899f3b6094de711a57915100bed34c4dd8c1bdbd9ccfcd9e6838b4f114"
     },
     {
       "name": "webhook.en.vtt",
       "kind": "captions",
       "bytes": 426,
-      "sha256": "1d91c2cdaea0bc0de6eb56093a2999587a90010be54583a201ba2f00494fca52"
+      "sha256": "d51924db2d268fd98e4e5085a5eb1f959baa6bf8cb5845e0f399eafbe2e121b9"
     },
     {
       "name": "webhook.webm",
       "kind": "webm",
-      "bytes": 307566,
-      "sha256": "9de4ecd6fd4c498f899e13de53f252e841a2fcc3d09ea51af5c89e8580f54555"
+      "bytes": 348271,
+      "sha256": "532c3f8fc441ca4c748ebb6a613d30dad5697f7b06f191e6eb1f3808633c5320"
     },
     {
       "name": "delivery-log-light.webp",
       "kind": "screenshot",
-      "bytes": 24038,
-      "sha256": "ba6a97487a5a1c79a1f1dedb2f16f8dcfae86f62328dc200246bc6148e6738b3",
+      "bytes": 23918,
+      "sha256": "cccc84235b62a0783b44ef7c64589545d98152354aee078e51360d9a5bd0d104",
       "alt": "The webhook to the receiver, for task.completed in all projects, Active. Its delivery log lists two deliveries, both delivered at the first attempt with HTTP 200: task.completed, whose response reads \"Received task.completed: Hang the laundry\", and the test ping below it."
     },
     {
       "name": "delivery-log-dark.webp",
       "kind": "screenshot",
-      "bytes": 23478,
-      "sha256": "1b23d63071769bae99cff757f32a8e089f64d1a4a1b22732082681ddba41b8d0",
+      "bytes": 23320,
+      "sha256": "1b5f53c0b80ba58576eed5c69184c87d1c99b2ab60a747bb291353e0acd65f56",
       "alt": "The webhook to the receiver, for task.completed in all projects, Active. Its delivery log lists two deliveries, both delivered at the first attempt with HTTP 200: task.completed, whose response reads \"Received task.completed: Hang the laundry\", and the test ping below it."
     },
     {

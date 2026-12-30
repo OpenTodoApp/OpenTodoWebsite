@@ -1,12 +1,12 @@
 {
-  "release": "1.33.0",
-  "recordedOn": "2026-12-29",
+  "release": "1.34.0",
+  "recordedOn": "2026-12-30",
   "files": [
     {
       "name": "reminder-fires.mp4",
       "kind": "clip",
-      "bytes": 200435,
-      "sha256": "fce0888a533b943ef7741920ae6bd085f9ec26e0c73cadf7acde11a4ff243063",
+      "bytes": 202528,
+      "sha256": "2396181ee3dd123f818a8ab650e2b2ed5158f44309ecfc73fefc45b83cd21375",
       "duration": 15.6,
       "cues": [
         {
@@ -40,20 +40,20 @@
     {
       "name": "reminder-fires-poster.jpg",
       "kind": "poster",
-      "bytes": 38513,
-      "sha256": "82bdcce5b5adc15deb4d0d30920b4b765afb5bdcb32bf0a08518bd499dba5260"
+      "bytes": 38536,
+      "sha256": "2b7efdfaba337b716b8e89ddb49b0338b1c8926b5cb59b7e07b36f5ebe5c0269"
     },
     {
       "name": "reminder-fires.en.vtt",
       "kind": "captions",
       "bytes": 381,
-      "sha256": "9d91cee71b3bc8927856db13e32cb9088444ff3b7baa2fdb998a3b19db4da8fd"
+      "sha256": "998443a1f44a4704def17f647681bd00d095b16c25464240e0ad8ed1950fec81"
     },
     {
       "name": "reminder-fires.webm",
       "kind": "webm",
-      "bytes": 229603,
-      "sha256": "7f9980d466e8a24e465a98da3b28c935169f64a560c9337a0bd8f6d6fcdf30e5"
+      "bytes": 217383,
+      "sha256": "10242f64c9133fdea05cf3582b25928de55d703dd3e434c4fd8c856e1a65ff90"
     },
     {
       "name": "remind-me-light.webp",
@@ -72,15 +72,15 @@
     {
       "name": "in-app-light.webp",
       "kind": "screenshot",
-      "bytes": 50536,
-      "sha256": "d4b3d34b14e4d4566295e700c2066413e7c6185543e73f40e75f844f7b64152e",
+      "bytes": 50584,
+      "sha256": "10b94821fe295c81b139148f3bbbd0b8cff4fdce4206fb673d39bf8ebb621766",
       "alt": "The Today list with Dentist check-up at 10:00; at the foot of the page the reminder for Dentist check-up, back at 9:40 after a snooze, as one line with Done, 1 hour, a menu with the other snoozes, and Dismiss."
     },
     {
       "name": "in-app-dark.webp",
       "kind": "screenshot",
-      "bytes": 50034,
-      "sha256": "4dec2afdf22b3a405605052fe9e91c753253ba047a6caa8a716d3b779e0fde12",
+      "bytes": 49988,
+      "sha256": "f57b6f7589274d75d40754911c99f1a0b7f36237551ff912e49e8fce5a9dfb39",
       "alt": "The Today list with Dentist check-up at 10:00; at the foot of the page the reminder for Dentist check-up, back at 9:40 after a snooze, as one line with Done, 1 hour, a menu with the other snoozes, and Dismiss."
     }
   ]

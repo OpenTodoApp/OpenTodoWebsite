@@ -1,12 +1,12 @@
 {
-  "release": "1.33.0",
-  "recordedOn": "2026-12-29",
+  "release": "1.34.0",
+  "recordedOn": "2026-12-30",
   "files": [
     {
       "name": "share-home.mp4",
       "kind": "clip",
-      "bytes": 243222,
-      "sha256": "ef1f0602a5c81526d5e8c10f4011fe2c8487b8542f1eb36ed4192f1c08e84b54",
+      "bytes": 249914,
+      "sha256": "008877efbf299fb30d326a0023f2012ffa9a1fbb7bc49ff283cf18babff84a26",
       "duration": 17.6,
       "cues": [
         {
@@ -36,7 +36,7 @@
         },
         {
           "start": 12.74,
-          "end": 17.56,
+          "end": 17.6,
           "text": "Home is now on both lists, with the same tasks"
         }
       ],
@@ -45,20 +45,20 @@
     {
       "name": "share-home-poster.jpg",
       "kind": "poster",
-      "bytes": 26274,
-      "sha256": "90c60dd4e3623ce52968ef6fafaa01bbf674f3b843e32e5c487526346705b030"
+      "bytes": 26300,
+      "sha256": "f1b4a388979e6f996eead7a7cb7b08921bdab61785a56b234105e28b67632882"
     },
     {
       "name": "share-home.en.vtt",
       "kind": "captions",
       "bytes": 442,
-      "sha256": "d7f253ecac5bc32801f1d47bc129ffa7cd7019676afae87e3e83aab1bf414740"
+      "sha256": "8657a43101309326ed63b19548b3173e29735652c04768e7aa27cec49ffc942c"
     },
     {
       "name": "share-home.webm",
       "kind": "webm",
-      "bytes": 260538,
-      "sha256": "5eeca9d6c925f7341aad4bac98bd6d0198ac0c18cbb7329be2d4a9643e24f098"
+      "bytes": 264094,
+      "sha256": "b990328c8b04ead87330e18f442f08eb3f1f45179d1fa332c222adada44f492c"
     },
     {
       "name": "members-light.webp",

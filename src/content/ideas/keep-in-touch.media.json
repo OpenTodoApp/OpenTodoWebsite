@@ -1,19 +1,19 @@
 {
-  "release": "1.33.0",
-  "recordedOn": "2026-12-29",
+  "release": "1.34.0",
+  "recordedOn": "2026-12-30",
   "files": [
     {
       "name": "orbit-light.webp",
       "kind": "screenshot",
-      "bytes": 80960,
-      "sha256": "c4f0ed53605a663ed7e07b5beea28b69667c49f8b6e862c0a032ba0174dfb730",
+      "bytes": 81046,
+      "sha256": "5c46b224312b9ae30b713b116a599dc65bfa162c8457d1d588cb38a4ec7a6fc2",
       "alt": "Orbit in People: ten faces on rings around you, family on the inner ring, close friends further out and old friends on the outer ring, with lines for ties. Beside it, under Furthest away, Kenji Mori comes first, four weeks since you heard from him on a two-week rhythm."
     },
     {
       "name": "orbit-dark.webp",
       "kind": "screenshot",
-      "bytes": 80680,
-      "sha256": "70933f9abc81c551aa5758c96a3ac6ea2a2a02979a09f606b577bdc71fe87cd6",
+      "bytes": 79244,
+      "sha256": "658621e5ef99728954c7080cf8d66ce06f9e51dce47befb7b495fbd6749f124d",
       "alt": "Orbit in People: ten faces on rings around you, family on the inner ring, close friends further out and old friends on the outer ring, with lines for ties. Beside it, under Furthest away, Kenji Mori comes first, four weeks since you heard from him on a two-week rhythm."
     }
   ]

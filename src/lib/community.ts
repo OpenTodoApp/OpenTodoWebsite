@@ -223,8 +223,8 @@ export const PROJECTS: Project[] = [
     ],
     repo: 'https://github.com/giba0/buddy-for-opentodo',
     featured: true,
-    note: 'An early preview: tested on macOS, built but not yet confirmed on Windows and Linux. It needs a full-access API token and does not support end-to-end encrypted accounts.',
-    checkedOn: '2026-12-05',
+    note: 'Before 1.0 (v0.10.0): tested on macOS and Windows, built but not yet confirmed on Linux. It signs in with your email and password or a full-access API token. End-to-end encrypted accounts work once you unlock them with your passphrase, without file attachments.',
+    checkedOn: '2026-12-30',
   },
   {
     slug: 'otclip',

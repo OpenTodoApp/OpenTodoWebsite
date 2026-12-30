@@ -1,12 +1,12 @@
 {
-  "release": "1.33.0",
-  "recordedOn": "2026-12-29",
+  "release": "1.34.0",
+  "recordedOn": "2026-12-30",
   "files": [
     {
       "name": "review-rule.mp4",
       "kind": "clip",
-      "bytes": 262205,
-      "sha256": "f2080d6b26a65c00635058fb6acb6b16f1c8f48d3c8c95782834d45240826f57",
+      "bytes": 254234,
+      "sha256": "68eb40b5425e806910dc140b6267687a88987749091e30af59fadf9e3c9b5723",
       "duration": 17.7,
       "cues": [
         {
@@ -50,20 +50,20 @@
     {
       "name": "review-rule-poster.jpg",
       "kind": "poster",
-      "bytes": 28847,
-      "sha256": "463d14b5d4659e8094c46f845f752f4282b4edfe4f94731668540bb50b38e906"
+      "bytes": 28157,
+      "sha256": "8a0fb4e89d0ca5ba531743b9f6e94e14f090b576317050c051484d0a38949c44"
     },
     {
       "name": "review-rule.en.vtt",
       "kind": "captions",
       "bytes": 469,
-      "sha256": "d98b74da09eedc492faee9f877191a0707fa9c72b77d4e331fa524ba1e9c5ae6"
+      "sha256": "470e78eeb7b15e0254518b443de1c889f1c8ad01b9d728bf0f58b27912d53783"
     },
     {
       "name": "review-rule.webm",
       "kind": "webm",
-      "bytes": 282805,
-      "sha256": "dc2fce939717e052617cf0c8f203f6a7a0940386d2c7ee822b26553709dedb0e"
+      "bytes": 263434,
+      "sha256": "c12ded9c9338d7ba5603c778d2bb8b1d7fac12daeb7b4570c0281b6dc59a0b33"
     },
     {
       "name": "routine-light.webp",
