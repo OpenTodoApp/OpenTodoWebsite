@@ -1,7 +1,7 @@
 ---
 title: "Read 0.12: prices, edits and new sites"
 summary: "Read tells you when a price or a page changes, shows what was edited in an article, and finds new sites on the web. The same news comes once, and lists look better."
-publishedAt: 2026-12-30T08:26:00Z
+publishedAt: 2026-12-30T09:06:00Z
 author: raffaele
 category: read
 ---
@@ -139,6 +139,6 @@ The files of your books and PDFs are not inside the backup any more, because the
 - Notion with a real account. I tested it against a copy that behaves as its documentation says.
 - The search with a real key of Tavily, Brave or Exa. With SearXNG it works.
   <!-- no-claim -->
-- Notifications in the phone apps on a real phone. They need the new version of the apps, and they can come late: about every 15 minutes on Android, and on an iPhone it can take hours.
+- Notifications in the Android app on a real phone. They need version 0.12.0 of the app, which you find in the [release](https://github.com/OpenTodoApp/OpenTodoRead/releases/tag/v0.12.0), and they come about every 15 minutes. The iPhone app doesn't have them yet, because this version of it is not out.
 
 If you try one of these, tell me how it went, on [Discord](https://discord.gg/mmSsuCRduD) or in an [issue](https://github.com/OpenTodoApp/OpenTodoRead/issues). If you are new here, [this post](/blog/opentodo-read/) says what Read is, and there is a [demo](https://demo-read.open-todo.app).
