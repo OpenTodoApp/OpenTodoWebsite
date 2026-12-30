@@ -30,6 +30,11 @@
     "description": "A keyboard-driven terminal client for Linux, macOS and Windows, with support for end-to-end encrypted accounts."
   },
   {
+    "name": "Otterdo",
+    "url": "https://github.com/titandrive/otterdo",
+    "description": "Android home-screen widgets for tasks, habits and issues, with quick add by typing or by voice."
+  },
+  {
     "name": "techo5-opentodo",
     "url": "https://github.com/tioan/techo5-opentodo",
     "description": "Today's tasks on an Echo Show running the TECHO5 firmware."

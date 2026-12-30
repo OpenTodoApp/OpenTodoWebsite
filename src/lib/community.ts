@@ -29,6 +29,13 @@ import odotOverview from '../assets/community/odot/overview.jpg';
 import odotInbox from '../assets/community/odot/inbox.jpg';
 import odotToday from '../assets/community/odot/today.jpg';
 import odotUpcoming from '../assets/community/odot/upcoming.jpg';
+import otterdoIcon from '../assets/community/otterdo/icon.png';
+import otterdoTasks from '../assets/community/otterdo/tasks.jpg';
+import otterdoQuickAdd from '../assets/community/otterdo/quick-add.jpg';
+import otterdoYapper from '../assets/community/otterdo/yapper.jpg';
+import otterdoTask from '../assets/community/otterdo/task.jpg';
+import otterdoHabits from '../assets/community/otterdo/habits.jpg';
+import otterdoIssues from '../assets/community/otterdo/issues.jpg';
 import raycastIcon from '../assets/community/raycast/icon.png';
 import raycastQuickAdd from '../assets/community/raycast/quick-add.jpg';
 import raycastMyTasks from '../assets/community/raycast/my-tasks.jpg';
@@ -192,6 +199,40 @@ export const PROJECTS: Project[] = [
     ],
     repo: 'https://github.com/driftywinds/odot',
     checkedOn: '2026-12-05',
+  },
+  {
+    slug: 'otterdo',
+    name: 'Otterdo',
+    category: 'mobile',
+    tagline: 'Home-screen widgets for Android',
+    description:
+      'See Today, Upcoming or your Inbox on the home screen, tick tasks off, and add, edit or reschedule them without opening the app. Habits and the issues OpenTodo brings in from GitHub and other trackers have widgets of their own. It follows the theme you use in OpenTodo, custom ones included, and keeps showing the last list without a connection.',
+    highlights: [
+      'Quick add in plain words, read on the phone by OpenTodo’s own parser: “Dentist tom 930a #Home p1”',
+      'Yapper, optional: say your tasks aloud, fix them by voice, and add them once the list is right',
+      'A habits widget that shows the week or today, and logs a day with a tap',
+      'An issues widget, grouped by repository',
+      'Your OpenTodo reminders as notifications, with buttons to complete, reschedule or snooze',
+    ],
+    author: { name: 'titandrive', url: 'https://github.com/titandrive' },
+    platforms: ['Android'],
+    licence: 'AGPL-3.0',
+    icon: otterdoIcon,
+    cover: { img: otterdoTasks, alt: 'Two Otterdo widgets on an Android home screen: Today grouped by time of day, and Upcoming', caption: 'Today and Upcoming' },
+    shots: [
+      { img: otterdoTasks, alt: 'Two Otterdo widgets on an Android home screen: Today grouped by time of day, and Upcoming', caption: 'Today and Upcoming' },
+      { img: otterdoQuickAdd, alt: 'Otterdo’s quick add over the home screen, with the date, project and priority highlighted in the typed line', caption: 'Quick add', phone: true },
+      { img: otterdoYapper, alt: 'Yapper listening: one spoken sentence turned into three tasks with dates, projects and sub-tasks', caption: 'Yapper', phone: true },
+      { img: otterdoTask, alt: 'A task opened from the widget, with its date, priority, reminders, labels, deadline and project', caption: 'A task', phone: true },
+      { img: otterdoHabits, alt: 'The habits widget in five sizes, from a week of dots for each habit to a single ring', caption: 'Habits' },
+      { img: otterdoIssues, alt: 'The issues widget with open issues under their repositories', caption: 'Issues' },
+    ],
+    links: [
+      { label: 'Download the APK', href: 'https://github.com/titandrive/otterdo/releases/latest', primary: true },
+    ],
+    repo: 'https://github.com/titandrive/otterdo',
+    note: 'A first release, for Android 10 or later. It needs a server reachable over https:// and a full-access API token, and does not support end-to-end encrypted accounts. Yapper needs your own Anthropic or OpenAI API key, paid per use, and sends that company your words, your project and label names and, with Smart selection, the notes you wrote for it on your projects.',
+    checkedOn: '2026-12-30',
   },
   {
     slug: 'buddy',
