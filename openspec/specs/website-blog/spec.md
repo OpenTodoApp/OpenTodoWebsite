@@ -206,7 +206,7 @@ A blog post MAY carry interactive charts. Their figures SHALL come from a dated 
 - **THEN** the page loads no chart script and no chart data
 
 ### Requirement: A post told by the scroll
-The year in numbers MAY fill the page and move with the scroll. The page SHALL keep scrolling downwards, SHALL stand still for a visitor who asks for reduced motion and without JavaScript, with every text, link and figure still there, and SHALL not hold a part on the screen when it is taller than the window. Each held chart SHALL change with the scroll in both directions and end complete, with the last part of the scroll left for touching it. A part that moves sideways SHALL also move by touch and by keyboard. Share links SHALL be plain links to the chosen service with the text filled in, and the page SHALL load nothing from those services.
+The year in numbers MAY have a page of its own that fills the window and moves with the scroll. Its post SHALL be a normal post in the blog, with the main figures and a button to that page, and the page SHALL link back to the post. The page SHALL keep scrolling downwards, SHALL stand still for a visitor who asks for reduced motion and without JavaScript, with every text, link and figure still there, and SHALL not hold a part on the screen when it is taller than the window. Each held chart SHALL change with the scroll in both directions and end complete, with the last part of the scroll left for touching it. A part that moves sideways SHALL also move by touch and by keyboard. Share links SHALL be plain links to the chosen service with the text filled in, and the page SHALL load nothing from those services.
 
 #### Scenario: Reduced motion
 - **WHEN** a visitor who asks for reduced motion opens the post

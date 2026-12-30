@@ -1,5 +1,5 @@
 ---
-// The page of "OpenTodo’s first year was 82 days long" (year-in-numbers): the post's own words and
+// The full page of the year in numbers (year-in-numbers), opened from its post: words and
 // figures, told by the scroll over a night sky with one point for each star on GitHub. The night is
 // the app's dark palette, whatever the visitor's theme. Without JavaScript, or with reduced motion,
 // it is the same page standing still.
@@ -7,11 +7,11 @@ import Icon from '../Icon.astro';
 import { SITE } from '../../lib/site';
 import { authorOf, formatDate, isoDate, type Post } from '../../lib/blog';
 
-interface Props { post: Post }
-const { post } = Astro.props;
+interface Props { post: Post; title: string; path: string }
+const { post, title, path } = Astro.props;
 const d = post.data;
 const author = authorOf(post);
-const url = `${SITE.url}/blog/${post.id}/`;
+const url = SITE.url + path;
 const texts = [
   ['The numbers', 'OpenTodo’s first year was 82 days long: 2,835 pull requests, 398 bugs fixed, 75 contributors. The year in charts you can play with:'],
   ['The people', '75 people wrote code for OpenTodo in its first 82 days, others built eight apps around it, and it speaks 19 languages. This is their year:'],
@@ -34,8 +34,8 @@ const to = [
   <div class="yr-progress" aria-hidden="true"></div>
   <header class="yr-hero">
     <div class="yr-hero-text" data-depth="-0.35">
-      <p class="yr-byline"><a href="/blog/category/news/">News</a> <time datetime={isoDate(d.publishedAt)}>{formatDate(d.publishedAt)}</time> <span>{author.name}</span></p>
-      <h1>{d.title}</h1>
+      <p class="yr-byline"><a href={`/blog/${post.id}/`}>Back to the post</a> <time datetime={isoDate(d.publishedAt)}>{formatDate(d.publishedAt)}</time> <span>{author.name}</span></p>
+      <h1>{title}</h1>
     </div>
     <svg class="yr-ridge" data-depth="-0.22" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true"><path d="M0 190 160 96l120 74 170-128 190 150 150-86 190 120 160-104 150 82 150-60v176H0Z" /></svg>
     <svg class="yr-ridge" data-depth="-0.12" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true"><path d="M0 236 130 170l170 84 210-120 170 110 180-74 200 96 170-92 210 78v68H0Z" /></svg>

@@ -55,6 +55,7 @@ for (const c of COLLECTIONS) for (const s of slugs(c)) pages.add(entryHref(c, s)
 for (const s of slugs('templates')) pages.add(`/features/templates/${s}.json`);
 for (const c of BLOG_CATEGORIES) pages.add(`/blog/category/${c}/`);
 for (const p of posts) if (p.live) pages.add(`/blog/${p.slug}/`);
+pages.add('/blog/opentodo-2026-in-numbers/story/');
 // A series page exists once one of its parts is published (website-blog-series D3).
 for (const p of posts) if (p.live && p.series) pages.add(`/blog/series/${p.series}/`);
 // The Academy (academy D1, D3): its paths and lessons, from the content folders.
