@@ -17,11 +17,11 @@ The public website of [OpenTodo](https://github.com/OpenTodoApp/OpenTodo), live 
 - `src/layouts/Base.astro`: header, navigation (a `<details>` menu below 768 px), footer, at most one notice (`scripts/lib/notices.mjs`), preview banner, analytics.
 - `src/components/`: `Icon`, `ScreenshotFrame`, `EndCta`, and the islands `HeroDemo`, `FeatureTour`, `SyncPlayground`, `InstallTabs` (each ships its script only to pages that use it, and reads without JavaScript).
 - `src/content/`: collections (`compare`, `templates`, `guides`, `toolkit`, `blog`, plus `authors.json`); schemas and freshness rules in `src/content/schemas.mjs`.
-- `scripts/`: `fetch-bundle.mjs`, `check-content.mjs` (claim lint), `templates-check.mjs`, `og.mjs` (social cards per page, fonts in `og/fonts/`), `checks/` (links, emoji, scripts), `serve.mjs`.
+- `scripts/`: `fetch-bundle.mjs`, `image-cache.mjs` (the optimised pictures a deploy starts from), `check-content.mjs` (claim lint), `templates-check.mjs`, `og.mjs` (social cards per page, fonts in `og/fonts/`), `checks/` (links, emoji, scripts), `serve.mjs`.
 
 ## Commands
 - `npm ci`, then `npm run dev` (http://localhost:4321) or `npm run build`.
-- Checks: `npm run check`, `npm test`, `npm run check:dist`, `npm run test:browser` (after a build; one page per template and every home page, as on pull requests), `npm run test:browser:full` (every page, as on main and nightly).
+- Checks: `npm run check`, `npm test`, `npm run check:dist`, `npm run test:browser` (after a build; one page per template and every home page, as on pull requests), `npm run test:browser:full` (every page, as nightly).
 - Structure: `npm run check:structure` (after a build) checks top-level sections, the header, shared chrome, repeated `<h1>`s (allowed pairs in `structure-pairs.json`), depth, breadcrumbs and language links; report-only until `site-hubs` lands, then part of `check:dist`.
 - Templates: start the pinned app image (`docker run -p 8080:8080 -e OPENTODO_SETUP_CODE=off ghcr.io/opentodoapp/opentodo:<version>`, or `ghcr.io/pixari/opentodo` for 0.14.2 and earlier, on a fresh volume), then `OPENTODO_URL=http://127.0.0.1:8080 npm run templates:check` to import every template and refresh its screenshots.
 - Container: `docker build -t opentodo-website . && docker run -p 8080:80 opentodo-website`.

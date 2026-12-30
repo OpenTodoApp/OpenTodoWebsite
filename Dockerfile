@@ -9,7 +9,8 @@ RUN npm ci --no-audit --no-fund
 COPY . .
 # Production builds refuse preview bundles (website-platform spec).
 ENV SITE_ENV=production
-RUN npm run build
+# The pictures of the last build of main, so only new ones are encoded (scripts/image-cache.mjs).
+RUN node scripts/image-cache.mjs fetch && npm run build
 
 # 2. Serve the static output.
 # The stable branch, which gets nginx's security fixes; Dependabot moves the digest.
