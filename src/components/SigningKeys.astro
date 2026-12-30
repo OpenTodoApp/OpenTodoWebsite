@@ -1,0 +1,24 @@
+---
+// The signed web app's official keys (website-app-signing), from the pinned bundle's docs.
+// Shared by /security/#app-signing and /security/verify/. Fingerprints break anywhere so a
+// 64-character line fits at 360 px.
+interface Props { keys: { role: string; fingerprint: string; short: string }[] }
+const { keys } = Astro.props;
+---
+<dl class="signing-keys">
+  {keys.map((k) => (
+    <div data-key={k.role}>
+      <dt>{k.role === 'release' ? 'Release key' : 'Recovery key'}</dt>
+      <dd><code class="fp">{k.fingerprint}</code></dd>
+      <dd class="fp-short">Shown in the app as <code>{k.short}</code></dd>
+    </div>
+  ))}
+</dl>
+<style>
+  .signing-keys { display: grid; gap: 0.75rem; margin: 0; }
+  .signing-keys > div { border-top: 1px solid var(--border); padding-top: 0.75rem; }
+  .signing-keys dt { font-weight: 600; }
+  .signing-keys dd { margin: 0.25rem 0 0; }
+  .fp { word-break: break-all; font-size: 0.875rem; }
+  .fp-short { color: var(--muted); font-size: 0.875rem; }
+</style>
