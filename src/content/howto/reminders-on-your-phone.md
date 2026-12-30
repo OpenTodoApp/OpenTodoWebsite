@@ -2,14 +2,16 @@
 title: Get reminders on your phone when the app is closed
 query: phone reminders app closed
 summary: Turn on push notifications for the device, send a test, and read the delivery check if nothing arrives. iPhone has one extra rule.
-lastReviewed: 2026-10-15
+lastReviewed: 2026-12-30
 sources: [/docs/notifications/, /docs/install-app/]
 group: Phone and notifications
 minutes: 3
 shot: notifications
 order: 20
-related: [reminders-not-arriving-on-iphone, install-on-your-phone]
+related: [reminders-on-time-on-iphone, reminders-not-arriving-on-iphone, install-on-your-phone]
 ---
+These steps are for OpenTodo installed from the browser. With the app from the App Store, see [reminders on time in the iPhone app](/learn/library/how-tos/reminders-on-time-on-iphone/). [Reminders on time on iPhone](/docs/push-relay/)
+
 ## What you need
 
 <!-- no-claim -->
