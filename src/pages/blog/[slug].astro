@@ -7,6 +7,7 @@ import EndCta from '../../components/EndCta.astro';
 import StoryInvite from '../../components/blog/StoryInvite.astro';
 import Icon from '../../components/Icon.astro';
 import CoverImage from '../../components/blog/CoverImage.astro';
+import YearStory from '../../components/blog/YearStory.astro';
 import DevNotice from '../../components/blog/DevNotice.astro';
 import PostRow from '../../components/blog/PostRow.astro';
 import JsonLd from '../../components/JsonLd.astro';
@@ -30,11 +31,14 @@ const parts = seriesNeighbours(post, all);
 const inSeries = !!(parts.previous || parts.next);
 const prevLink = inSeries ? parts.previous : older;
 const nextLink = inSeries ? parts.next : newer;
+// The year in numbers tells its story over the whole page (year-in-numbers).
+const story = post.id === 'opentodo-2026-in-numbers';
 const og = d.cover ? (await getImage({ src: d.cover, width: 1200, height: 630, fit: 'cover', format: 'jpg' })).src : undefined;
 ---
 <Base title={d.title} description={d.summary} ogType="article" image={og} crumbs={[{ name: 'Blog', href: '/blog/' }, { name: CATEGORY_LABELS[d.category], href: categoryUrl(d.category) }, { name: d.title, href: `/blog/${post.id}/` }]}>
   <link slot="head" rel="alternate" type="application/rss+xml" title="OpenTodo blog" href="/blog/feed.xml" />
   <JsonLd slot="head" data={{ '@type': 'BlogPosting', headline: d.title, description: d.summary, datePublished: isoDate(d.publishedAt), ...(d.updatedAt && { dateModified: isoDate(d.updatedAt) }), inLanguage: 'en', author: { '@type': 'Person', name: author.name, ...(author.url && { url: author.url }) }, publisher: { '@type': 'Organization', name: 'OpenTodo', url: SITE.url }, mainEntityOfPage: `${SITE.url}/blog/${post.id}/`, ...(og && { image: new URL(og, SITE.url).href }), articleSection: CATEGORY_LABELS[d.category] }} />
+  {story ? <YearStory post={post}><Content /></YearStory> : (
   <article>
     <header class="post-head">
       <div class="wrap">
@@ -84,6 +88,7 @@ const og = d.cover ? (await getImage({ src: d.cover, width: 1200, height: 630, f
       </div>
     </div>
   </article>
+  )}
   {related.length > 0 && (
     <section class="post-related" aria-labelledby="related-title">
       <div class="wrap">
