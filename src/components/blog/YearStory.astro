@@ -1,0 +1,246 @@
+---
+// The full page of the year in numbers (year-in-numbers), opened from its post: words and
+// figures, told by the scroll over a night sky with one point for each star on GitHub. The night is
+// the app's dark palette, whatever the visitor's theme. Without JavaScript, or with reduced motion,
+// it is the same page standing still.
+import Icon from '../Icon.astro';
+import { SITE } from '../../lib/site';
+import { authorOf, formatDate, isoDate, type Post } from '../../lib/blog';
+
+interface Props { post: Post; title: string; path: string }
+const { post, title, path } = Astro.props;
+const d = post.data;
+const author = authorOf(post);
+const url = SITE.url + path;
+const texts = [
+  ['The numbers', 'OpenTodo’s first year was 82 days long: 2,835 pull requests, 398 bugs fixed, 75 contributors. The year in charts you can play with:'],
+  ['The people', '75 people wrote code for OpenTodo in its first 82 days, others built eight apps around it, and it speaks 19 languages. This is their year:'],
+  ['The app', 'I like OpenTodo, a free, open-source to-do app you can run on your own server. This is what its first year looked like:'],
+];
+const first = texts[0][1];
+const both = encodeURIComponent(`${first} ${url}`);
+const t = encodeURIComponent(first), u = encodeURIComponent(url);
+const to = [
+  ['x', 'X', `https://x.com/intent/post?text=${t}&url=${u}`],
+  ['bluesky', 'Bluesky', `https://bsky.app/intent/compose?text=${both}`],
+  ['linkedin', 'LinkedIn', `https://www.linkedin.com/sharing/share-offsite/?url=${u}`],
+  ['reddit', 'Reddit', `https://www.reddit.com/submit?title=${t}&url=${u}`],
+  ['whatsapp', 'WhatsApp', `https://wa.me/?text=${both}`],
+  ['email', 'Email', `mailto:?subject=${encodeURIComponent('OpenTodo’s first year')}&body=${both}`],
+];
+---
+<article class="yr" data-theme="dark">
+  <div class="yr-night" aria-hidden="true"><canvas class="yr-sky"></canvas></div>
+  <div class="yr-progress" aria-hidden="true"></div>
+  <header class="yr-hero">
+    <div class="yr-hero-text" data-depth="-0.35">
+      <p class="yr-byline"><a href={`/blog/${post.id}/`}>Back to the post</a> <time datetime={isoDate(d.publishedAt)}>{formatDate(d.publishedAt)}</time> <span>{author.name}</span></p>
+      <h1>{title}</h1>
+    </div>
+    <svg class="yr-ridge" data-depth="-0.22" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true"><path d="M0 190 160 96l120 74 170-128 190 150 150-86 190 120 160-104 150 82 150-60v176H0Z" /></svg>
+    <svg class="yr-ridge" data-depth="-0.12" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true"><path d="M0 236 130 170l170 84 210-120 170 110 180-74 200 96 170-92 210 78v68H0Z" /></svg>
+    <svg class="yr-ridge" data-depth="0" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true"><path d="M0 282c180-60 330-30 520-14s330-58 520-30 280 44 400 14v68H0Z" /></svg>
+  </header>
+  <div class="yr-body prose"><slot /></div>
+  <section class="yr-end" aria-labelledby="yr-end-title">
+    <div class="yr-sun" data-depth="-0.45" data-from="end" aria-hidden="true"></div>
+    <svg class="yr-ridge" data-depth="-0.14" data-from="end" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true"><path d="M0 190 160 96l120 74 170-128 190 150 150-86 190 120 160-104 150 82 150-60v176H0Z" /></svg>
+    <svg class="yr-ridge" data-depth="0" viewBox="0 0 1440 320" preserveAspectRatio="none" aria-hidden="true"><path d="M0 236 130 170l170 84 210-120 170 110 180-74 200 96 170-92 210 78v68H0Z" /></svg>
+    <div class="yr-end-text">
+      <h2 id="yr-end-title">The next year will be a whole one</h2>
+      <p>Thank you for this short one.</p>
+      <div class="yr-cta">
+        <a class="yr-big yr-main" href="/"><Icon name="arrow-right" size={22} /> See OpenTodo</a>
+        <a class="yr-big" href={SITE.appRepo}><Icon name="star" size={22} /> Star it on GitHub</a>
+      </div>
+    </div>
+  </section>
+  <section class="yr-share" data-share={url} aria-labelledby="yr-share-title">
+    <div>
+      <h2 id="yr-share-title">Share this year</h2>
+      <fieldset>
+        <legend>Choose a text</legend>
+        {texts.map(([name, text], i) => (
+          <label><input type="radio" name="share-text" value={text} checked={i === 0} /><span><b>{name}</b>{text}</span></label>
+        ))}
+      </fieldset>
+      <p class="yr-to">
+        {to.map(([id, name, href]) => <a data-to={id} href={href}>{name}</a>)}
+        <button type="button" hidden><Icon name="copy" size={18} /> <span>Copy text and link</span></button>
+      </p>
+    </div>
+  </section>
+</article>
+
+<style is:global>
+  .yc { --c0: var(--ot-chart-base); --c1: var(--ot-hue-orange-solid); --c2: var(--ot-hue-blue-solid); }
+  .yc .yc-tabs { display: flex; flex-wrap: wrap; gap: 0.375rem; margin-bottom: 1rem; }
+  .yc .yc-btn { font: inherit; font-size: 0.9375rem; font-weight: 550; min-height: 44px; padding: 0 0.875rem; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--bg); color: var(--strong); cursor: pointer; }
+  .yc .yc-btn[aria-pressed="true"] { background: var(--strong); border-color: var(--strong); color: var(--bg); }
+  .yc :focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+  .yc .yc-read { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.75rem; margin: 0; min-height: 4rem; line-height: 1.5; color: var(--muted); font-size: 1rem; }
+  .yc .yc-read b { font-size: 2.75rem; line-height: 1.15; font-weight: 680; letter-spacing: -0.035em; color: var(--strong); }
+  .yc .yc-bars, .yc .yc-axis { display: grid; grid-template-columns: repeat(13, minmax(0, 1fr)); }
+  .yc .yc-bars { height: 300px; border-bottom: 1px solid var(--border); }
+  .yc .yc-bar { all: unset; box-sizing: border-box; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: 2px; height: 100%; cursor: pointer; border-radius: 6px 6px 0 0; }
+  .yc .yc-bar:focus-visible { outline: 2px solid var(--focus); }
+  .yc .yc-bar.on { background: var(--sel); }
+  .yc .yc-bar span { width: min(24px, 72%); transition: height 0.3s; }
+  .yc .yc-bar .top { border-radius: 4px 4px 0 0; }
+  .yc .yc-axis { margin-top: 0.375rem; font-size: 0.8125rem; color: var(--muted); }
+  .yc .yc-axis span { display: flex; justify-content: center; white-space: nowrap; }
+  .post-prose .yc .yc-legend { display: flex; flex-wrap: wrap; gap: 0 1.125rem; margin: 0.625rem 0 0; padding: 0; list-style: none; font-size: 0.875rem; color: var(--muted); }
+  .yc .yc-legend i { display: inline-block; width: 10px; height: 10px; margin-right: 0.4rem; border-radius: 3px; }
+  .yc svg { display: block; width: 100%; overflow: visible; touch-action: pan-y; }
+  .yc svg text { font: 13px var(--font); fill: var(--muted); }
+  .yc input[type="range"] { width: 100%; height: 44px; margin: 0; accent-color: var(--accent-text); }
+  .yc .yc-detail { min-height: 5.5rem; margin-top: 0.75rem; padding-top: 0.75rem; border-top: 1px solid var(--border); overflow-wrap: anywhere; }
+  .yc .yc-detail p { margin: 0; font-size: 0.875rem; color: var(--muted); }
+  .yc .yc-play { display: flex; align-items: center; gap: 0.875rem; margin-bottom: 0.5rem; }
+  .post-prose .yc-names { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 1rem; margin: 0; padding: 0; list-style: none; line-height: 1.35; }
+  .yc-names li { margin: 0; max-width: 100%; }
+  .post-prose .yc-names a { display: inline-block; padding: 5px 0; color: var(--strong); font-weight: 560; text-decoration: none; overflow-wrap: anywhere; transition: opacity 0.3s; }
+  .post-prose .yc-names a:hover { color: var(--accent-text); text-decoration: underline; }
+  .yc summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-size: 0.9375rem; font-weight: 550; }
+  .yc-scroll { overflow-x: auto; }
+  .post-prose .yc table { margin: 0; font-size: 0.875rem; font-variant-numeric: tabular-nums; }
+  .post-prose .yc :is(th, td) { padding: 0.45rem 0.5rem; }
+  .post-prose .yc td, .post-prose .yc thead th:not(:first-child) { text-align: right; white-space: nowrap; }
+  .post-prose .yc thead th { white-space: normal; }
+  .yc tbody th { font-weight: 450; }
+  .yc-money .t :is(th, td) { font-weight: 650; }
+  @media (prefers-reduced-motion: reduce) { .yc * { transition: none !important; } }
+  @media (max-width: 599px) { .yc .yc-axis span:nth-child(even) { visibility: hidden; } .yc .yc-btn { padding: 0 0.7rem; font-size: 0.875rem; } }
+
+  /* ------------------------------------------------------------ the night */
+  .yr { --bg: var(--ot-canvas); --surface: var(--ot-surface); --sel: var(--ot-selected); --text: var(--ot-text); --strong: var(--ot-text-strong); --muted: var(--ot-muted); --border: var(--ot-border); --line: var(--ot-border); --accent-text: var(--ot-accent-text); --focus: var(--ot-focus); --pins: 0;
+    color-scheme: dark; position: relative; background: var(--bg); color: var(--text); overflow-x: clip; }
+  .yr > .yr-night { position: absolute; inset: 0; pointer-events: none; }
+  .yr-sky { position: sticky; top: 0; display: block; width: 100%; height: 100vh; height: 100lvh; }
+  .yr > :not(.yr-night) { position: relative; }
+  .yr .yr-progress { position: fixed; z-index: 60; top: 0; left: 0; width: 100%; height: 3px; background: var(--accent-text); transform-origin: 0 0; transform: scaleX(0); }
+  .yr-hero { height: calc(100vh - var(--header-h)); height: calc(100svh - var(--header-h)); min-height: 30rem; overflow: hidden; display: grid; place-items: center; text-align: center; padding: 0 var(--gutter) clamp(9rem, 24vw, 15rem); }
+  .yr-hero h1 { max-width: 13ch; margin: 0 auto; font-size: clamp(2.75rem, min(9.5vw, 14vh), 7.5rem); line-height: 0.98; letter-spacing: -0.05em; font-weight: 720; color: var(--strong); text-wrap: balance; }
+  .yr-byline { margin: 0 0 1.25rem; font-size: 0.9375rem; color: var(--muted); display: flex; gap: 0 1rem; flex-wrap: wrap; justify-content: center; }
+  .yr-byline a { color: var(--accent-text); }
+  .yr-ridge { position: absolute; left: 0; bottom: -1px; width: 100%; height: clamp(8rem, 19vw, 17rem); will-change: transform; }
+  .yr-hero .yr-ridge:nth-of-type(1) { fill: color-mix(in oklab, var(--ot-canvas) 62%, var(--ot-hue-indigo-solid)); }
+  .yr-hero .yr-ridge:nth-of-type(2) { fill: color-mix(in oklab, var(--ot-canvas) 80%, var(--ot-hue-blue-solid)); }
+  .yr-hero .yr-ridge:nth-of-type(3) { fill: var(--ot-canvas); }
+  .yr-body { max-width: none; text-shadow: 0 0 5px var(--bg), 0 0 5px var(--bg), 0 0 10px var(--bg); font-size: 1.125rem; line-height: 1.7; }
+  .yr-body section > *, .yr-stage > * { max-width: 46rem; margin-inline: auto; }
+  .yr-body section { padding: clamp(3.5rem, 9vw, 7rem) var(--gutter); }
+  .yr-body section.yr-text { padding-block: clamp(2rem, 6vw, 4.5rem); }
+  .yr-body h2, .yr-end h2 { font-size: clamp(2rem, 5.2vw, 3.5rem); line-height: 1.05; letter-spacing: -0.04em; font-weight: 700; margin: 0 auto 1.25rem; color: var(--strong); text-wrap: balance; }
+  .yr-body h3 { font-size: 1.5rem; margin: 3.5rem auto 0.75rem; color: var(--strong); }
+  .yr-body a:not(.yc-names a, .yr-rail a) { color: var(--accent-text); }
+  .yr-body figure { margin-block: 1.75rem 0; }
+  .yr-body figcaption { font-size: 0.9375rem; color: var(--muted); }
+  .yr-body section.yr-words { padding-block: clamp(5rem, 18vh, 11rem); }
+  .yr-body .yr-story { max-width: 60rem; }
+  .yr-story p { font-size: clamp(1.6rem, 4.6vw, 3.25rem); line-height: 1.25; letter-spacing: -0.03em; font-weight: 600; color: var(--strong); margin: 0; }
+  .moves .yr-story span { opacity: 0.45; transition: opacity 0.35s; }
+  .moves .yr-story span.on { opacity: 1; }
+  .yc-moment { display: none; }
+  .yr .yc table { width: 100%; border-collapse: collapse; margin: 0; font-size: 0.875rem; font-variant-numeric: tabular-nums; }
+  .yr .yc :is(th, td) { padding: 0.45rem 0.5rem; border-top: 1px solid var(--border); text-align: left; background: none; }
+  .yr .yc td, .yr .yc thead th:not(:first-child) { text-align: right; }
+  .yr .yc .yc-names, .yr .yc .yc-legend { display: flex; flex-wrap: wrap; margin: 0.5rem 0 0; padding: 0; list-style: none; }
+  .yr .yc .yc-legend { gap: 0 1.125rem; font-size: 0.875rem; }
+  .yr .yc .yc-names { gap: 0 1rem; align-items: baseline; line-height: 1.35; }
+  .yr .yc-names a { display: inline-block; padding: 5px 0; color: var(--strong); font-weight: 560; text-decoration: none; overflow-wrap: anywhere; transition: opacity 0.3s; }
+  .yr .yc-names a:hover { color: var(--accent-text); text-decoration: underline; }
+  .yr .yc-names a { transition: opacity 0.35s, transform 0.35s cubic-bezier(0.2, 0.7, 0.2, 1.4); }
+  .yr .yc-names a.off:not(:focus-visible) { opacity: 0; transform: scale(0.5); }
+  .yr .yc-btn[aria-pressed="true"] { background: var(--accent-text); border-color: var(--accent-text); color: var(--ot-canvas); }
+  .yr .yc .yc-money td { white-space: normal; }
+  .yr summary { min-height: 44px; display: list-item; padding-block: 0.625rem; cursor: pointer; font-size: 1rem; font-weight: 600; color: var(--strong); }
+  .yr-how ul { font-size: 0.9375rem; line-height: 1.6; color: var(--muted); }
+  .yr-how b { color: var(--strong); }
+  .yr .yc :is(tbody th) { white-space: nowrap; }
+  .yr .yc .yc-money th { white-space: normal; }
+  /* sideways */
+  .yr-body .yr-rail { max-width: none; overflow-x: auto; margin-inline: calc(var(--gutter) * -1); padding: 1.5rem max(var(--gutter), calc((100vw - 46rem) / 2)) 1rem; scrollbar-width: thin; scrollbar-color: var(--ot-line-strong) transparent; }
+  .yr-rail ol { display: flex; gap: 1.25rem; width: max-content; margin: 0; padding: 0; list-style: none; }
+  .yr-rail li { width: min(19rem, 76vw); margin: 0; }
+  .yr-rail a { position: relative; box-sizing: border-box; display: flex; flex-direction: column; gap: 0.25rem; height: 100%; min-height: 19rem; padding: 1.5rem; border: 1px solid var(--border); border-radius: 20px; background: color-mix(in srgb, var(--surface) 88%, transparent); color: var(--text); text-decoration: none; line-height: 1.45; transition: border-color 0.2s, transform 0.2s; }
+  .yr-rail a:hover { border-color: var(--accent-text); transform: translateY(-4px); }
+  .yr-rail time { font-size: 0.9375rem; color: var(--accent-text); font-weight: 600; }
+  .yr-rail img { width: 72px; height: 72px; margin: 1rem 0 0.75rem; border: 0; border-radius: 16px; }
+  .yr-rail strong { font-size: 1.375rem; line-height: 1.2; letter-spacing: -0.02em; color: var(--strong); }
+  .yr-rail span { font-size: 1rem; color: var(--muted); }
+  .yr-rail small { margin-top: auto; padding-top: 0.75rem; font-size: 0.9375rem; color: var(--text); }
+  .yr-rail .yr-next a { justify-content: center; border-style: dashed; }
+  .yr-rail .yr-next strong { font-size: 2.5rem; }
+  /* languages */
+  .yr-body .yr-lang { max-width: 70rem; margin: 2.5rem auto; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(8.5rem, 1fr)); gap: 2rem 1.25rem; }
+  @media (min-width: 640px) { .yr-body .yr-lang { grid-template-columns: repeat(auto-fill, minmax(12rem, 1fr)); } }
+  .yr-lang li { margin: 0; display: flex; flex-direction: column; line-height: 1.35; }
+  .yr-lang b { white-space: nowrap; font-size: clamp(1.6rem, 3vw, 2.25rem); letter-spacing: -0.03em; font-weight: 680; color: var(--strong); }
+  .yr-lang [lang="ar"] { align-self: flex-start; }
+  .yr-lang span { font-size: 1rem; }
+  .yr-lang time { font-size: 0.875rem; color: var(--muted); }
+  .yr-word { display: none; }
+  .moves .yr-word-pin h2 { text-align: center; }
+  .moves .yr-word { text-align: center; line-height: 1.2; }
+  .yr-word b { display: block; font-size: clamp(3.75rem, min(19vw, 34vh), 15rem); line-height: 1.15; letter-spacing: -0.05em; font-weight: 720; color: var(--strong); white-space: nowrap; }
+  .yr-word p { margin: 0.5rem 0 0; font-size: clamp(1.25rem, 3vw, 1.75rem); font-weight: 600; color: var(--accent-text); }
+  .yr-word .yr-said { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.25rem 1.25rem; max-width: 52rem; margin: clamp(1.5rem, 6vh, 3.5rem) auto 0; font-size: 1.0625rem; color: var(--strong); }
+  .yr-said span { opacity: 0; transform: translateY(12px); transition: opacity 0.35s, transform 0.35s; }
+  .yr-said .on { opacity: 1; transform: none; }
+  .moves .rise { opacity: 0; transform: translateY(28px); transition: opacity 0.7s, transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1); }
+  .moves .rise.in { opacity: 1; transform: none; }
+  /* sunrise */
+  .yr-end { overflow: hidden; min-height: 150vh; box-sizing: border-box; padding: 24vh var(--gutter) clamp(26rem, 66vw, 46rem); text-align: center; background: linear-gradient(to bottom, transparent, color-mix(in oklab, var(--ot-canvas) 55%, var(--ot-hue-indigo-solid)) 34%, color-mix(in oklab, var(--ot-hue-indigo-solid) 45%, var(--ot-hue-orange-solid)) 64%, var(--ot-hue-orange-solid) 84%); }
+  .yr-end .yr-ridge { height: clamp(13rem, 36vw, 28rem); fill: color-mix(in oklab, var(--ot-canvas) 70%, var(--ot-hue-indigo-solid)); }
+  .yr-end .yr-ridge ~ .yr-ridge { height: clamp(7rem, 20vw, 16rem); fill: var(--ot-canvas); }
+  .yr-sun { position: absolute; left: 50%; bottom: clamp(7rem, 19vw, 15rem); width: clamp(11rem, 28vw, 21rem); aspect-ratio: 1; margin-left: calc(clamp(11rem, 28vw, 21rem) / -2); border-radius: 50%; background: var(--ot-coffee); box-shadow: 0 0 120px 40px color-mix(in srgb, var(--ot-coffee) 45%, transparent); }
+  .yr-end-text { position: relative; max-width: 46rem; margin-inline: auto; }
+  .yr-end-text p { font-size: 1.375rem; margin: 0; color: var(--strong); }
+  .yr-cta { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.875rem; margin-top: 2rem; }
+  .yr-big { display: inline-flex; align-items: center; justify-content: center; gap: 0.625rem; min-height: 64px; padding: 0 2rem; border: 2px solid var(--strong); border-radius: 999px; background: var(--ot-canvas); color: var(--strong); font-size: 1.25rem; font-weight: 650; text-decoration: none; transition: transform 0.2s; }
+  .yr-big:hover { transform: translateY(-3px); }
+  .yr-main { background: var(--strong); color: var(--ot-canvas); }
+  .yr-share { padding: 2rem var(--gutter) 5rem; background: var(--ot-canvas); }
+  .yr-share > div { max-width: 46rem; margin-inline: auto; }
+  .yr-share h2 { margin: 0 0 0.75rem; font-size: 2rem; letter-spacing: -0.03em; color: var(--strong); }
+  .yr-share fieldset { border: 0; margin: 0; padding: 0; display: grid; gap: 0.5rem; }
+  .yr-share legend { padding: 0; margin-bottom: 0.5rem; color: var(--muted); font-size: 0.9375rem; }
+  .yr-share label { display: block; cursor: pointer; }
+  .yr-share input { position: absolute; opacity: 0; }
+  .yr-share label span { display: block; padding: 0.625rem 0.875rem; border: 1px solid var(--border); border-radius: 12px; font-size: 0.9375rem; line-height: 1.45; color: var(--muted); }
+  .yr-share label b { margin-right: 0.5rem; color: var(--strong); }
+  .yr-share input:checked + span { border-color: var(--accent-text); background: var(--ot-selected); color: var(--text); }
+  .yr-share input:focus-visible + span { outline: 2px solid var(--focus); outline-offset: 2px; }
+  .yr-to { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.875rem 0 0; }
+  .yr-to a, .yr-to button { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 44px; padding: 0 1.125rem; border: 1px solid var(--ot-line-strong); border-radius: 999px; background: var(--ot-canvas); color: var(--strong); font: inherit; font-size: 1rem; font-weight: 600; text-decoration: none; cursor: pointer; }
+  .yr-to [hidden] { display: none; }
+  .yr-to a:hover, .yr-to button:hover { border-color: var(--accent-text); }
+  /* the parts the scroll holds still */
+  @media (min-height: 480px) {
+    .yr.moves { --pins: 1; }
+    .moves .yr-pin:not(.loose) { height: 340vh; padding-block: 0; }
+    .moves .yr-weeks:not(.loose) { height: 560vh; }
+    .moves .yr-bugs:not(.loose), .moves .yr-word-pin:not(.loose) { height: 420vh; }
+    .moves .yr-word { display: block; }
+    .moves .yr-word-pin ~ .yr-langs .yr-lang { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); }
+    .moves .yr-pin:not(.loose) .yr-stage { position: sticky; top: var(--header-h); height: calc(100vh - var(--header-h)); height: calc(100svh - var(--header-h)); display: flex; flex-direction: column; justify-content: center; }
+    .moves .yr-stage > * { width: 100%; }
+    .moves .yr-stage .yr-rail { width: 100vw; margin-inline: calc(50% - 50vw); }
+    .moves .yr-stage h2 { margin-bottom: 0.75rem; }
+    .moves .yr-stage figure { margin-top: 0; }
+    .moves .yr-stage details { display: none; }
+    .moves .yr-stage .yc-bars { height: clamp(120px, min(38vh, calc(100svh - 30rem)), 400px); }
+    .moves .yr-stage [data-yc="bugs"] svg { height: clamp(200px, calc(100svh - 33rem), 460px); }
+    .moves .yr-pin:not(.loose) figcaption { font-size: 0.875rem; margin-top: 0.5rem; }
+    .moves .yr-stage .yc-names a { padding-block: 2px; }
+    .moves .loose [data-yc="people"] .yc-read { position: sticky; z-index: 1; top: var(--header-h); padding-block: 0.5rem; background: var(--bg); }
+    .moves .yr-stage .yc-moment { display: block; min-height: 1.7em; margin: 0.5rem 0 0; font-size: 1.125rem; font-weight: 600; color: var(--accent-text); }
+  }
+  @media (min-width: 900px) { .yr-body .yr-stage { max-width: none; } .yr-stage > * { max-width: 62rem !important; } .yr-body .yr-rail, .yr-word { max-width: none !important; } }
+  @media (max-width: 599px) { .yr-body { font-size: 1.0625rem; } .moves .yr-stage h2 { font-size: 1.75rem; } .moves .yr-stage :is([data-yc="weeks"], [data-yc="bugs"]) .yc-read { min-height: 6.25rem; align-content: flex-start; } .moves .yr-stage .yc-moment { min-height: 3.4em; } .moves .yr-stage .yc-btn { min-height: 44px; padding: 0 0.6rem; } .yr-big { width: 100%; } }
+  @media (prefers-reduced-motion: reduce) { .yr * { transition: none !important; } }
+</style>
+<script>
+  import '../../scripts/year-charts';
+</script>
