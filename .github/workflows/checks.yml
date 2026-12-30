@@ -1,8 +1,8 @@
 # Website checks (website-platform design D6, ci-fast-checks).
 #
-# Every page in the browser on main, nightly and on demand; on a pull request one page
-# of every template and every home page (D1), or for a change to content alone the
-# pages it changed (D2). The image only builds on a pull request that touches what
+# Every page in the browser nightly and on demand (faster-deploys D2); on a pull request
+# and on main one page of every template and every home page (D1), or for a pull request
+# that changes content alone the pages it changed (D2). The image only builds on a pull request that touches what
 # goes into it (D3). A failed night opens or updates one issue labelled ci-nightly (D4).
 name: Website checks
 
@@ -52,7 +52,7 @@ jobs:
             echo "content_only=false" >> "$GITHUB_OUTPUT"
           fi
           # What goes into the image: its build, the server configuration, the packages and the build configuration.
-          if grep -qE '^(Dockerfile|\.dockerignore|nginx\.conf|package(-lock)?\.json|bundle\.json|astro\.config\.mjs|og/|scripts/(fetch-bundle\.mjs|og\.mjs|og/|lib/bundle\.mjs|lib/brand\.mjs)|\.github/workflows/checks\.yml)' "$RUNNER_TEMP/files.txt"; then
+          if grep -qE '^(Dockerfile|\.dockerignore|nginx\.conf|package(-lock)?\.json|bundle\.json|astro\.config\.mjs|og/|scripts/(fetch-bundle\.mjs|image-cache\.mjs|og\.mjs|og/|lib/bundle\.mjs|lib/brand\.mjs)|\.github/workflows/checks\.yml)' "$RUNNER_TEMP/files.txt"; then
             echo "docker=true" >> "$GITHUB_OUTPUT"
           else
             echo "docker=false" >> "$GITHUB_OUTPUT"
@@ -62,7 +62,7 @@ jobs:
   site:
     needs: changes
     runs-on: ubuntu-24.04 # Playwright 1.56 has no Chromium for ubuntu-26.04 (ubuntu-latest since 2026-11)
-    # The run of every page (main, nightly) visits the Docs too since the site builds them (docs-in-site-layout).
+    # The run of every page (nightly) visits the Docs too since the site builds them (docs-in-site-layout).
     timeout-minutes: 55
     permissions:
       contents: read
@@ -108,6 +108,17 @@ jobs:
         run: npm run build
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      # What the next deploys start from (faster-deploys D1); the image-cache job publishes it.
+      - name: Pack the optimised images
+        if: github.event_name == 'push'
+        run: node scripts/image-cache.mjs pack "$RUNNER_TEMP/astro-assets.tar"
+      - name: Upload the optimised images
+        if: github.event_name == 'push'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: astro-assets
+          path: ${{ runner.temp }}/astro-assets.tar
+          retention-days: 1
       - name: astro check
         run: npm run check
       - name: Links, emoji icons, third-party scripts
@@ -130,7 +141,7 @@ jobs:
           CONTENT_ONLY: ${{ needs.changes.outputs.content_only }}
           HASHES: ${{ runner.temp }}/page-hashes.json
         run: |
-          if [ "$EVENT" != pull_request ]; then
+          if [ "$EVENT" = schedule ] || [ "$EVENT" = workflow_dispatch ]; then
             mode=all; why="every page"
           elif [ "$CONTENT_ONLY" = true ] && [ -f "$HASHES" ]; then
             node scripts/checks/pages.mjs changed "$HASHES" > "$RUNNER_TEMP/pages.txt"
@@ -184,6 +195,32 @@ jobs:
           name: playwright-report
           path: playwright-report/
           retention-days: 14
+
+  # The archive the Dockerfile starts from, on the release `image-cache` (faster-deploys D1).
+  # A job of its own, so nothing installed from npm runs beside the token that writes releases.
+  image-cache:
+    name: Publish the optimised images
+    needs: site
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: astro-assets
+      - name: Upload when it changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          new="sha256:$(sha256sum astro-assets.tar | cut -d' ' -f1)"
+          old=$(gh api "repos/$GH_REPO/releases/tags/image-cache" --jq '.assets[] | select(.name == "astro-assets.tar") | .digest' || true)
+          if [ "$new" = "$old" ]; then echo "unchanged"; exit 0; fi
+          gh release view image-cache >/dev/null 2>&1 || gh release create image-cache --prerelease --latest=false --title "Image cache" \
+            --notes "The optimised pictures of the last build of main. The Dockerfile starts from them, so a deploy encodes only new ones. Not a release of the website."
+          gh release upload image-cache astro-assets.tar --clobber
 
   docker:
     needs: changes

@@ -6,7 +6,7 @@ Defines how the OpenTodo website is built, where its facts about the app come fr
 ## Requirements
 
 ### Requirement: Static build and deploy
-The site SHALL build to static files and SHALL be served by a single container listening on one port, deployable by pointing Coolify at this repository with no environment variables required. A build SHALL fail rather than deploy a page that did not render.
+The site SHALL build to static files and SHALL be served by a single container listening on one port, deployable by pointing Coolify at this repository with no environment variables required. A build SHALL fail rather than deploy a page that did not render. The container build SHALL start from the pictures the last build of the main branch optimised, published by the checks, and SHALL encode only the ones it lacks; when they cannot be fetched it SHALL encode every picture and still succeed.
 
 #### Scenario: Deploy from a fresh clone
 - **WHEN** the container is built from a fresh clone of the main branch
@@ -15,6 +15,14 @@ The site SHALL build to static files and SHALL be served by a single container l
 #### Scenario: Broken page
 - **WHEN** a page fails to render during the build
 - **THEN** the build fails, names the page and produces no image
+
+#### Scenario: A deploy that adds one picture
+- **WHEN** a post with one new picture merges and the container is built
+- **THEN** only that picture is encoded, and every other one is reused from the last build of main
+
+#### Scenario: The published pictures are missing
+- **WHEN** the container is built and the published pictures cannot be downloaded
+- **THEN** the build says so, encodes every picture and serves the same site
 
 ### Requirement: App facts come from a released site bundle
 The version, documentation, screenshots, colour tokens, icons, changelog and supported import formats shown by the site SHALL come from the app's site bundle of one pinned release, recorded in the repository. A preview build MAY use a bundle from the app's main branch or a local folder, and SHALL then mark every page as a preview. Production builds SHALL refuse a bundle that is not attached to a release.
@@ -99,7 +107,7 @@ Every pull request and every build of the main branch SHALL run checks that fail
 - an hreflang alternate that is not built, is not reciprocal or lacks an x-default
 - a page that is not marked noindex and is missing from the sitemap
 
-The checks that need a browser (accessibility, horizontal scrolling and the pass without JavaScript) SHALL visit every page on the main branch, in a nightly run and in a manual run. On a pull request they SHALL visit one page of every page template, every page of the home page in each language, and every page no template accounts for, derived from the templates and the built pages on each run so that a new template is included without a change to the checks. When a pull request changes only Markdown and images of the site's content, they SHALL instead visit the pages whose HTML differs from the last recorded build of the main branch, or the template set when no build is recorded. A failed nightly run SHALL open or update one issue, and the next green nightly run SHALL close it.
+The checks that need a browser (accessibility, horizontal scrolling and the pass without JavaScript) SHALL visit every page in a nightly run and in a manual run. On a pull request and on the main branch they SHALL visit one page of every page template, every page of the home page in each language, and every page no template accounts for, derived from the templates and the built pages on each run so that a new template is included without a change to the checks. When a pull request changes only Markdown and images of the site's content, they SHALL instead visit the pages whose HTML differs from the last recorded build of the main branch, or the template set when no build is recorded. A failed nightly run SHALL open or update one issue, and the next green nightly run SHALL close it.
 
 #### Scenario: Third-party script added
 - **WHEN** a change adds a script loaded from another origin than the site or the self-hosted analytics
@@ -119,7 +127,7 @@ The checks that need a browser (accessibility, horizontal scrolling and the pass
 
 #### Scenario: A new blog post
 - **WHEN** a pull request only adds a post's Markdown and images
-- **THEN** the browser checks visit the post and the pages that list it, and every page again once it merges
+- **THEN** the browser checks visit the post and the pages that list it, and the nightly run visits every page
 
 #### Scenario: A red night
 - **WHEN** the nightly run fails on a page
