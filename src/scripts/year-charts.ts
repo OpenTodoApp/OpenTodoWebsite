@@ -11,6 +11,14 @@ const REPOS = ['OpenTodo', 'OpenTodoFamily', 'OpenTodoRead'];
 const START = '2026-10-10';
 const LAST = 81;
 const TICKS: [number, string][] = [[0, '10 Oct'], [22, '1 Nov'], [52, '1 Dec']];
+/** Where the scroll stands, 0 to 1, and whether the part is held on the screen while it runs. */
+type Reveal = (p: number, held: boolean) => void;
+const HOLD = 0.9; // a held part is done after nine tenths; the last one is for touching the finished chart
+const LEAD = 0.4; // and starts a little before it is held, so that no chart arrives empty
+const isHeld = (pin: Element | null) => !!pin && !!pin.closest('.moves') && !pin.classList.contains('loose') && getComputedStyle(pin).getPropertyValue('--pins').trim() === '1';
+const run = (pin: Element) => (pin.getBoundingClientRect().height - innerHeight) * HOLD + innerHeight * LEAD;
+/** Scrolls to where a held part stands at `p`: the part does not move, only what it shows. */
+const goTo = (pin: Element, p: number) => scrollTo({ top: scrollY + pin.getBoundingClientRect().top - innerHeight * LEAD + p * run(pin), behavior: 'instant' });
 const figure = (name: string) => document.querySelector<HTMLElement>(`[data-yc="${name}"]`);
 const fmt = (n: number) => n.toLocaleString('en-GB');
 const sum = (a: number[]) => a.reduce((x, y) => x + y, 0);
@@ -60,6 +68,8 @@ function weeks(fig: HTMLElement) {
     people: ['New contributors', 'people with a first merged pull request', 'person with a first merged pull request'],
     releases: ['Releases', 'releases', 'release'],
   };
+  const KEYS = Object.keys(names) as Key[];
+  const ENDS = [0.36, 0.52, 0.68, 0.84, 1]; // how far the scroll is when each count is done
   let key: Key = 'prs';
   let pinned: number | null = null;
   let shown = 13; // weeks drawn so far, while the page scrolls
@@ -106,16 +116,26 @@ function weeks(fig: HTMLElement) {
     pinned = null;
     show(null);
   }
-  const buttons = (Object.keys(names) as Key[]).map((k) => [k, button(names[k][0], () => { key = k; draw(); })] as const);
+  const buttons = KEYS.map((k) => [k, button(names[k][0], () => {
+    const pin = fig.closest('.yr-pin');
+    if (pin && isHeld(pin)) goTo(pin, ENDS[KEYS.indexOf(k)] - 0.02);
+    else { key = k; shown = 13; draw(); }
+  })] as const);
   tabs.append(...buttons.map(([, b]) => b));
   mount(fig, tabs, out.box, bars, axis, legend());
   draw();
   const moment = fig.querySelector<HTMLElement>('.yc-moment');
   const MOMENTS: [number, string][] = [[0, '10 October: the first commit'], [3, 'Late October: a release every day or two'], [4.8, '7 November: OpenTodo 1.0'], [7, 'Late November: phone screens of their own'], [9.9, '14 December: Family'], [10.9, '21 December: Read'], [12.6, 'Today']];
-  return (p: number) => {
-    shown = p * 13;
+  // The scroll goes from one count to the next; each grows week by week, then waits to be read.
+  return (p: number, held: boolean) => {
+    const k = held ? Math.max(0, ENDS.findIndex((end) => p <= end)) : 0;
+    const from = held && k ? ENDS[k - 1] : 0, to = held ? ENDS[k] : 1;
+    key = KEYS[k];
+    shown = clamp((p - from) / (to - from) / (held ? 0.7 : 1), 1) * 13;
     draw();
-    if (moment) moment.textContent = [...MOMENTS].reverse().find(([w]) => shown >= w)?.[1] ?? '';
+    if (!moment) return;
+    const totals = data.weeks.map((_, w) => total(w));
+    moment.textContent = k === 0 ? [...MOMENTS].reverse().find(([w]) => shown >= w)?.[1] ?? '' : shown < 13 ? '' : `The most in one week: ${fmt(Math.max(...totals))}, ${name(totals.indexOf(Math.max(...totals)))}`;
   };
 }
 
@@ -164,20 +184,26 @@ function stars(fig: HTMLElement) {
 
 function bugs(fig: HTMLElement) {
   const list = data.bugs;
-  const lo = Math.log(0.05), hi = Math.log(1500), L = 58, H = 370;
+  const lo = Math.log(0.05), hi = Math.log(1500), L = 58;
   let current = Math.max(0, list.findIndex((b) => b[0] === 0 && b[1] === 3482));
   let spots: [number, number][] = [];
-  let seen = 82; // days drawn so far
+  // While the page scrolls, the dots fall into place in the order they were reported.
+  const order = list.map((_, i) => i).sort((a, b) => list[a][3] - list[b][3]);
+  const rank = list.map(() => 0);
+  order.forEach((i, n) => { rank[i] = n; });
+  const FALL = 30; // dots in the air at a time
+  let landed = list.length + FALL;
   const span = (h: number) => (h < 1 ? `${Math.max(1, Math.round(h * 60))} minutes` : h < 48 ? `${+h.toFixed(h < 10 ? 1 : 0)} hours` : `${+(h / 24).toFixed(1)} days`);
   const out = reading();
   const range = el('input', { type: 'range', min: '0', max: '100', step: 'any' });
   range.value = String(((Math.log(24) - lo) / (hi - lo)) * 100);
   range.setAttribute('aria-label', 'Fixed within');
-  const chart = svg('svg', { height: H, tabindex: 0, role: 'group', 'aria-label': 'Fixed bugs. The left and right arrow keys go from one to the next.' });
+  const chart = svg('svg', { height: 370, tabindex: 0, role: 'group', 'aria-label': 'Fixed bugs. The left and right arrow keys go from one to the next.' });
   const detail = el('div', { className: 'yc-detail' });
   detail.setAttribute('aria-live', 'polite');
   function draw() {
-    const W = chart.clientWidth;
+    const W = chart.clientWidth, H = chart.clientHeight;
+    const falling = landed < list.length + FALL;
     const x = (d: number) => L + 6 + ((W - L - 14) * d) / 82;
     const y = (h: number) => H - 30 - ((H - 44) * (Math.log(Math.max(h, 0.05)) - lo)) / (hi - lo);
     const limit = Math.exp(lo + ((hi - lo) * Number(range.value)) / 100);
@@ -186,8 +212,18 @@ function bugs(fig: HTMLElement) {
     for (const [i, t] of TICKS) chart.append(svg('text', { x: x(i), y: H - 6 }, t));
     spots = list.map((b) => [x(b[3]), y(b[4])]);
     const r = W < 600 ? 3.5 : 4.5;
-    list.forEach((b, i) => chart.append(svg('circle', { cx: spots[i][0], cy: spots[i][1], r, fill: `var(--c${b[0]})`, opacity: b[3] > seen ? 0 : b[4] <= limit ? 0.85 : 0.2 })));
-    chart.append(svg('line', { x1: L, x2: W, y1: y(limit), y2: y(limit), stroke: 'var(--muted)', 'stroke-width': 1.5, 'stroke-dasharray': '6 4' }), svg('circle', { cx: spots[current][0], cy: spots[current][1], r: r + 4, fill: 'none', stroke: 'var(--strong)', 'stroke-width': 2, opacity: list[current][3] > seen ? 0 : 1 }));
+    list.forEach((b, i) => {
+      const k = clamp((landed - rank[i]) / FALL, 1);
+      if (!k) return;
+      const [cx, cy] = spots[i];
+      chart.append(svg('circle', { cx, cy: cy * k * k, r: r + (1 - k) * 3, fill: `var(--c${b[0]})`, opacity: falling || b[4] <= limit ? 0.85 : 0.2 }));
+    });
+    if (falling) {
+      const n = Math.round(clamp(landed, list.length));
+      out.set(fmt(n), n ? `${n === 1 ? 'bug' : 'bugs'} reported by ${day(START, Math.floor(list[order[n - 1]][3]), true)}, and fixed` : 'bugs');
+      return;
+    }
+    chart.append(svg('line', { x1: L, x2: W, y1: y(limit), y2: y(limit), stroke: 'var(--strong)', 'stroke-width': 1.5, 'stroke-dasharray': '6 4' }), svg('circle', { cx: spots[current][0], cy: spots[current][1], r: r + 4, fill: 'none', stroke: 'var(--strong)', 'stroke-width': 2 }));
     const n = list.filter((b) => b[4] <= limit).length;
     out.set(`${Math.round((n / list.length) * 100)}%`, `fixed within ${span(limit)}: ${n} of ${list.length}. Move the slider to change the time.`);
     range.setAttribute('aria-valuetext', span(limit));
@@ -214,29 +250,31 @@ function bugs(fig: HTMLElement) {
     const by = { ArrowLeft: -1, ArrowRight: 1 }[(e as KeyboardEvent).key];
     if (by) { e.preventDefault(); pick((current + by + list.length) % list.length); }
   });
-  range.addEventListener('input', draw);
+  range.addEventListener('input', () => { landed = list.length + FALL; draw(); });
   mount(fig, out.box, range, chart, legend('Left to right, the day it was reported. Bottom to top, how long it stayed open. Touch a dot to see which bug it was.'), detail);
   pick(current);
   new ResizeObserver(draw).observe(fig);
-  return (p: number) => { seen = p * 83; draw(); };
+  // First every bug, then the time it took: the line climbs from ten minutes to a day.
+  const at = (h: number) => ((Math.log(h) - lo) / (hi - lo)) * 100;
+  return (p: number) => {
+    landed = clamp(p / 0.6, 1) * (list.length + FALL);
+    range.value = String(at(1 / 6) + (at(24) - at(1 / 6)) * clamp((p - 0.6) / 0.4, 1));
+    draw();
+  };
 }
 
 function people(fig: HTMLElement) {
   const names = [...fig.querySelectorAll<HTMLAnchorElement>('[data-first]')];
   const out = reading();
-  const range = el('input', { type: 'range', min: '0', max: '12', value: '12' });
-  range.setAttribute('aria-label', 'Contributors up to the week of');
+  const range = el('input', { type: 'range', min: '0', max: String(LAST), value: String(LAST) });
+  range.setAttribute('aria-label', 'Contributors up to the day');
+  const days = names.map((a) => Math.round((Date.parse(a.dataset.first ?? START) - Date.parse(START)) / 864e5));
   let timer = 0;
   function draw() {
-    const w = Number(range.value);
-    const end = new Date(Date.parse(data.weeks[w]) + 6 * 864e5).toISOString().slice(0, 10);
-    const until = day(data.weeks[w], w === 12 ? 2 : 6, true);
-    let n = 0;
-    for (const a of names) {
-      const here = (a.dataset.first ?? '') <= end;
-      a.classList.toggle('off', !here);
-      if (here) n++;
-    }
+    const d = Number(range.value);
+    names.forEach((a, i) => a.classList.toggle('off', days[i] > d));
+    const n = days.filter((x) => x <= d).length;
+    const until = day(START, d, true);
     out.set(String(n), `${n === 1 ? 'contributor' : 'contributors'} by ${until}`);
     range.setAttribute('aria-valuetext', `${until}: ${n}`);
   }
@@ -247,31 +285,57 @@ function people(fig: HTMLElement) {
     timer = window.setInterval(() => {
       range.value = String(Number(range.value) + 1);
       draw();
-      if (range.value === '12') clearInterval(timer);
-    }, 550);
+      if (Number(range.value) >= LAST) clearInterval(timer);
+    }, 80);
   });
   range.addEventListener('input', () => { clearInterval(timer); draw(); });
   mount(fig, el('div', { className: 'yc-play' }, play, range), out.box);
   draw();
-  return (p: number) => { clearInterval(timer); range.value = String(Math.round(p * 12)); draw(); };
+  // One name after the other, however many came on the same day of the calendar.
+  return (p: number) => {
+    clearInterval(timer);
+    const n = Math.round(p * names.length);
+    range.value = String(p >= 1 ? LAST : n ? days[n - 1] : 0);
+    draw();
+  };
+}
+
+/** "Today" in one language after the other, large, over the list that holds them all. */
+function languages(box: HTMLElement): Reveal {
+  const list = [...document.querySelectorAll<HTMLElement>('.yr-lang li')].map((li) => [...li.children] as HTMLElement[]);
+  const word = el('b'), what = el('p');
+  const said = el('p', { className: 'yr-said' }, ...list.map(([w]) => { const s = el('span', {}, w.textContent ?? ''); s.lang = w.lang; return s; }));
+  box.append(word, what, said);
+  let shown = -1;
+  return (p) => {
+    const i = clamp(Math.floor(p * list.length), list.length - 1);
+    if (i === shown) return;
+    const up = i > shown ? 1 : -1;
+    shown = i;
+    const [w, name, date] = list[i];
+    word.textContent = w.textContent;
+    word.lang = w.lang;
+    what.replaceChildren(el('bdi', {}, name.textContent ?? ''), `, ${date.textContent}`);
+    word.animate([{ opacity: 0, transform: `translateY(${up * 0.35}em) scale(0.9)` }, { opacity: 1, transform: 'none' }], { duration: 260, easing: 'cubic-bezier(0.2, 0.7, 0.2, 1)' });
+    [...said.children].forEach((s, n) => s.classList.toggle('on', n <= i));
+  };
 }
 
 // ---------------------------------------------------------------- the scroll tells the story
 // Off for people who ask for less motion, and pinning off on windows too low for a chart.
 const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const root = document.querySelector<HTMLElement>('.yr');
-type Reveal = (p: number) => void;
-/** One moving part: `progress` says how far it is, 0 to 1, from where its box is on the screen. */
-interface Part { box: Element; reveal: Reveal; pinned: boolean; once: boolean; last: number }
+interface Part { box: Element; pin: Element | null; reveal: Reveal; last: number }
 const parts: Part[] = [];
 
 for (const [name, chart] of Object.entries({ weeks, stars, bugs, people })) {
   const fig = figure(name);
   const reveal = fig && chart(fig);
   if (!fig || !reveal || calm) continue;
-  const pin = fig.closest('.yr-pin');
-  parts.push({ box: pin ?? fig, reveal, pinned: !!pin, once: true, last: -1 });
+  parts.push({ box: fig, pin: fig.closest('.yr-pin'), reveal, last: -1 });
 }
+const word = document.querySelector<HTMLElement>('.yr-word');
+if (word && !calm) parts.push({ box: word, pin: word.closest('.yr-pin'), reveal: languages(word), last: -1 });
 
 /** The night sky: one point for each star on GitHub, in three depths, lit up to the day being read. */
 function sky(canvas: HTMLCanvasElement) {
@@ -299,7 +363,7 @@ function sky(canvas: HTMLCanvasElement) {
     const top = calm || !root ? 0 : -root.getBoundingClientRect().top;
     // The whole sky over the title, none where the story starts, then one by one with the chart.
     const ahead = chart ? chart.getBoundingClientRect().top : 0;
-    const before = !calm && ahead > 0;
+    const before = !calm && ahead > H * LEAD;
     lit = before ? Math.round(count * clamp(1 - top / (H * 1.1), 1)) : day;
     // Quieter behind long texts.
     const dim = before || !chart || chart.getBoundingClientRect().bottom > H * 0.4 ? 1 : 0.5;
@@ -329,28 +393,27 @@ if (root && !calm) {
   if (story) {
     const words = (story.textContent ?? '').split(/\s+/).filter(Boolean).map((w) => el('span', {}, `${w} `));
     story.replaceChildren(...words);
-    parts.push({ box: story, pinned: false, once: false, last: -1, reveal: (p) => words.forEach((w, i) => w.classList.toggle('on', i < p * words.length)) });
+    parts.push({ box: story, pin: null, last: -1, reveal: (p) => words.forEach((w, i) => w.classList.toggle('on', i < p * words.length)) });
   }
   // The community apps go sideways while the page goes down; a swipe or the keyboard still moves them.
   const rail = root.querySelector<HTMLElement>('.yr-rail');
-  const railPin = rail?.closest('.yr-pin');
-  if (rail && railPin) parts.push({ box: railPin, pinned: true, once: false, last: -1, reveal: (p) => { rail.scrollLeft = p * (rail.scrollWidth - rail.clientWidth); } });
+  if (rail) parts.push({ box: rail, pin: rail.closest('.yr-pin'), last: -1, reveal: (p, held) => { if (held) rail.scrollLeft = p * (rail.scrollWidth - rail.clientWidth); } });
   const layers = [...root.querySelectorAll<HTMLElement>('[data-depth]')];
   const progress = root.querySelector<HTMLElement>('.yr-progress');
   let waiting = false;
   const frame = () => {
     waiting = false;
     const vh = innerHeight;
-    const pins = getComputedStyle(root).getPropertyValue('--pins').trim() === '1';
     for (const part of parts) {
-      if (part.once && part.last >= 1) continue;
-      const box = part.box.getBoundingClientRect();
-      if (part.pinned && !pins) { if (part.once && part.last < 1) { part.last = 1; part.reveal(1); } continue; }
-      // A pinned part runs while it is held; the last tenth is for reading and touching the finished chart.
-      const p = clamp(part.pinned ? -box.top / ((box.height - vh) * 0.9) : (vh * 0.88 - box.top) / (vh * 0.62), 1);
+      const held = isHeld(part.pin);
+      // A chart that is not held draws itself once and then stays as the reader leaves it.
+      if (!held && part.pin && part.last >= 1) continue;
+      const box = (held && part.pin ? part.pin : part.box).getBoundingClientRect();
+      const start = vh * 0.85, end = Math.min(vh * 0.25, vh * 0.9 - box.height);
+      const p = clamp(held && part.pin ? (vh * LEAD - box.top) / run(part.pin) : (start - box.top) / (start - end), 1);
       if (p === part.last) continue;
       part.last = p;
-      part.reveal(p);
+      part.reveal(p, held);
     }
     for (const l of layers) {
       const box = (l.parentElement ?? l).getBoundingClientRect();
@@ -362,7 +425,20 @@ if (root && !calm) {
   };
   const ask = () => { if (!waiting) { waiting = true; requestAnimationFrame(frame); } };
   addEventListener('scroll', ask, { passive: true });
-  addEventListener('resize', ask);
+  // A part taller than the window is not held: it would hide its own end.
+  const fit = () => {
+    root.querySelectorAll('.yr-pin').forEach((pin) => {
+      pin.classList.remove('loose');
+      const stage = pin.querySelector('.yr-stage');
+      if (!stage?.firstElementChild || !stage.lastElementChild) return;
+      const height = stage.lastElementChild.getBoundingClientRect().bottom - stage.firstElementChild.getBoundingClientRect().top;
+      pin.classList.toggle('loose', height > stage.clientHeight);
+    });
+    ask();
+  };
+  addEventListener('resize', fit);
+  document.fonts?.ready.then(fit);
+  fit();
   frame();
   // Plain pieces rise into place as they arrive.
   const seenOnce = new IntersectionObserver((entries) => entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); seenOnce.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
