@@ -1,0 +1,4 @@
+- [x] Read the keys from the bundle's `docs/security/signed-app` page (`src/lib/signingKeys.ts`), with a test
+- [x] "App signing keys" on `/security/` at `#app-signing`
+- [x] `/security/verify/` comparing the address fragment, readable without JavaScript
+- [x] Specs and checks (`openspec validate --all --strict`, `npm run check`, `npm test`, `npm run build`, `npm run check:dist`)
