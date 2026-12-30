@@ -1,13 +1,13 @@
 {
-  "release": "1.33.0",
-  "recordedOn": "2026-12-29",
+  "release": "1.34.0",
+  "recordedOn": "2026-12-30",
   "files": [
     {
       "name": "launch-board.mp4",
       "kind": "clip",
-      "bytes": 370305,
-      "sha256": "904aef32d6103561ee7288bfded778e22cc156c8cf29bca91d1b3de16d492a3e",
-      "duration": 18.9,
+      "bytes": 370538,
+      "sha256": "d2aba6b16009643ebe81c97b32076d62ec0366d00d6fbba1ec742c4ff1df5629",
+      "duration": 19.1,
       "cues": [
         {
           "start": 0.4,
@@ -16,11 +16,11 @@
         },
         {
           "start": 3.2,
-          "end": 5.74,
+          "end": 5.73,
           "text": "Press V: each section becomes a column"
         },
         {
-          "start": 5.74,
+          "start": 5.73,
           "end": 8.47,
           "text": "Select the new card, Shift + →: into Plan"
         },
@@ -36,7 +36,7 @@
         },
         {
           "start": 13.94,
-          "end": 18.92,
+          "end": 19.12,
           "text": "Tick the first step: the next one is ready"
         }
       ],
@@ -45,20 +45,20 @@
     {
       "name": "launch-board-poster.jpg",
       "kind": "poster",
-      "bytes": 38017,
-      "sha256": "e319430ca2283a34f55d7e15aceb187d22d495406d6bdd1cf41d49ba184355c8"
+      "bytes": 38739,
+      "sha256": "16c0c9f4c7d688a443eebd0d681181b39a630617eef50049098aff414d67b3d1"
     },
     {
       "name": "launch-board.en.vtt",
       "kind": "captions",
       "bytes": 458,
-      "sha256": "33dabb2d1e6176798d2e27f54845c5f3cfda0b818707fb769be9ce4db574ce2b"
+      "sha256": "02d644a13a9bdcbca1a68e005e1edf25133ce798034056f5840ad169dce905c3"
     },
     {
       "name": "launch-board.webm",
       "kind": "webm",
-      "bytes": 424384,
-      "sha256": "42a52320cb4542c770efa7a509d2fc3060486013034dc8b1fa74c6e24a53cc25"
+      "bytes": 393022,
+      "sha256": "e093709f2ee55c58753dbadf16e932dd086bf27c33cc7de337feff4b3e90272b"
     },
     {
       "name": "board-light.webp",

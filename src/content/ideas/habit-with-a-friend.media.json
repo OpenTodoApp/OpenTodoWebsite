@@ -1,19 +1,19 @@
 {
-  "release": "1.33.0",
-  "recordedOn": "2026-12-29",
+  "release": "1.34.0",
+  "recordedOn": "2026-12-30",
   "files": [
     {
       "name": "habit-together-light.webp",
       "kind": "screenshot",
-      "bytes": 47978,
-      "sha256": "82090c338237498b72a4e346700b499431bc2f50e2d04f558b16ea12e8742b8d",
+      "bytes": 47852,
+      "sha256": "43703cf4bad430f11aa277aed7352dd52f052876fd85771bd92f2a385ef709cf",
       "alt": "Run, done with Bob Okafor: two blue rings joined with a check, both done today, the week of both of them, emoji and a field to write to him, a sealed note that opens after 3 more days and his message \"Rain and you still went. Hero\"."
     },
     {
       "name": "habit-together-dark.webp",
       "kind": "screenshot",
-      "bytes": 46516,
-      "sha256": "423cddaed2a847075454f0e8f4950e28a514a2524c9d447eb01f9638e61f8760",
+      "bytes": 46674,
+      "sha256": "60439639c96e3e29f20f804531d8270b86e052bdbcd3aa6b93419d8479dd2ff7",
       "alt": "Run, done with Bob Okafor: two blue rings joined with a check, both done today, the week of both of them, emoji and a field to write to him, a sealed note that opens after 3 more days and his message \"Rain and you still went. Hero\"."
     }
   ]

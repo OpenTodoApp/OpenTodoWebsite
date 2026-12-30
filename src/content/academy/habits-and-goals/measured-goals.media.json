@@ -1,13 +1,13 @@
 {
-  "release": "1.33.0",
-  "recordedOn": "2026-12-29",
+  "release": "1.34.0",
+  "recordedOn": "2026-12-30",
   "files": [
     {
       "name": "count-books.mp4",
       "kind": "clip",
-      "bytes": 176576,
-      "sha256": "19d6e16d5339f2cc5e0c37da1157043963ced7946ec383072ec59d9d7a3f2554",
-      "duration": 11.3,
+      "bytes": 187284,
+      "sha256": "b1ea8156560017cf9268345515bb053d8e87eec6e8b69c1dd8b1e82b6fc31954",
+      "duration": 11.2,
       "cues": [
         {
           "start": 0.4,
@@ -26,7 +26,7 @@
         },
         {
           "start": 8,
-          "end": 11.28,
+          "end": 11.2,
           "text": "Log each book as an entry"
         }
       ],
@@ -35,20 +35,20 @@
     {
       "name": "count-books-poster.jpg",
       "kind": "poster",
-      "bytes": 34912,
-      "sha256": "a802c96c0691df14278e4ab48e50de6e3cc04c6c2efdb3ef11a2848428b73328"
+      "bytes": 35499,
+      "sha256": "9bf2199af9c9bf154e314666b6324815cad665d79b746e095643ef940707ed4d"
     },
     {
       "name": "count-books.en.vtt",
       "kind": "captions",
       "bytes": 282,
-      "sha256": "e9a8b4e2297ec01b98ced29343d241e04d9ab29b9d7ce0ae7ab2b354c5215292"
+      "sha256": "9b02980e06306e6512aabad03783f7fe24b8625e984b1f32b4807b3d6bc642a4"
     },
     {
       "name": "count-books.webm",
       "kind": "webm",
-      "bytes": 198636,
-      "sha256": "7d5124c7db5967ddc35d4a5b65be64920a4ff643b385bd86888efef19d0afffc"
+      "bytes": 201981,
+      "sha256": "0a0c6a8ac0835b46fbc1df4a37ce24cf8f2840e4a205145db6b932082b50d21e"
     },
     {
       "name": "metric-light.webp",

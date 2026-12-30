@@ -1,12 +1,12 @@
 {
-  "release": "1.33.0",
-  "recordedOn": "2026-12-29",
+  "release": "1.34.0",
+  "recordedOn": "2026-12-30",
   "files": [
     {
       "name": "paste-the-lesson.mp4",
       "kind": "clip",
-      "bytes": 116390,
-      "sha256": "184dbe8ec24558b24a93c45dd4d7840add9435b39e049acb464c9a8674c82d07",
+      "bytes": 121564,
+      "sha256": "83a831fcd0c382759df9c07b797aa4a11dfb21a4110f2a32a1fd574b70fffd85",
       "duration": 12,
       "cues": [
         {
@@ -30,27 +30,27 @@
     {
       "name": "paste-the-lesson-poster.jpg",
       "kind": "poster",
-      "bytes": 35104,
-      "sha256": "1fe73baba4c5793832a862bd762f24299d0435e0b9f4193d650c93d6fd1a35df"
+      "bytes": 34995,
+      "sha256": "4af74159fe32a9bd5c84ff7244853c5efe6c3f41031fba3817dce4c61e04cafe"
     },
     {
       "name": "paste-the-lesson.en.vtt",
       "kind": "captions",
       "bytes": 264,
-      "sha256": "101f56d85f17c845a2140ce2b05ac89509ed02f25c92005c4d314918eab8470b"
+      "sha256": "a1b54c1763ed88bc40eaa64f6fff35ac9ebee1313fee901ebfae8a53434e1fc1"
     },
     {
       "name": "paste-the-lesson.webm",
       "kind": "webm",
-      "bytes": 126903,
-      "sha256": "c17c1f90b8693bf5532315e2f456e5fc03328d7192380181f450c65236b3b4ae"
+      "bytes": 117924,
+      "sha256": "a1d70489cf11213cb563ec83df76e8d3682fef62fbe082c7aa4a103da1e15415"
     },
     {
       "name": "mia-ticks-them.mp4",
       "kind": "clip",
-      "bytes": 112153,
-      "sha256": "8a726da529142b8516f592ebefbfbbd83f9e7d5404be728c2f36a030d3307a2b",
-      "duration": 11.3,
+      "bytes": 123553,
+      "sha256": "4cf8a726bbf7595267b2bbdb29df5ba8533a499e3b0a234e53f5e9ee7004876b",
+      "duration": 11.5,
       "phone": true,
       "cues": [
         {
@@ -65,7 +65,7 @@
         },
         {
           "start": 6.27,
-          "end": 11.28,
+          "end": 11.48,
           "text": "They are done for today, and back tomorrow, until Sunday"
         }
       ],
@@ -74,20 +74,20 @@
     {
       "name": "mia-ticks-them-poster.jpg",
       "kind": "poster",
-      "bytes": 24589,
-      "sha256": "1d60a9268cea0c4f0abebff0550786dd1203bb1efb2000a7f7bb81cbad91430a"
+      "bytes": 24538,
+      "sha256": "de7fbcb5e54e77e536cdc613b39f142f3766065bc7bd517ba21b1e99f28e1de6"
     },
     {
       "name": "mia-ticks-them.en.vtt",
       "kind": "captions",
       "bytes": 250,
-      "sha256": "9ad90bb477f1996ac17bf8c862e3134e97a5e37d25d69c4f59839e5276ced172"
+      "sha256": "b4a2fe07daa6c1f10bc7e6671ef979956cfccbf18000b8466f74c107d7b1cf0b"
     },
     {
       "name": "mia-ticks-them.webm",
       "kind": "webm",
-      "bytes": 105263,
-      "sha256": "f86a0338a59c6798d445b0c3d082d4145d9239b6481c609cb8b0893bf1ce35d6"
+      "bytes": 109071,
+      "sha256": "6a0d0aaf8cfd50db4828ee8154ba99e03d2a56a0a6e0dd922b5faec068a2ce39"
     },
     {
       "name": "completed-days-light.webp",

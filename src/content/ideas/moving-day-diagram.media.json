@@ -1,19 +1,19 @@
 {
-  "release": "1.33.0",
-  "recordedOn": "2026-12-29",
+  "release": "1.34.0",
+  "recordedOn": "2026-12-30",
   "files": [
     {
       "name": "moving-day-diagram-light.webp",
       "kind": "screenshot",
-      "bytes": 54674,
-      "sha256": "abb76ce7587fd2c82e07ed7229b3cd4cf86451ea1aaabf173f31fcc397dd692d",
+      "bytes": 54670,
+      "sha256": "addcbb746c49db14cd404afbdeffaf8b52f4c349ca8afd88be70c042bf8a5d74",
       "alt": "The note Moving day in OpenTodo: a Mermaid flowchart source and, drawn under it, four boxes from Pack the kitchen to Unpack the beds; below, a checklist for before the van."
     },
     {
       "name": "moving-day-diagram-dark.webp",
       "kind": "screenshot",
-      "bytes": 54912,
-      "sha256": "184a11a3209340e6110b82c25e14b7f767b8e27be5aac2f5775f92acd01342f2",
+      "bytes": 54914,
+      "sha256": "5a6d63ea65460853b766169d63375b6c4584b94efe52554caab3621d13937ba1",
       "alt": "The note Moving day in OpenTodo: a Mermaid flowchart source and, drawn under it, four boxes from Pack the kitchen to Unpack the beds; below, a checklist for before the van."
     }
   ]
