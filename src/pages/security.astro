@@ -6,7 +6,13 @@
 import Base from '../layouts/Base.astro';
 import EndCta from '../components/EndCta.astro';
 import LinkRows, { type LinkRow } from '../components/LinkRows.astro';
+import SigningKeys from '../components/SigningKeys.astro';
 import { SITE } from '../lib/site';
+import { bundle } from '../lib/bundle';
+import { signingKeys } from '../../scripts/lib/signing-keys.mjs';
+
+// The signed web app's keys, from the pinned bundle (website-app-signing); none in older bundles.
+const keys = signingKeys(bundle.dir);
 
 const report: LinkRow[] = [
   { icon: 'shield-check', title: 'Report a vulnerability privately', href: `${SITE.appRepo}/security/advisories/new`, line: 'Through GitHub’s private reporting, or by email as the security policy says. You get an answer within a few days, and fixes credit the reporter.' },
@@ -41,6 +47,13 @@ const model: LinkRow[] = [
     <LinkRows id="report" title="Found a problem?" items={report} />
     <LinkRows id="protect" title="What protects your data" items={protect} />
     <LinkRows id="verify" title="Check what you run" items={check} />
+    {keys.length ? (
+      <section class="link-rows" id="app-signing" aria-labelledby="app-signing-title">
+        <h2 id="app-signing-title">App signing keys</h2>
+        <p>Installed apps check every update of the web app against these keys. Compare them with Settings → About in the app, or <a href="/security/verify/">check a fingerprint</a>. <a href="/docs/security/signed-app/">How signing works</a>.</p>
+        <SigningKeys keys={keys} />
+      </section>
+    ) : null}
     <LinkRows id="model" title="Threat model and limits" items={model} />
   </div>
   <EndCta kind="source" />
