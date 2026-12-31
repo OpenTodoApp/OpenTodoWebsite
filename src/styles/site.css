@@ -113,7 +113,8 @@ pre code { background: none; border: 0; padding: 0; font-size: 0.875rem; }
 .mark-ink { stroke: var(--strong); }
 .mark-deep { stroke: #0f7a5f; }
 .mark-green { stroke: #12b886; }
-@media (prefers-color-scheme: dark) { .mark-deep { stroke: #12b886; } .mark-green { stroke: #34d399; } }
+.mark-tiles { fill: #12b886; }
+@media (prefers-color-scheme: dark) { .mark-deep { stroke: #12b886; } .mark-green { stroke: #34d399; } .mark-tiles { fill: #34d399; } }
 .eco-bar { background: var(--band); border-bottom: 1px solid var(--line); font-size: 0.8125rem; color: var(--muted); }
 .eco-bar-inner { display: flex; align-items: center; gap: 0.25rem 1rem; min-height: 36px; }
 .eco-bar a { color: var(--muted); text-decoration: none; display: inline-flex; align-items: center; gap: 0.4rem; min-height: 32px; transition: color 120ms; }

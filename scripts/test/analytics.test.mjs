@@ -73,6 +73,8 @@ test('a demo is counted with the app it shows, and a visit to a sister website a
   assert.deepEqual(demo('https://demo.open-todo.app/'), ['cta-demo', 'opentodo']);
   assert.deepEqual(demo('https://demo-family.open-todo.app'), ['cta-demo', 'family']);
   assert.deepEqual(demo('https://demo-read.open-todo.app'), ['cta-demo', 'read']);
+  assert.deepEqual(demo('https://demo-wall.open-todo.app'), ['cta-demo', 'wall']);
+  assert.deepEqual(p.click('https://wall.open-todo.app/'), [['app-switch', { to: 'wall', section: 'page' }]]);
   assert.deepEqual(p.click('https://read.open-todo.app/'), [['app-switch', { to: 'read', section: 'page' }]]);
   assert.deepEqual(p.click('https://family.open-todo.app/'), [['app-switch', { to: 'family', section: 'page' }]]);
   assert.equal(p.click('https://github.com/OpenTodoApp/OpenTodo')[0][0], 'cta-github');

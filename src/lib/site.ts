@@ -35,15 +35,16 @@ export const IMPRESSUM = {
   email: 'info@open-todo.app',
 };
 
-// The OpenTodo ecosystem (ecosystem-bar): the project's three apps, named in the bar above the
-// header on every page, as on the websites of Family and Read. /ecosystem/ explains how they fit together.
+// The OpenTodo ecosystem (ecosystem-bar): the project's apps, named in the bar above the
+// header on every page, as on the websites of Family, Read and Wall. /ecosystem/ explains how they fit together.
 export const ECOSYSTEM = [
   { id: 'opentodo', name: 'OpenTodo', href: '/' },
   { id: 'family', name: 'Family', href: 'https://family.open-todo.app' },
   { id: 'read', name: 'Read', href: 'https://read.open-todo.app' },
+  { id: 'wall', name: 'Wall', href: 'https://wall.open-todo.app' },
 ] as const;
 export type AppId = (typeof ECOSYSTEM)[number]['id'];
-/** How the three apps fit together (ecosystem-page); Family's and Read's bars link it too. */
+/** How the apps fit together (ecosystem-page); the other websites' bars link it too. */
 export const ECOSYSTEM_PAGE = '/ecosystem/';
 
 // The header's destinations are the hubs (scripts/lib/hubs.mjs, site-hubs D1). NAV keeps the two
