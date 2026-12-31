@@ -1,13 +1,13 @@
 {
-  "release": "1.34.0",
-  "recordedOn": "2026-12-30",
+  "release": "1.35.0",
+  "recordedOn": "2026-12-31",
   "files": [
     {
       "name": "launch-board.mp4",
       "kind": "clip",
-      "bytes": 370538,
-      "sha256": "d2aba6b16009643ebe81c97b32076d62ec0366d00d6fbba1ec742c4ff1df5629",
-      "duration": 19.1,
+      "bytes": 386330,
+      "sha256": "0557442efc13be48f46dffa4d5fa8c9d2583f8566970ec306faf4c7fd28c12ca",
+      "duration": 19,
       "cues": [
         {
           "start": 0.4,
@@ -16,11 +16,11 @@
         },
         {
           "start": 3.2,
-          "end": 5.73,
+          "end": 5.74,
           "text": "Press V: each section becomes a column"
         },
         {
-          "start": 5.73,
+          "start": 5.74,
           "end": 8.47,
           "text": "Select the new card, Shift + →: into Plan"
         },
@@ -36,7 +36,7 @@
         },
         {
           "start": 13.94,
-          "end": 19.12,
+          "end": 18.96,
           "text": "Tick the first step: the next one is ready"
         }
       ],
@@ -45,47 +45,47 @@
     {
       "name": "launch-board-poster.jpg",
       "kind": "poster",
-      "bytes": 38739,
-      "sha256": "16c0c9f4c7d688a443eebd0d681181b39a630617eef50049098aff414d67b3d1"
+      "bytes": 38540,
+      "sha256": "db6f273d3beb160cfabd9a45261f72ea6548c74b289e0e211af49274a27f28c8"
     },
     {
       "name": "launch-board.en.vtt",
       "kind": "captions",
       "bytes": 458,
-      "sha256": "02d644a13a9bdcbca1a68e005e1edf25133ce798034056f5840ad169dce905c3"
+      "sha256": "f27cca63fb114f4b75bbde52bf2216b8783a9a20ac6050cd073926cdfbc8355b"
     },
     {
       "name": "launch-board.webm",
       "kind": "webm",
-      "bytes": 393022,
-      "sha256": "e093709f2ee55c58753dbadf16e932dd086bf27c33cc7de337feff4b3e90272b"
+      "bytes": 377433,
+      "sha256": "05320f39bb8961ec081a9759814c1c99c5200aeb3f66573c0d79b5923553ab54"
     },
     {
       "name": "board-light.webp",
       "kind": "screenshot",
-      "bytes": 42250,
-      "sha256": "164bf853df89fff36d48e3d3317aa0bf7425925e8e60108abe8990c40fd83fbe",
+      "bytes": 44322,
+      "sha256": "02184bb08ca14a5594f068b57ae4112569aab3b4ddc5945b9b343c98aa6191da",
       "alt": "Spring launch as a board, sequential, with a column per phase: Plan holds Write the one-page brief and Book the room for the launch call; Build, Announce and After launch hold their tasks, each marked After Plan."
     },
     {
       "name": "board-dark.webp",
       "kind": "screenshot",
-      "bytes": 41190,
-      "sha256": "3691ff1af8d04bdf62f576a6109b3c7f584120006c016002364ad13fce145a2d",
+      "bytes": 41546,
+      "sha256": "9ebe7b8fe32daf0259a1a921de067fb62be45040a4c3dec3fdffcd693a4dde94",
       "alt": "Spring launch as a board, sequential, with a column per phase: Plan holds Write the one-page brief and Book the room for the launch call; Build, Announce and After launch hold their tasks, each marked After Plan."
     },
     {
       "name": "steps-light.webp",
       "kind": "screenshot",
-      "bytes": 31968,
-      "sha256": "5d15fec1f8056fde486cd0c7a84f8482030ede617e78b96c182c478abd0be509",
+      "bytes": 31294,
+      "sha256": "dee18650a0f3ff17b54c3beaeec764311fcb7b069885e61bd58799eb0bfeeb1e",
       "alt": "Spring launch as a list with the headings Plan and Build: Write the one-page brief is the current step; Book the room for the launch call reads After Write the one-page brief, and the Build tasks read After Plan."
     },
     {
       "name": "steps-dark.webp",
       "kind": "screenshot",
-      "bytes": 31048,
-      "sha256": "13b0413d89e0a6011ab6fe87c4dcbfd478d9bda2328185d98aae4038bb741ef7",
+      "bytes": 31112,
+      "sha256": "17090bd1288ac432fc67e2f9c3be50e882b7528e207c76df4889396522c57e8b",
       "alt": "Spring launch as a list with the headings Plan and Build: Write the one-page brief is the current step; Book the room for the launch call reads After Write the one-page brief, and the Build tasks read After Plan."
     }
   ]

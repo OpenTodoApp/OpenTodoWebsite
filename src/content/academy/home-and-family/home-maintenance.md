@@ -13,7 +13,7 @@ clips:
 shots:
   - name: maintenance-list
     caption: The Home maintenance project, every job with the repeat mark and its next date.
-lastReviewed: 2026-12-02
+lastReviewed: 2026-12-31
 ---
 <!-- no-claim -->
 Weekly chores remind you by themselves: the bin is full, the plants droop. The jobs that come round once a season or once a year give no such sign, until the heating fails in the first cold week. In this lesson you write each of them once, with the rule it follows and a nudge early enough to book someone.
@@ -28,7 +28,7 @@ Weekly chores remind you by themselves: the bin is full, the plants droop. The j
 
 1. Make a project for the upkeep with two sections, *Every season* and *Every year*: select **+ Add section** at the bottom of the list. [Add a section](/docs/sections-and-boards/#add-a-section) Or start from the **Home maintenance** template: **+** next to **Projects**, then **From a template…**; its five jobs already repeat. [Start a project from the library](/docs/templates/#start-a-project-from-the-library)
 2. Add each job with the **+** on its section heading, and type its rule and reminder in the same line: `Service the boiler every year from 15 sep remind me 2 weeks before`. The rule and the reminder each get a chip and leave the title. [Repeat and remind](/docs/quick-add/#repeat-and-remind)
-3. Open the task and select the reminder: it reads *14 days before*, on Monday 1 September at 09:00. A task with a date and no time counts its reminders from 09:00 that day. [Add a reminder](/docs/task-reminders/#add-a-reminder)
+3. Open the task and select the reminder: it reads *Mon 1 Sept, 9:00*, 14 days before the date. A task with a date and no time counts its reminders from 09:00 that day. [Add a reminder](/docs/task-reminders/#add-a-reminder)
 4. When the job is done, tick it. A completed copy goes to Completed and the task moves to its next date, a year or a season on. Its reminder carries over to the next occurrence. [Completing, skipping and editing](/docs/recurrence/#completing-skipping-and-editing)
 
 ## On the calendar or after it was done?

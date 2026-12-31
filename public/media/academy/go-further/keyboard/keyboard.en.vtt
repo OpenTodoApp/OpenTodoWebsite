@@ -9,17 +9,17 @@ J and K move the selection down and up
 Enter opens the task; Esc closes it
 
 3
-00:00:05.267 --> 00:00:07.201
+00:00:05.267 --> 00:00:07.200
 C completes the selected task
 
 4
-00:00:07.201 --> 00:00:09.668
+00:00:07.200 --> 00:00:09.667
 Ctrl+K, then > runs a command by name
 
 5
-00:00:09.668 --> 00:00:12.469
+00:00:09.667 --> 00:00:12.468
 Each command shows its keys; Enter runs it
 
 6
-00:00:12.469 --> 00:00:17.360
+00:00:12.468 --> 00:00:17.120
 ? lists every shortcut, with a search box

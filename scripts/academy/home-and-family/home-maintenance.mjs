@@ -41,7 +41,7 @@ export async function scenes({ page, shot, clip, base }) {
       await p.getByRole('button', { name: 'Edit' }).last().click();
       await p.getByRole('button', { name: 'Open details' }).click();
       await p.getByRole('button', { name: /^Reminder:/ }).click();
-      await p.getByText(/14 days before/).first().waitFor();
+      await p.getByText(/1 Sept/).first().waitFor();
     });
     await step('It goes off on 1 September: time to book someone');
     await step('Gutters done? Tick them: they come back in three months', async () => {

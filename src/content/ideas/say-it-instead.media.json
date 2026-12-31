@@ -1,19 +1,19 @@
 {
-  "release": "1.34.0",
-  "recordedOn": "2026-12-30",
+  "release": "1.35.0",
+  "recordedOn": "2026-12-31",
   "files": [
     {
       "name": "voice-note-recording-light.webp",
       "kind": "screenshot",
-      "bytes": 40594,
-      "sha256": "571e1303be9b0c6e73a57f53cbe3966da5ae94940cbb073ba6faa295f0a119d0",
+      "bytes": 39576,
+      "sha256": "d408fdfb1364be956bc8d698845aed560d32db7a7c1eb8bb8b98eeb8c3d6edc4",
       "alt": "OpenTodo recording a new voice note: the sheet shows the timer at 0:04, a moving level meter, and the buttons Discard, Pause and Done."
     },
     {
       "name": "voice-note-recording-dark.webp",
       "kind": "screenshot",
-      "bytes": 34968,
-      "sha256": "f2422547d9e127b8737e850019695faa3644bdd2c1486e47acd80e83618259a2",
+      "bytes": 34638,
+      "sha256": "d8c98c2f126d07208313a0308326126014103c1fd5ff08510dced7b4700f647b",
       "alt": "OpenTodo recording a new voice note: the sheet shows the timer at 0:04, a moving level meter, and the buttons Discard, Pause and Done."
     }
   ]
