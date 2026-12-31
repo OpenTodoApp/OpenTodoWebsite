@@ -1,19 +1,19 @@
 {
-  "release": "1.34.0",
-  "recordedOn": "2026-12-30",
+  "release": "1.35.0",
+  "recordedOn": "2026-12-31",
   "files": [
     {
       "name": "run-habit-light.webp",
       "kind": "screenshot",
-      "bytes": 42032,
-      "sha256": "e2a222ad4849aa0bc446712e6973b3b58ca048789143c74ba1b78631d3839a96",
+      "bytes": 39052,
+      "sha256": "2937f6dffd9df9a4df6222edb681f770a7bd6a48a5653efe8d8a6c4aca85674e",
       "alt": "The Run habit in OpenTodo, 3 times a week: a streak of 5 weeks, 1 of 3 this week, March with Sunday and this Monday checked, runs on every weekday but Saturday, and five weeks of runs in the year grid."
     },
     {
       "name": "run-habit-dark.webp",
       "kind": "screenshot",
-      "bytes": 40764,
-      "sha256": "00eb3a3556b8e1c235e3d9461c0091b59a6cf49e9d7bed0aa1342f96cfdd2058",
+      "bytes": 38574,
+      "sha256": "c0e829380eadacaa957b698558f1acee4292423b471be613bd02195bed074194",
       "alt": "The Run habit in OpenTodo, 3 times a week: a streak of 5 weeks, 1 of 3 this week, March with Sunday and this Monday checked, runs on every weekday but Saturday, and five weeks of runs in the year grid."
     }
   ]

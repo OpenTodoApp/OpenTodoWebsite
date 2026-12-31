@@ -1,19 +1,19 @@
 {
-  "release": "1.34.0",
-  "recordedOn": "2026-12-30",
+  "release": "1.35.0",
+  "recordedOn": "2026-12-31",
   "files": [
     {
       "name": "journal-light.webp",
       "kind": "screenshot",
-      "bytes": 55116,
-      "sha256": "5080ebb2ba3be313be2ab66098fba0aafda4828f798dedc5c44cc14619508517",
+      "bytes": 55078,
+      "sha256": "225739676b99883186752bda3c6b3fcf2ac24ef01a26dc03f3668a7874693180",
       "alt": "Today's daily note in OpenTodo, Monday 03/03/2031: under Plan an open item, Call Mum about Easter; under Notes a few lines about the rain, a run at lunch and a finished book; under How it went, Slow start, good evening. Tired but calm."
     },
     {
       "name": "journal-dark.webp",
       "kind": "screenshot",
-      "bytes": 54804,
-      "sha256": "c6e9cfa43587bf1301ad78261bd28b4ab57df11b791245ae82557db2a861bc0b",
+      "bytes": 54856,
+      "sha256": "3337a1b48db8a36e628dfdfcd64cd090e1e21b381813ea0fcc68f39dd2216c0f",
       "alt": "Today's daily note in OpenTodo, Monday 03/03/2031: under Plan an open item, Call Mum about Easter; under Notes a few lines about the rain, a run at lunch and a finished book; under How it went, Slow start, good evening. Tired but calm."
     }
   ]

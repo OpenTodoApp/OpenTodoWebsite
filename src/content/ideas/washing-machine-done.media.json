@@ -1,19 +1,19 @@
 {
-  "release": "1.34.0",
-  "recordedOn": "2026-12-30",
+  "release": "1.35.0",
+  "recordedOn": "2026-12-31",
   "files": [
     {
       "name": "laundry-light.webp",
       "kind": "screenshot",
-      "bytes": 27704,
-      "sha256": "a74e33d4136a5066b33727226094773497c107407e87e75c312c8f2af411afe5",
+      "bytes": 27146,
+      "sha256": "00394553474a45059d0c47b2647f858c19b135d1895acdcb80d86ad0e120b755",
       "alt": "The Home project in OpenTodo with Hang the laundry at the top, due today with priority 2, above Put the bins out, Descale the kettle, Change the bed sheets and Clean the washing machine filter."
     },
     {
       "name": "laundry-dark.webp",
       "kind": "screenshot",
-      "bytes": 27028,
-      "sha256": "f3a220219cdaee2693acf52d4aaf6fac2332fb5ca4c08a25b6b214557d815fab",
+      "bytes": 26882,
+      "sha256": "fe86eae06c56156f485b7748b6f334b8d2aea17827d99c84f78f2f1eeccd0469",
       "alt": "The Home project in OpenTodo with Hang the laundry at the top, due today with priority 2, above Put the bins out, Descale the kettle, Change the bed sheets and Clean the washing machine filter."
     }
   ]

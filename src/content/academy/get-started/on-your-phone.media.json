@@ -1,6 +1,6 @@
 {
-  "release": "1.34.0",
-  "recordedOn": "2026-12-30",
+  "release": "1.35.0",
+  "recordedOn": "2026-12-31",
   "files": [
     {
       "name": "bottom-bar-light.webp",
@@ -19,23 +19,23 @@
     {
       "name": "add-sheet-light.webp",
       "kind": "screenshot",
-      "bytes": 23968,
-      "sha256": "c409a01bcdbf440319d4730497a8811c3831d8b9753ad5817c96833cbb6ac620",
+      "bytes": 24282,
+      "sha256": "e0a9405449b7db0517a42e4e8e3cd7ccaef4cdc4125fbe5dd7878ef654c9277a",
       "alt": "The Add a task sheet over the lower part of the phone screen, with the line \"Batteries for the smoke alarm tomorrow\" typed in it, a chip reading Tomorrow, Tue 4 Mar, and buttons for project, label and the other details, with a round arrow button to add the task."
     },
     {
       "name": "add-sheet-dark.webp",
       "kind": "screenshot",
-      "bytes": 22416,
-      "sha256": "9f7bde865516ee097a14961bebf3c5675a41fea481d1b03436ca7621a9fcf914",
+      "bytes": 22676,
+      "sha256": "4ea78a35e1a17304eea40c4bee4cf475610a0fd34161a720f4a0fdce2a2a888b",
       "alt": "The Add a task sheet over the lower part of the phone screen, with the line \"Batteries for the smoke alarm tomorrow\" typed in it, a chip reading Tomorrow, Tue 4 Mar, and buttons for project, label and the other details, with a round arrow button to add the task."
     },
     {
       "name": "phone-add.mp4",
       "kind": "clip",
-      "bytes": 124856,
-      "sha256": "5fc38cd970dbbdf37a0ea77f5ca1a5671718a192f59b0c9d0aa644fff46af736",
-      "duration": 14.4,
+      "bytes": 120901,
+      "sha256": "ad94a816214fef7fd48fa46c698b6d8e7deafa2b1553428c23dd53eaf63f2736",
+      "duration": 14.6,
       "phone": true,
       "cues": [
         {
@@ -50,17 +50,17 @@
         },
         {
           "start": 4.8,
-          "end": 7.67,
+          "end": 7.76,
           "text": "Type the task; \"tomorrow\" becomes a chip"
         },
         {
-          "start": 7.67,
-          "end": 10,
+          "start": 7.76,
+          "end": 10.1,
           "text": "Tap the arrow; the sheet stays open"
         },
         {
-          "start": 10,
-          "end": 14.44,
+          "start": 10.1,
+          "end": 14.56,
           "text": "Close it, open Upcoming: there for tomorrow"
         }
       ],
@@ -69,20 +69,20 @@
     {
       "name": "phone-add-poster.jpg",
       "kind": "poster",
-      "bytes": 15085,
-      "sha256": "c803c20020b57b71c1c798ffd4df2415d056cd33c015ef431ffd14334b84ad1e"
+      "bytes": 15083,
+      "sha256": "6417696f1b70592553521fe535fb58d12cf57e088318307e055459857af81677"
     },
     {
       "name": "phone-add.en.vtt",
       "kind": "captions",
       "bytes": 361,
-      "sha256": "93c5527719d5b7345855973c2fff6e38d024ca4496ac851c6d161aa2073fee08"
+      "sha256": "be2f8f040e46fd573d26135e04e57433b308e86e7f9447638c2ec7e60ab7be6d"
     },
     {
       "name": "phone-add.webm",
       "kind": "webm",
-      "bytes": 106054,
-      "sha256": "bb6b9006a00fa3333e2f7b7c8cbb0c4c5f64707e66361152affe486e6cec32ee"
+      "bytes": 103039,
+      "sha256": "1a42026f32679714c2e951c240e35b1c0505f771eed2d445ba98a49d80016037"
     }
   ]
 }

@@ -1,19 +1,19 @@
 {
-  "release": "1.34.0",
-  "recordedOn": "2026-12-30",
+  "release": "1.35.0",
+  "recordedOn": "2026-12-31",
   "files": [
     {
       "name": "resurface-light.webp",
       "kind": "screenshot",
-      "bytes": 29812,
-      "sha256": "dd7432654ab32696879c436b536edaf260e244ff6317a71ec659bae92ee8143f",
+      "bytes": 37608,
+      "sha256": "0eaf7cd9e0b2084a8202afe3a6339aa8bea437c3b668c488bead3813261ba27b",
       "alt": "Resurface in OpenTodo, 1 of 3: an older note, Read about the slow-cooker beans from Alex. Try them on a Sunday., with the buttons Keep, Make task and Shelve under it."
     },
     {
       "name": "resurface-dark.webp",
       "kind": "screenshot",
-      "bytes": 29926,
-      "sha256": "e2f0c0e205d751821d77564e78c1a753d08f0629b2d1fc2c9dd69b09db287031",
+      "bytes": 37874,
+      "sha256": "27e199768cf689142f88d6372cb28ac7087f50432e1142bd761774aca1cc9a59",
       "alt": "Resurface in OpenTodo, 1 of 3: an older note, Read about the slow-cooker beans from Alex. Try them on a Sunday., with the buttons Keep, Make task and Shelve under it."
     }
   ]

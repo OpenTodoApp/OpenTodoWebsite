@@ -1,41 +1,41 @@
 {
-  "release": "1.34.0",
-  "recordedOn": "2026-12-30",
+  "release": "1.35.0",
+  "recordedOn": "2026-12-31",
   "files": [
     {
       "name": "commands-light.webp",
       "kind": "screenshot",
-      "bytes": 55898,
-      "sha256": "c20d56e4dab41ad4487cc607ac49abdb9af603377e6ad068a57c58da6c7b5997",
+      "bytes": 56266,
+      "sha256": "631893742aa4c22eb20d9e8a0e9916954b9417b90f38aa9fc5ac62fc6cebe44f",
       "alt": "The command box in Commands mode, with the selected task Send the invoice to Client A named at the top: Open it (Enter), Complete it (C), Set priority 1, 2 or 3 and Remove the priority (1 to 4), Edit the estimate (E), Set the deadline (D), Choose what it waits for (B), Set the location and Defer it (Shift+N), each with its key."
     },
     {
       "name": "commands-dark.webp",
       "kind": "screenshot",
-      "bytes": 54140,
-      "sha256": "baddf110dc9a61723c1dfc65f31c6d787e85437f91a9940b45075730fc935ace",
+      "bytes": 54344,
+      "sha256": "725c8062940ebd1b0d41166ebbd9f142009865df49c521589d4e2c03e40e7bde",
       "alt": "The command box in Commands mode, with the selected task Send the invoice to Client A named at the top: Open it (Enter), Complete it (C), Set priority 1, 2 or 3 and Remove the priority (1 to 4), Edit the estimate (E), Set the deadline (D), Choose what it waits for (B), Set the location and Defer it (Shift+N), each with its key."
     },
     {
       "name": "shortcuts-light.webp",
       "kind": "screenshot",
-      "bytes": 92372,
-      "sha256": "964b3c93c642436fa8dd09b5f53a55f136f322a93a96bd3f971d87b9c487063a",
+      "bytes": 92368,
+      "sha256": "7aa4c5fbeb7f5c18f9491a53e8f1f7fdc62f5f042192757034868d7cec72a4be",
       "alt": "The Keyboard shortcuts sheet with a search box at the top. Tasks in a list, marked here, comes first: j or down moves the selection down, k or up moves it up, Enter opens the task, c completes or reopens it, a adds a subtask; then Go to a view, g then i for the Inbox, g then t for Today, g then u for Upcoming, and Process the Inbox."
     },
     {
       "name": "shortcuts-dark.webp",
       "kind": "screenshot",
-      "bytes": 89838,
-      "sha256": "b7ccfee1908a1a6c5b7eab380c26f09ae7ef439b83696c3df83051c3a526cba5",
+      "bytes": 89828,
+      "sha256": "8b3dec48c3f2a562d58e4ac0836bf10b5a8f0db71497c66648f29826ead1e537",
       "alt": "The Keyboard shortcuts sheet with a search box at the top. Tasks in a list, marked here, comes first: j or down moves the selection down, k or up moves it up, Enter opens the task, c completes or reopens it, a adds a subtask; then Go to a view, g then i for the Inbox, g then t for Today, g then u for Upcoming, and Process the Inbox."
     },
     {
       "name": "keyboard.mp4",
       "kind": "clip",
-      "bytes": 651792,
-      "sha256": "f07c840532a4d1e1cdbcd9fa60433627a75ead68eb2291eb1c5855925bfed306",
-      "duration": 17.4,
+      "bytes": 677350,
+      "sha256": "f6f68d618f453278405b898c8d4da2715c0c5436544bb707a7eeb36a9a3322a0",
+      "duration": 17.1,
       "cues": [
         {
           "start": 0.4,
@@ -64,7 +64,7 @@
         },
         {
           "start": 12.47,
-          "end": 17.36,
+          "end": 17.12,
           "text": "? lists every shortcut, with a search box"
         }
       ],
@@ -73,20 +73,20 @@
     {
       "name": "keyboard-poster.jpg",
       "kind": "poster",
-      "bytes": 31581,
-      "sha256": "adb20da95383da26383d64b6b5a5b4cdd656224cdd77d31856b8825c0f51338d"
+      "bytes": 31391,
+      "sha256": "bbe732810cce345bb3a3141adfbb625a41605bf6ec9b9cf7d21f8ea97238120e"
     },
     {
       "name": "keyboard.en.vtt",
       "kind": "captions",
       "bytes": 433,
-      "sha256": "ac9fac5291b11b32e7715a7dd13a3fcd81da86be5fbe8327c71069584a973e7d"
+      "sha256": "8df80c249252555dc92ff120398e831b3e6cbebd6e4b17784dd3ecc1f8b60572"
     },
     {
       "name": "keyboard.webm",
       "kind": "webm",
-      "bytes": 651054,
-      "sha256": "8aa0ad771c6276a5b52bbfa03de7bf81a28d7703e3047352e8fe29e978189bad"
+      "bytes": 673529,
+      "sha256": "13520b4cb4e98fe4715847b50511d9b3fa9a6b86ddd76ff3e685f54c9090d7af"
     }
   ]
 }

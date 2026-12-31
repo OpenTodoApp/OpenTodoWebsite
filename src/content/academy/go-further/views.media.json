@@ -1,13 +1,13 @@
 {
-  "release": "1.34.0",
-  "recordedOn": "2026-12-30",
+  "release": "1.35.0",
+  "recordedOn": "2026-12-31",
   "files": [
     {
       "name": "launch-view.mp4",
       "kind": "clip",
-      "bytes": 253626,
-      "sha256": "0d2d24070cb90fee3c56b113413abba5700cdc0cd2b5bfbafbdb4c0b52c72363",
-      "duration": 18,
+      "bytes": 210898,
+      "sha256": "210c77ac1819ab5b01460fd55f2bb428092ee506d08b6b46203d9843f3b29082",
+      "duration": 17.9,
       "cues": [
         {
           "start": 0.4,
@@ -36,7 +36,7 @@
         },
         {
           "start": 14.2,
-          "end": 18,
+          "end": 17.92,
           "text": "Close it: Channel stays on its rows"
         }
       ],
@@ -45,47 +45,47 @@
     {
       "name": "launch-view-poster.jpg",
       "kind": "poster",
-      "bytes": 37836,
-      "sha256": "bd4f7c0c4cafc63e4e647b1cc7d04b7a8a9b15c513a238cf96b00688b913f345"
+      "bytes": 37391,
+      "sha256": "0707de0a32084a6ecdcf63a98c5c7d130fb6151114cba1f1fbeb61fa0d4b31cf"
     },
     {
       "name": "launch-view.en.vtt",
       "kind": "captions",
       "bytes": 453,
-      "sha256": "df22683bf7e8d4b41dfc39cd4beef9866f5cb5c090258bd81ec70f208201d07f"
+      "sha256": "d11806ecb2e764c89d9bd5955362ca213ac7eb7a05a2c7a793da4ce1a00de876"
     },
     {
       "name": "launch-view.webm",
       "kind": "webm",
-      "bytes": 240712,
-      "sha256": "b0051f60f0d766c1daef35c77b51ca109c4f7f8d614b493790e8bf05b1beb730"
+      "bytes": 241522,
+      "sha256": "efa889cd7fe79f692236bc84eebb1f52f181e223126ed626ea4ce16b5d0d1877"
     },
     {
       "name": "fields-light.webp",
       "kind": "screenshot",
-      "bytes": 27910,
-      "sha256": "15321d85a1796240bf4767edbb04d7d157eeff272bd5b7477359e3b6164d5ae4",
+      "bytes": 28084,
+      "sha256": "0c46eb2f1575b364bc200ba845f6634ba716c2783b4853d9e7f51113bedfd80e",
       "alt": "The dialog Fields of Spring launch: one field, Channel, of type Choice, with buttons to edit, reorder and delete it; below it a Name box, a Type list set to Text and the button Add field."
     },
     {
       "name": "fields-dark.webp",
       "kind": "screenshot",
-      "bytes": 26020,
-      "sha256": "82cf201037b1560486f755644aabdc3fd4a1882b3875488e4b4cce7d8a346035",
+      "bytes": 26136,
+      "sha256": "07454d0111dda69e68bc85ec2ea274546b470441a8187071435fcd253ee3e504",
       "alt": "The dialog Fields of Spring launch: one field, Channel, of type Choice, with buttons to edit, reorder and delete it; below it a Name box, a Type list set to Text and the button Add field."
     },
     {
       "name": "columns-light.webp",
       "kind": "screenshot",
-      "bytes": 48622,
-      "sha256": "3f608aba6ac83c918cac0622df6d871851ec280ec4361d9dcf8a12fc8a6c8d38",
+      "bytes": 49886,
+      "sha256": "e86ad9a033ae7ca212313d8af35ede9f6bcf4e5f536e3531ae1922f72e91250b",
       "alt": "Spring launch in the Columns layout, grouped by due date with detailed rows: a Task column and a Channel column, which reads Newsletter for Draft the newsletter, Social for Share the demo video and Blog for Post on the blog."
     },
     {
       "name": "columns-dark.webp",
       "kind": "screenshot",
-      "bytes": 47650,
-      "sha256": "616279f8cbdf3e0d2678cdbc56fe11f212d606c22421232e50c59dcf56b6db4c",
+      "bytes": 49496,
+      "sha256": "3481d7d3e485763580eb1aa724ae08066e23ebec7e7e5bfba047c9796a48aed4",
       "alt": "Spring launch in the Columns layout, grouped by due date with detailed rows: a Task column and a Channel column, which reads Newsletter for Draft the newsletter, Social for Share the demo video and Blog for Post on the blog."
     }
   ]
