@@ -28,7 +28,8 @@ const keys = signingKeys(bundle.dir);
   const keys = JSON.parse(document.getElementById('signing-keys')?.textContent || '[]');
   const show = () => {
     const raw = decodeURIComponent(location.hash.slice(1));
-    if (!out || !raw.trim()) return;
+    // "Skip to content" (#main) is no fingerprint: what was said of the key stays.
+    if (!out || !raw.trim() || document.getElementById(raw)) return;
     const { match, key } = matchFingerprint(raw, keys);
     out.dataset.match = match;
     if (match === 'full') out.textContent = `This is OpenTodo's ${key.role} key.`;
