@@ -37,9 +37,9 @@
   const label = (el) => (el.getAttribute("aria-label") || el.textContent || "").replace(/\s+/g, " ").trim().slice(0, 60);
   const fileOf = (src) => (src || "").split("/").pop().replace(/\.\w+$/, "");
 
-  // The ecosystem's demos and websites. Family's and Read's websites count the same events (public/events.js there).
-  const demos = { "demo.open-todo.app": "opentodo", "demo-family.open-todo.app": "family", "demo-read.open-todo.app": "read" };
-  const sites = { "family.open-todo.app": "family", "read.open-todo.app": "read" };
+  // The ecosystem's demos and websites. The websites of Family, Read and Wall count the same events (public/events.js there).
+  const demos = { "demo.open-todo.app": "opentodo", "demo-family.open-todo.app": "family", "demo-read.open-todo.app": "read", "demo-wall.open-todo.app": "wall" };
+  const sites = { "family.open-todo.app": "family", "read.open-todo.app": "read", "wall.open-todo.app": "wall" };
 
   // Where an outbound link goes, as a short category for grouping.
   const targetOf = (url) => {
