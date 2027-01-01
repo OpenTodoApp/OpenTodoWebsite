@@ -48,10 +48,14 @@ for (const n of NEEDS) pages.add(needHref(n)); // Learn by need
 // The German path (german-pages): its pages, so German content may link them.
 for (const p of (await import('../src/i18n/index.mjs')).GERMAN_PAGES) pages.add(`/de${p}`);
 for (const p of ['/get/apps/', '/get/run/self-host/', '/features/capture/', '/accessibility/', '/privacy/', '/status/', '/features/playground/', '/get/run/plan/', '/support/', '/get/run/']) pages.add(p);
+// The community directory and its projects, read from their list (src/lib/community.ts).
+pages.add('/get/community/');
+for (const m of fs.readFileSync(path.join(ROOT, 'src/lib/community.ts'), 'utf8').matchAll(/^ {4}slug: '([\w-]+)'/gm)) pages.add(`/get/community/${m[1]}/`);
 for (const c of COLLECTIONS) for (const s of slugs(c)) pages.add(entryHref(c, s));
 for (const s of slugs('templates')) pages.add(`/features/templates/${s}.json`);
 for (const c of BLOG_CATEGORIES) pages.add(`/blog/category/${c}/`);
 for (const p of posts) if (p.live) pages.add(`/blog/${p.slug}/`);
+pages.add('/blog/opentodo-2026-in-numbers/story/');
 // A series page exists once one of its parts is published (website-blog-series D3).
 for (const p of posts) if (p.live && p.series) pages.add(`/blog/series/${p.series}/`);
 // The Academy (academy D1, D3): its paths and lessons, from the content folders.

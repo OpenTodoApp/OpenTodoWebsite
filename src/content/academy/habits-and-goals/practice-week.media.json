@@ -1,12 +1,12 @@
 {
-  "release": "1.32.0",
-  "recordedOn": "2026-12-28",
+  "release": "1.35.0",
+  "recordedOn": "2026-12-31",
   "files": [
     {
       "name": "paste-the-lesson.mp4",
       "kind": "clip",
-      "bytes": 123728,
-      "sha256": "4b352a12f114adb86e6df61c099cb5d064716998d7109bd39ceecd8815649fc9",
+      "bytes": 114757,
+      "sha256": "df33cd520e9cecdd791cfc4f72462541c362b4bd0907f29947ba36efcab98ef8",
       "duration": 12,
       "cues": [
         {
@@ -21,7 +21,7 @@
         },
         {
           "start": 8,
-          "end": 12.04,
+          "end": 12,
           "text": "Add 4 tasks: the week of piano is planned"
         }
       ],
@@ -30,27 +30,27 @@
     {
       "name": "paste-the-lesson-poster.jpg",
       "kind": "poster",
-      "bytes": 34652,
-      "sha256": "20fb6aa1a6c9029448c7f7ecc120a4bb499e91f1cc11a60b10ef01ce2828e494"
+      "bytes": 35056,
+      "sha256": "8b420612c96a7706800f9eef61e90c0c3df4582afc20c13bcd962fa4cfef7524"
     },
     {
       "name": "paste-the-lesson.en.vtt",
       "kind": "captions",
       "bytes": 264,
-      "sha256": "406c7f2d0c692d17e2bfa3fee788d39e451c1576b254a89c05928586c268e619"
+      "sha256": "3edbb484cd0af744cf93e00576e06f065ab03605f3dfaaedd9d093067771f611"
     },
     {
       "name": "paste-the-lesson.webm",
       "kind": "webm",
-      "bytes": 121964,
-      "sha256": "eeb845f3b1d4bfab8ae0cf4c96b635715494d6da06fbed8ebd0848816f98a30e"
+      "bytes": 120322,
+      "sha256": "5eea9e1195af2f280aab06756fabc9f6c3774abb9565877ae1df071d56973db5"
     },
     {
       "name": "mia-ticks-them.mp4",
       "kind": "clip",
-      "bytes": 121577,
-      "sha256": "87be1dd1cb279c94e7021187583434b9c9edc2d3e392b5a99bd2d7141a65529a",
-      "duration": 11.5,
+      "bytes": 109818,
+      "sha256": "649adf7a051071182e08c5c3749cd831a06d6b7bbf20939b383a4d3f66e1ca1b",
+      "duration": 11.4,
       "phone": true,
       "cues": [
         {
@@ -60,12 +60,12 @@
         },
         {
           "start": 4,
-          "end": 6.28,
+          "end": 6.29,
           "text": "She ticks what she has played"
         },
         {
-          "start": 6.28,
-          "end": 11.48,
+          "start": 6.29,
+          "end": 11.4,
           "text": "They are done for today, and back tomorrow, until Sunday"
         }
       ],
@@ -74,33 +74,33 @@
     {
       "name": "mia-ticks-them-poster.jpg",
       "kind": "poster",
-      "bytes": 24537,
-      "sha256": "44d365e1a8291fd6707a81dce21c00c80e24a7cf598d72e187ce24a3be1660b9"
+      "bytes": 24614,
+      "sha256": "9c2b8620c7b32783055fc9ee123fd853ab5dcd24c95d2377a05b76aac9e0d661"
     },
     {
       "name": "mia-ticks-them.en.vtt",
       "kind": "captions",
       "bytes": 250,
-      "sha256": "2cf076e83cda6d98af4e0836f6b91ccfe9743518006d9b81170cb5af0a28d73e"
+      "sha256": "966406e6551013e1230820308f7cab4475358d23fe48a25d48dd26e9e97de1f3"
     },
     {
       "name": "mia-ticks-them.webm",
       "kind": "webm",
-      "bytes": 109260,
-      "sha256": "2271c171ee78bf12c15604b9e05271b66b6ec4ed36bf7d61a06261942b38e43f"
+      "bytes": 105122,
+      "sha256": "2a9de5f6e1b1bbe481fcd2c4614baf6e14dc429484365b9f5c172a8c2dfab81a"
     },
     {
       "name": "completed-days-light.webp",
       "kind": "screenshot",
-      "bytes": 41696,
-      "sha256": "fbc005b5ba2dd7bea0307b8a942e8f2929a2e1c6b9a29827cc006a325c1c47af",
+      "bytes": 39758,
+      "sha256": "edb17e4b1e47cb60976c6d86ee3b2c5e15bf99368e221764a6fe2f5d658af8a0",
       "alt": "Piano: Piece 1 open on Sam's laptop: due tomorrow, repeating every day until 9 Mar, assigned to Mia, in Practice, and under Completed one day so far, Mon 3 Mar."
     },
     {
       "name": "completed-days-dark.webp",
       "kind": "screenshot",
-      "bytes": 40394,
-      "sha256": "44b5aedbb464a2965338cd996615c76a3c607c846d079d8c0700203137b236b6",
+      "bytes": 38528,
+      "sha256": "430cc27df17fc55a74092a680f6d1e04afb6d2fea1c72889b4ea5730cd18a754",
       "alt": "Piano: Piece 1 open on Sam's laptop: due tomorrow, repeating every day until 9 Mar, assigned to Mia, in Practice, and under Completed one day so far, Mon 3 Mar."
     }
   ]

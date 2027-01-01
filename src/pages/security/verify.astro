@@ -1,0 +1,46 @@
+---
+// /security/verify/ (website-app-signing): the app's Verify button opens this page with the
+// key's fingerprint after #. The comparison runs in the browser; the fragment is never sent to
+// a server. Without JavaScript the published list is there to compare by eye.
+import Base from '../../layouts/Base.astro';
+import SigningKeys from '../../components/SigningKeys.astro';
+import { bundle } from '../../lib/bundle';
+import { signingKeys } from '../../../scripts/lib/signing-keys.mjs';
+
+const keys = signingKeys(bundle.dir);
+---
+<Base title="Check a signing key" description="Check whether a fingerprint is one of OpenTodo's app signing keys." crumbs={[{ name: 'Security and trust', href: '/security/' }]}>
+  <section class="page-head tech-head">
+    <div class="wrap narrow">
+      <h1>Check a signing key</h1>
+      <p class="lede" data-verify-result role="status" aria-live="polite">Compare the fingerprint in Settings → About with OpenTodo's keys below.</p>
+    </div>
+  </section>
+  <div class="wrap narrow tech-body">
+    <SigningKeys keys={keys} />
+    <p class="verify-more"><a href="/security/#app-signing">App signing on the Security page</a></p>
+  </div>
+  <script type="application/json" id="signing-keys" set:html={JSON.stringify(keys.map(({ role, fingerprint }) => ({ role, fingerprint })))} />
+</Base>
+<script>
+  import { matchFingerprint } from '../../../scripts/lib/match-fingerprint.mjs';
+  const out = document.querySelector<HTMLElement>('[data-verify-result]');
+  const keys = JSON.parse(document.getElementById('signing-keys')?.textContent || '[]');
+  const show = () => {
+    const raw = decodeURIComponent(location.hash.slice(1));
+    // "Skip to content" (#main) is no fingerprint: what was said of the key stays.
+    if (!out || !raw.trim() || document.getElementById(raw)) return;
+    const { match, key } = matchFingerprint(raw, keys);
+    out.dataset.match = match;
+    if (match === 'full') out.textContent = `This is OpenTodo's ${key.role} key.`;
+    else if (match === 'short') out.textContent = `This matches the start of OpenTodo's ${key.role} key. Compare the full fingerprint in Settings → About.`;
+    else out.textContent = "This key is not one of OpenTodo's.";
+  };
+  show();
+  addEventListener('hashchange', show);
+</script>
+<style>
+  [data-match='full'] { color: var(--ot-success, inherit); font-weight: 600; }
+  [data-match='none'] { color: var(--ot-danger, inherit); font-weight: 600; }
+  .verify-more { margin-top: 1.5rem; }
+</style>

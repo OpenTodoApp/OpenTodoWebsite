@@ -1,0 +1,23 @@
+---
+// The year in numbers over the whole page; its post in the blog links here (year-in-numbers).
+import { getEntry } from 'astro:content';
+import { getImage } from 'astro:assets';
+import Base from '../../../layouts/Base.astro';
+import JsonLd from '../../../components/JsonLd.astro';
+import YearStory from '../../../components/blog/YearStory.astro';
+import { SITE } from '../../../lib/site';
+import { authorOf, isoDate, type Post } from '../../../lib/blog';
+import { Content } from '../../../content/blog/opentodo-2026-in-numbers/story.md';
+
+const post = (await getEntry('blog', 'opentodo-2026-in-numbers')) as Post;
+const d = post.data;
+const author = authorOf(post);
+const title = 'OpenTodo’s first year was 82 days long';
+const description = 'Every pull request, fixed bug, star, person and euro of OpenTodo in 2026, told by a night sky that moves as you scroll.';
+const path = `/blog/${post.id}/story/`;
+const image = d.cover && (await getImage({ src: d.cover, width: 1200, height: 630, fit: 'cover', format: 'jpg' })).src;
+---
+<Base title={title} description={description} ogType="article" image={image} crumbs={[{ name: 'Blog', href: '/blog/' }, { name: d.title, href: `/blog/${post.id}/` }, { name: title, href: path }]}>
+  <JsonLd slot="head" data={{ '@type': 'Article', headline: title, description, datePublished: isoDate(d.publishedAt), inLanguage: 'en', author: { '@type': 'Person', name: author.name, ...(author.url && { url: author.url }) }, mainEntityOfPage: SITE.url + path, isPartOf: `${SITE.url}/blog/${post.id}/` }} />
+  <YearStory post={post} title={title} path={path}><Content /></YearStory>
+</Base>

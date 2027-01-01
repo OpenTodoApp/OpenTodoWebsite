@@ -1,19 +1,19 @@
 {
-  "release": "1.32.0",
-  "recordedOn": "2026-12-28",
+  "release": "1.35.0",
+  "recordedOn": "2026-12-31",
   "files": [
     {
       "name": "paper-light.webp",
       "kind": "screenshot",
-      "bytes": 20650,
-      "sha256": "28e61b1fd8ff30cdc2db5e01f7a0e4cab3315c29d71d8160bc4f91ac27acacc5",
+      "bytes": 21040,
+      "sha256": "911333859bc5e7fe7b60182dbde6d511a0a3e1bc658a3585b14abc6e9a364d07",
       "alt": "The Groceries list as the browser prints it, black on white: the title, then the sections Produce, Bakery, Dairy and eggs, Pantry and Household, each item with an empty circle to tick by hand, from Bananas to Washing-up liquid."
     },
     {
       "name": "paper-dark.webp",
       "kind": "screenshot",
-      "bytes": 20658,
-      "sha256": "614181637e050c31269d6c3cd2f4d646f205ee17e7dce206d486d2100d008b30",
+      "bytes": 21030,
+      "sha256": "a8892ddfa9d42f5db74f58934c5192436f7c8897f9535c670798f7e19b4ec965",
       "alt": "The Groceries list as the browser prints it, black on white: the title, then the sections Produce, Bakery, Dairy and eggs, Pantry and Household, each item with an empty circle to tick by hand, from Bananas to Washing-up liquid."
     }
   ]

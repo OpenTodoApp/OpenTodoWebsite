@@ -1,13 +1,13 @@
 {
-  "release": "1.32.0",
-  "recordedOn": "2026-12-28",
+  "release": "1.35.0",
+  "recordedOn": "2026-12-31",
   "files": [
     {
       "name": "share-home.mp4",
       "kind": "clip",
-      "bytes": 280855,
-      "sha256": "870e34d200cd8e61dc470844bcf4fdb5879750c4a233505263db4cc9ffe3562a",
-      "duration": 17.6,
+      "bytes": 269089,
+      "sha256": "7cf57654a1c2ad3e77ff6bc5535fceb50199ccb9cdee901071c09d760c6442a1",
+      "duration": 17.5,
       "cues": [
         {
           "start": 0.4,
@@ -36,7 +36,7 @@
         },
         {
           "start": 12.74,
-          "end": 17.64,
+          "end": 17.48,
           "text": "Home is now on both lists, with the same tasks"
         }
       ],
@@ -45,20 +45,20 @@
     {
       "name": "share-home-poster.jpg",
       "kind": "poster",
-      "bytes": 26727,
-      "sha256": "d9280ec6abfc376f47ebb0e4f39cbb5ce37772d2f434c32d106f1738903c35a8"
+      "bytes": 25615,
+      "sha256": "99475ada2feb33a99c72f2ba355f4a7671834f99e3174f3647f8a37efaed5607"
     },
     {
       "name": "share-home.en.vtt",
       "kind": "captions",
       "bytes": 442,
-      "sha256": "1d888ed359aff6d1d4d3c7d174f49dafa674bde59eb421f124144c77e109f31b"
+      "sha256": "5a1190ee44bdaa65d01539abe22129fff54efcdc1c0201b7993ea35792540551"
     },
     {
       "name": "share-home.webm",
       "kind": "webm",
-      "bytes": 271806,
-      "sha256": "e552427ac3fb7bf6108cca71f1356743fadb0a9db0cf6cac7a2ec082e657fbea"
+      "bytes": 270078,
+      "sha256": "71cefb05f7c74ffcf18e4199d426181fbc006e502e2a29c22fa57d1b31df12c1"
     },
     {
       "name": "members-light.webp",
@@ -77,15 +77,15 @@
     {
       "name": "shared-list-light.webp",
       "kind": "screenshot",
-      "bytes": 38034,
-      "sha256": "86240cea156d4d49ca3cad3bb9e920e9a9c616c976185ef650f4db14d329c6c6",
+      "bytes": 37468,
+      "sha256": "e57c0816921dc1c4ab9ca6fb21b42aaffddeb885ebcaa956faea2f0d705c3932",
       "alt": "The Home project with five household jobs, from Book the boiler service on Thursday to Take the old sofa to the tip; in the sidebar Home has the people icon of a shared project."
     },
     {
       "name": "shared-list-dark.webp",
       "kind": "screenshot",
-      "bytes": 37122,
-      "sha256": "040e45a38d36b83d0f154daeca36ea08a472489ed3ee2b1567d8ba3c0c88b129",
+      "bytes": 36606,
+      "sha256": "039610c04b8de8e3fb23c0e9e58a51bd71abb9d4dd46ba2673fe87c13d8423fb",
       "alt": "The Home project with five household jobs, from Book the boiler service on Thursday to Take the old sofa to the tip; in the sidebar Home has the people icon of a shared project."
     }
   ]

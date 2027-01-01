@@ -1,0 +1,89 @@
+<!doctype html>
+<!-- A plain browser window drawn for the idea's picture, no maker's look: one tab, the address,
+     the OpenTodo button. The page in it is invented; the button opens the real popup of the
+     pinned release's extension (save-a-page-from-your-browser.mjs serves both). -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pastéis de nata at home · The Small Kitchen</title>
+<style>
+  :root { --chrome: #e9edf2; --line: #d5dbe3; --ink: #1f2937; --muted: #6b7280; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body { display: flex; flex-direction: column; font: 14px/1.4 Inter, system-ui, sans-serif; color: var(--ink); background: var(--chrome); }
+  .tabs { height: 40px; display: flex; align-items: flex-end; padding: 0 12px; gap: 6px; }
+  .dots { display: flex; gap: 7px; align-self: center; margin-right: 14px; }
+  .dots i { width: 11px; height: 11px; border-radius: 50%; background: #c3cad4; }
+  .tab { height: 32px; width: 240px; display: flex; align-items: center; gap: 8px; padding: 0 12px; background: #fff; border-radius: 9px 9px 0 0; font-size: 12.5px; white-space: nowrap; overflow: hidden; }
+  .tab .fav { width: 14px; height: 14px; border-radius: 4px; background: #e8a33d; flex: none; }
+  .tab.off { background: transparent; color: var(--muted); }
+  .bar { height: 46px; display: flex; align-items: center; gap: 10px; padding: 0 12px; background: #fff; border-bottom: 1px solid var(--line); }
+  .nav { width: 26px; height: 26px; display: grid; place-items: center; color: #9aa3af; }
+  .address { flex: 1; height: 32px; border-radius: 16px; background: #f1f4f7; display: flex; align-items: center; padding: 0 14px; color: var(--muted); font-size: 13px; }
+  .address b { color: var(--ink); font-weight: 500; }
+  .ext { width: 34px; height: 34px; border-radius: 8px; display: grid; place-items: center; border: 0; background: transparent; cursor: pointer; }
+  .ext:hover, .ext.on { background: #eef1f5; }
+  .ext img { width: 20px; height: 20px; }
+  .body { flex: 1; display: flex; min-height: 0; background: #fff; }
+  .page { flex: 1; overflow: hidden; background: #fbf8f3; }
+  .page header { padding: 18px 48px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #eee5d8; font-family: Georgia, serif; }
+  .page header .brand { font-size: 20px; letter-spacing: .02em; }
+  .page header nav { display: flex; gap: 22px; font: 13px Inter, sans-serif; color: #7a6a55; }
+  article { max-width: 680px; margin: 34px auto; padding: 0 32px; font-family: Georgia, serif; color: #2b2116; }
+  article .kicker { font: 600 11.5px Inter, sans-serif; letter-spacing: .12em; text-transform: uppercase; color: #b4772a; }
+  article h1 { font-size: 40px; line-height: 1.1; margin: 10px 0 12px; font-weight: 500; }
+  article .meta { font: 13px Inter, sans-serif; color: #8a7a66; margin-bottom: 22px; }
+  article .photo { height: 250px; border-radius: 14px; margin-bottom: 24px;
+    background: radial-gradient(circle at 30% 45%, #f6c65b 0 34px, #d98a2b 35px 44px, transparent 45px),
+                radial-gradient(circle at 52% 58%, #f4c158 0 38px, #cf7f25 39px 49px, transparent 50px),
+                radial-gradient(circle at 73% 40%, #f7ca62 0 32px, #d4862a 33px 42px, transparent 43px),
+                linear-gradient(135deg, #8a5a3c, #5e3b26); }
+  article p { font-size: 17px; line-height: 1.65; margin: 0 0 16px; }
+  #popup { position: fixed; top: 82px; right: 10px; width: 360px; height: 260px; border: 0; border-radius: 10px; background: #fff;
+    box-shadow: 0 12px 36px rgba(15, 23, 42, .22), 0 0 0 1px rgba(15, 23, 42, .08); opacity: 0; transform: translateY(-6px); transition: opacity 160ms, transform 160ms; pointer-events: none; }
+  #popup.open { opacity: 1; transform: none; pointer-events: auto; }
+</style>
+</head>
+<body>
+  <div class="tabs">
+    <div class="dots"><i></i><i></i><i></i></div>
+    <div class="tab"><span class="fav"></span>Pastéis de nata at home</div>
+    <div class="tab off">Weekend market list</div>
+  </div>
+  <div class="bar">
+    <span class="nav"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+    <span class="nav"><svg width="16" height="16" viewBox="0 0 16 16"><path d="m6 3 5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+    <div class="address"><b>thesmallkitchen.example</b>/recipes/pasteis-de-nata</div>
+    <button class="ext" id="ext" aria-label="Add to OpenTodo"><img src="https://todo.example/ext/icons/icon-48.png" alt=""></button>
+  </div>
+  <div class="body">
+    <div class="page">
+      <header><span class="brand">The Small Kitchen</span><nav><span>Recipes</span><span>Baking</span><span>About</span></nav></header>
+      <article>
+        <div class="kicker">Baking · 1 h 20 min</div>
+        <h1>Pastéis de nata at home</h1>
+        <div class="meta">By Inês Duarte · 12 tarts</div>
+        <div class="photo"></div>
+        <p>Crisp, flaky shells and a custard that just catches in a very hot oven. You don't need a special tin: a muffin tray and the hottest your oven goes will do.</p>
+        <p>Start the dough the evening before, so it can rest in the fridge overnight.</p>
+      </article>
+    </div>
+  </div>
+  <iframe id="popup" title="Add to OpenTodo"></iframe>
+<script>
+  const popup = document.getElementById('popup')
+  const ext = document.getElementById('ext')
+  ext.addEventListener('click', () => {
+    if (popup.classList.contains('open')) return close()
+    ext.classList.add('on')
+    popup.src = 'https://todo.example/ext/popup.html'
+    popup.onload = () => { popup.classList.add('open'); popup.contentWindow.focus() }
+  })
+  const close = () => { popup.classList.remove('open'); ext.classList.remove('on') }
+  addEventListener('message', (e) => {
+    if (e.data?.popup === 'size') popup.style.height = Math.min(480, e.data.height) + 'px'
+    if (e.data?.popup === 'close') close()
+  })
+</script>
+</body>
+</html>

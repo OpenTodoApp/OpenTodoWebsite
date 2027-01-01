@@ -1,41 +1,41 @@
 {
-  "release": "1.32.0",
-  "recordedOn": "2026-12-28",
+  "release": "1.35.0",
+  "recordedOn": "2026-12-31",
   "files": [
     {
       "name": "settings-light.webp",
       "kind": "screenshot",
-      "bytes": 14770,
-      "sha256": "95c7767a5a55ce0432f4d9dd7ce60b6b79778db1f60f9efc50bae2de44e08fee",
-      "alt": "The Today limit section of the Start view and briefing settings: Today holds is set to 5 tasks, with the note \"The rest wait for a slot and come in, first come, first served, when you finish one\", and Show done today is switched on."
+      "bytes": 8776,
+      "sha256": "a89041ce39fc71d72655df50661acaa678de6e845f0adb40791419c66668b44c",
+      "alt": "The list group of the Today settings: Today holds is set to 5 tasks, so the rest wait for a slot and come in, first come, first served, when you finish one, and Show done today is switched on."
     },
     {
       "name": "settings-dark.webp",
       "kind": "screenshot",
-      "bytes": 14606,
-      "sha256": "ecc0c8b92f0f9c632936337cc0281f2fc4248b8b5a6bb5b7cdd016d6d0d64e52",
-      "alt": "The Today limit section of the Start view and briefing settings: Today holds is set to 5 tasks, with the note \"The rest wait for a slot and come in, first come, first served, when you finish one\", and Show done today is switched on."
+      "bytes": 8610,
+      "sha256": "b0b75e7c434d0e8f84715ee0cd482d2360439260a3fd35b893678aae444204af",
+      "alt": "The list group of the Today settings: Today holds is set to 5 tasks, so the rest wait for a slot and come in, first come, first served, when you finish one, and Show done today is switched on."
     },
     {
       "name": "today-light.webp",
       "kind": "screenshot",
-      "bytes": 51656,
-      "sha256": "2a19981704e0e07b303f9664ef47995308e2d0358269cdb7b3ccb32967380db6",
+      "bytes": 51746,
+      "sha256": "b8a2fe8bde668817394fcaefb5a3754e499da30ba4e0a45891554c214194ad38",
       "alt": "Today, Monday 3 March, reading \"5 of 5 · 0 done\" under the title. Five tasks have a slot: Send the invoice to Jordan at 14:00, Reply to the landlord, Pay the electricity bill, Buy a birthday card and Book the dentist. Below them the folded group reads \"Waiting for a slot 4 — next: Send the school form, 16:00\", with that task and Take a slot under it, and then a folded Done today group with 0."
     },
     {
       "name": "today-dark.webp",
       "kind": "screenshot",
-      "bytes": 50614,
-      "sha256": "6f094edba44e47139350291e8ea7d877d24c668099e6bd076b81ff856cd1a276",
+      "bytes": 51352,
+      "sha256": "8c47ebf98d3a14aa653cee016692fc2bab7a07c198a50ff74903637d719d4572",
       "alt": "Today, Monday 3 March, reading \"5 of 5 · 0 done\" under the title. Five tasks have a slot: Send the invoice to Jordan at 14:00, Reply to the landlord, Pay the electricity bill, Buy a birthday card and Book the dentist. Below them the folded group reads \"Waiting for a slot 4 — next: Send the school form, 16:00\", with that task and Take a slot under it, and then a folded Done today group with 0."
     },
     {
       "name": "finish-one.mp4",
       "kind": "clip",
-      "bytes": 152741,
-      "sha256": "43fa8ba8e6fb25d9ad4bb96d9dd2608e1741db3788281819bffd18789e88e702",
-      "duration": 18.5,
+      "bytes": 151105,
+      "sha256": "74341c7bdbcd8926f12727e266d4c65bf2ca18e00ede8e9f022435c7148c101b",
+      "duration": 18.4,
       "cues": [
         {
           "start": 0.4,
@@ -54,7 +54,7 @@
         },
         {
           "start": 12.4,
-          "end": 18.52,
+          "end": 18.4,
           "text": "Take a slot: the school form comes in, and Call the bank waits again"
         }
       ],
@@ -63,20 +63,20 @@
     {
       "name": "finish-one-poster.jpg",
       "kind": "poster",
-      "bytes": 38053,
-      "sha256": "f84823bf10ca700028420d74f627aff8e9da1eb7c8a003d4c880930d9b58eeed"
+      "bytes": 38528,
+      "sha256": "c34ef0beccdf696c684b4e259a1277520ad15fbf7f32161799ae00b6db96bf43"
     },
     {
       "name": "finish-one.en.vtt",
       "kind": "captions",
       "bytes": 391,
-      "sha256": "6e4efffa7b20caa2867e10dc66bfd79027dd35ec059df764a8a94ddc445c042a"
+      "sha256": "816a1712148e200adc675dface2c442c7f038d83033391e4b5ba9301e0411d80"
     },
     {
       "name": "finish-one.webm",
       "kind": "webm",
-      "bytes": 175399,
-      "sha256": "86ab249288d47f9de15c9c3236c8b6cdfe44c877de6b30dd25638112bed9f0d3"
+      "bytes": 184724,
+      "sha256": "3ac3ab4739fc025bfb38574291925c0f09ad1c222aa61877c27f3e0ab22e0d0b"
     }
   ]
 }

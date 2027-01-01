@@ -1,6 +1,6 @@
 ---
-// /ecosystem (ecosystem-page): the project's three apps, what they share and how they connect. What is said of all three
-// must be true of all three: check their READMEs when one of them changes.
+// /ecosystem (ecosystem-page): the project's apps, what they share and how they connect. What is said of all three
+// must be true of all of them: check their READMEs when one of them changes.
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
 import Mark from '../components/Mark.astro';
@@ -10,23 +10,24 @@ const apps = {
   opentodo: { name: 'OpenTodo', line: 'Your day, your projects and your notes, alone or with others, on every device and offline.', demo: SITE.demo, source: SITE.appRepo },
   family: { name: 'OpenTodo Family', line: 'Chores, shopping and meals for the people you live with, on their phones and on a tablet in the kitchen.', demo: 'https://demo-family.open-todo.app', source: 'https://github.com/OpenTodoApp/OpenTodoFamily' },
   read: { name: 'OpenTodo Read', line: 'Feeds, blogs, newsletters and podcasts in one place, and a memory of what you keep.', demo: 'https://demo-read.open-todo.app', source: 'https://github.com/OpenTodoApp/OpenTodoRead' },
+  wall: { name: 'OpenTodo Wall', line: 'Pictures, notes, links, colours and tasks side by side, on a wall that never ends.', demo: 'https://demo-wall.open-todo.app', source: 'https://github.com/OpenTodoApp/OpenTodoWall' },
 } as const;
 const shared = [
   { icon: 'server', title: 'Your server', text: 'One container each, with everything inside. Your data stays on a machine you choose.' },
   { icon: 'eye-off', title: 'No telemetry', text: 'The apps report nothing to us, and have no ads and no paid tier.' },
-  { icon: 'heart', title: 'Free and open', text: 'All three are open source under the AGPL-3.0, and made in public.' },
+  { icon: 'heart', title: 'Free and open', text: 'All of them are open source under the AGPL-3.0, and made in public.' },
 ];
 ---
-<Base title="The OpenTodo ecosystem" description="OpenTodo, OpenTodo Family and OpenTodo Read: three apps you host yourself, for your tasks, your home and what you read, and how they work together.">
+<Base title="The OpenTodo ecosystem" description="OpenTodo, Family, Read and Wall: apps you host yourself, for your tasks, your home, what you read and what you collect, and how they work together.">
   <section class="page-head">
     <div class="wrap">
-      <h1>Three apps, one way of working.</h1>
-      <p class="lede">OpenTodo is for your tasks, Family for your home, Read for what you follow.</p>
+      <h1>Four apps, one way of working.</h1>
+      <p class="lede">OpenTodo is for your tasks, Family for your home, Read for what you follow, Wall for what belongs together.</p>
     </div>
   </section>
   <section class="section" style="padding-top: 0" aria-label="The apps">
     <div class="wrap">
-      <ul class="grid grid-3 plain">
+      <ul class="grid grid-2 plain">
         {ECOSYSTEM.map((e) => ({ ...e, ...apps[e.id] })).map((a) => (
           <li class="card eco-app">
             <Mark app={a.id} size={40} />
@@ -48,7 +49,8 @@ const shared = [
       <div class="narrow">
         <p><strong>Family needs OpenTodo.</strong> It lives in a workspace of your OpenTodo server, version 1.18 or later. A chore you take in Family is in your Today in OpenTodo.</p>
         <p><strong>Read runs on its own.</strong> Link it to your OpenTodo if you want: what you put off to read becomes a task, and ticking it marks the article read.</p>
-        <p><strong>AI agents and scripts</strong> reach OpenTodo and Read through an API, an MCP server and a command line. Family has none of its own: its chores are tasks in OpenTodo.</p>
+        <p><strong>Wall runs on its own too.</strong> Connect it to OpenTodo to put tasks on a wall and tick them in either place, and to Read to put the articles and highlights you kept beside your pictures. It is early work: there is no release yet, so you build it from its source.</p>
+        <p><strong>AI agents and scripts</strong> reach OpenTodo, Read and Wall through an API, an MCP server and a command line. Family has none of its own: its chores are tasks in OpenTodo.</p>
       </div>
     </div>
   </section>

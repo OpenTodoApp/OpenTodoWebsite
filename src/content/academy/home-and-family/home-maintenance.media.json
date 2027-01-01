@@ -1,13 +1,13 @@
 {
-  "release": "1.32.0",
-  "recordedOn": "2026-12-28",
+  "release": "1.35.0",
+  "recordedOn": "2026-12-31",
   "files": [
     {
       "name": "boiler-every-year.mp4",
       "kind": "clip",
-      "bytes": 234584,
-      "sha256": "9c2182b15c3667e85e2de92a0169970a889119a6291af8db73cbe0f26983ada5",
-      "duration": 18.7,
+      "bytes": 261997,
+      "sha256": "76e7a4a8e0ce88ad878dc25b5901dac572432dfe5bade6846aa0815538137710",
+      "duration": 18.8,
       "cues": [
         {
           "start": 0.4,
@@ -31,7 +31,7 @@
         },
         {
           "start": 13.6,
-          "end": 18.72,
+          "end": 18.84,
           "text": "Gutters done? Tick them: they come back in three months"
         }
       ],
@@ -40,33 +40,33 @@
     {
       "name": "boiler-every-year-poster.jpg",
       "kind": "poster",
-      "bytes": 34540,
-      "sha256": "d4678111d1fada0ae95f06dbd8c6a70fa53e9a24f216762910630584b0db02d2"
+      "bytes": 33969,
+      "sha256": "b0783268e3c6c5746e1b36cabc21fed6fc7e0adfec93fe555483a26cc66c766f"
     },
     {
       "name": "boiler-every-year.en.vtt",
       "kind": "captions",
       "bytes": 430,
-      "sha256": "aaecab47f936cc74c3709286c03427ea300b49e08723194d3b880e16dd26a98c"
+      "sha256": "37829c772c6129ffe328f0671e7cddf86200bb928075d350820e7918769e47aa"
     },
     {
       "name": "boiler-every-year.webm",
       "kind": "webm",
-      "bytes": 264896,
-      "sha256": "085dfee07f3e26367d0ed77f05a268de4543895ef8ed694a655b2dc959e496b0"
+      "bytes": 272574,
+      "sha256": "b77dc33a2869474a4e727c244219e3929e7956e87a62e05da416b6688aac41e7"
     },
     {
       "name": "maintenance-list-light.webp",
       "kind": "screenshot",
-      "bytes": 36236,
-      "sha256": "c26a38e9b25dc790678ce70413f615d51b48f467bc3897d1f87263d9ae65bc03",
+      "bytes": 35660,
+      "sha256": "eec20123e4a53beb3d9062e6f11cc247649065f91e3666de26bcb6980ec740c3",
       "alt": "The Home maintenance project in two sections, each task with the repeat mark and its next date. Every season: Replace the cooker hood filter on 29 March and Clean the gutters on 15 June. Every year: Test the smoke alarms on Friday, Check the roof and chimney on 2 May, Bleed the radiators on 1 October and Service the boiler on 15 September."
     },
     {
       "name": "maintenance-list-dark.webp",
       "kind": "screenshot",
-      "bytes": 35264,
-      "sha256": "f62a0510c45ee2f016eb0dd3565193b7b91f014fdb26c9f8c507dbdb0416d1e4",
+      "bytes": 34658,
+      "sha256": "60eb9b3825ed3a460cea13081ed2b9889c05771e314c3760b381573090cb44fe",
       "alt": "The Home maintenance project in two sections, each task with the repeat mark and its next date. Every season: Replace the cooker hood filter on 29 March and Clean the gutters on 15 June. Every year: Test the smoke alarms on Friday, Check the roof and chimney on 2 May, Bleed the radiators on 1 October and Service the boiler on 15 September."
     }
   ]

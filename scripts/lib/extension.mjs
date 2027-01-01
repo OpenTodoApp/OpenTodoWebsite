@@ -2,7 +2,7 @@
 // release in a real browser, opened on an example page, never a mock-up of the popup.
 //
 // Unzip opentodo-browser-extension-chrome.zip of the pinned release and name the folder:
-//   OPENTODO_EXTENSION=/tmp/extension npm run academy:record -- ideas/save-a-page-as-a-task
+//   OPENTODO_EXTENSION=/tmp/extension node scripts/record-post.mjs browser-extension
 //
 // Chromium does not show a toolbar popup in a screenshot of the page, so the popup is opened in
 // a tab of its own, handed the page as a right click hands it over, and its picture is laid over

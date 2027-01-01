@@ -1,7 +1,7 @@
 [
   {
     "name": "Buddy for OpenTodo",
-    "url": "https://github.com/giba0/buddy-for-opentodo",
+    "url": "https://github.com/OpenTodoApp/buddy-for-opentodo",
     "description": "A keyboard-first desktop companion for macOS, Windows and Linux."
   },
   {
@@ -25,9 +25,24 @@
     "description": "An extension for the Vicinae and Raycast keyboard launchers: quick add, what's due, and editing tasks."
   },
   {
+    "name": "OpenTodo TaskNotes Bridge",
+    "url": "https://github.com/asraelvudogel/OpenTodo",
+    "description": "A Docker service that keeps OpenTodo and the Obsidian plugin TaskNotes in sync, both ways."
+  },
+  {
+    "name": "OpenTodo Wear",
+    "url": "https://github.com/mcdax/OpenTodoWear",
+    "description": "A standalone Wear OS app: see what is due, tick it off, add tasks by voice and focus on one."
+  },
+  {
     "name": "otclip",
     "url": "https://github.com/jessejcollins/opentodo-cli-plus",
     "description": "A keyboard-driven terminal client for Linux, macOS and Windows, with support for end-to-end encrypted accounts."
+  },
+  {
+    "name": "Otterdo",
+    "url": "https://github.com/titandrive/otterdo",
+    "description": "Android home-screen widgets for tasks, habits and issues, with quick add by typing or by voice."
   },
   {
     "name": "techo5-opentodo",

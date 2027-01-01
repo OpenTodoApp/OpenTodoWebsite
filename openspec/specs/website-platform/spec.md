@@ -6,7 +6,7 @@ Defines how the OpenTodo website is built, where its facts about the app come fr
 ## Requirements
 
 ### Requirement: Static build and deploy
-The site SHALL build to static files and SHALL be served by a single container listening on one port, deployable by pointing Coolify at this repository with no environment variables required. A build SHALL fail rather than deploy a page that did not render.
+The site SHALL build to static files and SHALL be served by a single container listening on one port, deployable by pointing Coolify at this repository with no environment variables required. A build SHALL fail rather than deploy a page that did not render. The container build SHALL start from the pictures the last build of the main branch optimised, published by the checks, and SHALL encode only the ones it lacks; when they cannot be fetched it SHALL encode every picture and still succeed.
 
 #### Scenario: Deploy from a fresh clone
 - **WHEN** the container is built from a fresh clone of the main branch
@@ -15,6 +15,14 @@ The site SHALL build to static files and SHALL be served by a single container l
 #### Scenario: Broken page
 - **WHEN** a page fails to render during the build
 - **THEN** the build fails, names the page and produces no image
+
+#### Scenario: A deploy that adds one picture
+- **WHEN** a post with one new picture merges and the container is built
+- **THEN** only that picture is encoded, and every other one is reused from the last build of main
+
+#### Scenario: The published pictures are missing
+- **WHEN** the container is built and the published pictures cannot be downloaded
+- **THEN** the build says so, encodes every picture and serves the same site
 
 ### Requirement: App facts come from a released site bundle
 The version, documentation, screenshots, colour tokens, icons, changelog and supported import formats shown by the site SHALL come from the app's site bundle of one pinned release, recorded in the repository. A preview build MAY use a bundle from the app's main branch or a local folder, and SHALL then mark every page as a preview. Production builds SHALL refuse a bundle that is not attached to a release.
@@ -99,7 +107,7 @@ Every pull request and every build of the main branch SHALL run checks that fail
 - an hreflang alternate that is not built, is not reciprocal or lacks an x-default
 - a page that is not marked noindex and is missing from the sitemap
 
-The checks that need a browser (accessibility, horizontal scrolling and the pass without JavaScript) SHALL visit every page on the main branch, in a nightly run and in a manual run. On a pull request they SHALL visit one page of every page template, every page of the home page in each language, and every page no template accounts for, derived from the templates and the built pages on each run so that a new template is included without a change to the checks. When a pull request changes only Markdown and images of the site's content, they SHALL instead visit the pages whose HTML differs from the last recorded build of the main branch, or the template set when no build is recorded. A failed nightly run SHALL open or update one issue, and the next green nightly run SHALL close it.
+The checks that need a browser (accessibility, horizontal scrolling and the pass without JavaScript) SHALL visit every page in a nightly run and in a manual run. On a pull request and on the main branch they SHALL visit one page of every page template, every page of the home page in each language, and every page no template accounts for, derived from the templates and the built pages on each run so that a new template is included without a change to the checks. When a pull request changes only Markdown and images of the site's content, they SHALL instead visit the pages whose HTML differs from the last recorded build of the main branch, or the template set when no build is recorded. A failed nightly run SHALL open or update one issue, and the next green nightly run SHALL close it.
 
 #### Scenario: Third-party script added
 - **WHEN** a change adds a script loaded from another origin than the site or the self-hosted analytics
@@ -119,7 +127,7 @@ The checks that need a browser (accessibility, horizontal scrolling and the pass
 
 #### Scenario: A new blog post
 - **WHEN** a pull request only adds a post's Markdown and images
-- **THEN** the browser checks visit the post and the pages that list it, and every page again once it merges
+- **THEN** the browser checks visit the post and the pages that list it, and the nightly run visits every page
 
 #### Scenario: A red night
 - **WHEN** the nightly run fails on a page
@@ -364,11 +372,11 @@ These rules read the built HTML only, so they behave the same at every width and
 - **THEN** the shared-chrome rule skips `/docs/` pages and the other rules still apply to them
 
 ### Requirement: Ecosystem bar
-Every page, in every language, SHALL open with one line above the header naming the apps of the OpenTodo ecosystem: the label "The OpenTodo ecosystem" (translated where the chrome is), OpenTodo (marked current), Family and Read with their marks, and a "How they fit" link to `/ecosystem/`. The apps and addresses SHALL be defined once in the site-wide constants, and the bar SHALL look like the one on Read's website.
+Every page, in every language, SHALL open with one line above the header naming the apps of the OpenTodo ecosystem: the label "The OpenTodo ecosystem" (translated where the chrome is), OpenTodo (marked current), Family, Read and Wall with their marks, and a "How they fit" link to `/ecosystem/`. The apps and addresses SHALL be defined once in the site-wide constants, and the bar SHALL look like the one on Read's website.
 
 #### Scenario: Home page
 - **WHEN** a visitor opens `/`
-- **THEN** above the header a line reads "The OpenTodo ecosystem", OpenTodo (current), Family, Read and "How they fit", and Read leads to https://read.open-todo.app
+- **THEN** above the header a line reads "The OpenTodo ecosystem", OpenTodo (current), Family, Read, Wall and "How they fit", Read leads to https://read.open-todo.app and Wall to https://wall.open-todo.app
 
 #### Scenario: German page
 - **WHEN** a visitor opens `/de/`
@@ -379,19 +387,44 @@ Every page, in every language, SHALL open with one line above the header naming 
 - **THEN** they land on `https://family.open-todo.app`
 
 ### Requirement: Ecosystem bar at phone width
-The ecosystem bar SHALL be plain links that work without JavaScript and by keyboard, readable in light and dark. Below 640 px it SHALL show only the three apps, centred, and fit at 360 px without horizontal scrolling.
+The ecosystem bar SHALL be plain links that work without JavaScript and by keyboard, readable in light and dark. Below 640 px it SHALL show only the apps, centred, and fit at 360 px without horizontal scrolling.
 
 #### Scenario: Phone without JavaScript
 - **WHEN** a page is opened at 360 px with JavaScript turned off
-- **THEN** the bar shows OpenTodo, Family and Read centred on one line, each a working link
+- **THEN** the bar shows OpenTodo, Family, Read and Wall centred on one line, each a working link
 
 ### Requirement: Ecosystem page
-`/ecosystem/` SHALL say what OpenTodo, Family and Read each are for, what they share, and how they connect, with links to each app's website, demo and source. It SHALL claim for all three only what is true of all three, and SHALL name what one of them lacks. At phone width the three apps SHALL be stacked, and the page SHALL read without JavaScript. Addresses SHALL come from the site constants; the text is checked against the three READMEs when one of the apps releases a change to it.
+`/ecosystem/` SHALL say what OpenTodo, Family, Read and Wall each are for, what they share, and how they connect, with links to each app's website, demo and source. It SHALL claim for all of them only what is true of all of them, and SHALL name what one of them lacks. At phone width the apps SHALL be stacked, and the page SHALL read without JavaScript. Addresses SHALL come from the site constants; the text is checked against the apps' READMEs when one of the apps releases a change to it.
 
 #### Scenario: From the bar
 - **WHEN** a visitor follows "How they fit" on any page
-- **THEN** they land on `/ecosystem/`, which says that Family needs an OpenTodo server and Read does not
+- **THEN** they land on `/ecosystem/`, which says that Family needs an OpenTodo server, and Read and Wall do not
 
 #### Scenario: An old address
 - **WHEN** a visitor opens `/de/ecosystem/`
 - **THEN** they are sent to `/ecosystem/`
+
+### Requirement: Essential analytics
+The site SHALL record, on the self-hosted analytics and without cookies, only:
+- page views;
+- links followed to the documentation, the demos, GitHub, the other apps, the support options and other sites;
+- install commands chosen or copied;
+- documentation searches, never the words typed, and examples copied from the documentation;
+- errors of the site's own scripts, three per page at most.
+
+It SHALL send no event by itself while a visitor reads: not the sections seen, the scroll depth, the time on the page or the display settings. The privacy page SHALL name everything recorded.
+
+#### Scenario: Reading a page
+- **WHEN** a visitor opens a page, scrolls to its end and leaves without following a link
+- **THEN** only the page view is recorded
+
+#### Scenario: Following a link to the demo
+- **WHEN** a visitor follows a link to a demo
+- **THEN** one event names the app whose demo it is
+
+### Requirement: The push relay in the privacy policy
+While the project runs a push relay for the iPhone app, the privacy policy SHALL say who is responsible for it, that it is optional and off by default, what it receives from a server, what it keeps, what Apple receives, where it runs, and what turning it off does. It SHALL NOT describe iPhone push as available before a release has it.
+
+#### Scenario: What the relay learns
+- **WHEN** a visitor without JavaScript opens the privacy policy
+- **THEN** it says that the relay never receives a task, a title, a name or an account, and names what it does receive

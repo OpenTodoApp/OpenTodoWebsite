@@ -21,6 +21,7 @@ export const NEEDS = [
       'how-to:install-on-your-phone',
       'how-to:set-a-reminder',
       'how-to:reminders-on-your-phone',
+      'how-to:reminders-on-time-on-iphone',
       'how-to:your-day-on-the-lock-screen-and-watch',
     ],
   },
@@ -67,7 +68,6 @@ export const NEEDS = [
       'idea:client-request-form',
       'idea:email-to-task',
       'idea:outlook-email-to-task',
-      'idea:save-a-page-as-a-task',
       'template:product-launch',
       'template:new-job',
       'method:kanban',
@@ -140,6 +140,7 @@ export const NEEDS = [
       'lesson:go-further/automations',
       'lesson:go-further/connect',
       'idea:articles-to-read',
+      'idea:save-a-page-from-your-browser',
       'setup:ai-on-your-terms',
     ],
   },
@@ -230,7 +231,6 @@ export const CARD_SHOTS = {
   'idea:client-request-form': { crop: [0.273, 0.025, 0.453] },
   'idea:email-to-task': { crop: [0, 0, 0.587] },
   'idea:outlook-email-to-task': { crop: [0, 0, 0.587] },
-  'idea:save-a-page-as-a-task': { crop: [0.488, 0, 0.512] },
   'lesson:get-started/a-today-you-can-finish': { crop: [0.039, 0, 0.463] },
   'lesson:go-further/filters': { crop: [0, 0, 0.635] },
   'lesson:go-further/views': { crop: [0, 0, 1] },
@@ -262,6 +262,7 @@ export const CARD_SHOTS = {
   'lesson:go-further/automations': { crop: [0, 0, 0.659] },
   'lesson:go-further/connect': { crop: [0.04, 0, 0.573] },
   'idea:articles-to-read': { crop: [0, 0, 0.593] },
+  'idea:save-a-page-from-your-browser': { crop: [0, 0, 0.75] },
 };
 
 export const needHref = (need) => need.href ?? `/learn/for/${need.slug}/`;

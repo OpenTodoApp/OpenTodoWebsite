@@ -1,19 +1,19 @@
 {
-  "release": "1.32.0",
-  "recordedOn": "2026-12-28",
+  "release": "1.35.0",
+  "recordedOn": "2026-12-31",
   "files": [
     {
       "name": "shop-light.webp",
       "kind": "screenshot",
-      "bytes": 37678,
-      "sha256": "ee610187307a279ab01a2ea14fead1f4c49d5b45300b6153aa2453f9c36a8379",
+      "bytes": 37618,
+      "sha256": "2b4b1acb6071d86384757c073c2ddc60c10adc961c6ec9dd49c1371a96b53c9c",
       "alt": "The task Batteries for the smoke alarm in the Errands project, with the Reminders tab open: one reminder, Arriving at Hardware shop · 150 m, and Add reminder."
     },
     {
       "name": "shop-dark.webp",
       "kind": "screenshot",
-      "bytes": 36580,
-      "sha256": "4f451816c3eea810e310ec423d67b1e2fbcd9a8edc0949230068f502284f2615",
+      "bytes": 36950,
+      "sha256": "41308eb7b3a95fbb543acbedc321185ec97a6f421bbdcda03d1e711efab0f5fa",
       "alt": "The task Batteries for the smoke alarm in the Errands project, with the Reminders tab open: one reminder, Arriving at Hardware shop · 150 m, and Add reminder."
     }
   ]

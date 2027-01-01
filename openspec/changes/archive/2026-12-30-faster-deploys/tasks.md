@@ -1,0 +1,5 @@
+- [x] 1.1 `scripts/image-cache.mjs` and its tests. Verify: `node --test scripts/test/image-cache.test.mjs`
+- [x] 1.2 The Dockerfile starts from the published pictures. Verify: a build with the archive reuses every picture and one without it still succeeds
+- [x] 1.3 The checks of main publish the archive when it changed. Verify: `.github/workflows/checks.yml`, and the release `image-cache` after the merge
+- [x] 2.1 Main visits the pages a pull request visits; the nightly and manual runs visit every page. Verify: the summary of each run names its pages
+- [x] 2.2 README and AGENTS.md say so

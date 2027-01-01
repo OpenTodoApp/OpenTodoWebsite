@@ -1,7 +1,7 @@
 ---
 // /privacy: the privacy policy for the phone apps' and the browser extension's store listings and for this website.
 // The apps' answers mirror mobile/android/store/data-safety.md and mobile/ios/store/privacy.md in the app repository; a
-// change there changes this page in the same release. "This website" says what public/analytics.js records: change both.
+// change there changes this page in the same release. "The push relay" mirrors openspec/changes/ios-push-relay/design.md there. "This website" says what public/analytics.js records: change both.
 import Base from '../layouts/Base.astro';
 import { IMPRESSUM, SITE } from '../lib/site';
 
@@ -9,21 +9,21 @@ import { IMPRESSUM, SITE } from '../lib/site';
 const who = [IMPRESSUM.name, ...IMPRESSUM.address].join(', ');
 const email = `<!--email_off--><a href="mailto:${IMPRESSUM.email}">${IMPRESSUM.email}</a><!--/email_off-->`;
 
-const updated = '2026-12-28';
+const updated = '2026-12-30';
 const day = (s: string) => new Date(`${s}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 ---
 <Base title="Privacy policy" description="What the OpenTodo apps, the demo and this website do with your data: the apps talk only to the server you choose, and nothing is sent to the developer or to third parties.">
   <section class="page-head">
     <div class="wrap narrow">
       <h1>Your tasks stay on your server.</h1>
-      <p class="lede">OpenTodo is software you run yourself. The developer runs no service that your tasks pass through, and the apps send nothing to the developer or to anyone else. This policy covers the Android app, the app for iPhone and iPad, the browser extension, the server software, the public demo and this website. Last updated on {day(updated)}.</p>
+      <p class="lede">OpenTodo is software you run yourself. The developer runs no service that your tasks pass through, and the apps send nothing to the developer or to anyone else. This policy covers the Android app, the app for iPhone and iPad, the browser extension, the server software, the push relay, the public demo and this website. Last updated on {day(updated)}.</p>
     </div>
   </section>
 
   <section class="section" style="padding-top: 0">
     <div class="wrap narrow prose">
       <h2>Who is responsible</h2>
-      <p>Responsible for the data of this website and the public demo: {who}, <Fragment set:html={email} />. The full legal notice is in the <a href="/impressum/">Impressum</a>.</p>
+      <p>Responsible for the data of this website, the public demo and the push relay: {who}, <Fragment set:html={email} />. The full legal notice is in the <a href="/impressum/">Impressum</a>.</p>
 
       <h2>The Android app</h2>
       <ul>
@@ -60,6 +60,16 @@ const day = (s: string) => new Date(`${s}T00:00:00Z`).toLocaleDateString('en-GB'
       <h2>The server software</h2>
       <p>The OpenTodo server stores your account and tasks in its own database on the machine you run it on. It sends no telemetry. It connects only to services that you or the server's owner configure, such as an email server, a backup destination, an AI provider you choose, or calendar feeds, and, while maps are turned on, to an OpenStreetMap-based map provider through the server's own proxy, without account data. With the owner's own speech service, dictation never reaches a cloud vendor: each spoken phrase goes through your server to that service and comes back as text, and the server writes neither the audio nor the text anywhere. Whoever runs a server is responsible for the data on it.</p>
 
+      <h2 id="push-relay">The push relay</h2>
+      <p>An iPhone app can be woken only through Apple, with a key that belongs to the app's developer. For that the developer runs a small relay at push.open-todo.app. It is optional and off by default: a server contacts it only after its owner turns iPhone push on, and only for the iPhones whose users turn it on too. It is part of OpenTodo 1.34.0 and later. Reminders work without it.</p>
+      <ul>
+        <li><strong>What the relay receives:</strong> from your server, its IP address, Apple's push address of the iPhone, and then, for each wake-up, a sealed code for that iPhone, the time, and whether to refresh or to show a reminder. Never a task, a title, a name, an email address or an account. The iPhone itself never contacts the relay.</li>
+        <li><strong>What it keeps:</strong> it has no database and writes no IP address, push address or code to its logs. To limit abuse it counts requests in memory; these counts are gone when they expire or the relay restarts. It logs only daily totals and the kind of an error, never whose it was.</li>
+        <li><strong>What Apple receives:</strong> the iPhone's push address, the time, and a message without content. The iPhone then asks your own server what is due. Apple handles this under its own privacy policy.</li>
+        <li><strong>Where it runs:</strong> on a server rented from Hetzner, which carries its traffic. It is used only to deliver these wake-ups and to protect the relay from abuse.</li>
+        <li><strong>Turning it off:</strong> your server forgets the iPhone at once, and the sealed code stops working within 30 days.</li>
+      </ul>
+
       <h2>The public demo</h2>
       <p>The demo at <a href="https://demo.open-todo.app">demo.open-todo.app</a> gives each visitor a private, short-lived sandbox with sample tasks. It needs no sign-up. A session cookie keeps you in your sandbox, and sandboxes are deleted every night. Please don't enter personal information there.</p>
 
@@ -67,8 +77,7 @@ const day = (s: string) => new Date(`${s}T00:00:00Z`).toLocaleDateString('en-GB'
       <p>open-todo.app measures how it is used with a self-hosted instance of Umami. It sets no cookies and stores no names, email addresses or IP addresses, and what it records is kept only on the developer's own server. It reaches that server through Cloudflare, which carries the traffic of this site and the demo and, to do so, sees each visitor's IP address. The site loads no other third-party scripts. It records:</p>
       <ul>
         <li><strong>Visits:</strong> the page, the site you came from, and your browser, system, kind of device, screen size, language and country.</li>
-        <li><strong>What you use on a page:</strong> the links and buttons you press, the sections you reach, how far you scroll, how long the page is in view, and that you used the interactive examples, searched the documentation or copied text. Never what you type or copy, only roughly how long it is.</li>
-        <li><strong>Display settings:</strong> light or dark, reduced motion, touch, and whether the window is the size of a phone, a tablet or a computer.</li>
+        <li><strong>Links and buttons:</strong> that you followed a link to the documentation, the demo, GitHub, another of our apps or another site, chose or copied an install command, searched the documentation, or copied an example from it. Never the words you type.</li>
         <li><strong>Errors:</strong> the message of a script that fails on a page, to repair it.</li>
       </ul>
       <p>On the <a href="/themes/">theme pages</a>, the address of your OpenTodo, if you give it or arrive from the app's Browse themes link, is kept in this browser's local storage only, to offer Open in. It is never sent to this site, and a theme you open or copy travels in the link's fragment, which browsers do not send to servers.</p>

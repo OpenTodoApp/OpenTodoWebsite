@@ -1,13 +1,13 @@
 {
-  "release": "1.32.0",
-  "recordedOn": "2026-12-28",
+  "release": "1.35.0",
+  "recordedOn": "2026-12-31",
   "files": [
     {
       "name": "launch-board.mp4",
       "kind": "clip",
-      "bytes": 374254,
-      "sha256": "00bd1fb8ad5f17e2dbdfe07a945b62c2aae7403d5bd212f552b6871af2b4d83c",
-      "duration": 18.9,
+      "bytes": 386330,
+      "sha256": "0557442efc13be48f46dffa4d5fa8c9d2583f8566970ec306faf4c7fd28c12ca",
+      "duration": 19,
       "cues": [
         {
           "start": 0.4,
@@ -16,11 +16,11 @@
         },
         {
           "start": 3.2,
-          "end": 5.73,
+          "end": 5.74,
           "text": "Press V: each section becomes a column"
         },
         {
-          "start": 5.73,
+          "start": 5.74,
           "end": 8.47,
           "text": "Select the new card, Shift + →: into Plan"
         },
@@ -31,12 +31,12 @@
         },
         {
           "start": 11,
-          "end": 13.93,
+          "end": 13.94,
           "text": "One step at a time: the rest wait their turn"
         },
         {
-          "start": 13.93,
-          "end": 18.88,
+          "start": 13.94,
+          "end": 18.96,
           "text": "Tick the first step: the next one is ready"
         }
       ],
@@ -45,47 +45,47 @@
     {
       "name": "launch-board-poster.jpg",
       "kind": "poster",
-      "bytes": 37935,
-      "sha256": "d207b389c3286bfbc7538ee41d44931631cce64464a7586cdb8422db4e6b2418"
+      "bytes": 38540,
+      "sha256": "db6f273d3beb160cfabd9a45261f72ea6548c74b289e0e211af49274a27f28c8"
     },
     {
       "name": "launch-board.en.vtt",
       "kind": "captions",
       "bytes": 458,
-      "sha256": "60847b9567931abf9f96b37e57e28ab43099b191d7933b50a8a2462a72448c08"
+      "sha256": "f27cca63fb114f4b75bbde52bf2216b8783a9a20ac6050cd073926cdfbc8355b"
     },
     {
       "name": "launch-board.webm",
       "kind": "webm",
-      "bytes": 379803,
-      "sha256": "2b5b4c5ba74ce48531d075742606121c3d87e8eeaf3c37ad1c12c2f9aded00d6"
+      "bytes": 377433,
+      "sha256": "05320f39bb8961ec081a9759814c1c99c5200aeb3f66573c0d79b5923553ab54"
     },
     {
       "name": "board-light.webp",
       "kind": "screenshot",
-      "bytes": 42250,
-      "sha256": "164bf853df89fff36d48e3d3317aa0bf7425925e8e60108abe8990c40fd83fbe",
+      "bytes": 44322,
+      "sha256": "02184bb08ca14a5594f068b57ae4112569aab3b4ddc5945b9b343c98aa6191da",
       "alt": "Spring launch as a board, sequential, with a column per phase: Plan holds Write the one-page brief and Book the room for the launch call; Build, Announce and After launch hold their tasks, each marked After Plan."
     },
     {
       "name": "board-dark.webp",
       "kind": "screenshot",
-      "bytes": 41190,
-      "sha256": "3691ff1af8d04bdf62f576a6109b3c7f584120006c016002364ad13fce145a2d",
+      "bytes": 41546,
+      "sha256": "9ebe7b8fe32daf0259a1a921de067fb62be45040a4c3dec3fdffcd693a4dde94",
       "alt": "Spring launch as a board, sequential, with a column per phase: Plan holds Write the one-page brief and Book the room for the launch call; Build, Announce and After launch hold their tasks, each marked After Plan."
     },
     {
       "name": "steps-light.webp",
       "kind": "screenshot",
-      "bytes": 31968,
-      "sha256": "5d15fec1f8056fde486cd0c7a84f8482030ede617e78b96c182c478abd0be509",
+      "bytes": 31294,
+      "sha256": "dee18650a0f3ff17b54c3beaeec764311fcb7b069885e61bd58799eb0bfeeb1e",
       "alt": "Spring launch as a list with the headings Plan and Build: Write the one-page brief is the current step; Book the room for the launch call reads After Write the one-page brief, and the Build tasks read After Plan."
     },
     {
       "name": "steps-dark.webp",
       "kind": "screenshot",
-      "bytes": 31048,
-      "sha256": "13b0413d89e0a6011ab6fe87c4dcbfd478d9bda2328185d98aae4038bb741ef7",
+      "bytes": 31112,
+      "sha256": "17090bd1288ac432fc67e2f9c3be50e882b7528e207c76df4889396522c57e8b",
       "alt": "Spring launch as a list with the headings Plan and Build: Write the one-page brief is the current step; Book the room for the launch call reads After Write the one-page brief, and the Build tasks read After Plan."
     }
   ]

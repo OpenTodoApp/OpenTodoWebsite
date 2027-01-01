@@ -1,0 +1,20 @@
+{
+  "release": "1.35.0",
+  "recordedOn": "2026-12-31",
+  "files": [
+    {
+      "name": "saved-page-light.webp",
+      "kind": "screenshot",
+      "bytes": 31210,
+      "sha256": "536221c310b24c12be661409aba51d4c529a401d1079e758f24e04637b568954",
+      "alt": "A recipe page, Pastéis de nata at home, with the OpenTodo popup open under its button in the toolbar: the line reads \"Pastéis de nata at home saturday #Cooking\", the chips below show Sat 8 Mar and Cooking, Project reads Cooking, From shows the page's address, and Save."
+    },
+    {
+      "name": "saved-page-dark.webp",
+      "kind": "screenshot",
+      "bytes": 30612,
+      "sha256": "13211e079c3a5a363466095aa0b8f130e28bac0cf212cf35a144d19d77d50303",
+      "alt": "A recipe page, Pastéis de nata at home, with the OpenTodo popup open under its button in the toolbar: the line reads \"Pastéis de nata at home saturday #Cooking\", the chips below show Sat 8 Mar and Cooking, Project reads Cooking, From shows the page's address, and Save."
+    }
+  ]
+}

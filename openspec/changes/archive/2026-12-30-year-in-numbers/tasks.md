@@ -1,0 +1,4 @@
+- [x] The post with its figures as tables and lists: `npm run build` passes the content check
+- [x] The charts over them: read at 360, 390 and 1280 px, light and dark, with and without JavaScript, by keyboard and touch
+- [x] The story by the scroll: 60 frames per second in Chromium at 390 and 1280 px, still with reduced motion
+- [x] Checks: `npm run check`, `npm test`, `npm run check:dist`, `npm run test:browser`

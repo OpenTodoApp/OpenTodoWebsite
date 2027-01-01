@@ -16,6 +16,11 @@ import daylineMac from '../assets/community/dayline/mac-main.jpg';
 import daylineToday from '../assets/community/dayline/today.jpg';
 import daylineQuickAdd from '../assets/community/dayline/quickadd.jpg';
 import daylineWatch from '../assets/community/dayline/watch-today.jpg';
+import wearIcon from '../assets/community/wear/icon.png';
+import wearWatch from '../assets/community/wear/watch.jpg';
+import wearToday from '../assets/community/wear/today.jpg';
+import wearAddTask from '../assets/community/wear/add-task.jpg';
+import wearHabits from '../assets/community/wear/habits.jpg';
 import otclipIcon from '../assets/community/otclip/icon.png';
 import otclipToday from '../assets/community/otclip/today.jpg';
 import otclipKeys from '../assets/community/otclip/keys.jpg';
@@ -29,6 +34,13 @@ import odotOverview from '../assets/community/odot/overview.jpg';
 import odotInbox from '../assets/community/odot/inbox.jpg';
 import odotToday from '../assets/community/odot/today.jpg';
 import odotUpcoming from '../assets/community/odot/upcoming.jpg';
+import otterdoIcon from '../assets/community/otterdo/icon.png';
+import otterdoTasks from '../assets/community/otterdo/tasks.jpg';
+import otterdoQuickAdd from '../assets/community/otterdo/quick-add.jpg';
+import otterdoYapper from '../assets/community/otterdo/yapper.jpg';
+import otterdoTask from '../assets/community/otterdo/task.jpg';
+import otterdoHabits from '../assets/community/otterdo/habits.jpg';
+import otterdoIssues from '../assets/community/otterdo/issues.jpg';
 import raycastIcon from '../assets/community/raycast/icon.png';
 import raycastQuickAdd from '../assets/community/raycast/quick-add.jpg';
 import raycastMyTasks from '../assets/community/raycast/my-tasks.jpg';
@@ -164,6 +176,38 @@ export const PROJECTS: Project[] = [
     checkedOn: '2026-12-13',
   },
   {
+    slug: 'wear',
+    name: 'OpenTodo Wear',
+    category: 'mobile',
+    tagline: 'Your tasks on a Wear OS watch, without a phone app',
+    description:
+      'A standalone app for Wear OS that talks to your OpenTodo server itself: see what is due, tick it off, add tasks by voice and focus on one. Changes made without a connection show at once and are sent when it is back. It has no analytics and no tracking.',
+    highlights: [
+      'Today, Upcoming, favourites, projects, labels and filters, with a few seconds to undo a tick',
+      'Add a task by voice or keyboard: "Buy milk tomorrow 6pm #Home p1"',
+      'Reminders that vibrate on the watch, also offline',
+      'Four tiles and five complications, habits and a focus timer',
+      'End-to-end encrypted accounts, unlocked with your passphrase',
+    ],
+    author: { name: 'mcdax', url: 'https://github.com/mcdax' },
+    platforms: ['Wear OS'],
+    licence: 'AGPL-3.0',
+    icon: wearIcon,
+    cover: { img: wearWatch, alt: 'OpenTodo Wear on three round watch screens: Today with an overdue task, the focus timer and today’s habits', caption: 'On the watch' },
+    shots: [
+      { img: wearToday, alt: 'Today on the watch, with an overdue task', caption: 'Today', phone: true },
+      { img: wearAddTask, alt: 'Adding a task on the watch', caption: 'Add a task', phone: true },
+      { img: wearHabits, alt: 'Today’s habits on the watch', caption: 'Habits', phone: true },
+    ],
+    links: [
+      { label: 'Download', href: 'https://github.com/mcdax/OpenTodoWear/releases/latest', primary: true },
+      { label: 'Video', href: 'https://youtu.be/Q4xuK8yehLE' },
+    ],
+    repo: 'https://github.com/mcdax/OpenTodoWear',
+    note: 'It needs Wear OS 3 or later and is not in Google Play yet: you install the APK from a phone or a computer, as its README explains. Signing in through the phone can go through a small relay its author runs, which cannot read what it passes on; on the same Wi-Fi it works without the relay.',
+    checkedOn: '2027-01-01',
+  },
+  {
     slug: 'odot',
     name: 'Odot',
     category: 'mobile',
@@ -194,6 +238,40 @@ export const PROJECTS: Project[] = [
     checkedOn: '2026-12-05',
   },
   {
+    slug: 'otterdo',
+    name: 'Otterdo',
+    category: 'mobile',
+    tagline: 'Home-screen widgets for Android',
+    description:
+      'See Today, Upcoming or your Inbox on the home screen, tick tasks off, and add, edit or reschedule them without opening the app. Habits and the issues OpenTodo brings in from GitHub and other trackers have widgets of their own. It follows the theme you use in OpenTodo, custom ones included, and keeps showing the last list without a connection.',
+    highlights: [
+      'Quick add in plain words, read on the phone by OpenTodo’s own parser: “Dentist tom 930a #Home p1”',
+      'Yapper, optional: say your tasks aloud, fix them by voice, and add them once the list is right',
+      'A habits widget that shows the week or today, and logs a day with a tap',
+      'An issues widget, grouped by repository',
+      'Your OpenTodo reminders as notifications, with buttons to complete, reschedule or snooze',
+    ],
+    author: { name: 'titandrive', url: 'https://github.com/titandrive' },
+    platforms: ['Android'],
+    licence: 'AGPL-3.0',
+    icon: otterdoIcon,
+    cover: { img: otterdoTasks, alt: 'Two Otterdo widgets on an Android home screen: Today grouped by time of day, and Upcoming', caption: 'Today and Upcoming' },
+    shots: [
+      { img: otterdoTasks, alt: 'Two Otterdo widgets on an Android home screen: Today grouped by time of day, and Upcoming', caption: 'Today and Upcoming' },
+      { img: otterdoQuickAdd, alt: 'Otterdo’s quick add over the home screen, with the date, project and priority highlighted in the typed line', caption: 'Quick add', phone: true },
+      { img: otterdoYapper, alt: 'Yapper listening: one spoken sentence turned into three tasks with dates, projects and sub-tasks', caption: 'Yapper', phone: true },
+      { img: otterdoTask, alt: 'A task opened from the widget, with its date, priority, reminders, labels, deadline and project', caption: 'A task', phone: true },
+      { img: otterdoHabits, alt: 'The habits widget in five sizes, from a week of dots for each habit to a single ring', caption: 'Habits' },
+      { img: otterdoIssues, alt: 'The issues widget with open issues under their repositories', caption: 'Issues' },
+    ],
+    links: [
+      { label: 'Download the APK', href: 'https://github.com/titandrive/otterdo/releases/latest', primary: true },
+    ],
+    repo: 'https://github.com/titandrive/otterdo',
+    note: 'A first release, for Android 10 or later. It needs a server reachable over https:// and a full-access API token, and does not support end-to-end encrypted accounts. Yapper needs your own Anthropic or OpenAI API key, paid per use, and sends that company your words, your project and label names and, with Smart selection, the notes you wrote for it on your projects.',
+    checkedOn: '2026-12-30',
+  },
+  {
     slug: 'buddy',
     name: 'Buddy for OpenTodo',
     category: 'desktop',
@@ -218,13 +296,13 @@ export const PROJECTS: Project[] = [
       { img: buddyTray, alt: 'Buddy’s tray panel with a running timer and today’s tasks', caption: 'Tray panel', phone: true },
     ],
     links: [
-      { label: 'Download', href: 'https://github.com/giba0/buddy-for-opentodo/releases/latest', primary: true },
-      { label: 'Website', href: 'https://giba0.github.io/buddy-for-opentodo/' },
+      { label: 'Download', href: 'https://github.com/OpenTodoApp/buddy-for-opentodo/releases/latest', primary: true },
+      { label: 'Website', href: 'https://buddy.open-todo.app/' },
     ],
-    repo: 'https://github.com/giba0/buddy-for-opentodo',
+    repo: 'https://github.com/OpenTodoApp/buddy-for-opentodo',
     featured: true,
-    note: 'An early preview: tested on macOS, built but not yet confirmed on Windows and Linux. It needs a full-access API token and does not support end-to-end encrypted accounts.',
-    checkedOn: '2026-12-05',
+    note: 'Before 1.0 (v0.10.0): tested on macOS and Windows, built but not yet confirmed on Linux. It signs in with your email and password or a full-access API token. End-to-end encrypted accounts work once you unlock them with your passphrase, without file attachments.',
+    checkedOn: '2026-12-30',
   },
   {
     slug: 'otclip',
