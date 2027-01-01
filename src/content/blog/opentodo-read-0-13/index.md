@@ -1,7 +1,7 @@
 ---
 title: "Read 0.13: finding things again"
 summary: "The library can be narrowed by source, collection and month, categories and collections are one thing now, and Today helps you when you come back after some days away."
-publishedAt: 2026-12-31T17:32:00Z
+publishedAt: 2027-01-01T10:21:00Z
 author: raffaele
 category: read
 ---
@@ -26,7 +26,7 @@ Now you can narrow [the library](https://read.open-todo.app/docs/guide/library/)
 <figure>
   <picture>
     <source srcset="/media/blog/opentodo-read-0-13/library-dark.webp" media="(prefers-color-scheme: dark)" />
-    <img src="/media/blog/opentodo-read-0-13/library-light.webp" width="1600" height="938" loading="lazy" alt="The library on Never opened, with one line for each article, and the Date menu open on the months of 2026" />
+    <img src="/media/blog/opentodo-read-0-13/library-light.webp" width="1600" height="938" loading="lazy" alt="The library on Never opened, with one line for each article, and the Date menu open on the months that have articles" />
   </picture>
   <figcaption>The months that have articles. I made up the articles, the app is real.</figcaption>
 </figure>
@@ -73,10 +73,16 @@ You come back from a week of holidays, and there are hundreds of new articles. I
 <!-- no-claim -->
 Everything else is still there. If you don't want to go through it, press **Skip the rest** at the end of the page: it leaves alone what you put off, started or kept. You can undo it, and the search still finds the skipped articles. If you don't like any of this, turn it off in **Settings › Appearance**.
 
+## The Galaxy
+
+<!-- no-claim -->
+The [Galaxy](https://read.open-todo.app/docs/guide/galaxy/), the map of your articles by subject, is back in the sidebar, under the library. On a phone you open it from the strip of stars at the top of the library.
+
 ## Fixes
 
 - Some articles you had read came back as new. It happened with feeds of more than 500 articles, or with dates that Read didn't understand.
 - One broken feed or page could stop the whole server. Now only that source stops, and it says so.
+- A feed that gave its articles new names at every fetch slowly filled the disk. Now there is a limit for each source.
 - If Notion or your folder refused one article, the ones after it waited too. Now they go on.
 - Read is faster if you have many sources. With 200 sources and 70,000 articles, **Later** opens almost at once, where it took a third of a second.
 - A folder of podcasts opened an empty list if one of its podcasts had no episode yet. The fix is by [giba0](https://github.com/giba0), thank you!
