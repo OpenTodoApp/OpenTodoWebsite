@@ -233,6 +233,30 @@ jobs:
           persist-credentials: false
       - name: Build the production image
         run: docker build -t opentodo-website .
+      # The scanner downloads itself and its database, which sometimes fails: a failed first scan runs once more, and a
+      # real finding fails both times. As in OpenTodo.
+      - name: Vulnerability scan (fails on critical findings that have a fix)
+        id: scan
+        continue-on-error: true
+        uses: anchore/scan-action@11983a512817154c80a9db660c1a184be7513ed6 # v7.4.3
+        with:
+          image: opentodo-website
+          fail-build: true
+          severity-cutoff: critical
+          only-fixed: true
+          output-format: table
+      - name: Vulnerability scan, second attempt
+        if: steps.scan.outcome == 'failure'
+        uses: anchore/scan-action@11983a512817154c80a9db660c1a184be7513ed6 # v7.4.3
+        with:
+          image: opentodo-website
+          fail-build: true
+          severity-cutoff: critical
+          only-fixed: true
+          output-format: table
+      # This job runs when the lockfile changed, on main and nightly, so a new advisory never fails unrelated work.
+      - name: Known vulnerabilities in the npm packages
+        run: npm audit --package-lock-only --omit=dev --audit-level=high
       - name: Serve the home page, a docs page and the health check
         run: |
           docker run -d --name site -p 8080:80 opentodo-website
