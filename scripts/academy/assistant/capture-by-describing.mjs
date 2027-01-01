@@ -8,7 +8,9 @@ import { execFileSync } from 'node:child_process';
 
 // qwen2.5:3b with a 16k context window (an Ollama tag made from it with num_ctx 16384): with
 // Ollama's default window the assistant's tool definitions push the request out of the prompt.
-const MODEL = 'qwen2.5:3b-16k';
+// ACADEMY_MODEL and ACADEMY_MODEL_URL record with another model or endpoint, e.g. a larger model in
+// Ollama on a Mac where the server runs natively: ACADEMY_MODEL_URL=http://127.0.0.1:11434/v1.
+const MODEL = process.env.ACADEMY_MODEL || 'qwen2.5:3b-16k';
 // A small model needs plain words; with this phrasing it proposes one task per action.
 const MESSAGE = 'Turn this into tasks: call the vet about Biscuit, renew the car insurance, and buy a birthday card for Alex.';
 
@@ -26,7 +28,7 @@ export async function seed(api, { day }) {
   // the disclosure (assistant-privacy).
   await api('PUT', '/api/v1/settings/assistant', {
     enabled: true, default_provider: 'compatible', allow_private_endpoint: true,
-    providers: { compatible: { enabled: true, model: MODEL, base_url: `http://${bridgeHost()}:11434/v1` } },
+    providers: { compatible: { enabled: true, model: MODEL, base_url: process.env.ACADEMY_MODEL_URL || `http://${bridgeHost()}:11434/v1` } },
   });
   const me = await api('GET', '/api/v1/me/assistant');
   await api('PUT', '/api/v1/me/assistant', { provider: me.provider, consent: true });
