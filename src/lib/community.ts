@@ -16,6 +16,11 @@ import daylineMac from '../assets/community/dayline/mac-main.jpg';
 import daylineToday from '../assets/community/dayline/today.jpg';
 import daylineQuickAdd from '../assets/community/dayline/quickadd.jpg';
 import daylineWatch from '../assets/community/dayline/watch-today.jpg';
+import wearIcon from '../assets/community/wear/icon.png';
+import wearWatch from '../assets/community/wear/watch.jpg';
+import wearToday from '../assets/community/wear/today.jpg';
+import wearAddTask from '../assets/community/wear/add-task.jpg';
+import wearHabits from '../assets/community/wear/habits.jpg';
 import otclipIcon from '../assets/community/otclip/icon.png';
 import otclipToday from '../assets/community/otclip/today.jpg';
 import otclipKeys from '../assets/community/otclip/keys.jpg';
@@ -171,6 +176,38 @@ export const PROJECTS: Project[] = [
     checkedOn: '2026-12-13',
   },
   {
+    slug: 'wear',
+    name: 'OpenTodo Wear',
+    category: 'mobile',
+    tagline: 'Your tasks on a Wear OS watch, without a phone app',
+    description:
+      'A standalone app for Wear OS that talks to your OpenTodo server itself: see what is due, tick it off, add tasks by voice and focus on one. Changes made without a connection show at once and are sent when it is back. It has no analytics and no tracking.',
+    highlights: [
+      'Today, Upcoming, favourites, projects, labels and filters, with a few seconds to undo a tick',
+      'Add a task by voice or keyboard: "Buy milk tomorrow 6pm #Home p1"',
+      'Reminders that vibrate on the watch, also offline',
+      'Four tiles and five complications, habits and a focus timer',
+      'End-to-end encrypted accounts, unlocked with your passphrase',
+    ],
+    author: { name: 'mcdax', url: 'https://github.com/mcdax' },
+    platforms: ['Wear OS'],
+    licence: 'AGPL-3.0',
+    icon: wearIcon,
+    cover: { img: wearWatch, alt: 'OpenTodo Wear on three round watch screens: Today with an overdue task, the focus timer and today’s habits', caption: 'On the watch' },
+    shots: [
+      { img: wearToday, alt: 'Today on the watch, with an overdue task', caption: 'Today', phone: true },
+      { img: wearAddTask, alt: 'Adding a task on the watch', caption: 'Add a task', phone: true },
+      { img: wearHabits, alt: 'Today’s habits on the watch', caption: 'Habits', phone: true },
+    ],
+    links: [
+      { label: 'Download', href: 'https://github.com/mcdax/OpenTodoWear/releases/latest', primary: true },
+      { label: 'Video', href: 'https://youtu.be/Q4xuK8yehLE' },
+    ],
+    repo: 'https://github.com/mcdax/OpenTodoWear',
+    note: 'It needs Wear OS 3 or later and is not in Google Play yet: you install the APK from a phone or a computer, as its README explains. Signing in through the phone can go through a small relay its author runs, which cannot read what it passes on; on the same Wi-Fi it works without the relay.',
+    checkedOn: '2027-01-01',
+  },
+  {
     slug: 'odot',
     name: 'Odot',
     category: 'mobile',
@@ -259,10 +296,10 @@ export const PROJECTS: Project[] = [
       { img: buddyTray, alt: 'Buddy’s tray panel with a running timer and today’s tasks', caption: 'Tray panel', phone: true },
     ],
     links: [
-      { label: 'Download', href: 'https://github.com/giba0/buddy-for-opentodo/releases/latest', primary: true },
-      { label: 'Website', href: 'https://giba0.github.io/buddy-for-opentodo/' },
+      { label: 'Download', href: 'https://github.com/OpenTodoApp/buddy-for-opentodo/releases/latest', primary: true },
+      { label: 'Website', href: 'https://buddy.open-todo.app/' },
     ],
-    repo: 'https://github.com/giba0/buddy-for-opentodo',
+    repo: 'https://github.com/OpenTodoApp/buddy-for-opentodo',
     featured: true,
     note: 'Before 1.0 (v0.10.0): tested on macOS and Windows, built but not yet confirmed on Linux. It signs in with your email and password or a full-access API token. End-to-end encrypted accounts work once you unlock them with your passphrase, without file attachments.',
     checkedOn: '2026-12-30',
