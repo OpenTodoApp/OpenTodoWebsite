@@ -5,17 +5,17 @@ WEBVTT
 In Settings → AI, open Agent accounts
 
 2
-00:00:02.867 --> 00:00:05.201
+00:00:02.867 --> 00:00:05.200
 Select New agent and give it a name
 
 3
-00:00:05.201 --> 00:00:07.269
+00:00:05.200 --> 00:00:07.266
 Choose the projects it works in
 
 4
-00:00:07.269 --> 00:00:10.070
+00:00:07.266 --> 00:00:10.067
 Its token is shown once, with the endpoint
 
 5
-00:00:10.070 --> 00:00:14.080
+00:00:10.067 --> 00:00:14.120
 Copy the configuration into your agent

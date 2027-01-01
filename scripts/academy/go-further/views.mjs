@@ -37,8 +37,8 @@ export async function scenes({ page, shot, clip, base }) {
       await p.getByRole('button', { name: 'Display options' }).click();
       await p.getByRole('combobox', { name: 'Group by' }).waitFor();
     });
-    await step('Group by Due date: Today, Tomorrow, later', async () => {
-      await p.getByRole('combobox', { name: 'Group by' }).selectOption('Due date');
+    await step('Group by Do date: Today, Tomorrow, later', async () => {
+      await p.getByRole('combobox', { name: 'Group by' }).selectOption('Do date');
       await p.getByRole('heading', { name: /^Tomorrow/ }).first().waitFor();
     });
     await step('Order by Priority, Descending: P1 first', async () => {

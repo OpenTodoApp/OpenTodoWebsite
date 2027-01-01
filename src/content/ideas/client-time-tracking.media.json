@@ -1,19 +1,19 @@
 {
-  "release": "1.35.0",
-  "recordedOn": "2026-12-31",
+  "release": "1.36.0",
+  "recordedOn": "2027-01-01",
   "files": [
     {
       "name": "time-light.webp",
       "kind": "screenshot",
-      "bytes": 11134,
-      "sha256": "7f00a4fe45a83da0b3cbdecc0e2c4b19b63a94162872da2db45e07f62dda219d",
+      "bytes": 11132,
+      "sha256": "4cc50c536dcf40e7e73c6abe62ec1e9564bea04b9ccf598d9473803a1c5e7b2d",
       "alt": "The Statistics panel Where does my time go? for last week: Northwind Studio 12h 30m, Harbour Bakery 8h 45m and Riverside School 3h, one bar per client project."
     },
     {
       "name": "time-dark.webp",
       "kind": "screenshot",
-      "bytes": 11144,
-      "sha256": "595ffde986a43d700ce807ecdd6fa486fb0a62efc21827b5fbaa68745c1ab726",
+      "bytes": 11146,
+      "sha256": "724a68bf79353c780776b0412ee45e3727e553029b63ecb413e492091aef9b13",
       "alt": "The Statistics panel Where does my time go? for last week: Northwind Studio 12h 30m, Harbour Bakery 8h 45m and Riverside School 3h, one bar per client project."
     }
   ]

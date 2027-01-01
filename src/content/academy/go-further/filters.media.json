@@ -1,40 +1,40 @@
 {
-  "release": "1.35.0",
-  "recordedOn": "2026-12-31",
+  "release": "1.36.0",
+  "recordedOn": "2027-01-01",
   "files": [
     {
       "name": "builder-light.webp",
       "kind": "screenshot",
-      "bytes": 54942,
-      "sha256": "396d976e3fc5450b8ab7da65a408c46d3d4c60e9885d32da974147112fde8a32",
+      "bytes": 54674,
+      "sha256": "7dd02f0e762b24cd5644835c19030130f147bc27fddbdff94cdf9a7feae0b17d",
       "alt": "The New view page with the query @home & (due = this week | no date) & !@waiting. The builder above it reads All of these: Label is home; a group Any of these: Due this week, No due date; and Not Label is waiting. 4 tasks match: Fix the bathroom light, Renew the car insurance online and Sort the photos from the summer in Home, and Write up the meeting notes in Work."
     },
     {
       "name": "builder-dark.webp",
       "kind": "screenshot",
-      "bytes": 53794,
-      "sha256": "46ea7a006f9d3cf50df40fe44e24af8465f6df7a24705666113f79cadb352c18",
+      "bytes": 54024,
+      "sha256": "b2b5c3c04d258c7d012d8b1789ee5d41a3bb5ff2d5ee5a3f010dd4850a7f3d03",
       "alt": "The New view page with the query @home & (due = this week | no date) & !@waiting. The builder above it reads All of these: Label is home; a group Any of these: Due this week, No due date; and Not Label is waiting. 4 tasks match: Fix the bathroom light, Renew the car insurance online and Sort the photos from the summer in Home, and Write up the meeting notes in Work."
     },
     {
       "name": "dashboard-light.webp",
       "kind": "screenshot",
-      "bytes": 60812,
-      "sha256": "950c8b30ebcade3e6a7c2a09ce8d784f54be7c515b99a0ae0497dca12a83cdb5",
+      "bytes": 60596,
+      "sha256": "8ad041e189131a55cb991b7140c179e9b922224258ec622442ab759b9964e020",
       "alt": "The dashboard Morning, 3 of 6 panels, with three saved views side by side: Due this week with six tasks from Home and Work, Errands with Buy light bulbs and Pick up the dry cleaning, and Waiting for with Council: date for the new bins and Priya: signed contract."
     },
     {
       "name": "dashboard-dark.webp",
       "kind": "screenshot",
-      "bytes": 59530,
-      "sha256": "a77f375ddaeca628cc13c374b2e5543adb2b580403cc318e96e25a7de9a7a317",
+      "bytes": 59598,
+      "sha256": "88abcc1ecb039d5950ac82239bd7deea946ea46e2f12e613ca987ca527d53826",
       "alt": "The dashboard Morning, 3 of 6 panels, with three saved views side by side: Due this week with six tasks from Home and Work, Errands with Buy light bulbs and Pick up the dry cleaning, and Waiting for with Council: date for the new bins and Priya: signed contract."
     },
     {
       "name": "build-a-filter.mp4",
       "kind": "clip",
-      "bytes": 294065,
-      "sha256": "3638201301f0e5604aa010214f257d035e03e886977201177bae97a4e89c3913",
+      "bytes": 280686,
+      "sha256": "ae5833be13a71aed1db6d143cb8564385f23a94607886e0c56fda3e86bb3be2e",
       "duration": 16.9,
       "cues": [
         {
@@ -73,20 +73,20 @@
     {
       "name": "build-a-filter-poster.jpg",
       "kind": "poster",
-      "bytes": 44599,
-      "sha256": "02499002ad0759da8ea7e60a9f46dbd44a3208640c9f7d8a05825f0b60733da9"
+      "bytes": 44291,
+      "sha256": "a95cf4987540268414d4921ba5edadd8113d33cce932c39394bcafd9feb16359"
     },
     {
       "name": "build-a-filter.en.vtt",
       "kind": "captions",
       "bytes": 430,
-      "sha256": "993a029a14ded5c7372e571a6dbdb64cae6a5ffce4ce90936e479d3f1f460298"
+      "sha256": "98f4c9bcab38e1d0c81f87329135ab439b748ab72e1aad0367901da860288999"
     },
     {
       "name": "build-a-filter.webm",
       "kind": "webm",
-      "bytes": 289359,
-      "sha256": "446d25ef94ed9aa5634e09d7090ab38332ba5fcab67102124dfb4f7b432b3f8c"
+      "bytes": 287266,
+      "sha256": "5075a3903326a61432caefa09f03e859f61dd35e36ac06b76448809a2eab0eb1"
     }
   ]
 }

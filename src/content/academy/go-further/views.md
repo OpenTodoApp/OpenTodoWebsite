@@ -29,7 +29,7 @@ A shopping list needs nothing more than a title and a tick box. A launch is diff
 ## Steps
 
 1. Open the project and choose **Display options**, the sliders button at the right of the header. Labels and saved views have the same panel, and every change applies at once. [Group and order a list](/docs/group-and-order/)
-2. Set **Group by** to **Due date**. The sections give way to **Today**, **Tomorrow**, the later days and **No date**; switch back to **Section** whenever you plan. [Group by](/docs/group-and-order/#group-by)
+2. Set **Group by** to **Do date**. The sections give way to **Today**, **Tomorrow**, the later days and **No date**; switch back to **Section** whenever you plan. [Group by](/docs/group-and-order/#group-by)
 3. Set **Order by** to **Priority**, then open **More options** and choose **Descending (p1 first)**: the most important task comes first in each day. Ascending, the default, puts P4 first. [Order by](/docs/group-and-order/#order-by)
 4. At the top of the panel, choose **Detailed**. Each row gets a second line with the date, the priority as P1 or P2, the estimate and the labels, so nothing hides in a column at the edge. [For one view, project or label](/docs/row-layouts/#for-one-view-project-or-label)
 5. Give the project a field of its own: open its **⋯** menu and choose **Fields…**, or press <kbd>Shift</kbd> + <kbd>F</kbd>. Type a name, pick a type, such as **Choice** with Blog, Newsletter and Social, one per line, and select **Add field**. [Define the fields of a project](/docs/custom-fields/#define-the-fields-of-a-project)

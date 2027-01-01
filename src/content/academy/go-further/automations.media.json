@@ -1,13 +1,13 @@
 {
-  "release": "1.35.0",
-  "recordedOn": "2026-12-31",
+  "release": "1.36.0",
+  "recordedOn": "2027-01-01",
   "files": [
     {
       "name": "review-rule.mp4",
       "kind": "clip",
-      "bytes": 246297,
-      "sha256": "a3220c5b2fb11d727ba7100606d3a43e49d3d6f82ba7c157a30934be2154fa1f",
-      "duration": 17.8,
+      "bytes": 243418,
+      "sha256": "0d339b8fa531130b952b4f64b62d8e6605e4da838762848e1f9bba4c2d34a429",
+      "duration": 17.7,
       "cues": [
         {
           "start": 0.4,
@@ -16,16 +16,16 @@
         },
         {
           "start": 2.93,
-          "end": 5.33,
+          "end": 5.34,
           "text": "Only for tasks with the label design"
         },
         {
-          "start": 5.33,
-          "end": 6.83,
+          "start": 5.34,
+          "end": 6.84,
           "text": "Add step: Create tasks"
         },
         {
-          "start": 6.83,
+          "start": 6.84,
           "end": 10.1,
           "text": "Text: \"Review:\" and / for the task that triggered"
         },
@@ -41,7 +41,7 @@
         },
         {
           "start": 13.27,
-          "end": 17.76,
+          "end": 17.68,
           "text": "The routine adds its review task"
         }
       ],
@@ -50,20 +50,20 @@
     {
       "name": "review-rule-poster.jpg",
       "kind": "poster",
-      "bytes": 27923,
-      "sha256": "4e90b582f0a7a74806838f497f2a4c7b548e452faa372d59c6c10fff5a9ec00b"
+      "bytes": 28343,
+      "sha256": "ac8fd4556e1e9a3ae548f04e565ce2c81cc2df81d9b13abb336f9955b143f868"
     },
     {
       "name": "review-rule.en.vtt",
       "kind": "captions",
       "bytes": 469,
-      "sha256": "7534163267f978d66bdd3913c0cbeb0c29ddef3aac837cf5e8ea69946c495d6d"
+      "sha256": "f0f362230c270ba1483a5cf1ae5fc8163d3d35f87e78f26219b49e5f5418d6de"
     },
     {
       "name": "review-rule.webm",
       "kind": "webm",
-      "bytes": 267572,
-      "sha256": "f2f7e20c62f5cae66129bf3272953018f1231f98b43b79c0263c925230381c86"
+      "bytes": 267538,
+      "sha256": "5c15172fe19ccc879407adf54dd598f2fdb1b8323de16c5e42977d543de20868"
     },
     {
       "name": "routine-light.webp",

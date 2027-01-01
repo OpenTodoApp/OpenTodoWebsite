@@ -1,6 +1,6 @@
 {
-  "release": "1.35.0",
-  "recordedOn": "2026-12-31",
+  "release": "1.36.0",
+  "recordedOn": "2027-01-01",
   "files": [
     {
       "name": "commands-light.webp",
@@ -33,9 +33,9 @@
     {
       "name": "keyboard.mp4",
       "kind": "clip",
-      "bytes": 677350,
-      "sha256": "f6f68d618f453278405b898c8d4da2715c0c5436544bb707a7eeb36a9a3322a0",
-      "duration": 17.1,
+      "bytes": 625115,
+      "sha256": "4ffdfe2b5c1bb9a9cc646e91c23e79b03abea0ede49f7068ca9763196a3f07b2",
+      "duration": 17.2,
       "cues": [
         {
           "start": 0.4,
@@ -49,22 +49,22 @@
         },
         {
           "start": 5.27,
-          "end": 7.2,
+          "end": 7.21,
           "text": "C completes the selected task"
         },
         {
-          "start": 7.2,
+          "start": 7.21,
           "end": 9.67,
           "text": "Ctrl+K, then > runs a command by name"
         },
         {
           "start": 9.67,
-          "end": 12.47,
+          "end": 12.48,
           "text": "Each command shows its keys; Enter runs it"
         },
         {
-          "start": 12.47,
-          "end": 17.12,
+          "start": 12.48,
+          "end": 17.16,
           "text": "? lists every shortcut, with a search box"
         }
       ],
@@ -73,20 +73,20 @@
     {
       "name": "keyboard-poster.jpg",
       "kind": "poster",
-      "bytes": 31391,
-      "sha256": "bbe732810cce345bb3a3141adfbb625a41605bf6ec9b9cf7d21f8ea97238120e"
+      "bytes": 31484,
+      "sha256": "22dea340fabed2082cd947201b51b01fbfb308103954e1afde2e946eebb3767f"
     },
     {
       "name": "keyboard.en.vtt",
       "kind": "captions",
       "bytes": 433,
-      "sha256": "8df80c249252555dc92ff120398e831b3e6cbebd6e4b17784dd3ecc1f8b60572"
+      "sha256": "901a6cb6e5bf428c52ab3d7483bfc21c14d46dbe3fb4edcfbd4913614056c96d"
     },
     {
       "name": "keyboard.webm",
       "kind": "webm",
-      "bytes": 673529,
-      "sha256": "13520b4cb4e98fe4715847b50511d9b3fa9a6b86ddd76ff3e685f54c9090d7af"
+      "bytes": 663692,
+      "sha256": "c47d431d4cca3fb611aec0c8b4475230963761798b33759b07c02b45e31fc1d3"
     }
   ]
 }

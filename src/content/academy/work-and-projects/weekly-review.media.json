@@ -1,6 +1,6 @@
 {
-  "release": "1.35.0",
-  "recordedOn": "2026-12-31",
+  "release": "1.36.0",
+  "recordedOn": "2027-01-01",
   "files": [
     {
       "name": "this-week-light.webp",
@@ -19,8 +19,8 @@
     {
       "name": "friday-review.mp4",
       "kind": "clip",
-      "bytes": 192160,
-      "sha256": "697dc8e710d37ffc998f29aeb5ff2610f6f71b84739f78fdea9df9d98048de93",
+      "bytes": 190785,
+      "sha256": "8011d35f30c24dbe2b411ee86473d6172c32e3c336db625e31409accbe88f924",
       "duration": 17.5,
       "cues": [
         {
@@ -45,12 +45,12 @@
         },
         {
           "start": 11.27,
-          "end": 13.94,
+          "end": 13.93,
           "text": "Look ahead: what is due in the next days"
         },
         {
-          "start": 13.94,
-          "end": 17.52,
+          "start": 13.93,
+          "end": 17.48,
           "text": "Finish review records the time"
         }
       ],
@@ -59,20 +59,20 @@
     {
       "name": "friday-review-poster.jpg",
       "kind": "poster",
-      "bytes": 28746,
-      "sha256": "e90750e9c34bdc39eb67b5ec7f3c07814fcd20858bfaddc04f611d859bf439a5"
+      "bytes": 28942,
+      "sha256": "e5f58c3beba079bc835ed176895a537fa774aea1d7f929e318bc6e2b00fefeac"
     },
     {
       "name": "friday-review.en.vtt",
       "kind": "captions",
       "bytes": 444,
-      "sha256": "776a4a2976d1452d932cabca00d44a0b7df95fc730b246679bf5f90c80ee61f3"
+      "sha256": "efe3723f1dbc4c86a3a17386cc2b69ab63d14064fbb687e691969e89e30cd359"
     },
     {
       "name": "friday-review.webm",
       "kind": "webm",
-      "bytes": 188328,
-      "sha256": "e033a7639ea0ae8aa25c70ae9d7b1f2f9b3301539d1b593d366a7b444775be38"
+      "bytes": 215652,
+      "sha256": "f3535ce93a037e84d90ca0accdf244a9661c9b42262fdb99a4df6011db9f7896"
     }
   ]
 }
