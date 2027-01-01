@@ -87,6 +87,7 @@ const date = (iso: string) => new Date(`${iso}T00:00:00Z`).toLocaleDateString('e
   .project-back { margin: 0 0 1rem; }
   .project-back a { display: inline-flex; align-items: center; gap: 0.35rem; font-weight: 600; text-decoration: none; }
   .project-title { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; }
+  .project-title :global(picture) { flex: none; }
   .project-title :global(.project-icon) { flex: none; width: 72px; height: 72px; border-radius: 18px; box-shadow: var(--shadow); }
   .project-title h1 { margin: 0; }
   .project-title .lede { margin: 0.25rem 0 0; }
