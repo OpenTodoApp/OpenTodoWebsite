@@ -1,19 +1,19 @@
 {
-  "release": "1.35.0",
-  "recordedOn": "2026-12-31",
+  "release": "1.36.0",
+  "recordedOn": "2027-01-01",
   "files": [
     {
       "name": "who-does-what-light.webp",
       "kind": "screenshot",
-      "bytes": 37780,
-      "sha256": "53c717f21a61359bfae9f3d40fdadecba935af02171831d62c1e1e99059c6845",
+      "bytes": 37654,
+      "sha256": "27deb1858384ba0ed3269d84d0bb78a61e01428b9c38b4d2eca7c118e8a1f0fc",
       "alt": "The shared Client website project with Sam and Alex in its header and six tasks; each row shows its date and who it is assigned to, You or Alex, and Fix the contact form on mobile has one comment. Write the copy for the pricing page has no one yet."
     },
     {
       "name": "who-does-what-dark.webp",
       "kind": "screenshot",
-      "bytes": 36882,
-      "sha256": "6a53047a12fe2a2a072f14f6858c7389bd0221d47a0f8dde142406d8053cf2c7",
+      "bytes": 36932,
+      "sha256": "24fe776c577b62849da7f850f3e89ff2434c492d15dbf16ed7431cd5ecc8bb14",
       "alt": "The shared Client website project with Sam and Alex in its header and six tasks; each row shows its date and who it is assigned to, You or Alex, and Fix the contact form on mobile has one comment. Write the copy for the pricing page has no one yet."
     },
     {
@@ -33,9 +33,9 @@
     {
       "name": "assign-and-comment.mp4",
       "kind": "clip",
-      "bytes": 264056,
-      "sha256": "0caceb50f00424aedc9257ea7fba891cf3c57ee60ad8beff19800ccab44c8230",
-      "duration": 17.6,
+      "bytes": 291665,
+      "sha256": "d5fbc1d079db150521dc797afce48ce2163e4ac95afc00d1817a709e084a9d6e",
+      "duration": 17.3,
       "cues": [
         {
           "start": 0.4,
@@ -59,12 +59,12 @@
         },
         {
           "start": 10.34,
-          "end": 13.26,
+          "end": 13.24,
           "text": "Type @ to mention Alex, then the message"
         },
         {
-          "start": 13.26,
-          "end": 17.56,
+          "start": 13.24,
+          "end": 17.28,
           "text": "Ctrl+Enter posts it in the task's thread"
         }
       ],
@@ -73,20 +73,20 @@
     {
       "name": "assign-and-comment-poster.jpg",
       "kind": "poster",
-      "bytes": 35812,
-      "sha256": "ed5b4a5068c46dcb5be5a87bd30936c9c268bf93db15bae25d3689eccaccf1de"
+      "bytes": 35508,
+      "sha256": "61aac330f16670101606049d86dd0c1f017af92b9e65fab50111eed928fb5196"
     },
     {
       "name": "assign-and-comment.en.vtt",
       "kind": "captions",
       "bytes": 440,
-      "sha256": "561ad432d27db81e8207bfbc954455461088fb5a63e4b7a0e8c112bd00fc7602"
+      "sha256": "84daf3d93b2003237e540f53980f2b87c409043199d9e2f0d57fa8837d617b83"
     },
     {
       "name": "assign-and-comment.webm",
       "kind": "webm",
-      "bytes": 315155,
-      "sha256": "409dadb345bb7b35effd0f7b0826ee69987b22bcfb4c7c629aa478e6a26dc4d0"
+      "bytes": 339486,
+      "sha256": "0d772431c6b75dbc7858dc6b33864b228fd9becb1a26465ad07436f2b839411d"
     }
   ]
 }

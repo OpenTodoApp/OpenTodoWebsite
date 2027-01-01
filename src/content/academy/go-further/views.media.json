@@ -1,12 +1,12 @@
 {
-  "release": "1.35.0",
-  "recordedOn": "2026-12-31",
+  "release": "1.36.0",
+  "recordedOn": "2027-01-01",
   "files": [
     {
       "name": "launch-view.mp4",
       "kind": "clip",
-      "bytes": 210898,
-      "sha256": "210c77ac1819ab5b01460fd55f2bb428092ee506d08b6b46203d9843f3b29082",
+      "bytes": 210655,
+      "sha256": "34b319bcbdb7513772e39e565df7210f9833a80e069546945a8898020b74b26b",
       "duration": 17.9,
       "cues": [
         {
@@ -21,44 +21,44 @@
         },
         {
           "start": 5.6,
-          "end": 8.33,
-          "text": "Group by Due date: Today, Tomorrow, later"
+          "end": 8.27,
+          "text": "Group by Do date: Today, Tomorrow, later"
         },
         {
-          "start": 8.33,
-          "end": 10.94,
+          "start": 8.27,
+          "end": 10.87,
           "text": "Order by Priority, Descending: P1 first"
         },
         {
-          "start": 10.94,
-          "end": 14.2,
+          "start": 10.87,
+          "end": 14.13,
           "text": "Detailed rows: the details on a line of their own"
         },
         {
-          "start": 14.2,
+          "start": 14.13,
           "end": 17.92,
           "text": "Close it: Channel stays on its rows"
         }
       ],
-      "transcript": "By section: right for planning, not for today. Open Display options, the sliders. Group by Due date: Today, Tomorrow, later. Order by Priority, Descending: P1 first. Detailed rows: the details on a line of their own. Close it: Channel stays on its rows."
+      "transcript": "By section: right for planning, not for today. Open Display options, the sliders. Group by Do date: Today, Tomorrow, later. Order by Priority, Descending: P1 first. Detailed rows: the details on a line of their own. Close it: Channel stays on its rows."
     },
     {
       "name": "launch-view-poster.jpg",
       "kind": "poster",
-      "bytes": 37391,
-      "sha256": "0707de0a32084a6ecdcf63a98c5c7d130fb6151114cba1f1fbeb61fa0d4b31cf"
+      "bytes": 37622,
+      "sha256": "86f16ef7b5f6675cebcdf4ccaf464e80d147e1c918f1e378ff2648236a639499"
     },
     {
       "name": "launch-view.en.vtt",
       "kind": "captions",
-      "bytes": 453,
-      "sha256": "d11806ecb2e764c89d9bd5955362ca213ac7eb7a05a2c7a793da4ce1a00de876"
+      "bytes": 452,
+      "sha256": "0d31b95b6830bd67d9e8398bb540e23a5b3d2b4705f1391458a6959efe235eb0"
     },
     {
       "name": "launch-view.webm",
       "kind": "webm",
-      "bytes": 241522,
-      "sha256": "efa889cd7fe79f692236bc84eebb1f52f181e223126ed626ea4ce16b5d0d1877"
+      "bytes": 233561,
+      "sha256": "f0d18852ad035ddfb3e9651968d723912a232cb02e16d8b4fc356bdd78d16424"
     },
     {
       "name": "fields-light.webp",

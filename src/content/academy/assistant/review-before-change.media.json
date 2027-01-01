@@ -1,13 +1,13 @@
 {
-  "release": "1.35.0",
-  "recordedOn": "2026-12-31",
+  "release": "1.36.0",
+  "recordedOn": "2027-01-01",
   "files": [
     {
       "name": "approve-and-undo.mp4",
       "kind": "clip",
-      "bytes": 202455,
-      "sha256": "59820ffc1ce0f6f8df41568f50e8eb2fc60c8348196cb5000a3abad57cf8d646",
-      "duration": 12.3,
+      "bytes": 182867,
+      "sha256": "0b891d7dcd29e9ca9f022304af542ef9fbd82dfd81ebc7f2d2d7c0c429bc17c7",
+      "duration": 11.7,
       "cues": [
         {
           "start": 0.4,
@@ -36,7 +36,7 @@
         },
         {
           "start": 10.06,
-          "end": 12.28,
+          "end": 11.72,
           "text": "Undo takes it all back"
         }
       ],
@@ -45,33 +45,33 @@
     {
       "name": "approve-and-undo-poster.jpg",
       "kind": "poster",
-      "bytes": 47313,
-      "sha256": "e58e919c891e9ace6f32002ac2bf7304e557fe25a82d4b733230f2213cfdb404"
+      "bytes": 41017,
+      "sha256": "681a1467fe37811b6e3f1a559b0a2aab2824d976341708c8471dfd87f404d20d"
     },
     {
       "name": "approve-and-undo.en.vtt",
       "kind": "captions",
       "bytes": 387,
-      "sha256": "26ec37ba3096fec1507c20dc2485c3d247a228ba668b2f598192ece1890aa7ec"
+      "sha256": "0ca40d1d891015fe03fe69ca1b09e1e5acebffd009accca85f2f95f80c3a72f8"
     },
     {
       "name": "approve-and-undo.webm",
       "kind": "webm",
-      "bytes": 214219,
-      "sha256": "a5428268c6903f5252cd9293e2493d4410d4796fd1f6dd5366ecec01b54c53ee"
+      "bytes": 188513,
+      "sha256": "03636a20705155eada0e992d7859d8fe132e1f5de8f2cb3d67fd07d46b109984"
     },
     {
       "name": "small-changes-light.webp",
       "kind": "screenshot",
-      "bytes": 21602,
-      "sha256": "0ea56efdefc0b38238ff97620f68f49ea996e73747e28dec44dbd96687a1724f",
+      "bytes": 21458,
+      "sha256": "9d1bbe49e5b68bc7e85315b42fc56ee8bee61fd63f924dd3391603bc311fc711",
       "alt": "Part of Sam's assistant settings: this month's usage, and the switch Small changes without review, off, described as this device: up to 3 existing tasks, done, dates, priority or labels, Undo appears. Below it Suggest after adding, also off, and Clear conversations on this device."
     },
     {
       "name": "small-changes-dark.webp",
       "kind": "screenshot",
-      "bytes": 21318,
-      "sha256": "ffb8a4f3bb7b34114eb79c2eaced35b5f6dc46e7d790e90b9f3058a385071767",
+      "bytes": 21230,
+      "sha256": "f19f0d6226fd12065d29b9f3cc6110aaef626ca407c3d4b40afe809c54e2c1cd",
       "alt": "Part of Sam's assistant settings: this month's usage, and the switch Small changes without review, off, described as this device: up to 3 existing tasks, done, dates, priority or labels, Undo appears. Below it Suggest after adding, also off, and Clear conversations on this device."
     }
   ]

@@ -1,12 +1,12 @@
 {
-  "release": "1.35.0",
-  "recordedOn": "2026-12-31",
+  "release": "1.36.0",
+  "recordedOn": "2027-01-01",
   "files": [
     {
       "name": "urgency-order.mp4",
       "kind": "clip",
-      "bytes": 208478,
-      "sha256": "d01d69dacf9aa73a9d885499521a57aa7b8a97e40baf54db5164e0049c08733b",
+      "bytes": 224183,
+      "sha256": "f93373c6506efabb54d6eae795465c61a49191b8ddb65e7cd63f8888d4fe8db9",
       "duration": 15.6,
       "cues": [
         {
@@ -31,7 +31,7 @@
         },
         {
           "start": 11.3,
-          "end": 15.64,
+          "end": 15.6,
           "text": "Why here? shows how the score adds up"
         }
       ],
@@ -40,47 +40,47 @@
     {
       "name": "urgency-order-poster.jpg",
       "kind": "poster",
-      "bytes": 34733,
-      "sha256": "63970c3453f154eb3f4bba229a7028a11fbe718d4fc467b2baa42450f77f6ff1"
+      "bytes": 34559,
+      "sha256": "271103533ad88ac76ed4305bc5068ccfa81efbe59dec2d64ddf8afb59f4e2552"
     },
     {
       "name": "urgency-order.en.vtt",
       "kind": "captions",
       "bytes": 373,
-      "sha256": "4922f5cb64fa844a98ddf9e244bc09d2269fa6b2e0ab8a9c982a4322090f861b"
+      "sha256": "cfb8b5b731dc710ab126283198d3a07da91bdd092e60423467fd21dc95257806"
     },
     {
       "name": "urgency-order.webm",
       "kind": "webm",
-      "bytes": 243030,
-      "sha256": "34d29aefdc9badba9ae5b7c4997238ceead5ec78a22106b8a95a95f82ca2a4af"
+      "bytes": 269273,
+      "sha256": "b90410499e33d6ea1a0ca01f7b34955b184e376ef5323108423407d7e98b3311"
     },
     {
       "name": "scores-light.webp",
       "kind": "screenshot",
-      "bytes": 50972,
-      "sha256": "be590c5b71f4cfb3782c2f0e2c5aaf4968818f781622c3284e8fe455b989cdec",
+      "bytes": 50588,
+      "sha256": "39a1fdd735724c0d5cfd7b438ac0909eb559fdd6f3fa62792312ea53fb4a014c",
       "alt": "The Work project ordered by urgency: Finish the quarterly report on top with the score 13.9, then Reply to Priya about the contract, Prepare the slides for Thursday, Update the expenses sheet and the rest, each with its score at the end of the row; the Why here? popover lists Due in 2 d +7.89, Priority 1 +6.00 and Age 7 d +0.04, an urgency of 13.93."
     },
     {
       "name": "scores-dark.webp",
       "kind": "screenshot",
-      "bytes": 48932,
-      "sha256": "5272df767e524d1a3ae120fe8b9fab36a29a836dcc29c8903f72999b9bac11ac",
+      "bytes": 49050,
+      "sha256": "b1ee87adf2c17a19d0326ea0d33fe838bf1f36b437674e171982f5df388236c3",
       "alt": "The Work project ordered by urgency: Finish the quarterly report on top with the score 13.9, then Reply to Priya about the contract, Prepare the slides for Thursday, Update the expenses sheet and the rest, each with its score at the end of the row; the Why here? popover lists Due in 2 d +7.89, Priority 1 +6.00 and Age 7 d +0.04, an urgency of 13.93."
     },
     {
       "name": "do-now-light.webp",
       "kind": "screenshot",
-      "bytes": 28478,
-      "sha256": "9e7cb87451d337467f5344ae72fa28a385ab1395ed2d824ae1e0004f56ccbc5f",
+      "bytes": 28446,
+      "sha256": "2474ba0c48a84f09fda71c83ffbd7fb86ba3bd0ace5d4a1bb434937964f54794",
       "alt": "The saved view Do now, 3 tasks, with the conditions Any of 2 conditions, Due on or before 3 days from now and Open: Finish the quarterly report, Reply to Priya about the contract and Prepare the slides for Thursday, each with its urgency score, most urgent first."
     },
     {
       "name": "do-now-dark.webp",
       "kind": "screenshot",
-      "bytes": 27800,
-      "sha256": "12adc6d20c0eedb80fe442d0632df24f0413282032e9bc205797b541bb69e491",
+      "bytes": 27822,
+      "sha256": "8c585a40dde142d815aafd006046a0b2d637339917c6097a9fff4cb86bef3b2b",
       "alt": "The saved view Do now, 3 tasks, with the conditions Any of 2 conditions, Due on or before 3 days from now and Open: Finish the quarterly report, Reply to Priya about the contract and Prepare the slides for Thursday, each with its urgency score, most urgent first."
     }
   ]

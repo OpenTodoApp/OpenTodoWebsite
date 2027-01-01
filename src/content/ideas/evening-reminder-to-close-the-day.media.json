@@ -1,19 +1,19 @@
 {
-  "release": "1.35.0",
-  "recordedOn": "2026-12-31",
+  "release": "1.36.0",
+  "recordedOn": "2027-01-01",
   "files": [
     {
       "name": "close-the-day-habit-light.webp",
       "kind": "screenshot",
-      "bytes": 62856,
-      "sha256": "c39a3a6549f72e5b8fede0af8e7636f2247b583fe8fb6a6fdad04e4a380228ca",
+      "bytes": 63904,
+      "sha256": "3b15c74c5708121b48839a2964aae622bdd447334f1597c2d11eb008a9e1dbd1",
       "alt": "The New habit panel in OpenTodo: the title Close the day, Every day, the Evening part of the day, the tiny version Move everything to tomorrow, and Remind me at 21:00."
     },
     {
       "name": "close-the-day-habit-dark.webp",
       "kind": "screenshot",
-      "bytes": 59138,
-      "sha256": "23ca2fd5f9e2d18fec796c4d6bca07213484740f0df8028f75aab37f1ce7b546",
+      "bytes": 60020,
+      "sha256": "21a83359227c684f1d352fc45cedf89fb67118f2504708582cd5dc79687fcd8f",
       "alt": "The New habit panel in OpenTodo: the title Close the day, Every day, the Evening part of the day, the tiny version Move everything to tomorrow, and Remind me at 21:00."
     }
   ]

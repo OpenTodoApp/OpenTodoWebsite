@@ -1,6 +1,6 @@
 {
-  "release": "1.35.0",
-  "recordedOn": "2026-12-31",
+  "release": "1.36.0",
+  "recordedOn": "2027-01-01",
   "files": [
     {
       "name": "list-settings-light.webp",
@@ -19,8 +19,8 @@
     {
       "name": "bring-it-back.mp4",
       "kind": "clip",
-      "bytes": 158175,
-      "sha256": "cc8b2727ea7a7210853f931b0cd4d05de97a542e7fb8062005101ca523f5e788",
+      "bytes": 135369,
+      "sha256": "18cbfcbf07896c7872741266b4cc1b3d1dbbc44444ab650d619456af43b09092",
       "duration": 16.8,
       "cues": [
         {
@@ -54,20 +54,20 @@
     {
       "name": "bring-it-back-poster.jpg",
       "kind": "poster",
-      "bytes": 32365,
-      "sha256": "2059bca4b6c4d9f6d4811520fc687d9f8e5a03a99b1214c5d491ab564c0a3341"
+      "bytes": 32931,
+      "sha256": "34100839d1f5291e5e624f5b15434b4197837f781980c6b5fa2d05605228fb47"
     },
     {
       "name": "bring-it-back.en.vtt",
       "kind": "captions",
       "bytes": 401,
-      "sha256": "d057058ad8c57115ba7be922e27a484070ba5991be38e31dc103c874ea0ac09a"
+      "sha256": "dab616d2c02526fb952454cdfc66e1962c9b6116cb00d5f4c184723fbc2e2056"
     },
     {
       "name": "bring-it-back.webm",
       "kind": "webm",
-      "bytes": 171518,
-      "sha256": "ec02af6ff62b54aa20261bd720f24c91457f202ddd78edc9243de6c23d76a0f1"
+      "bytes": 161557,
+      "sha256": "4d9192882b6848e8dcd00c5587fb092a0d774b28f870c0fb787e9f7c25239118"
     },
     {
       "name": "groceries-light.webp",

@@ -1,19 +1,19 @@
 {
-  "release": "1.35.0",
-  "recordedOn": "2026-12-31",
+  "release": "1.36.0",
+  "recordedOn": "2027-01-01",
   "files": [
     {
       "name": "person-page-light.webp",
       "kind": "screenshot",
-      "bytes": 70016,
-      "sha256": "e679366c467d18b16da842661aee6441eed5dcfd916f8b612dbc8aaccdee1713",
+      "bytes": 69632,
+      "sha256": "7a9f4a7d57d213e5f23f7dab7ebfd070ae6ffba16f0e38b32cf1739f29f1c3a9",
       "alt": "Sofia Berg's page in People: Waiting on, with the photos from the wedding and her drill; To talk about, with the cottage for the summer and the piano teacher; To do, with having them over for dinner. Beside it: last in touch five days ago, her circle Close friends, her partner Jonas, Gothenburg with the time there and her birthday."
     },
     {
       "name": "person-page-dark.webp",
       "kind": "screenshot",
-      "bytes": 68320,
-      "sha256": "381d6b9fd1ab2d7b733d69ccd2ec02cc7be082fea18f7aa5d3b156dc605a0b6b",
+      "bytes": 68878,
+      "sha256": "cf6b2fc0a717399f70351a5fcdd2e1d2ac87229da9cd897cdca4bd24e222c324",
       "alt": "Sofia Berg's page in People: Waiting on, with the photos from the wedding and her drill; To talk about, with the cottage for the summer and the piano teacher; To do, with having them over for dinner. Beside it: last in touch five days ago, her circle Close friends, her partner Jonas, Gothenburg with the time there and her birthday."
     }
   ]

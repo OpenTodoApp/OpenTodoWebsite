@@ -1,12 +1,12 @@
 {
-  "release": "1.35.0",
-  "recordedOn": "2026-12-31",
+  "release": "1.36.0",
+  "recordedOn": "2027-01-01",
   "files": [
     {
       "name": "webhook.mp4",
       "kind": "clip",
-      "bytes": 252278,
-      "sha256": "f783c1ea74cf0e57c46a7aaba967a78c7ca8b7f17cc16e9b2cb295801d921fa8",
+      "bytes": 285164,
+      "sha256": "e75bc05bf5da3040b8725cb2bcddcb0779f16fcc1d7ed0613ef4d3e09f4e59b9",
       "duration": 18.4,
       "cues": [
         {
@@ -40,8 +40,8 @@
     {
       "name": "webhook-poster.jpg",
       "kind": "poster",
-      "bytes": 37292,
-      "sha256": "9a0513d74c763f66ce2ef70b421dd4a87c306f1390c35fb8786f0a8c5649d969"
+      "bytes": 37308,
+      "sha256": "3bd5ae0d6fabf8f9baeee2205a939c3bc6a4cb67c04b914b2d3023d4f9bf55da"
     },
     {
       "name": "webhook.en.vtt",
@@ -52,21 +52,21 @@
     {
       "name": "webhook.webm",
       "kind": "webm",
-      "bytes": 307297,
-      "sha256": "aadb728c8072c0e579d35797971f83cf8402d1768805d10402be7f0eff91dccd"
+      "bytes": 311062,
+      "sha256": "cbcfa7a3e93ce65e40b268dd7d4f84b38477e7b92feafb6883800e8a5cd81fc7"
     },
     {
       "name": "delivery-log-light.webp",
       "kind": "screenshot",
-      "bytes": 23994,
-      "sha256": "be7d59dfaa5a198e5f2f5e7c005776a5755b496c97b2528634aadad3053d1e8b",
+      "bytes": 23874,
+      "sha256": "dd893ded916f2fc04d2faf14d585a312a9fb52ade49bd244dd7671c637f6f125",
       "alt": "The webhook to the receiver, for task.completed in all projects, Active. Its delivery log lists two deliveries, both delivered at the first attempt with HTTP 200: task.completed, whose response reads \"Received task.completed: Hang the laundry\", and the test ping below it."
     },
     {
       "name": "delivery-log-dark.webp",
       "kind": "screenshot",
-      "bytes": 23584,
-      "sha256": "eabaed6cce21ca5db94df6b5b787bde66b33964267fd6cf61c39caea67b0dc50",
+      "bytes": 23428,
+      "sha256": "4dbd2e833be41fe55c21d1530e78be9f06f05194a0b47c307376b0654e6c1300",
       "alt": "The webhook to the receiver, for task.completed in all projects, Active. Its delivery log lists two deliveries, both delivered at the first attempt with HTTP 200: task.completed, whose response reads \"Received task.completed: Hang the laundry\", and the test ping below it."
     },
     {

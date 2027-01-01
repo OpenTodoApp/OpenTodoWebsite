@@ -1,12 +1,12 @@
 {
-  "release": "1.35.0",
-  "recordedOn": "2026-12-31",
+  "release": "1.36.0",
+  "recordedOn": "2027-01-01",
   "files": [
     {
       "name": "amount.mp4",
       "kind": "clip",
-      "bytes": 149391,
-      "sha256": "19f4b066807b6df03eff315afdcf74d83e21fa2bc0955aa3e4f999f312e63d5f",
+      "bytes": 147157,
+      "sha256": "c17289d36ef5dd4295d867af483fb9cc78f086f29e7016149f52e4a0040d6f73",
       "duration": 11.3,
       "cues": [
         {
@@ -21,12 +21,12 @@
         },
         {
           "start": 4.53,
-          "end": 6.04,
+          "end": 6.03,
           "text": "Create habit"
         },
         {
-          "start": 6.04,
-          "end": 11.28,
+          "start": 6.03,
+          "end": 11.32,
           "text": "On Today, each press adds a glass"
         }
       ],
@@ -35,47 +35,47 @@
     {
       "name": "amount-poster.jpg",
       "kind": "poster",
-      "bytes": 25877,
-      "sha256": "a2b7685c538f9efe0b3e7778346b47a195c4a513257937dc23f8eeb868d96460"
+      "bytes": 25830,
+      "sha256": "f74cb9039ebc34eb5f1ba46b8549bf7f531e32d4025e1dac5ed8fd01e6b2d760"
     },
     {
       "name": "amount.en.vtt",
       "kind": "captions",
       "bytes": 250,
-      "sha256": "1cc6e8db910b77b16acaa4752f73d74ba56e8f31b375c2329801d11294c878d7"
+      "sha256": "02f07be4e090b5ca2a740612a6345322de3e83631f35ab0084b420f50af66316"
     },
     {
       "name": "amount.webm",
       "kind": "webm",
-      "bytes": 138784,
-      "sha256": "6d21f4ca3688bf3c68c5d45cbb6991d8973847cc232db004f35c64ee9daebae3"
+      "bytes": 135284,
+      "sha256": "df4e6ecdf8ac102243306926ed90ffecb374b829d59d8b5ce56cc82f974f9088"
     },
     {
       "name": "board-light.webp",
       "kind": "screenshot",
-      "bytes": 43686,
-      "sha256": "24b38e984c98c132215e9ea0d34bbec9442dace300c2ded7ed81cccec15dab03",
+      "bytes": 43522,
+      "sha256": "1722afbc1f9943ab0498416caf0923de860541f8ac76e1fcb40a75c8caef1d97",
       "alt": "The Habits screen: Drink water, 3 of 8 glasses, its mark for today a third filled; Gym, 0 of 3 this week, with three check-ins and rest days between them on the days before, and a streak of 3."
     },
     {
       "name": "board-dark.webp",
       "kind": "screenshot",
-      "bytes": 43618,
-      "sha256": "d57047dc8d26b7409741aef053027b28d43a2253c89a2340bd94584aa41d8745",
+      "bytes": 43316,
+      "sha256": "a56e0820bf203df7bf8af6a1d07c8205870cf549eb60e13f6106d1b1c683d537",
       "alt": "The Habits screen: Drink water, 3 of 8 glasses, its mark for today a third filled; Gym, 0 of 3 this week, with three check-ins and rest days between them on the days before, and a streak of 3."
     },
     {
       "name": "today-light.webp",
       "kind": "screenshot",
-      "bytes": 38802,
-      "sha256": "b30a301838ff469c4e45b5367cb53c52829cd6fe5eedf4f9a81b665662860c93",
+      "bytes": 38742,
+      "sha256": "8517e01d099246907f933e9dd6d3aaccf8c458af231261f7b24e4bc7c00f107c",
       "alt": "Today with the habit cards Drink water, 3 of 8 glasses, and Gym, 0 of 3 this week, above the task Renew the gym card."
     },
     {
       "name": "today-dark.webp",
       "kind": "screenshot",
-      "bytes": 38770,
-      "sha256": "93189d3d390f4e472d78e598664a76d12eee8d3b6ca977cb754ab18e1d21c59e",
+      "bytes": 38680,
+      "sha256": "dc816172429a6259dfce2cda9b0c507a9c6a7012716e55d2639fe2508d06034b",
       "alt": "Today with the habit cards Drink water, 3 of 8 glasses, and Gym, 0 of 3 this week, above the task Renew the gym card."
     }
   ]

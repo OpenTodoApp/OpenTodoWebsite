@@ -1,6 +1,6 @@
 {
-  "release": "1.35.0",
-  "recordedOn": "2026-12-31",
+  "release": "1.36.0",
+  "recordedOn": "2027-01-01",
   "files": [
     {
       "name": "search-light.webp",
@@ -33,8 +33,8 @@
     {
       "name": "search-and-save.mp4",
       "kind": "clip",
-      "bytes": 399440,
-      "sha256": "0abd866dd6a61eb781f8ca1dc7968dbfbc28752fe8d3cd137940a6a6716ee3fe",
+      "bytes": 381529,
+      "sha256": "b42c87301245cccffdd3360cdea0e27ecd6478b5c23d8a19f11d07cd690680e6",
       "duration": 16.4,
       "cues": [
         {
@@ -44,11 +44,11 @@
         },
         {
           "start": 2.47,
-          "end": 5.73,
+          "end": 5.74,
           "text": "Type a word you remember, even one from the notes"
         },
         {
-          "start": 5.73,
+          "start": 5.74,
           "end": 7.24,
           "text": "Enter opens the task"
         },
@@ -64,7 +64,7 @@
         },
         {
           "start": 11.14,
-          "end": 16.36,
+          "end": 16.4,
           "text": "Save it with a name: it is pinned in the sidebar"
         }
       ],
@@ -73,20 +73,20 @@
     {
       "name": "search-and-save-poster.jpg",
       "kind": "poster",
-      "bytes": 33338,
-      "sha256": "8c77c0e48ffffb5c4dcc0afb2b0e2f4cba3c25768d0522bc17858996e9fda508"
+      "bytes": 33130,
+      "sha256": "f0ebd08d1484a261a36a78a210ca5a262aeb64ef2076ed82e6b4ba08bc5d8d23"
     },
     {
       "name": "search-and-save.en.vtt",
       "kind": "captions",
       "bytes": 416,
-      "sha256": "a56cac1183604c19b5957317e68e32ec55e9ed6d5f9d4bff6b7dfbd42a7bd5a6"
+      "sha256": "416bb1530e247fef59e3d9508a2aa9773b6186461c15a743a789865ea5b1ddfc"
     },
     {
       "name": "search-and-save.webm",
       "kind": "webm",
-      "bytes": 433381,
-      "sha256": "c90b7e6bee891f1a22f01ebc7ca3ca87f01a6581cae367562152b14117dc5da5"
+      "bytes": 455356,
+      "sha256": "0c42bc190d3b5fee047df2855df07ad8c4f532b1d31213cdf8a0ddcaa4a5dfdc"
     }
   ]
 }

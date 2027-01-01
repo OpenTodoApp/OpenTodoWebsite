@@ -1,12 +1,12 @@
 {
-  "release": "1.35.0",
-  "recordedOn": "2026-12-31",
+  "release": "1.36.0",
+  "recordedOn": "2027-01-01",
   "files": [
     {
       "name": "reminder-fires.mp4",
       "kind": "clip",
-      "bytes": 204209,
-      "sha256": "0a47b2a0b671b5442112b0c29c3bd0887725bffb3753439aa80a60e3fe7b6dc2",
+      "bytes": 227528,
+      "sha256": "99cbe5fd253d69ad817dd66a7f379e266c64806b9213c7c181f16fc756c8a29a",
       "duration": 15.6,
       "cues": [
         {
@@ -31,7 +31,7 @@
         },
         {
           "start": 10.5,
-          "end": 15.64,
+          "end": 15.6,
           "text": "Snooze it for 10 minutes from its menu, or Dismiss it"
         }
       ],
@@ -40,47 +40,47 @@
     {
       "name": "reminder-fires-poster.jpg",
       "kind": "poster",
-      "bytes": 38748,
-      "sha256": "9729b95e7f4eda4ac764c772aa7dcc9b5e45575ed631118e9212bc56559502ca"
+      "bytes": 38504,
+      "sha256": "f904fe8d0e467aaaff1649c6a7be3de7397b372230ba77aa0d1b65d5a70380ff"
     },
     {
       "name": "reminder-fires.en.vtt",
       "kind": "captions",
       "bytes": 381,
-      "sha256": "6ed5862e71a3111399e4741c19e431886b57210e288033956a8838707980505f"
+      "sha256": "3a11dc994cad1127d07c5510d75a4f20615fab22f9efcc976b28a70b12290ed0"
     },
     {
       "name": "reminder-fires.webm",
       "kind": "webm",
-      "bytes": 215912,
-      "sha256": "47f5d2d22d390188c6793e3ece9175aae0b01084682539671f08d53376ef8f8b"
+      "bytes": 242208,
+      "sha256": "25e0fedb0829d563bee6158e7de1c673a93c1eafdd31fec1007ab92ae3262414"
     },
     {
       "name": "remind-me-light.webp",
       "kind": "screenshot",
-      "bytes": 27856,
-      "sha256": "75de5ad25de5401b5cb27cd8f2f05b6e7356fb1354fb199f81e60855a418ebee",
+      "bytes": 27708,
+      "sha256": "ff84897f810c7c0ae004d33e47868f7b27edae776bd33b1afbb2a3f8e4543f86",
       "alt": "Quick add in Today with the line \"Pay the gas bill friday remind me 1 day before\"; under it a chip reading Friday, a chip reading 1 day before, and the preview says the title will be Pay the gas bill."
     },
     {
       "name": "remind-me-dark.webp",
       "kind": "screenshot",
-      "bytes": 27104,
-      "sha256": "475bf72a54226d21c1f33a0167cc45bf08825dbb6edd94004e1d76f45092e2ef",
+      "bytes": 26936,
+      "sha256": "8afa8fda411be76c9a576b40342300f86bd8b7e21c442547473b2808488d8df0",
       "alt": "Quick add in Today with the line \"Pay the gas bill friday remind me 1 day before\"; under it a chip reading Friday, a chip reading 1 day before, and the preview says the title will be Pay the gas bill."
     },
     {
       "name": "in-app-light.webp",
       "kind": "screenshot",
-      "bytes": 49850,
-      "sha256": "53e4874c1a995296c6808f24f90b5bed7ad441634a67aec1b65e33d90875f835",
+      "bytes": 49148,
+      "sha256": "7f51d57330165be1b9015ae73d8e68216768588348bf1ffba037fb38baad62ec",
       "alt": "The Today list with Dentist check-up at 10:00; at the foot of the page the reminder for Dentist check-up, back at 9:40 after a snooze, as one line with Done, 1 hour, a menu with the other snoozes, and Dismiss."
     },
     {
       "name": "in-app-dark.webp",
       "kind": "screenshot",
-      "bytes": 50030,
-      "sha256": "89f8e3f0cff94bf38c06d7b78ce7fdadabbf5c5af7b4d5068bf80031fe345273",
+      "bytes": 49322,
+      "sha256": "d269c9fd9e10d9ca7ca68f511fd527ca1591356991fa5b9709dec991046d3594",
       "alt": "The Today list with Dentist check-up at 10:00; at the foot of the page the reminder for Dentist check-up, back at 9:40 after a snooze, as one line with Done, 1 hour, a menu with the other snoozes, and Dismiss."
     }
   ]
